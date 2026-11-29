@@ -53,3 +53,8 @@ Already made (do not repeat these topics):
 - PROBLEM: thumbnails.set returned 429 uploadRateLimitExceeded ("too many thumbnails recently") for both, caused by my 8 test uploads on 27 Nov (4 x 2). Videos are uploaded and scheduled WITHOUT thumbnail. Thumbnails ready: assets/brand/thumbs/ep06.jpg, ep07.jpg. Retry with scripts/yt_set_thumb.py. LESSON: never re-upload thumbnails for testing; set each thumbnail once.
 - Rule (Sagar): never publish without thumbnail. If Ep06 still has no thumbnail close to 18:00 IST, move its publishAt to tomorrow 18:00 IST (12:30Z on 29 Nov) instead of publishing without one.
 - Thumbnail retry OK at 13:40 IST (28 Nov): Ep06 BNuHV322Emw and Ep07 THTr1VS3EVs both have their thumbnail now (YouTube returned shortsAspectRatio too). Rate limit had cleared within about 6 hours. Ep06 keeps its 18:00 IST slot.
+
+## 2026-11-29
+- Check: 6 videos public, channel total 8 views, 0 subscribers. Ep06 "Papa Ki Cycle" 5 views (best, first one with custom thumbnail set before going public), others 0-1. Tiny numbers, no conclusions yet.
+- Run 1 done (08:30 IST). Trends unchanged (Daddy Cool, GTA 6, Avengers, family comedy shorts).
+- Video B (today 18:00): Ep08 "Sunday Shaam Ghabrahat". Video A (tomorrow Mon 08:00): Ep09 "Topper Ka Raaz". Waiting for recordings until 12:10 IST.
