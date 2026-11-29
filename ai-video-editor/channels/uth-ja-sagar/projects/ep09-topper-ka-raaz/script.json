@@ -1,76 +1,76 @@
 {
- "title": "ep09-topper-ka-raaz",
- "heading": {
-  "yellow": "Topper Ka",
-  "white": "Raaz",
-  "emoji": "🤫"
- },
- "watermark": "Made By Sagar Mishra",
- "allow_clone": false,
- "lines": [
-  {
-   "hi": "मेरा दोस्त हर बार टॉप करता था... पर कभी पढ़ता नहीं दिखता था। उसका राज़ क्या था?",
-   "how": "hook sawaal, rahasya jaisa",
-   "prompt": "a calm young Indian student sleeping peacefully in bed at night with a desk of books beside him, moonlight",
-   "seed": 901
+  "title": "ep09-topper-ka-raaz",
+  "heading": {
+    "yellow": "Topper Ka",
+    "white": "Raaz",
+    "emoji": "🤫"
   },
-  {
-   "hi": "हम सब रात भर जागकर पढ़ते थे... और वो दस बजे सो जाता था।",
-   "how": "kahani, thaka hua",
-   "prompt": "a group of tired students studying all night with tea cups and piles of books in a dim room",
-   "seed": 902
-  },
-  {
-   "hi": "रिज़ल्ट आया... और फिर वही, पहला नाम उसका।",
-   "how": "dheema",
-   "prompt": "students looking at a notice board with a results list on a college wall, no readable text",
-   "seed": 903
-  },
-  {
-   "hi": "मुझे गुस्सा आया... मैंने सीधा पूछ लिया, भाई, तू करता क्या है?",
-   "how": "seedha, thoda gussa",
-   "prompt": "a young man asking his friend a question in a college corridor, curious face",
-   "seed": 904
-  },
-  {
-   "hi": "वो बोला... बस एक चीज़ कभी नहीं छोड़ता। पर असली बात अभी बाकी है।",
-   "how": "teaser, thoda ruk ke",
-   "prompt": "a calm smiling young Indian man student with a backpack holding a notebook in a library, mysterious warm mood, boy",
-   "seed": 9051,
-   "motion": "zoom-in"
-  },
-  {
-   "hi": "उसकी कॉपी में... हर दिन सिर्फ़ एक घंटे का काम।",
-   "how": "hairani",
-   "prompt": "an open notebook with a neat page and a small clock beside it, close-up, no readable text",
-   "seed": 906,
-   "sfx": "soft-whoosh"
-  },
-  {
-   "hi": "वो रोज़ एक घंटा पढ़ता था... बिना फ़ोन, बिना बहाने। तीन साल से।",
-   "how": "steady",
-   "prompt": "a young man studying calmly at a desk by a window in morning light with a notebook and pen, no phone anywhere",
-   "seed": 9071
-  },
-  {
-   "hi": "और मैं? मैं एक रात में सब पढ़ता था... वो हर रात थोड़ा-थोड़ा।",
-   "how": "udaas, sach",
-   "prompt": "a tired student studying frantically at night with messy papers everywhere",
-   "seed": 908
-  },
-  {
-   "hi": "बड़ी मेहनत एक दिन की नहीं होती... छोटी मेहनत रोज़ की होती है।",
-   "how": "seekh, dil se, dheere",
-   "prompt": "a path of small stones leading up a mountain at sunrise, hopeful golden light, no people",
-   "seed": 909,
-   "seekh": true
-  },
-  {
-   "hi": "तुम रोज़ क्या करते हो? कमेंट में लिखो... और फॉलो कर लो।",
-   "how": "emotional, dheere",
-   "prompt": "a small green sprout in dry soil with the morning sun behind it, hopeful mood",
-   "seed": 910,
-   "cta": true
-  }
- ]
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": true,
+  "lines": [
+    {
+      "hi": "मेरा दोस्त हर बार टॉप करता था... पर कभी पढ़ता नहीं दिखता था। उसका राज़ क्या था?",
+      "how": "hook sawaal, rahasya jaisa",
+      "prompt": "a calm young Indian student sleeping peacefully in bed at night with a desk of books beside him, moonlight",
+      "seed": 901
+    },
+    {
+      "hi": "हम सब रात भर जागकर पढ़ते थे... और वो दस बजे सो जाता था।",
+      "how": "kahani, thaka hua",
+      "prompt": "a group of tired students studying all night with tea cups and piles of books in a dim room",
+      "seed": 902
+    },
+    {
+      "hi": "रिज़ल्ट आया... और फिर वही, पहला नाम उसका।",
+      "how": "dheema",
+      "prompt": "students looking at a notice board with a results list on a college wall, no readable text",
+      "seed": 903
+    },
+    {
+      "hi": "मुझे गुस्सा आया... मैंने सीधा पूछ लिया, भाई, तू करता क्या है?",
+      "how": "seedha, thoda gussa",
+      "prompt": "a young man asking his friend a question in a college corridor, curious face",
+      "seed": 904
+    },
+    {
+      "hi": "वो बोला... बस एक चीज़ कभी नहीं छोड़ता। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "a calm smiling young Indian man student with a backpack holding a notebook in a library, mysterious warm mood, boy",
+      "seed": 9051,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "उसकी कॉपी में... हर दिन सिर्फ़ एक घंटे का काम।",
+      "how": "hairani",
+      "prompt": "an open notebook with a neat page and a small clock beside it, close-up, no readable text",
+      "seed": 906,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "वो रोज़ एक घंटा पढ़ता था... बिना फ़ोन, बिना बहाने। तीन साल से।",
+      "how": "steady",
+      "prompt": "a young man studying calmly at a desk by a window in morning light with a notebook and pen, no phone anywhere",
+      "seed": 9071
+    },
+    {
+      "hi": "और मैं? मैं एक रात में सब पढ़ता था... वो हर रात थोड़ा-थोड़ा।",
+      "how": "udaas, sach",
+      "prompt": "a tired student studying frantically at night with messy papers everywhere",
+      "seed": 908
+    },
+    {
+      "hi": "बड़ी मेहनत एक दिन की नहीं होती... छोटी मेहनत रोज़ की होती है।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "a path of small stones leading up a mountain at sunrise, hopeful golden light, no people",
+      "seed": 909,
+      "seekh": true
+    },
+    {
+      "hi": "तुम रोज़ क्या करते हो? कमेंट में लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "a small green sprout in dry soil with the morning sun behind it, hopeful mood",
+      "seed": 910,
+      "cta": true
+    }
+  ]
 }

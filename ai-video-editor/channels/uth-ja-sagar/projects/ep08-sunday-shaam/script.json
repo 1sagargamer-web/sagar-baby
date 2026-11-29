@@ -1,77 +1,77 @@
 {
- "title": "ep08-sunday-shaam",
- "heading": {
-  "yellow": "Sunday Shaam",
-  "white": "Ghabrahat",
-  "emoji": "😰"
- },
- "watermark": "Made By Sagar Mishra",
- "allow_clone": false,
- "lines": [
-  {
-   "hi": "क्या तुम्हें भी रविवार की शाम घबराहट होती है? उसका मतलब मुझे एक चायवाले ने समझाया।",
-   "how": "hook sawaal, seedha viewer se",
-   "prompt": "a roadside tea stall at dusk with warm lights and a steaming kettle, a young man standing nearby looking worried, Sunday evening mood",
-   "seed": 801
+  "title": "ep08-sunday-shaam",
+  "heading": {
+    "yellow": "Sunday",
+    "white": "Ghabrahat",
+    "emoji": "😰"
   },
-  {
-   "hi": "मैं हर रविवार शाम उसी चाय की टपरी पर जाता था... चुपचाप।",
-   "how": "kahani, shaant",
-   "prompt": "a young man sitting alone on a bench near a roadside tea stall in the evening holding a glass of tea, quiet mood",
-   "seed": 802
-  },
-  {
-   "hi": "एक दिन अंकल बोले... बेटा, आज चाय मेरी तरफ़ से।",
-   "how": "pyaar se",
-   "prompt": "an old Indian tea seller with a kind smile handing a glass of tea to a young man, warm evening light, two people",
-   "seed": 803
-  },
-  {
-   "hi": "मैंने पूछा... अंकल, आप इतने खुश कैसे रहते हो?",
-   "how": "curious",
-   "prompt": "a young man asking a question to an old tea seller at his tea stall, curious face, evening",
-   "seed": 804
-  },
-  {
-   "hi": "वो हँसे... मैंने बीस साल क्लर्क की नौकरी की थी। पर असली बात अभी बाकी है।",
-   "how": "teaser, thoda ruk ke",
-   "prompt": "close-up of a wise smiling old tea seller with a steaming kettle behind him, warm light",
-   "seed": 805,
-   "motion": "zoom-in"
-  },
-  {
-   "hi": "हर रविवार शाम मुझे भी यही घबराहट होती थी... और मैं उसे दबा देता था।",
-   "how": "dheere, raaz jaisa",
-   "prompt": "a tired young man in office clothes with a heavy bag standing on a street at dusk, anxious face",
-   "seed": 806
-  },
-  {
-   "hi": "एक दिन मैंने उसे सुन लिया... और धीरे-धीरे अपनी चाय की दुकान खोल दी।",
-   "how": "umeed, muskaan",
-   "prompt": "a smiling man in an apron pouring tea at his own small tea stall in bright morning light, plain wooden stall, no signboard, no text",
-   "seed": 8071,
-   "pause_before": 0.3,
-   "sfx": "soft-whoosh"
-  },
-  {
-   "hi": "वो घबराहट पूछती है... क्या यही ज़िंदगी चाहिए थी?",
-   "how": "emotional, dheere",
-   "prompt": "an evening sky over a city skyline with one lit window, hopeful quiet mood, no people",
-   "seed": 808
-  },
-  {
-   "hi": "उसे दबाओ मत... सुनो। रोज़ अपने सपने की तरफ़ एक छोटा क़दम बढ़ाओ।",
-   "how": "seekh, dil se, dheere",
-   "prompt": "a young man standing on a rooftop at sunrise seen from behind looking at the horizon, golden light",
-   "seed": 809,
-   "seekh": true
-  },
-  {
-   "hi": "रविवार शाम घबराहट होती है? कमेंट में रविवार लिखो... और फॉलो कर लो।",
-   "how": "emotional, dheere",
-   "prompt": "steam rising from a glass of tea at a stall at sunset, hopeful warm mood, no people",
-   "seed": 810,
-   "cta": true
-  }
- ]
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": true,
+  "lines": [
+    {
+      "hi": "क्या तुम्हें भी रविवार की शाम घबराहट होती है? उसका मतलब मुझे एक चायवाले ने समझाया।",
+      "how": "hook sawaal, seedha viewer se",
+      "prompt": "a roadside tea stall at dusk with warm lights and a steaming kettle, a young man standing nearby looking worried, Sunday evening mood",
+      "seed": 801
+    },
+    {
+      "hi": "मैं हर रविवार शाम उसी चाय की टपरी पर जाता था... चुपचाप।",
+      "how": "kahani, shaant",
+      "prompt": "a young man sitting alone on a bench near a roadside tea stall in the evening holding a glass of tea, quiet mood",
+      "seed": 802
+    },
+    {
+      "hi": "एक दिन अंकल बोले... बेटा, आज चाय मेरी तरफ़ से।",
+      "how": "pyaar se",
+      "prompt": "an old Indian tea seller with a kind smile handing a glass of tea to a young man, warm evening light, two people",
+      "seed": 803
+    },
+    {
+      "hi": "मैंने पूछा... अंकल, आप इतने खुश कैसे रहते हो?",
+      "how": "curious",
+      "prompt": "a young man asking a question to an old tea seller at his tea stall, curious face, evening",
+      "seed": 804
+    },
+    {
+      "hi": "वो हँसे... मैंने बीस साल क्लर्क की नौकरी की थी। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "close-up of a wise smiling old tea seller with a steaming kettle behind him, warm light",
+      "seed": 805,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "हर रविवार शाम मुझे भी यही घबराहट होती थी... और मैं उसे दबा देता था।",
+      "how": "dheere, raaz jaisa",
+      "prompt": "a tired young man in office clothes with a heavy bag standing on a street at dusk, anxious face",
+      "seed": 806
+    },
+    {
+      "hi": "एक दिन मैंने उसे सुन लिया... और धीरे-धीरे अपनी चाय की दुकान खोल दी।",
+      "how": "umeed, muskaan",
+      "prompt": "a smiling man in an apron pouring tea at his own small tea stall in bright morning light, plain wooden stall, no signboard, no text",
+      "seed": 8071,
+      "pause_before": 0.3,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "वो घबराहट पूछती है... क्या यही ज़िंदगी चाहिए थी?",
+      "how": "emotional, dheere",
+      "prompt": "an evening sky over a city skyline with one lit window, hopeful quiet mood, no people",
+      "seed": 808
+    },
+    {
+      "hi": "उसे दबाओ मत... सुनो। रोज़ अपने सपने की तरफ़ एक छोटा क़दम बढ़ाओ।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "a young man standing on a rooftop at sunrise seen from behind looking at the horizon, golden light",
+      "seed": 809,
+      "seekh": true
+    },
+    {
+      "hi": "रविवार शाम घबराहट होती है? कमेंट में रविवार लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "steam rising from a glass of tea at a stall at sunset, hopeful warm mood, no people",
+      "seed": 810,
+      "cta": true
+    }
+  ]
 }
