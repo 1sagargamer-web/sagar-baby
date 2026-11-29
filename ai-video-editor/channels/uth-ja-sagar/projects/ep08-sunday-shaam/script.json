@@ -48,8 +48,8 @@
   {
    "hi": "एक दिन मैंने उसे सुन लिया... और धीरे-धीरे अपनी चाय की दुकान खोल दी।",
    "how": "umeed, muskaan",
-   "prompt": "a smiling man pouring tea at his own small new tea stall with a hand-painted sign, bright morning",
-   "seed": 807,
+   "prompt": "a smiling man in an apron pouring tea at his own small tea stall in bright morning light, plain wooden stall, no signboard, no text",
+   "seed": 8071,
    "pause_before": 0.3,
    "sfx": "soft-whoosh"
   },

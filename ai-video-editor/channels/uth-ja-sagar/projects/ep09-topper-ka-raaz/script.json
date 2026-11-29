@@ -35,8 +35,8 @@
   {
    "hi": "वो बोला... बस एक चीज़ कभी नहीं छोड़ता। पर असली बात अभी बाकी है।",
    "how": "teaser, thoda ruk ke",
-   "prompt": "a calm smiling student holding a notebook, mysterious warm mood",
-   "seed": 905,
+   "prompt": "a calm smiling young Indian man student with a backpack holding a notebook in a library, mysterious warm mood, boy",
+   "seed": 9051,
    "motion": "zoom-in"
   },
   {
@@ -49,8 +49,8 @@
   {
    "hi": "वो रोज़ एक घंटा पढ़ता था... बिना फ़ोन, बिना बहाने। तीन साल से।",
    "how": "steady",
-   "prompt": "a student studying quietly at a desk by a window in morning light with his phone lying face down",
-   "seed": 907
+   "prompt": "a young man studying calmly at a desk by a window in morning light with a notebook and pen, no phone anywhere",
+   "seed": 9071
   },
   {
    "hi": "और मैं? मैं एक रात में सब पढ़ता था... वो हर रात थोड़ा-थोड़ा।",
