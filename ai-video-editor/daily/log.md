@@ -89,3 +89,6 @@ Already made (do not repeat these topics):
 - Status 28 Nov ~11:40 IST: Ep19 public (279 views), Ep20 public (373). Scheduled uploads become public by themselves.
 - Ep21 "Chappal ka sawal": YouTube WRSMcNpSOEM, slot 13:30 IST (08:00Z), 18.8 s. Ep22 "Girlfriend kha gayi?": rpPBDhCtV50, slot 20:00 IST (14:30Z), 16.5 s. No recordings arrived: clone + AI Bhagwan (synthetic label), Krishna's fixed laugh.
 - Title research: "Bhai ka Breakup hogya 😔" 23 ch 20.7M; "Mummy Ka Flying Chappal 2" 27 ch 14M; top-20 median 33 chars. Thumb note: make_thumb erase leaves a patch on tree backgrounds; pick a frame where the patch is on plain sky.
+
+## 2026-11-29 (Sun)
+- Run 1: queue reels ref-10 (Ep23 "Ghar mein rehna mushkil", scene room, phone/Mummy joke, Krishna Maya punchline, Krishna laughs) and ref-11 (Ep24 "Bro got too personal", scene night, ex-actress joke, Krishna laughs). Built, check passed, snapshots looked fine. No trend research today (queue mode). Queue left: 3 reels (ref-12, 13, 14).
