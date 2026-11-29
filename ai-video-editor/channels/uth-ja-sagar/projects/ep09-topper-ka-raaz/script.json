@@ -33,14 +33,14 @@
    "seed": 904
   },
   {
-   "hi": "वो मुस्कुराया... मैं कुछ ख़ास नहीं करता। बस एक चीज़ कभी नहीं छोड़ता। पर असली बात अभी बाकी है।",
+   "hi": "वो बोला... बस एक चीज़ कभी नहीं छोड़ता। पर असली बात अभी बाकी है।",
    "how": "teaser, thoda ruk ke",
    "prompt": "a calm smiling student holding a notebook, mysterious warm mood",
    "seed": 905,
    "motion": "zoom-in"
   },
   {
-   "hi": "उसकी कॉपी देखी... हर पन्ने पर आज की तारीख़, और सिर्फ़ एक घंटे का काम।",
+   "hi": "उसकी कॉपी में... हर दिन सिर्फ़ एक घंटे का काम।",
    "how": "hairani",
    "prompt": "an open notebook with a neat page and a small clock beside it, close-up, no readable text",
    "seed": 906,
@@ -66,7 +66,7 @@
    "seekh": true
   },
   {
-   "hi": "तुम रोज़ क्या करते हो? कमेंट में लिखो... और फॉलो कर लो, आज से शुरू करो।",
+   "hi": "तुम रोज़ क्या करते हो? कमेंट में लिखो... और फॉलो कर लो।",
    "how": "emotional, dheere",
    "prompt": "a small green sprout in dry soil with the morning sun behind it, hopeful mood",
    "seed": 910,
