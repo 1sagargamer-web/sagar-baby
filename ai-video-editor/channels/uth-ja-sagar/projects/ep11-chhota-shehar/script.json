@@ -1,0 +1,77 @@
+{
+  "title": "ep11-chhota-shehar",
+  "heading": {
+    "yellow": "Chhota Shehar",
+    "white": "Bada Sapna",
+    "emoji": "🌆"
+  },
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": false,
+  "lines": [
+    {
+      "hi": "सब कहते थे, छोटे शहर से कुछ नहीं होता... फिर उस लड़के ने क्या किया?",
+      "how": "hook sawaal, rahasya jaisa",
+      "prompt": "a small Indian town street with old shops and a young man looking up at the sky in the evening, hopeful mood",
+      "seed": 1101
+    },
+    {
+      "hi": "रोहित के शहर में न कोई कोचिंग थी... न अच्छा इंटरनेट।",
+      "how": "kahani, shaant",
+      "prompt": "a quiet small-town lane with a closed shop and a young man walking alone, dusk",
+      "seed": 1102
+    },
+    {
+      "hi": "लोग हँसते थे... बेटा, यहाँ से बड़े सपने मत देखो।",
+      "how": "chubhti hui",
+      "prompt": "townspeople laughing and shaking their heads at a young man in a small town square, evening",
+      "seed": 1103
+    },
+    {
+      "hi": "पर रोहित हर रात स्टेशन के वाईफ़ाई पर... एक घंटा सीखता था।",
+      "how": "himmat, steady",
+      "prompt": "a young man studying on his phone on a railway station bench at night with a notebook, dim lamps",
+      "seed": 1104
+    },
+    {
+      "hi": "दो साल तक यही चला... और किसी को पता नहीं चला। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "calendar pages and falling leaves over an empty railway station bench showing time passing, warm light",
+      "seed": 1105,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "फिर एक दिन उसने एक छोटा सा काम बनाया... और ऑनलाइन डाल दिया।",
+      "how": "umeed",
+      "prompt": "a young man pressing a key on a laptop at a small table, glowing screen, hopeful face",
+      "seed": 1106
+    },
+    {
+      "hi": "उस काम को देखकर... एक बड़ी कंपनी ने उसे बुलाया।",
+      "how": "hairani",
+      "prompt": "a smiling young man in a bright office meeting room being welcomed by two professionals",
+      "seed": 1107,
+      "pause_before": 0.3,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "आज वही रोहित... उसी छोटे शहर से, बड़ी कंपनी में काम करता है।",
+      "how": "khushi, muskaan",
+      "prompt": "a smiling man in smart clothes at a modern office window overlooking a city skyline",
+      "seed": 1108
+    },
+    {
+      "hi": "जगह छोटी होती है... सपना नहीं।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "a small lantern glowing on a hill above a tiny town at sunrise, hopeful golden light, no people",
+      "seed": 1109,
+      "seekh": true
+    },
+    {
+      "hi": "तुम किस शहर से हो? कमेंट में अपने शहर का नाम लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "a small Indian town at sunrise with a green sprout growing in the foreground, hopeful mood",
+      "seed": 1110,
+      "cta": true
+    }
+  ]
+}

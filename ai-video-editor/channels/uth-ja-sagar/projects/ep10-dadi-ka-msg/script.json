@@ -1,0 +1,77 @@
+{
+  "title": "ep10-dadi-ka-msg",
+  "heading": {
+    "yellow": "Dadi Ka",
+    "white": "Message",
+    "emoji": "💬"
+  },
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": false,
+  "lines": [
+    {
+      "hi": "सोचो... दादी रोज़ एक ही मैसेज क्यों भेजती थीं... बेटा, खाना खाया?",
+      "how": "hook sawaal, rahasya jaisa",
+      "prompt": "a smartphone glowing on a wooden table with a chat bubble, an elderly Indian grandmother's soft silhouette in the background, warm evening light, no readable text",
+      "seed": 1001
+    },
+    {
+      "hi": "मुझे चिढ़ होती थी... मैं रोज़ बस एक अंगूठा भेज देता था।",
+      "how": "kahani, halka chidh",
+      "prompt": "a young Indian man looking annoyed at his phone at an office desk, sending a thumbs-up",
+      "seed": 1002
+    },
+    {
+      "hi": "जवाब देर से जाता... तो दादी का अगला मैसेज तैयार रहता।",
+      "how": "pyaar se",
+      "prompt": "an elderly Indian grandmother in a white saree typing slowly on a phone in a small home, kind face",
+      "seed": 1003
+    },
+    {
+      "hi": "एक दिन मैं बहुत व्यस्त था... और दो दिन तक जवाब नहीं दिया।",
+      "how": "dheema",
+      "prompt": "a busy young man working late at a laptop with piles of files, his phone lying ignored beside him",
+      "seed": 1004
+    },
+    {
+      "hi": "तीसरे दिन दादी का फ़ोन आया... आवाज़ काँप रही थी। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "an elderly Indian grandmother holding an old phone to her ear with a trembling hand, worried face, evening light",
+      "seed": 1005,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "उन्होंने कहा... बेटा, तेरे दादाजी रोज़ मुझसे यही पूछते थे।",
+      "how": "bhaavuk, dheere",
+      "prompt": "a framed old photo of an elderly Indian man with a garland on a wall, the grandmother looking at it, warm light",
+      "seed": 1006,
+      "pause_before": 0.3
+    },
+    {
+      "hi": "अब मुझसे कोई नहीं पूछता... इसलिए मैं तुझसे पूछती हूँ।",
+      "how": "emotional, dil se, dheere",
+      "prompt": "a grandmother with teary eyes and a soft smile looking at her phone, warm lamp light",
+      "seed": 1007,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "उस दिन समझ आया... खाना खाया का मतलब होता है... तुम ठीक हो ना?",
+      "how": "dheere, samajh",
+      "prompt": "close-up of a young man's face realising something, eyes teary, soft warm light",
+      "seed": 1008
+    },
+    {
+      "hi": "जो तुम्हें रोज़ याद करते हैं... उन्हें अंगूठा नहीं, थोड़ा वक़्त दो।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "a young man hugging his grandmother in a small home, warm evening light",
+      "seed": 1009,
+      "seekh": true
+    },
+    {
+      "hi": "दादी या नानी को आज मैसेज किया? कमेंट में दादी लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "a cup of tea beside an old phone on a table at sunset, hopeful warm mood, no people",
+      "seed": 1010,
+      "cta": true
+    }
+  ]
+}

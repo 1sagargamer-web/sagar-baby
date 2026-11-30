@@ -63,3 +63,8 @@ Already made (do not repeat these topics):
 - Ep09 "Topper Ka Raaz" (video A): YouTube id lGAIIISou4k, scheduled tomorrow Mon 30 Nov 08:00 IST (02:30Z), 42.6 s, -14.1 LUFS, thumbnail ok at upload.
 - Thumbnails were set once each (no re-uploads): no rate-limit problem this time. Title-heading of Ep08 shortened ("Sunday Ghabrahat") because the longer one wrapped to two lines.
 - Quota estimate today: 2 x 1,650 = 3,300 + research 200 here; first channel 3,300 => about 6,800 / 10,000. Uploads today: 4 (limit 6).
+
+## 2026-11-30
+- Check: 8 videos public, channel total 16 views, 0 subscribers. Ep06 Papa Ki Cycle 15 views (outlier), Ep02 3, Ep07 2, rest 0-1. One outlier only: no conclusion.
+- Run 1 done (08:30 IST). Trends: Daddy Cool, GTA 6, family comedy ("Typical Indian Papa on Sunday").
+- Video B (today 18:00): Ep10 "Dadi Ka Message". Video A (tomorrow Tue 08:00): Ep11 "Chhota Shehar Bada Sapna". Waiting for recordings until 12:10 IST.
