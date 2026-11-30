@@ -11,26 +11,26 @@
     {
       "hi": "सब कहते थे, छोटे शहर से कुछ नहीं होता... फिर उस लड़के ने क्या किया?",
       "how": "hook sawaal, rahasya jaisa",
-      "prompt": "a small Indian town street with old shops and a young man looking up at the sky in the evening, hopeful mood",
-      "seed": 1101
+      "prompt": "a narrow lane of a small Indian town with concrete houses, an auto-rickshaw, hanging electric wires, a young Indian man looking up at the evening sky",
+      "seed": 11011
     },
     {
       "hi": "रोहित के शहर में न कोई कोचिंग थी... न अच्छा इंटरनेट।",
       "how": "kahani, shaant",
-      "prompt": "a quiet small-town lane with a closed shop and a young man walking alone, dusk",
-      "seed": 1102
+      "prompt": "a quiet small Indian town lane with a closed tea shop and a bicycle, a young man walking alone at dusk, Indian architecture",
+      "seed": 11021
     },
     {
       "hi": "लोग हँसते थे... बेटा, यहाँ से बड़े सपने मत देखो।",
       "how": "chubhti hui",
-      "prompt": "townspeople laughing and shaking their heads at a young man in a small town square, evening",
-      "seed": 1103
+      "prompt": "Indian townspeople in kurtas and sarees laughing and shaking heads at a young man in front of a small Indian general store, evening",
+      "seed": 11031
     },
     {
       "hi": "पर रोहित हर रात स्टेशन के वाईफ़ाई पर... एक घंटा सीखता था।",
       "how": "himmat, steady",
-      "prompt": "a young man studying on his phone on a railway station bench at night with a notebook, dim lamps",
-      "seed": 1104
+      "prompt": "a young Indian man sitting on a bench on an Indian railway station platform at night with a notebook and a phone, a train signal and platform lamp, dim light",
+      "seed": 11041
     },
     {
       "hi": "दो साल तक यही चला... और किसी को पता नहीं चला। पर असली बात अभी बाकी है।",
@@ -69,8 +69,8 @@
     {
       "hi": "तुम किस शहर से हो? कमेंट में अपने शहर का नाम लिखो... और फॉलो कर लो।",
       "how": "emotional, dheere",
-      "prompt": "a small Indian town at sunrise with a green sprout growing in the foreground, hopeful mood",
-      "seed": 1110,
+      "prompt": "a small Indian town at sunrise with concrete houses and coconut trees and a green sprout growing in the foreground, hopeful mood",
+      "seed": 11101,
       "cta": true
     }
   ]
