@@ -18,7 +18,8 @@
       },
       "krishna_face": {
         "eyes": "open"
-      }
+      },
+      "keep_audio": true
     },
     {
       "who": "krishna",
@@ -33,7 +34,8 @@
         "mouth": "smirk",
         "pose": "thumb"
       },
-      "pause_before": 0.25
+      "pause_before": 0.25,
+      "keep_audio": true
     },
     {
       "who": "sagar",
@@ -43,7 +45,8 @@
         "eyes": "heart",
         "brows": "normal",
         "mouth": "smirk"
-      }
+      },
+      "keep_audio": true
     },
     {
       "who": "krishna",
@@ -58,18 +61,10 @@
         "brows": "sad",
         "mouth": "o",
         "sweat": true
-      }
-    },
-    {
-      "who": "sagar",
-      "hi": "हा हा हा",
-      "caption": "😂😂😂",
-      "face": {
-        "eyes": "closed",
-        "brows": "normal",
-        "mouth": "closed"
       },
-      "audio": "voices/sagar-laugh.wav"
+      "keep_audio": true
     }
-  ]
+  ],
+  "meme": "memes/meme-laugh-boy.mp4",
+  "keep_audio": true
 }

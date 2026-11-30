@@ -19,7 +19,8 @@
       "krishna_face": {
         "eyes": "shock",
         "mouth": "o"
-      }
+      },
+      "keep_audio": true
     },
     {
       "who": "krishna",
@@ -34,7 +35,8 @@
         "mouth": "o",
         "sweat": true
       },
-      "pause_before": 0.3
+      "pause_before": 0.3,
+      "keep_audio": true
     },
     {
       "who": "sagar",
@@ -44,7 +46,8 @@
         "eyes": "open",
         "brows": "sad",
         "mouth": "closed"
-      }
+      },
+      "keep_audio": true
     },
     {
       "who": "krishna",
@@ -59,17 +62,10 @@
         "brows": "sad",
         "mouth": "sad",
         "tears": true
-      }
-    },
-    {
-      "who": "krishna",
-      "hi": "हे हे हा हा",
-      "caption": "😂",
-      "face": {
-        "eyes": "closed"
       },
-      "audio": "sfx/laugh-bhagwan.wav",
-      "vc": false
+      "keep_audio": true
     }
-  ]
+  ],
+  "meme": "memes/meme-ref6.mp4",
+  "keep_audio": true
 }
