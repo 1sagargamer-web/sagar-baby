@@ -1,0 +1,75 @@
+{
+  "title": "Ep 26 - Personal ho gaya",
+  "scene": "vrindavan",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "Personal ho gaya 😅",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, एक सवाल पूछूँ? आपने और राधा जी ने अपने बच्चों के नाम क्या रखे?",
+      "caption": "Prabhu, ek sawal poochun? Aapne aur Radha ji ne apne bachchon ke naam kya rakhe?",
+      "face": {
+        "eyes": "open",
+        "brows": "normal",
+        "mouth": "smirk"
+      },
+      "krishna_face": {
+        "eyes": "shock",
+        "mouth": "o"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "वत्स... हमारी तो बस प्रेम कहानी है, शादी नहीं हुई।",
+      "caption": "Vatsa... hamari toh bas prem kahani hai, shaadi nahi hui.",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      },
+      "pause_before": 0.3
+    },
+    {
+      "who": "sagar",
+      "hi": "ओह... तो फिर रुक्मिणी जी के बच्चों के नाम?",
+      "caption": "Oh... toh phir Rukmini ji ke bachchon ke naam?",
+      "face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "closed"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "बेटा, ये बहुत पर्सनल हो गया... अगला सवाल गूगल से पूछ!",
+      "caption": "Beta, ye bahut personal ho gaya... agla sawal Google se pooch!",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "closed",
+        "brows": "sad",
+        "mouth": "sad",
+        "tears": true
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "हे हे हा हा",
+      "caption": "😂",
+      "face": {
+        "eyes": "closed"
+      },
+      "audio": "sfx/laugh-bhagwan.wav",
+      "vc": false
+    }
+  ]
+}

@@ -7,6 +7,6 @@
 | ref-9.mp4 (obito.01, chappal question, two guys on a ledge) | F1 | 27 Nov | done 28 Nov (Ep21) |
 | ref-10.mp4 (bitastic06: ghar mein rehna mushkil, son vs mother phone) | F5 | 27 Nov | done 29 Nov (Ep23) |
 | ref-11.mp4 (stainless_vansh: bro got too personal, fav actress) | F6 | 27 Nov | done 29 Nov (Ep24) |
-| ref-12.mp4 (tilluuu_billuuu: gyani baba, single 5 saal) | F7 | 27 Nov | waiting (not studied yet) |
-| ref-13.mp4 (m_a_li_k.0071: pressnol ho gya, kids names) | F8 | 27 Nov | waiting (not studied yet) |
+| ref-12.mp4 (tilluuu_billuuu: gyani baba, single 5 saal) | F7 | 27 Nov | done 30 Nov (Ep25) |
+| ref-13.mp4 (m_a_li_k.0071: pressnol ho gya, kids names) | F8 | 27 Nov | done 30 Nov (Ep26) |
 | ref-14.mp4 (mickeyyy_s3: that one friendship, bharosa nahi) | F9 | 27 Nov | waiting (not studied yet) |

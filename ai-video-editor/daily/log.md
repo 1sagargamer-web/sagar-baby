@@ -94,3 +94,6 @@ Already made (do not repeat these topics):
 - Run 1: queue reels ref-10 (Ep23 "Ghar mein rehna mushkil", scene room, phone/Mummy joke, Krishna Maya punchline, Krishna laughs) and ref-11 (Ep24 "Bro got too personal", scene night, ex-actress joke, Krishna laughs). Built, check passed, snapshots looked fine. No trend research today (queue mode). Queue left: 3 reels (ref-12, 13, 14).
 - Status 29 Nov ~11:40 IST: Ep21 Chappal public (171 views), Ep22 Girlfriend kha gayi public but 0 views after ~15 h (watch it: maybe topic/thumbnail weak, or YouTube slow stats).
 - Ep23 "Ghar mein rehna mushkil": YouTube gnF46Vz3zTM, 13:30 IST slot (08:00Z), 21.2 s. Ep24 "Fav actress? Meri ex": kBzIqBqSC-A, 20:00 IST slot (14:30Z), 15.8 s. No recordings: clone + AI Bhagwan (synthetic), Krishna's fixed laugh. Queue: 3 left (ref-12, 13, 14).
+
+## 2026-11-30 (Mon)
+- Run 1: queue reels ref-12 (Ep25 "Gyani baba", scene temple, 5 saal single joke, Sagar's fixed laugh) and ref-13 (Ep26 "Personal ho gaya", scene vrindavan, bachon ke naam sawal, clean version, Krishna laughs). Built, check passed. Queue left: 1 reel (ref-14, friendship bharosa). Tomorrow: ref-14 + 1 original video; tell Sagar the queue is nearly empty.
