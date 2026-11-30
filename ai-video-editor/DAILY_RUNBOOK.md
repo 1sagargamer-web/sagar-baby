@@ -68,7 +68,8 @@ unless something is blocked.
 - If anything fails (tools missing, upload error): fix it if you can, otherwise write it in `daily/log.md` and tell
   Sagar in one clear Hinglish line.
 
-## Ending (Sagar's rule, 22 Nov 2026)
+## Ending (UPDATED 30 Nov 2026: see my-style.md NEW ENDING RULE: use a laughing MEME clip via `"meme"`, NO laugh line; the 22 Nov text below is retired)
+## Ending (old rule, 22 Nov 2026, retired)
 After Bhagwan's punchline there must be a funny LAUGH, not a long reaction line: the last line is
 `{"who":"sagar","laugh":true,...}` (Sagar laughs, or "sad then laughs") or Krishna laughs `{"who":"krishna","laugh":true}`.
 Sagar ends either sad (tears) or happy/mast, never a flat line. If Sagar recorded his own laugh

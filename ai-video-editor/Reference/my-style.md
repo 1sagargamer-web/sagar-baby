@@ -131,3 +131,12 @@ Sagar's mapping: scene = exam hall (classroom); Sagar lists items (tick appears 
 - F2 philosophy skit + give up + sleep (ref 6).
 - F3 Krishna teases Sagar's heartbreak, Sagar hides under blanket (ref 7).
 - F4 exam-hall checklist, "forgot the main thing" (ref 8).
+
+## NEW ENDING RULE (Sagar, 30 Nov 2026): laughing MEME clip, not our own laugh
+- STOP ending videos with Sagar's or Bhagwan's laugh (`voices/sagar-laugh.wav`, `sfx/laugh-bhagwan.wav` are retired). Sagar finds the
+  laughing reaction-meme clips funnier (the ones used at the end of Ep19/Ep20).
+- Every video now ends with a laughing meme clip: the last story line is Bhagwan's/Sagar's punchline, then `"meme": "memes/<clip>.mp4"` at the top level of script.json.
+  Clips live in the PRIVATE repo `sagar-private/memes/` (copied to `memes/` by the setup script / by hand): `meme-laugh-boy.mp4` (laughing boy, from ref-13),
+  `meme-ref6.mp4` and `meme-ref8.mp4` (laughing man at the mic). Rotate them, do not use the same one twice in a row.
+  More clips can be cut from Sagar's reels (last scene cut of each reel).
+- Do NOT write a laugh line anymore. Sad/tears ending of Sagar's last face can stay on the punchline line.
