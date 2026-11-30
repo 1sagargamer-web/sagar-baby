@@ -18,6 +18,8 @@ def main() -> None:
     at = 0.85
     if "--at" in args:
         i = args.index("--at"); at = float(args[i + 1]); del args[i:i + 2]
+    noerase = "--noerase" in args
+    if noerase: args.remove("--noerase")
     video, out, l1, l2 = args[:4]
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video],
                                capture_output=True, text=True, check=True).stdout)
@@ -25,7 +27,7 @@ def main() -> None:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(dur * at), "-i", video, "-frames:v", "1", t.name], check=True)
         im = Image.open(t.name).convert("RGB").resize((720, 1280))
     px = im.load()
-    for y in range(160, 480):                      # erase the caption box: copy each row's colour from the left edge
+    for y in ([] if noerase else range(160, 480)):                      # erase the caption box: copy each row's colour from the left edge
         c = px[20, y]
         for x in range(60, 665):
             px[x, y] = c

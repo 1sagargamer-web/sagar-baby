@@ -97,3 +97,5 @@ Already made (do not repeat these topics):
 
 ## 2026-11-30 (Mon)
 - Run 1: queue reels ref-12 (Ep25 "Gyani baba", scene temple, 5 saal single joke, Sagar's fixed laugh) and ref-13 (Ep26 "Personal ho gaya", scene vrindavan, bachon ke naam sawal, clean version, Krishna laughs). Built, check passed. Queue left: 1 reel (ref-14, friendship bharosa). Tomorrow: ref-14 + 1 original video; tell Sagar the queue is nearly empty.
+- Status 30 Nov ~11:40 IST: Ep23 Ghar mein rehna mushkil public 989 views (best of the new batch), Ep24 Fav actress? Meri ex public 224, Ep22 Girlfriend kha gayi public but only 1 view (weak: skip "girlfriend" topics?).
+- Ep25 "5 Saal Single": YouTube UzH5fuOMQjc, 13:30 IST slot, 15.5 s. Ep26 "Bahut Personal Ho Gaya": 32I1NOMyeA4, 20:00 IST slot, 20.7 s. No recordings: clone + AI Bhagwan (synthetic), Sagar's fixed laugh in Ep25, Krishna's in Ep26. make_thumb.py now has --noerase (use on a late laugh frame when the scene has trees at the top). Queue: 1 left (ref-14).
