@@ -6,7 +6,7 @@
     "emoji": "💬"
   },
   "watermark": "Made By Sagar Mishra",
-  "allow_clone": false,
+  "allow_clone": true,
   "lines": [
     {
       "hi": "सोचो... दादी रोज़ एक ही मैसेज क्यों भेजती थीं... बेटा, खाना खाया?",

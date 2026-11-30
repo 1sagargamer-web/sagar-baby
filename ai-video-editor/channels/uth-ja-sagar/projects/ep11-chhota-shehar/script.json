@@ -1,12 +1,12 @@
 {
   "title": "ep11-chhota-shehar",
   "heading": {
-    "yellow": "Chhota Shehar",
-    "white": "Bada Sapna",
+    "yellow": "Chhota",
+    "white": "Shehar",
     "emoji": "🌆"
   },
   "watermark": "Made By Sagar Mishra",
-  "allow_clone": false,
+  "allow_clone": true,
   "lines": [
     {
       "hi": "सब कहते थे, छोटे शहर से कुछ नहीं होता... फिर उस लड़के ने क्या किया?",

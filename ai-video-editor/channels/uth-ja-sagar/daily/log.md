@@ -68,3 +68,8 @@ Already made (do not repeat these topics):
 - Check: 8 videos public, channel total 16 views, 0 subscribers. Ep06 Papa Ki Cycle 15 views (outlier), Ep02 3, Ep07 2, rest 0-1. One outlier only: no conclusion.
 - Run 1 done (08:30 IST). Trends: Daddy Cool, GTA 6, family comedy ("Typical Indian Papa on Sunday").
 - Video B (today 18:00): Ep10 "Dadi Ka Message". Video A (tomorrow Tue 08:00): Ep11 "Chhota Shehar Bada Sapna". Waiting for recordings until 12:10 IST.
+- Run 2 done (12:10 IST, 30 Nov). No recordings, clone (option A), synthetic.
+- Ep10 "Dadi Ka Message" (video B): YouTube id 9_g3kAxpXxw, scheduled today 18:00 IST (12:30Z), 45.8 s, -14.0 LUFS, thumbnail ok at upload.
+- Ep11 "Chhota Shehar" (video A): YouTube id LpjIu_5kTvU, scheduled tomorrow Tue 1 Dec 08:00 IST (02:30Z), 41.8 s, -14.1 LUFS, thumbnail ok at upload.
+- Lesson: the on-video heading must stay short (<= ~18 characters incl. emoji) or it wraps and the emoji lands alone on line 2 (happened to Ep08 and Ep11, fixed by shortening and re-rendering). Ep11 had European-looking pictures at first; add "Indian" cues (auto-rickshaw, Indian houses) to prompts for Indian settings.
+- Quota estimate today: 2 x 1,650 = 3,300 + research 200 here; first channel 3,300 => about 6,800 / 10,000. Uploads today: 4 (limit 6).

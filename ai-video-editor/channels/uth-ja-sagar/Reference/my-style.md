@@ -18,7 +18,7 @@ exact lines.
 - Layout (pixels on 1080x1920):
   - black background
   - title: centre, top 250 px, Baloo 2 ExtraBold 84 px, first word yellow `#ffcf3a`, rest white, one emoji at the end
-    (title is per video, short, Hinglish in Roman letters, e.g. "**Haar** Mat Maan 🔥")
+    (title is per video, short, Hinglish in Roman letters, e.g. "**Haar** Mat Maan 🔥"; **keep it <= 18 characters incl. emoji**, longer titles wrap and leave the emoji alone on a second line)
   - picture: 1080x1080 at top 420 px, slow Ken Burns move (zoom in / zoom out / pan), short crossfade between pictures
   - watermark: **"Made By Sagar Mishra"**, centre, inside the bottom of the picture (top 1436 px), white 30 px on a
     light dark pill (a plain faint text failed the contrast check on bright pictures)
