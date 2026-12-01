@@ -6,7 +6,7 @@
     "emoji": "💸"
   },
   "watermark": "Made By Sagar Mishra",
-  "allow_clone": false,
+  "allow_clone": true,
   "lines": [
     {
       "hi": "सोचो... पापा के पर्स में हमेशा एक पुराना दस का नोट क्यों रहता था?",
