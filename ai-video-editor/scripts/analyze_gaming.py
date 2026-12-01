@@ -30,7 +30,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE / "scripts"))
-from hinglish import to_roman  # noqa: E402
+from hinglish import UNKNOWN, to_roman  # noqa: E402
 
 # words that point at where a panel is sold/promoted: for Sagar's own blur / beep list (Claude never blurs)
 DEFAULT_FLAGS = ["telegram", "टेलीग्राम", "discord", "डिस्कॉर्ड", "link", "लिंक", "description", "डिस्क्रिप्शन", "price",
@@ -85,6 +85,7 @@ def main():
     ap.add_argument("--gap", type=float, default=0.6)
     ap.add_argument("--flag", nargs="*", default=[])
     ap.add_argument("--overrides")
+    ap.add_argument("--fresh", action="store_true", help="run Whisper again even if transcript-raw.json exists")
     a = ap.parse_args()
     out = Path(a.out)
     (out / "sheets").mkdir(parents=True, exist_ok=True)
@@ -93,15 +94,18 @@ def main():
     overrides = json.load(open(a.overrides)) if a.overrides else None
 
     # 1) words (Whisper large-v3, Hindi) on the span; times shifted back to source seconds
-    with tempfile.TemporaryDirectory() as tmp:
-        wav = Path(tmp) / "span.wav"
-        run(["ffmpeg", "-v", "error", "-y", "-ss", a.start, "-t", end - a.start, "-i", a.video, "-vn", "-ac", "1", "-ar", "16000", wav])
-        tj = Path(tmp) / "t.json"
-        r = subprocess.run([sys.executable, HERE / "scripts" / "transcribe.py", str(wav), str(tj), "--language", "hi"],
-                           capture_output=True, text=True)
-        if r.returncode:
-            sys.exit(r.stderr[-800:])
-        tr = json.load(open(tj))
+    raw_tr = out / "transcript-raw.json"  # cached: Whisper large-v3 on this CPU takes about 1-3x the video length
+    if raw_tr.exists() and not a.fresh:
+        tr = json.load(open(raw_tr))
+    else:
+        with tempfile.TemporaryDirectory() as tmp:
+            wav = Path(tmp) / "span.wav"
+            run(["ffmpeg", "-v", "error", "-y", "-ss", a.start, "-t", end - a.start, "-i", a.video, "-vn", "-ac", "1", "-ar", "16000", wav])
+            r = subprocess.run([sys.executable, HERE / "scripts" / "transcribe.py", str(wav), str(raw_tr), "--language", "hi"],
+                               capture_output=True, text=True)
+            if r.returncode:
+                sys.exit(r.stderr[-800:])
+        tr = json.load(open(raw_tr))
     words = [{"i": i, "hi": w["text"], "roman": to_roman(w["text"], overrides), "start": round(w["start"] + a.start, 3),
               "end": round(w["end"] + a.start, 3), "prob": w["prob"]} for i, w in enumerate(tr["words"])]
 
@@ -160,7 +164,8 @@ def main():
         t0 += per
         k += 1
 
-    data = {"video": str(a.video), **info, "start": a.start, "end": end, "gap": a.gap, "words": words, "speech": speech,
+    unknown = sorted(([k, v[0], v[1]] for k, v in UNKNOWN.items()), key=lambda x: -x[2])
+    data = {"video": str(a.video), "unknown_words": unknown, **info, "start": a.start, "end": end, "gap": a.gap, "words": words, "speech": speech,
             "gaps": gaps, "cuts": cuts, "flagged": flagged, "doubtful": doubtful,
             "activity": {"motion": [round(float(x), 2) for x in motion], "loud_db": [round(float(x), 1) for x in loud]}}
     (out / "analysis.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
@@ -178,6 +183,8 @@ def main():
         L.append(f"- [{mmss(s['start'])}] " + " ".join(words[i]["roman"] for i in range(s["w0"], s["w1"] + 1)))
     L += ["", "## Gaps"] + [f"- {mmss(g['start'])}-{mmss(g['end'])} ({g['end'] - g['start']:.1f}s) {g['kind']}  motion {g['motion']}  "
                             f"game {g['loud_db']} dB" for g in gaps]
+    L += ["", "## Words made by rules, not from the dictionary (fix wrong ones in overrides.json: {\"देवनागरी\": \"roman\"})"]
+    L += [f"- {k} -> {r}  (x{c})" for k, r, c in unknown]
     L += ["", "## Doubtful words"] + [f"- [{mmss(d['t'])}] {d['word']}  ({d['hi']}, {d['prob']})" for d in doubtful]
     (out / "analysis.md").write_text("\n".join(L) + "\n")
 

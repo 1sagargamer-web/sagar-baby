@@ -86,6 +86,24 @@ COMMON = {
     "अलर्ट": "alert", "वार्निंग": "warning", "सर्वाइव": "survive", "डिटेक्ट": "detect", "डिपेंड": "depend",
     "चांस": "chance", "चांसेस": "chances", "मैक्सिमम": "maximum", "पेड": "paid", "इंक्रीज": "increase",
     "खतरा": "khatra", "सर्वर": "server", "फोन": "phone", "मोबाइल": "mobile", "पीसी": "PC", "ग्लिच": "glitch",
+    "बॉडी": "body", "कंट्रोल": "control", "चेंज": "change", "मूव": "move", "लैग": "lag", "सीन": "scene",
+    "कनेक्ट": "connect", "डैमेज": "damage", "सेकंड": "second", "सेकेंड": "second", "रिकॉर्डिंग": "recording",
+    "रिकोर्डिंग": "recording", "इश्यू": "issue", "फॉरवर्ड": "forward", "फोरवर्ड": "forward", "बुलेट": "bullet",
+    "काफी": "kaafi", "फटाफट": "fatafat", "फिलहाल": "filhaal", "फिलाल": "filhaal", "धीरे": "dheere", "मुश्किल": "mushkil",
+    "मस्त": "mast", "मतलब": "matlab", "सबको": "sabko", "सबका": "sabka", "कितने": "kitne", "कितना": "kitna",
+    "कितनी": "kitni", "जितने": "jitne", "इतना": "itna", "इतने": "itne", "इतनी": "itni", "उतना": "utna", "ऐसा": "aisa",
+    "ऐसे": "aise", "वैसे": "waise", "जैसे": "jaise", "जैसा": "jaisa", "तभी": "tabhi", "अभी": "abhi", "कभी": "kabhi",
+    "कहीं": "kahin", "कोई": "koi", "किसी": "kisi", "किस": "kis", "सबसे": "sabse", "टीमेट": "teammate",
+    "रिवाइव": "revive", "रिवाइब": "revive", "नेट": "net", "हीट": "heat", "फील": "feel", "फुल": "full", "एचपी": "HP",
+    "हेल्थ": "health", "गन": "gun", "गोली": "goli", "बंदूक": "bandook", "शॉटगन": "shotgun", "स्नाइपर": "sniper",
+    "आर्मर": "armor", "हेलमेट": "helmet", "वेपन": "weapon", "वेपन्स": "weapons", "लूट": "loot", "ड्रॉप": "drop",
+    "जोन": "zone", "ज़ोन": "zone", "प्लेयर": "player", "प्लेयर्स": "players", "बैकग्राउंड": "background",
+    "म्यूजिक": "music", "थंबनेल": "thumbnail", "फॉलो": "follow", "नोटिफिकेशन": "notification", "बेल": "bell",
+    "आइकन": "icon", "बटन": "button", "सेटिंग": "setting", "सेटिंग्स": "settings", "मेन": "main", "लेवल्स": "levels",
+    "रैंक्ड": "ranked", "डिटेक्शन": "detection", "सस्पेंड": "suspend", "सस्पेंशन": "suspension",
+    "ब्लैकलिस्ट": "blacklist", "ब्लैक": "black", "लिस्ट": "list", "प्रमोट": "promote", "प्रमोशन": "promotion",
+    "अवेयरनेस": "awareness", "सावधान": "saavdhaan", "धोखा": "dhokha", "चोरी": "chori", "फ्रॉड": "fraud",
+    "स्कैम": "scam", "वायरस": "virus", "सेफ्टी": "safety",
 }
 _COMMON = {unicodedata.normalize("NFC", k): v for k, v in COMMON.items()}
 
@@ -151,8 +169,13 @@ def _roman_rules(word):
     return s
 
 
+UNKNOWN = {}  # Devanagari word -> [rule-based result, count]: words not in the dictionary (reported for review)
+
+
 def to_roman(word, overrides=None):
     """One word (any script) -> Roman Hinglish. Punctuation around it is kept."""
+    if "-" in word.strip("-") and re.search(r"[\u0900-\u097F]", word):
+        return "-".join(to_roman(part, overrides) for part in word.strip().split("-") if part)
     m = re.match(r"^([^\wऀ-ॿ]*)([\wऀ-ॿ]+)([^\wऀ-ॿ]*)$", word)
     if not m:
         return word
@@ -164,7 +187,9 @@ def to_roman(word, overrides=None):
         return pre + overrides[core_nfc] + post
     if core_nfc in _COMMON:
         return pre + _COMMON[core_nfc] + post
-    return pre + _roman_rules(core_nfc) + post
+    res = _roman_rules(core_nfc)
+    UNKNOWN.setdefault(core_nfc, [res, 0])[1] += 1
+    return pre + res + post
 
 
 def caption_text(words, overrides=None):
