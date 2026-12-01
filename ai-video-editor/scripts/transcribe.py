@@ -32,6 +32,12 @@ def main() -> None:
         i = args.index("--prompt")
         prompt = args[i + 1]
         del args[i : i + 2]
+    # --vad-silence MS: shortest pause (ms) the voice detector keeps apart; Whisper's default 2000 joins short pauses
+    vad_ms = None
+    if "--vad-silence" in args:
+        i = args.index("--vad-silence")
+        vad_ms = int(args[i + 1])
+        del args[i : i + 2]
     if not args:
         sys.exit(__doc__)
     src = Path(args[0])
@@ -55,6 +61,7 @@ def main() -> None:
         language=language,
         word_timestamps=True,
         vad_filter=True,
+        vad_parameters={"min_silence_duration_ms": vad_ms} if vad_ms else None,
         beam_size=5,
         initial_prompt=prompt,
     )

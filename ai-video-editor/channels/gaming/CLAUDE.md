@@ -72,14 +72,26 @@ History:
 - Known check warnings that are fine: "timeline_track_too_dense" (one long file), "line_unread" on fast captions.
 - Internal test projects go in `projects/_<name>/` (gitignored; may use reference footage, never exported).
 
-## Edit mode (the normal case since 2026-12-01)
+## Edit mode (the normal case since 2026-12-01): tested, works
 Sagar delivers ONE file with gameplay + his voiceover (he does his own blur/beep; Claude never blurs or beeps).
-Claude: transcribe (Whisper, `scripts/transcribe.py --language hi`), list low-confidence words, detect silences,
-look at frames (what is on screen when), write the plan (cuts, hook, captions, graphics, SFX, music moods), get
-Sagar's OK, then build and render. His audio is the voice track as-is (only highpass/light compression/loudness);
-no clone, no replacement. `scripts/make_gaming_video.py` needs an edit-mode input for this (source video +
-word-timed transcript + cut list); add it as a new option and do not change the plan-based mode.
-Output includes `blur-list-v<N>.txt`: timestamps of every panel name / link / price heard, captioned or seen.
+His audio is the voice track as-is; no clone, no replacement (only the final -14 LUFS mix). Steps, from the editor root:
+1. Download his video from the private dataset into `channels/gaming/Raw/<name>/`.
+2. `python3 scripts/analyze_gaming.py <video> channels/gaming/projects/<name>/analysis` (add `--overrides fixes.json`
+   for words Claude corrected). Whisper takes about 1-3x the video length (run in background; transcript is cached in
+   `analysis/transcript-raw.json`, `--fresh` redoes it). Gives `analysis.md` (Roman transcript, gaps, cut plan, words made
+   by rules, doubtful words), `analysis.json`, `blur-list.txt` (timestamps for Sagar), `sheets/*.jpg` (frames every 4 s).
+3. Read `analysis.md` + the sheets, fix wrong Roman words in an overrides file, write the plan (hook, cuts, events) and
+   show Sagar the plan + doubtful words; wait for OK.
+4. `plan.json` with `{"type": "edit", ...}` (format in the docstring of `scripts/make_gaming_video.py`): dead gaps are cut
+   automatically, silent-but-active gameplay is kept and filled (`fill_words`, auto zoom punches every ~5.5 s),
+   events are given in source seconds (`src_at`), captions come from his words (Roman Hinglish, 1-3 word pops).
+5. `python3 scripts/make_gaming_video.py <plan>`; in the project folder: HyperFrames `check`, `snapshot --at ...`, look at
+   frames, `render . --quality looks --fps 30 -o ../../Export/<name>-v1.mp4` (about 5x real time: 12 min video ~ 1 hour;
+   run in background), then `--report` (duration, LUFS, true peak). Source is converted to 1920x1080 @ 30 fps.
+6. Deliver `v1` + `analysis/blur-list.txt` (spoken words) + list of what Claude changed. New file for every version.
+Tested on a reference clip: cuts across 3 ranges, captions matched Whisper's re-transcription of the render within
+0.03 s (median), mix -14.1 LUFS / -1.0 dBTP. Known limits: Whisper mishears noisy/fast Hindi (see doubtful words),
+screen text is only visible to Claude through frames (so the on-screen part of the blur list is approximate).
 
 ## Every video
 1. Plan with timestamps (hook, matches, turning point, ending) + commentary script -> Sagar approves.

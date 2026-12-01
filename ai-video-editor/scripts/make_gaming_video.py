@@ -228,8 +228,15 @@ DANGER = {"ban", "banned", "scam", "hack", "hacks", "hacker", "hackers", "cheat"
 def edit_keeps(seg, an):
     """The source ranges to keep: explicit "keeps", else the whole span minus the analysis' dead gaps and extra_cuts."""
     s0, e0 = seg.get("start", an["start"]), min(seg.get("end", an["end"]), an["end"])
+    def quant(ks):  # every kept range is a whole number of 30 fps frames (keeps picture and sound in step)
+        out = []
+        for a, b in ks:
+            n = int(round((b - a) * FPS))
+            if n >= 5:
+                out.append([round(a, 3), round(a + n / FPS, 4)])
+        return out
     if seg.get("keeps"):
-        return [[a, b] for a, b in seg["keeps"]]
+        return quant(seg["keeps"])
     cuts = [] if seg.get("cuts") == "none" else [(c["from"], c["to"]) for c in an["cuts"] if c["from"] >= s0 and c["to"] <= e0]
     cuts += [tuple(c) for c in seg.get("extra_cuts", [])]
     keeps, t = [], s0
@@ -239,7 +246,7 @@ def edit_keeps(seg, an):
         t = max(t, b)
     if t < e0:
         keeps.append([t, e0])
-    return [[round(a, 3), round(b, 3)] for a, b in keeps if b - a > 0.15]
+    return quant(keeps)
 
 
 def edit_mapper(keeps):
@@ -259,30 +266,46 @@ def edit_mapper(keeps):
 
 
 def prep_edit(src, keeps, out):
-    """Concatenate the kept ranges of Sagar's video (picture -> out .mp4, 1920x1080 @30; sound -> .wav, 48k stereo)."""
+    """Cut every kept range into its own small file (picture: exactly N frames at 30 fps, 1920x1080; sound: exactly
+    N/30 s, 48k stereo, 10 ms fades), then join them. One piece at a time keeps memory low on a 12-minute video and
+    keeps picture and sound in step (every piece is a whole number of frames)."""
     if out.exists() and out.with_suffix(".wav").exists():
         return
-    lines, labels = [], ""
-    for i, (a, b) in enumerate(keeps):
-        d = b - a
-        lines.append(f"[0:v]trim=start={a}:end={b},setpts=PTS-STARTPTS[v{i}]")
-        lines.append(f"[0:a]atrim=start={a}:end={b},asetpts=PTS-STARTPTS,aformat=sample_rates={SR}:channel_layouts=stereo,"
-                     f"afade=t=in:d=0.01,afade=t=out:st={max(0.0, d - 0.01):.3f}:d=0.01[a{i}]")
-        labels += f"[v{i}][a{i}]"
-    lines.append(f"{labels}concat=n={len(keeps)}:v=1:a=1[vc][ac]")
-    lines.append(f"[vc]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,format=yuv420p[v]")
-    script = out.with_suffix(".filter.txt")
-    script.write_text(";\n".join(lines))
-    run(["ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex_script", script, "-map", "[v]", "-an", "-c:v", "libx264",
-         "-preset", "veryfast", "-crf", "18", "-g", FPS, "-pix_fmt", "yuv420p", out, "-map", "[ac]", "-c:a", "pcm_s16le",
-         out.with_suffix(".wav")])
+    from concurrent.futures import ThreadPoolExecutor
+    tmp = out.parent / f"_{out.stem}-parts"
+    tmp.mkdir(exist_ok=True)
+    vf = f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,format=yuv420p"
+
+    def one(i):
+        a, b = keeps[i]
+        nfr = int(round((b - a) * FPS))
+        d = nfr / FPS
+        v, w = tmp / f"v{i:04d}.mp4", tmp / f"a{i:04d}.wav"
+        if not v.exists():
+            run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-t", f"{d:.4f}", "-i", src, "-an", "-vf", vf,
+                 "-frames:v", nfr, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", v])
+        if not w.exists():
+            run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-t", f"{d:.4f}", "-i", src, "-vn", "-af",
+                 f"aformat=sample_rates={SR}:channel_layouts=stereo,afade=t=in:d=0.01,afade=t=out:st={max(0.0, d - 0.01):.4f}:d=0.01,"
+                 f"apad=whole_dur={d:.4f}", "-t", f"{d:.4f}", "-c:a", "pcm_s16le", w])
+
+    with ThreadPoolExecutor(3) as ex:
+        list(ex.map(one, range(len(keeps))))
+    for kind, ext, target in (("v", "mp4", out), ("a", "wav", out.with_suffix(".wav"))):
+        lst = tmp / f"{kind}.txt"
+        lst.write_text("".join(f"file '{tmp / f'{kind}{i:04d}.{ext}'}'\n" for i in range(len(keeps))))
+        part = target.with_name(f"_part-{target.name}")  # renamed only when complete, so a killed run leaves no half file
+        run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", part])
+        part.replace(target)
+    shutil.rmtree(tmp)
 
 
 def edit_captions(an, keeps, mapper, plan_seg):
     """Word-timed 1-3 word captions (Roman Hinglish) for the kept speech; returns [(start, dur, [caption words])]."""
     yellow = {w.lower() for w in plan_seg.get("yellow_words", [])}
     caps, cur = [], []
-    ws = [w for w in an["words"] if any(a - 0.05 <= w["start"] and w["end"] <= b + 0.1 for a, b in keeps)]
+    ws = [w for w in an["words"] if any(a - 0.05 <= w["start"] and w["end"] <= b + 0.1 for a, b in keeps)
+          and "\ufffd" not in w["hi"] and "\ufffd" not in w["roman"] and w["roman"].strip()]
     for k, w in enumerate(ws):
         t0, t1 = mapper(w["start"]), mapper(w["end"])
         if t0 is None or t1 is None:

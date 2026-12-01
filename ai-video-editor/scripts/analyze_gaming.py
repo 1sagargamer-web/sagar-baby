@@ -35,9 +35,8 @@ from hinglish import UNKNOWN, to_roman  # noqa: E402
 # words that point at where a panel is sold/promoted: for Sagar's own blur / beep list (Claude never blurs)
 DEFAULT_FLAGS = ["telegram", "टेलीग्राम", "discord", "डिस्कॉर्ड", "link", "लिंक", "description", "डिस्क्रिप्शन", "price",
                  "प्राइस", "rupees", "rupaye", "रुपये", "रुपए", "rs", "₹", "paise", "पैसे", "buy", "seller", "channel",
-                 "चैनल", "website", "वेबसाइट", "download", "डाउनलोड", "login", "लॉगिन", "password", "पासवर्ड", "key",
-                 "की", "owner", "ओनर", "group", "ग्रुप", "whatsapp", "व्हाट्सएप", "insta", "instagram", "इंस्टाग्राम"]
-WEAK_FLAGS = {"की", "key", "rs", "group", "ग्रुप", "channel", "चैनल", "login", "लॉगिन", "download", "डाउनलोड"}  # noisy
+                 "चैनल", "website", "वेबसाइट", "download", "डाउनलोड", "login", "लॉगिन", "password", "पासवर्ड", "owner", "ओनर", "group", "ग्रुप", "whatsapp", "व्हाट्सएप", "insta", "instagram", "इंस्टाग्राम"]
+WEAK_FLAGS = {"rs", "group", "ग्रुप", "channel", "चैनल", "login", "लॉगिन", "download", "डाउनलोड"}  # noisy
 
 
 def mmss(t):
@@ -101,11 +100,12 @@ def main():
         with tempfile.TemporaryDirectory() as tmp:
             wav = Path(tmp) / "span.wav"
             run(["ffmpeg", "-v", "error", "-y", "-ss", a.start, "-t", end - a.start, "-i", a.video, "-vn", "-ac", "1", "-ar", "16000", wav])
-            r = subprocess.run([sys.executable, HERE / "scripts" / "transcribe.py", str(wav), str(raw_tr), "--language", "hi"],
-                               capture_output=True, text=True)
+            r = subprocess.run([sys.executable, HERE / "scripts" / "transcribe.py", str(wav), str(raw_tr), "--language", "hi",
+                                "--vad-silence", "350"], capture_output=True, text=True)
             if r.returncode:
                 sys.exit(r.stderr[-800:])
         tr = json.load(open(raw_tr))
+    tr["words"] = [w for w in tr["words"] if "\ufffd" not in w["text"] and w["text"].strip()]  # drop Whisper junk glyphs
     words = [{"i": i, "hi": w["text"], "roman": to_roman(w["text"], overrides), "start": round(w["start"] + a.start, 3),
               "end": round(w["end"] + a.start, 3), "prob": w["prob"]} for i, w in enumerate(tr["words"])]
 

@@ -64,7 +64,7 @@ COMMON = {
     "खतरनाक": "khatarnak", "खतम": "khatam", "ख़तम": "khatam", "खत्म": "khatam", "मार": "maar", "मारा": "maara",
     "मरा": "mara", "मर": "mar", "मारूंगा": "maarunga", "मारेंगे": "maarenge", "मर्": "mar",
     # gaming / English words written in Devanagari
-    "पैनल": "panel", "पेनल": "panel", "हैक": "hack", "हैक्स": "hacks", "चीट": "cheat", "आईडी": "ID", "आइडी": "ID",
+    "पैनल": "panel", "यूज": "use", "यूज़": "use", "लिए": "liye", "ओटो": "auto", "लाइन": "line", "एडशॉट": "headshot", "पेनल": "panel", "हैक": "hack", "हैक्स": "hacks", "चीट": "cheat", "आईडी": "ID", "आइडी": "ID",
     "आई": "aayi", "बैन": "ban", "बैंड": "ban", "मैच": "match", "मैचेस": "matches", "मैचस": "matches", "गेम": "game",
     "गेमप्ले": "gameplay", "फ्री": "free", "फ्रीफायर": "Free Fire", "फायर": "fire", "फ़ायर": "fire", "लेवल": "level",
     "रैंक": "rank", "रैंकिंग": "ranking", "टूर्नामेंट": "tournament", "कस्टम": "custom", "क्लैश": "clash",
