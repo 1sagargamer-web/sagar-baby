@@ -72,6 +72,15 @@ History:
 - Known check warnings that are fine: "timeline_track_too_dense" (one long file), "line_unread" on fast captions.
 - Internal test projects go in `projects/_<name>/` (gitignored; may use reference footage, never exported).
 
+## Edit mode (the normal case since 2026-12-01)
+Sagar delivers ONE file with gameplay + his voiceover (he does his own blur/beep; Claude never blurs or beeps).
+Claude: transcribe (Whisper, `scripts/transcribe.py --language hi`), list low-confidence words, detect silences,
+look at frames (what is on screen when), write the plan (cuts, hook, captions, graphics, SFX, music moods), get
+Sagar's OK, then build and render. His audio is the voice track as-is (only highpass/light compression/loudness);
+no clone, no replacement. `scripts/make_gaming_video.py` needs an edit-mode input for this (source video +
+word-timed transcript + cut list); add it as a new option and do not change the plan-based mode.
+Output includes `blur-list-v<N>.txt`: timestamps of every panel name / link / price heard, captioned or seen.
+
 ## Every video
 1. Plan with timestamps (hook, matches, turning point, ending) + commentary script -> Sagar approves.
 2. Voice lines (clone, chosen option), best takes if Sagar records (`scripts/pick_takes.py`).

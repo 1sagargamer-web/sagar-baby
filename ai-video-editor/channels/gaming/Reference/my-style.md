@@ -9,13 +9,19 @@ We take the *editing principles* only. Never reuse their footage, thumbnails, lo
 - YouTube **long videos, 8-15 minutes, landscape 1920x1080** (gameplay decides the source size; output is always
   1920x1080). No watermark.
 - Topic: **awareness** about Free Fire cheat panels/hacks, so new players do not fall for them.
-- Sagar sends the gameplay. Claude does everything else: cuts, zooms, motion graphics, captions, voice, music, SFX.
+- **Workflow since 2026-12-01: Sagar sends a finished-recording video** = gameplay + his own voiceover already in one
+  file, facecam none (gameplay only). He has already cut/edited what he wants. Claude only makes it **crispy and
+  professional**: cuts of dead air, captions of what he says, motion graphics, music, SFX, zooms. Claude does not
+  re-record, clone or replace his voice (his voice is clear), and does not blur/beep.
 
 ## Awareness rules (every video, no exceptions)
 1. **Disclaimer first**, 4 s, Sagar's own text (`Reference/disclaimer.png`, crisp 1920x1080 remake of his image
    `Reference/disclaimer-original.jpg`; same words, do not change them).
-2. **Never show a panel's name, logo, login screen, website, Telegram/YouTube/Discord link, price or seller.**
-   Blur them whenever they are on screen. Never say or show where to get a panel.
+2. **Panel name, logo, login screen, website, link, price, seller: Sagar blurs and beeps these himself, after
+   the edit (decided 2026-12-01). Claude does NOT blur or beep anything.** Claude's part: never add them on its
+   own (no panel name in titles, cards or callouts), never say or show where to get a panel, and give Sagar a
+   **list of timestamps** (mm:ss) where a panel name / link / price is spoken, written in a caption, or visible on
+   screen, so he can find them fast. Keep those captions easy to blur (one caption line, bottom centre).
 3. Cheat features (aimbot, ESP lines) may be shown, framed as "this is how cheaters ruin matches", never as
    "look how OP this is, you should try it".
 4. **Every video ends with the truth**: ban screen, scam / money lost, account or ID stolen, how to spot a
@@ -24,6 +30,18 @@ We take the *editing principles* only. Never reuse their footage, thumbnails, lo
    ("pro ban jao", "100% antiban", "SHOCKING RESULTS ✅").
 6. Advice given to Sagar (his call): record in training ground / custom rooms / with friends, not ranked or
    tournaments with real players; test only on an old phone with a fresh guest account.
+
+## Edit mode: Sagar's finished voiceover + gameplay (the normal case now)
+- Claude **writes the captions** from what Sagar says (Whisper, word timings), Hinglish in Roman letters, 1-3 word
+  pops, important words yellow / danger words red. Low-confidence words are listed for Sagar to check.
+- **Cuts**: silence over 0.6 s, fumbles, repeated takes, loading screens/menus with nothing happening.
+- **If Sagar is silent but the gameplay is interesting (fight, run, building tension): do NOT cut it; fill the gap
+  with motion graphics** (callouts, counters, word cards, zooms, glitch/flash) instead.
+- **Sound effects and music follow the situation** (kill -> ding, reveal -> riser + bass-drop, ban/scam -> glitch +
+  error, titles -> whoosh + impact; music: hype in gameplay, suspense before a reveal, calm at the lesson). New music
+  and a new SFX pack for every video. Music ducks under his voice.
+- Retention: strong hook in the first 30 s, something new every 3-6 s, a teaser of the ending, end card.
+- Deliver `v1`, `v2`... plus the list of blur/beep timestamps and a list of every change made.
 
 ## Structure (from the references)
 1. **0-3 s:** disclaimer card.
