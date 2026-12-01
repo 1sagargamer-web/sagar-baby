@@ -11,8 +11,8 @@
     {
       "hi": "मैंने अपने फ़ोन का रंग बदल दिया... और सात दिन बाद जो हुआ, उसने मुझे चौंका दिया।",
       "how": "hook, hairani jaisa",
-      "prompt": "a young Indian man looking at his smartphone with a shocked face, colourful screen glow lighting his face",
-      "seed": 1301
+      "prompt": "one young Indian man looking at his smartphone with a shocked wide-eyed face, colourful screen glow, only one person",
+      "seed": 13011
     },
     {
       "hi": "मैं रोज़ पाँच घंटे फ़ोन चलाता था... और रात को पछताता था।",
@@ -43,8 +43,8 @@
     {
       "hi": "अचानक रील्स बोरिंग लगने लगीं... और मैं खुद फ़ोन रख देता था।",
       "how": "hairani, muskaan",
-      "prompt": "a young man putting his phone down on a table with a relieved smile in a bright morning room",
-      "seed": 1306
+      "prompt": "one young man putting his phone face down on a table and smiling relieved, bright morning room, only one person",
+      "seed": 13061
     },
     {
       "hi": "सात दिन में... मेरा स्क्रीन टाइम आधा हो गया।",
@@ -61,8 +61,8 @@
     {
       "hi": "आदत हराने के लिए ताक़त नहीं... माहौल बदलो।",
       "how": "seekh, dil se, dheere",
-      "prompt": "a phone charging on a shelf in another room across a hallway while a young man sleeps peacefully, morning light",
-      "seed": 1309,
+      "prompt": "a young man sleeping peacefully in bed with both hands on the blanket and nothing in his hands, bedside table has only a clock and a plant, morning light",
+      "seed": 13092,
       "seekh": true
     },
     {

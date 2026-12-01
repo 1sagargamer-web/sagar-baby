@@ -11,20 +11,20 @@
     {
       "hi": "सोचो... पापा के पर्स में हमेशा एक पुराना दस का नोट क्यों रहता था?",
       "how": "hook sawaal, rahasya jaisa",
-      "prompt": "a worn old paper banknote inside an old brown leather wallet, close-up, warm light, no readable text",
-      "seed": 1201
+      "prompt": "a closed old brown leather wallet on a wooden table with a small faded folded paper peeking out of it, close-up, warm light, nothing else on the table",
+      "seed": 12012
     },
     {
       "hi": "मैं हँसता था... पापा, ये फटा-पुराना नोट फेंक क्यों नहीं देते?",
       "how": "kahani, halka mazaak",
-      "prompt": "a young Indian man laughing and teasing his father who smiles gently, a small living room, two people",
-      "seed": 1202
+      "prompt": "two people only: a laughing young Indian man pointing playfully at a wallet held by his smiling elderly father, living room, warm light",
+      "seed": 12022
     },
     {
       "hi": "वो हर बार मुस्कुरा कर पर्स बंद कर देते... कुछ बोलते नहीं।",
       "how": "shaant",
-      "prompt": "an Indian father smiling quietly while closing an old wallet, kind face, warm evening light",
-      "seed": 1203
+      "prompt": "an elderly Indian father with a gentle smile closing an old brown wallet and holding it close, only one person, warm evening light",
+      "seed": 12031
     },
     {
       "hi": "पापा की सैलरी कम थी... पर मेरी हर फ़ीस टाइम पर भरी जाती थी।",
