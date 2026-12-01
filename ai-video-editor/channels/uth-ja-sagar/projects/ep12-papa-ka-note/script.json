@@ -1,0 +1,77 @@
+{
+  "title": "ep12-papa-ka-note",
+  "heading": {
+    "yellow": "Papa Ka",
+    "white": "Note",
+    "emoji": "💸"
+  },
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": false,
+  "lines": [
+    {
+      "hi": "सोचो... पापा के पर्स में हमेशा एक पुराना दस का नोट क्यों रहता था?",
+      "how": "hook sawaal, rahasya jaisa",
+      "prompt": "a worn old paper banknote inside an old brown leather wallet, close-up, warm light, no readable text",
+      "seed": 1201
+    },
+    {
+      "hi": "मैं हँसता था... पापा, ये फटा-पुराना नोट फेंक क्यों नहीं देते?",
+      "how": "kahani, halka mazaak",
+      "prompt": "a young Indian man laughing and teasing his father who smiles gently, a small living room, two people",
+      "seed": 1202
+    },
+    {
+      "hi": "वो हर बार मुस्कुरा कर पर्स बंद कर देते... कुछ बोलते नहीं।",
+      "how": "shaant",
+      "prompt": "an Indian father smiling quietly while closing an old wallet, kind face, warm evening light",
+      "seed": 1203
+    },
+    {
+      "hi": "पापा की सैलरी कम थी... पर मेरी हर फ़ीस टाइम पर भरी जाती थी।",
+      "how": "bhaavuk",
+      "prompt": "an Indian father in simple clothes counting limited money at a table with a school fee envelope, worried but loving, evening",
+      "seed": 1204
+    },
+    {
+      "hi": "एक दिन पापा बीमार पड़े... और पर्स मेरे हाथ में आ गया। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "an Indian father resting ill in bed while his son holds an old wallet in his hands, lamp light",
+      "seed": 1205,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "उस नोट के पीछे... पतली लिखावट में कुछ लिखा था।",
+      "how": "dheere, raaz jaisa",
+      "prompt": "close-up of an old paper note turned over with faint handwriting on the back, no readable text, warm light",
+      "seed": 1206,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "लिखा था... जब हिम्मत टूटे, इसे देखना। पिताजी।",
+      "how": "emotional, dil se, dheere",
+      "prompt": "a young man reading a small handwritten note in his hands with teary eyes, warm light",
+      "seed": 1207,
+      "pause_before": 0.3
+    },
+    {
+      "hi": "पापा बीस साल से... उसी नोट से हिम्मत लेते रहे।",
+      "how": "dheere, bhaavuk",
+      "prompt": "an Indian father at a small desk touching an old wallet gently, sunrise light, nostalgic mood",
+      "seed": 1208
+    },
+    {
+      "hi": "हर मज़बूत इंसान के पास... एक छोटा सा सहारा होता है।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "an old brown wallet resting on a wooden table in golden sunlight, no people, hopeful mood",
+      "seed": 1209,
+      "seekh": true
+    },
+    {
+      "hi": "तुम्हारे पापा के पास ऐसा क्या है? कमेंट में पापा लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "a father's hand and a son's hand holding a small folded note, warm sunset light, close-up",
+      "seed": 1210,
+      "cta": true
+    }
+  ]
+}

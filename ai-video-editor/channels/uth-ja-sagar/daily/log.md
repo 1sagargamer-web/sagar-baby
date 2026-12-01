@@ -73,3 +73,8 @@ Already made (do not repeat these topics):
 - Ep11 "Chhota Shehar" (video A): YouTube id LpjIu_5kTvU, scheduled tomorrow Tue 1 Dec 08:00 IST (02:30Z), 41.8 s, -14.1 LUFS, thumbnail ok at upload.
 - Lesson: the on-video heading must stay short (<= ~18 characters incl. emoji) or it wraps and the emoji lands alone on line 2 (happened to Ep08 and Ep11, fixed by shortening and re-rendering). Ep11 had European-looking pictures at first; add "Indian" cues (auto-rickshaw, Indian houses) to prompts for Indian settings.
 - Quota estimate today: 2 x 1,650 = 3,300 + research 200 here; first channel 3,300 => about 6,800 / 10,000. Uploads today: 4 (limit 6).
+
+## 2026-12-01
+- Check: 10 videos public, channel total 27 views, 0 subscribers. Ep06 Papa Ki Cycle 24 views (outlier, +9 in one day), Ep02/Ep07/Ep09 3 each, others 0-1. Family-theme is not enough on its own (Maa Ki Parchi 1, Dadi Ka Message 0).
+- Run 1 done (08:30 IST). Trends: Daddy Cool, GTA 6, family comedy (Typical Indian Papa on Sunday).
+- Video B (today 18:00): Ep12 "Papa Ka Note" (experiment: another father story). Video A (tomorrow Wed 08:00): Ep13 "Phone Ka Rang" (concrete curiosity hook). Waiting for recordings until 12:10 IST.

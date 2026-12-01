@@ -1,0 +1,76 @@
+{
+  "title": "ep13-phone-ka-rang",
+  "heading": {
+    "yellow": "Phone Ka",
+    "white": "Rang",
+    "emoji": "📵"
+  },
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": false,
+  "lines": [
+    {
+      "hi": "मैंने अपने फ़ोन का रंग बदल दिया... और सात दिन बाद जो हुआ, उसने मुझे चौंका दिया।",
+      "how": "hook, hairani jaisa",
+      "prompt": "a young Indian man looking at his smartphone with a shocked face, colourful screen glow lighting his face",
+      "seed": 1301
+    },
+    {
+      "hi": "मैं रोज़ पाँच घंटे फ़ोन चलाता था... और रात को पछताता था।",
+      "how": "kahani, thaka hua",
+      "prompt": "a tired young man lying in bed at night scrolling a phone in a dark room",
+      "seed": 1302
+    },
+    {
+      "hi": "हर बार सोचता था, कल से कम चलाऊँगा... पर कल कभी नहीं आता।",
+      "how": "udaas, sach",
+      "prompt": "a wall calendar with pages flipping away and a phone lying beside it, procrastination mood, no readable text",
+      "seed": 1303
+    },
+    {
+      "hi": "फिर एक दोस्त ने कहा... बस एक सेटिंग बदलकर देख। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "two friends talking in a college canteen, one pointing at a phone, curious faces",
+      "seed": 1304,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "मैंने फ़ोन की स्क्रीन को... काला-सफ़ेद कर दिया।",
+      "how": "raaz wali awaaz",
+      "prompt": "close-up of a smartphone screen turning from colourful to black and white, no readable text",
+      "seed": 1305,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "अचानक रील्स बोरिंग लगने लगीं... और मैं खुद फ़ोन रख देता था।",
+      "how": "hairani, muskaan",
+      "prompt": "a young man putting his phone down on a table with a relieved smile in a bright morning room",
+      "seed": 1306
+    },
+    {
+      "hi": "सात दिन में... मेरा स्क्रीन टाइम आधा हो गया।",
+      "how": "khushi",
+      "prompt": "an hourglass half-filled with sand on a desk, warm light, symbolic, no people",
+      "seed": 1307
+    },
+    {
+      "hi": "और जो दो घंटे बचे... मैंने अपने सपने को दिए।",
+      "how": "umeed, steady",
+      "prompt": "a young man happily working on a laptop at a desk by a window in morning sunlight",
+      "seed": 1308
+    },
+    {
+      "hi": "आदत हराने के लिए ताक़त नहीं... माहौल बदलो।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "a phone charging on a shelf in another room across a hallway while a young man sleeps peacefully, morning light",
+      "seed": 1309,
+      "seekh": true
+    },
+    {
+      "hi": "तुम रोज़ कितने घंटे फ़ोन चलाते हो? कमेंट में लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "a small green sprout growing in grey soil as the only colourful thing in a black and white scene, hopeful",
+      "seed": 1310,
+      "cta": true
+    }
+  ]
+}
