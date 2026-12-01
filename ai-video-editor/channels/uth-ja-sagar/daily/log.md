@@ -78,3 +78,8 @@ Already made (do not repeat these topics):
 - Check: 10 videos public, channel total 27 views, 0 subscribers. Ep06 Papa Ki Cycle 24 views (outlier, +9 in one day), Ep02/Ep07/Ep09 3 each, others 0-1. Family-theme is not enough on its own (Maa Ki Parchi 1, Dadi Ka Message 0).
 - Run 1 done (08:30 IST). Trends: Daddy Cool, GTA 6, family comedy (Typical Indian Papa on Sunday).
 - Video B (today 18:00): Ep12 "Papa Ka Note" (experiment: another father story). Video A (tomorrow Wed 08:00): Ep13 "Phone Ka Rang" (concrete curiosity hook). Waiting for recordings until 12:10 IST.
+- Run 2 done (12:10 IST start, finished about 14:45 IST because of a build hang, 1 Dec). No recordings, clone (option A), synthetic.
+- Ep12 "Papa Ka Note" (video B): YouTube id 1iUR54rkJF0, scheduled today 18:00 IST (12:30Z), 44.2 s, -14.1 LUFS, thumbnail ok at upload.
+- Ep13 "Phone Ka Rang" (video A): YouTube id pEtE16UPfQ0, scheduled tomorrow Wed 2 Dec 08:00 IST (02:30Z), 41.3 s, -14.0 LUFS, thumbnail ok at upload.
+- INCIDENT: the clone cleaning step (one long ffmpeg chain: silenceremove + areverse + loudnorm) hung forever on one clone file (Ep13 line 2); each stage alone was fine. It blocked the build for ~1.5 h. Fix in make_story.py: clean() now runs two separate ffmpeg steps with a timeout and stdin closed (-nostdin / stdin=DEVNULL). If a run is ever slow: look at `ps -ef | grep ffmpeg` for a stuck ffmpeg before waiting.
+- Quota estimate today: 2 x 1,650 = 3,300 + research 0 here (skipped); first channel 3,300 => about 6,600 / 10,000. Uploads today: 4 (limit 6).

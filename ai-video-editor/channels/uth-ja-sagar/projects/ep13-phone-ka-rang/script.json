@@ -12,65 +12,75 @@
       "hi": "मैंने अपने फ़ोन का रंग बदल दिया... और सात दिन बाद जो हुआ, उसने मुझे चौंका दिया।",
       "how": "hook, hairani jaisa",
       "prompt": "one young Indian man looking at his smartphone with a shocked wide-eyed face, colourful screen glow, only one person",
-      "seed": 13011
+      "seed": 13011,
+      "keep_audio": true
     },
     {
       "hi": "मैं रोज़ पाँच घंटे फ़ोन चलाता था... और रात को पछताता था।",
       "how": "kahani, thaka hua",
       "prompt": "a tired young man lying in bed at night scrolling a phone in a dark room",
-      "seed": 1302
+      "seed": 1302,
+      "keep_audio": true
     },
     {
       "hi": "हर बार सोचता था, कल से कम चलाऊँगा... पर कल कभी नहीं आता।",
       "how": "udaas, sach",
       "prompt": "a wall calendar with pages flipping away and a phone lying beside it, procrastination mood, no readable text",
-      "seed": 1303
+      "seed": 1303,
+      "keep_audio": true
     },
     {
       "hi": "फिर एक दोस्त ने कहा... बस एक सेटिंग बदलकर देख। पर असली बात अभी बाकी है।",
       "how": "teaser, thoda ruk ke",
       "prompt": "two friends talking in a college canteen, one pointing at a phone, curious faces",
       "seed": 1304,
-      "motion": "zoom-in"
+      "motion": "zoom-in",
+      "keep_audio": true
     },
     {
       "hi": "मैंने फ़ोन की स्क्रीन को... काला-सफ़ेद कर दिया।",
       "how": "raaz wali awaaz",
       "prompt": "close-up of a smartphone screen turning from colourful to black and white, no readable text",
       "seed": 1305,
-      "sfx": "soft-whoosh"
+      "sfx": "soft-whoosh",
+      "keep_audio": true
     },
     {
       "hi": "अचानक रील्स बोरिंग लगने लगीं... और मैं खुद फ़ोन रख देता था।",
       "how": "hairani, muskaan",
       "prompt": "one young man putting his phone face down on a table and smiling relieved, bright morning room, only one person",
-      "seed": 13061
+      "seed": 13061,
+      "keep_audio": true
     },
     {
       "hi": "सात दिन में... मेरा स्क्रीन टाइम आधा हो गया।",
       "how": "khushi",
       "prompt": "an hourglass half-filled with sand on a desk, warm light, symbolic, no people",
-      "seed": 1307
+      "seed": 1307,
+      "keep_audio": true
     },
     {
       "hi": "और जो दो घंटे बचे... मैंने अपने सपने को दिए।",
       "how": "umeed, steady",
       "prompt": "a young man happily working on a laptop at a desk by a window in morning sunlight",
-      "seed": 1308
+      "seed": 1308,
+      "keep_audio": true
     },
     {
       "hi": "आदत हराने के लिए ताक़त नहीं... माहौल बदलो।",
       "how": "seekh, dil se, dheere",
       "prompt": "a young man sleeping peacefully in bed with both hands on the blanket and nothing in his hands, bedside table has only a clock and a plant, morning light",
       "seed": 13092,
-      "seekh": true
+      "seekh": true,
+      "keep_audio": true
     },
     {
       "hi": "तुम रोज़ कितने घंटे फ़ोन चलाते हो? कमेंट में लिखो... और फॉलो कर लो।",
       "how": "emotional, dheere",
       "prompt": "a small green sprout growing in grey soil as the only colourful thing in a black and white scene, hopeful",
       "seed": 1310,
-      "cta": true
+      "cta": true,
+      "keep_audio": true
     }
   ]
 }

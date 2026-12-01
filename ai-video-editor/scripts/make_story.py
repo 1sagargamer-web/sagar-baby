@@ -55,12 +55,20 @@ MOTIONS = ["zoom-in", "pan-left", "zoom-out", "pan-right"]
 
 
 def run(cmd, **kw):
-    return subprocess.run([str(c) for c in cmd], check=True, **kw)
+    return subprocess.run([str(c) for c in cmd], check=True, stdin=subprocess.DEVNULL, **kw)
 
 
 def clean(src: Path, out: Path, tempo: float = 1.0) -> None:
-    af = CLEAN if tempo == 1.0 else f"rubberband=tempo={tempo}:formant=preserved:pitchq=quality," + CLEAN
-    run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af", af, "-ac", "1", "-ar", "48000", out])
+    """Trim silence at both ends, then level to -16 LUFS. Two separate ffmpeg runs: one long filter chain
+    (silenceremove + areverse + loudnorm) hung forever on some clone files (seen 1 Dec 2026), single steps never do."""
+    trim = CLEAN.rsplit(",loudnorm", 1)[0]
+    if tempo != 1.0:
+        trim = f"rubberband=tempo={tempo}:formant=preserved:pitchq=quality," + trim
+    mid = out.with_suffix(".trim.wav")
+    run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", src, "-af", trim, "-ac", "1", "-ar", "48000", mid], timeout=180)
+    run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", mid, "-af", "loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", "48000", out],
+        timeout=180)
+    mid.unlink()
 
 
 def norm(w: str) -> str:
@@ -78,7 +86,7 @@ def whisper_words(wav: Path):
         mdir = HERE / "models" / "faster-whisper-large-v3"
         _MODEL = WhisperModel(str(mdir) if mdir.exists() else "large-v3", device="cpu", compute_type="int8",
                               cpu_threads=os.cpu_count() or 4)
-    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+    pcm = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(wav), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
                          check=True, capture_output=True).stdout
     segs, _ = _MODEL.transcribe(np.frombuffer(pcm, dtype=np.float32), language="hi", word_timestamps=True,
                                 vad_filter=False, beam_size=5)
@@ -165,7 +173,7 @@ def finish(src: Path, dst: Path) -> None:
     m = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
     af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
           f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
-    run(["ffmpeg", "-v", "error", "-y", "-i", src, "-c:v", "copy", "-af", af, "-ar", "48000", "-c:a", "aac", "-b:a",
+    run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", src, "-c:v", "copy", "-af", af, "-ar", "48000", "-c:a", "aac", "-b:a",
          "192k", "-movflags", "+faststart", dst])
     print("finished", dst)
 
