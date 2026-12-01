@@ -37,6 +37,28 @@ plan.json (paths are relative to the channel folder unless absolute):
     {"type": "endcard", "lines": ["Panel = ID ban", "Cheater dikhe to report karo"], "dur": 8}
   ]
 }
+EDIT MODE (Sagar delivers one file = gameplay + his own voiceover). Run scripts/analyze_gaming.py first, then:
+    "sources": {"v": "Raw/ep01/video.mp4"},
+    "segments": [
+      {"type": "disclaimer", "dur": 4},
+      {"type": "edit", "src": "v", "analysis": "analysis/analysis.json",   # relative to the project folder
+       "start": 0, "end": 612.5,            # source seconds (default: whole analysed span)
+       "cuts": "auto",                      # dead gaps from the analysis are cut; "none" = keep everything
+       "extra_cuts": [[34.2, 36.0]],        # source ranges to cut as well (fumbles, repeats)
+       "yellow_words": ["24", "level"],     # caption words shown in yellow (DANGER words like ban/hack/scam: red)
+       "fill_words": ["DEKHO", "WAIT FOR IT"],   # word stings dropped into silent action gaps (>= 3 s)
+       "auto_pace": true,                   # zoom punch whenever nothing new has happened for ~5.5 s
+       # events are written in SOURCE seconds with "src_at" (the builder converts them to edited time):
+       "zooms": [{"src_at": 41.0, "dur": 1.4, "x": 0.5, "y": 0.4, "scale": 1.35}],
+       "callouts": [{"src_at": 52, "dur": 2.2, "x": 0.7, "y": 0.05, "w": 0.26, "h": 0.2, "text": "KILL FEED"}],
+       "captions": [{"src_at": 80, "dur": 1.1, "text": "BHAI BHAI BHAI", "color": "yellow"}],
+       "sfx": [{"name": "ding", "src_at": 61}],
+       "reveals": [{"src_at": 590.0, "music": "suspense", "then_music": "ending", "music_for": 14}],
+       "subscribe": 120, "badge": "HOUR 1"},   # subscribe/badge times are in edited seconds
+      {"type": "endcard", "lines": [...], "dur": 8}]
+Captions are written automatically from his words (Roman Hinglish via scripts/hinglish.py; fixes for odd words in a
+JSON file given to analyze_gaming.py --overrides). Blur / beep are NOT done here: Sagar does them himself.
+
 Caption marks: *word* = yellow, !word! = red. Times inside a clip are seconds from the clip's start (after speed).
 "fx": "glitch" = glitch transition into the clip; "reveal": true = riser before + bass drop (music cuts to suspense
 unless "music" says otherwise). Voice lines may carry "audio": "Raw/..." (Sagar's recording, wins over the clone),
@@ -198,6 +220,112 @@ def prep_clip(src, start, end, speed, bw, blurs, out, panel=False):
     return dur_of(out)
 
 
+# ---------------------------------------------------------------- edit mode ----------------------------------------
+DANGER = {"ban", "banned", "scam", "hack", "hacks", "hacker", "hackers", "cheat", "cheater", "cheaters", "virus", "dhokha",
+          "fraud", "suspend", "suspended", "blacklist", "blacklisted", "report", "chori"}
+
+
+def edit_keeps(seg, an):
+    """The source ranges to keep: explicit "keeps", else the whole span minus the analysis' dead gaps and extra_cuts."""
+    s0, e0 = seg.get("start", an["start"]), min(seg.get("end", an["end"]), an["end"])
+    if seg.get("keeps"):
+        return [[a, b] for a, b in seg["keeps"]]
+    cuts = [] if seg.get("cuts") == "none" else [(c["from"], c["to"]) for c in an["cuts"] if c["from"] >= s0 and c["to"] <= e0]
+    cuts += [tuple(c) for c in seg.get("extra_cuts", [])]
+    keeps, t = [], s0
+    for a, b in sorted(cuts):
+        if a > t:
+            keeps.append([t, a])
+        t = max(t, b)
+    if t < e0:
+        keeps.append([t, e0])
+    return [[round(a, 3), round(b, 3)] for a, b in keeps if b - a > 0.15]
+
+
+def edit_mapper(keeps):
+    offs, t = [], 0.0
+    for a, b in keeps:
+        offs.append(t)
+        t += b - a
+
+    def f(x):  # source seconds -> seconds in the edited clip (None after the last kept range)
+        for (a, b), o in zip(keeps, offs):
+            if x < a:
+                return o
+            if x <= b:
+                return o + (x - a)
+        return None
+    return f, t
+
+
+def prep_edit(src, keeps, out):
+    """Concatenate the kept ranges of Sagar's video (picture -> out .mp4, 1920x1080 @30; sound -> .wav, 48k stereo)."""
+    if out.exists() and out.with_suffix(".wav").exists():
+        return
+    lines, labels = [], ""
+    for i, (a, b) in enumerate(keeps):
+        d = b - a
+        lines.append(f"[0:v]trim=start={a}:end={b},setpts=PTS-STARTPTS[v{i}]")
+        lines.append(f"[0:a]atrim=start={a}:end={b},asetpts=PTS-STARTPTS,aformat=sample_rates={SR}:channel_layouts=stereo,"
+                     f"afade=t=in:d=0.01,afade=t=out:st={max(0.0, d - 0.01):.3f}:d=0.01[a{i}]")
+        labels += f"[v{i}][a{i}]"
+    lines.append(f"{labels}concat=n={len(keeps)}:v=1:a=1[vc][ac]")
+    lines.append(f"[vc]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,format=yuv420p[v]")
+    script = out.with_suffix(".filter.txt")
+    script.write_text(";\n".join(lines))
+    run(["ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex_script", script, "-map", "[v]", "-an", "-c:v", "libx264",
+         "-preset", "veryfast", "-crf", "18", "-g", FPS, "-pix_fmt", "yuv420p", out, "-map", "[ac]", "-c:a", "pcm_s16le",
+         out.with_suffix(".wav")])
+
+
+def edit_captions(an, keeps, mapper, plan_seg):
+    """Word-timed 1-3 word captions (Roman Hinglish) for the kept speech; returns [(start, dur, [caption words])]."""
+    yellow = {w.lower() for w in plan_seg.get("yellow_words", [])}
+    caps, cur = [], []
+    ws = [w for w in an["words"] if any(a - 0.05 <= w["start"] and w["end"] <= b + 0.1 for a, b in keeps)]
+    for k, w in enumerate(ws):
+        t0, t1 = mapper(w["start"]), mapper(w["end"])
+        if t0 is None or t1 is None:
+            continue
+        roman = w["roman"]
+        core = re.sub(r"[^\w]", "", roman)
+        shown = roman
+        if core.lower() in DANGER:
+            shown = re.sub(re.escape(core), f"!{core}!", roman, count=1)
+        elif core.lower() in yellow or re.fullmatch(r"\d+", core):
+            shown = re.sub(re.escape(core), f"*{core}*", roman, count=1)
+        cur.append((t0, t1, shown, bool(re.search(r"[,.?!।]$", w["hi"]))))
+        nxt = mapper(ws[k + 1]["start"]) if k + 1 < len(ws) else None
+        if len(cur) >= 3 or cur[-1][3] or nxt is None or nxt - t1 > 0.35:
+            caps.append(cur)
+            cur = []
+    out = []
+    for i, ch in enumerate(caps):
+        start = max(0.0, ch[0][0] - 0.03)
+        nxt_start = max(0.0, caps[i + 1][0][0] - 0.03) if i + 1 < len(caps) else ch[-1][1] + 0.4
+        end = min(nxt_start, max(ch[-1][1] + 0.18, start + 0.35))
+        out.append((round(start, 3), round(max(0.2, end - start), 3), [c[2] for c in ch]))
+    return out
+
+
+def auto_pace(total, taken, fills, rng, fill_words):
+    """Something new at least every ~5.5 s: zoom punches at quiet stretches, plus word stings in silent action gaps."""
+    zooms, bigcaps, k = [], [], 0
+    ev = sorted(taken)
+    t = 2.0
+    while t < total - 1.5:
+        if not any(t - 5.5 < e <= t for e in ev):
+            zooms.append({"at": round(t, 2), "dur": 1.5, "x": round(float(rng.uniform(0.3, 0.7)), 2),
+                          "y": round(float(rng.uniform(0.35, 0.65)), 2), "scale": 1.1 + 0.06 * (len(zooms) % 2)})
+            ev = sorted(ev + [t])
+        t += 0.5
+    for g0, g1 in fills:  # silent action: pattern interrupt
+        if g1 - g0 >= 3.0 and fill_words:
+            bigcaps.append({"at": round(g0 + 0.6, 2), "dur": 1.0, "text": fill_words[k % len(fill_words)], "color": "yellow"})
+            k += 1
+    return zooms, bigcaps
+
+
 # ---------------------------------------------------------------- captions ------------------------------------------
 def caption_chunks(text, start, dur, max_words=3):
     """Split a Roman caption into 1-3 word pops timed across the spoken line (by character length)."""
@@ -258,6 +386,7 @@ def build(plan_path: Path):
     T = 0.0
     els, tweens, audio_events, sfx_events, captions, music_marks, warnings = [], [], [], [], [], [], []
     game_tracks = []  # (start, wav, volume)
+    src_audio, speech_iv, exact_caps = [], [], []  # edit mode: Sagar's own track, his speech spans, word-timed captions
     vid = 0
 
     def sfx(name, at, gain=1.0):
@@ -340,7 +469,7 @@ def build(plan_path: Path):
             sfx("whoosh", T - 0.1)
             sfx("impact", T + 0.05)
             T += d
-        elif typ == "clip":
+        elif typ in ("clip", "edit"):
             if seg.get("label"):
                 d = seg.get("label_dur", 1.0)
                 card(seg["label"], accent, T, d, 190)
@@ -351,7 +480,51 @@ def build(plan_path: Path):
             vid += 1
             n = vid
             out = proj / "assets" / "video" / f"clip-{si:03d}.mp4"
-            d = prep_clip(sources[seg["src"]], seg["in"], seg["out"], speed, seg.get("bw", False), seg.get("blur", []), out)
+            if typ == "edit":
+                apath = Path(seg.get("analysis", "analysis/analysis.json"))
+                an = json.loads((apath if apath.is_absolute() else proj / apath).read_text())
+                keeps = edit_keeps(seg, an)
+                mapper, d = edit_mapper(keeps)
+                prep_edit(sources[seg["src"]], keeps, out)
+                d = dur_of(out)
+                for key in ("zooms", "callouts", "captions", "sfx", "badges"):  # events given in source seconds
+                    for it in seg.get(key, []):
+                        if "src_at" in it:
+                            it["at"] = round(mapper(it["src_at"]) or 0.0, 3)
+                for it in seg.get("callouts", []):
+                    it.setdefault("dur", 2.0)
+                if seg.get("badge") and isinstance(seg["badge"], list):  # several badges over time are not supported: first
+                    seg["badge"] = seg["badge"][0]
+                for ln in seg.get("reveals", []):  # [{"src_at": t}] riser before + bass-drop + glitch flash
+                    rt = T + (mapper(ln["src_at"]) or 0.0)
+                    sfx("riser", rt - 2.4)
+                    sfx("bass-drop", rt)
+                    sfx("impact", rt, 0.8)
+                    music_marks.append((rt, ln.get("music", "suspense")))
+                    if ln.get("then_music"):
+                        music_marks.append((rt + ln.get("music_for", 12), ln["then_music"]))
+                for sp in an["speech"]:
+                    t0, t1 = mapper(sp["start"]), mapper(sp["end"])
+                    if t0 is not None and t1 is not None and any(a_ <= sp["start"] <= b_ for a_, b_ in keeps):
+                        speech_iv.append((T + t0, T + t1))
+                for cs, cd, wds in edit_captions(an, keeps, mapper, seg):
+                    exact_caps.append((T + cs, cd, wds))
+                fills = []
+                for g in an["gaps"]:
+                    if g["kind"] == "action" and any(a_ <= g["start"] and g["end"] <= b_ + 0.5 for a_, b_ in keeps):
+                        gs, ge = mapper(g["start"]), mapper(g["end"])
+                        if gs is not None and ge is not None:
+                            fills.append((gs, ge))
+                if seg.get("auto_pace", True):
+                    taken = [z["at"] for z in seg.get("zooms", [])] + [c["at"] for c in seg.get("callouts", [])] + \
+                            [c["at"] for c in seg.get("captions", [])] + [e["at"] for e in seg.get("sfx", [])]
+                    az, ab = auto_pace(d, taken, fills, rng, seg.get("fill_words", []))
+                    seg["zooms"] = seg.get("zooms", []) + az
+                    seg["captions"] = seg.get("captions", []) + ab
+                print(f"edit segment: {len(keeps)} kept ranges, {d:.1f}s from {sum(b_ - a_ for a_, b_ in keeps):.1f}s kept; "
+                      f"{len(seg.get('zooms', []))} zooms, {len(exact_caps)} caption chunks, {len(fills)} action gaps")
+            else:
+                d = prep_clip(sources[seg["src"]], seg["in"], seg["out"], speed, seg.get("bw", False), seg.get("blur", []), out)
             if seg.get("reveal"):
                 sfx("riser", T - 2.4)
                 sfx("bass-drop", T)
@@ -360,7 +533,10 @@ def build(plan_path: Path):
                     music_marks.append((T, "suspense"))
             els.append(f'<div class="vwrap" id="w{n}"><video id="v{n}" class="clip full" src="assets/video/{out.name}" '
                        f'data-start="{T:.3f}" data-duration="{d:.3f}" data-track-index="0" muted></video></div>')
-            game_tracks.append((T, out.with_suffix(".wav"), seg.get("game_volume", plan.get("game_volume", 0.3))))
+            if typ == "edit":
+                src_audio.append((T, out.with_suffix(".wav"), 1.0))
+            else:
+                game_tracks.append((T, out.with_suffix(".wav"), seg.get("game_volume", plan.get("game_volume", 0.3))))
             for z in seg.get("zooms", []):
                 zt, zd, sc = T + z["at"], z.get("dur", 1.2), z.get("scale", 1.35)
                 ox, oy = z.get("x", 0.5) * 100, z.get("y", 0.5) * 100
@@ -469,6 +645,12 @@ def build(plan_path: Path):
                             f'data-track-index="7"><span id="{cid}s">{caption_html(words)}</span></div>')
             tweens.append(f'tl.fromTo("#{cid}s",{{scale:0.8,opacity:0}},{{scale:1,opacity:1,duration:0.1,ease:"back.out(2)"}},{cs:.3f});')
 
+    for k, (cs, cd, wds) in enumerate(exact_caps):
+        cid = f"ecap{k}"
+        cap_tags.append(f'<div id="{cid}" class="clip cap" data-start="{cs:.3f}" data-duration="{cd:.3f}" '
+                        f'data-track-index="7"><span id="{cid}s">{caption_html(wds)}</span></div>')
+        tweens.append(f'tl.fromTo("#{cid}s",{{scale:0.8,opacity:0}},{{scale:1,opacity:1,duration:0.1,ease:"back.out(2)"}},{cs:.3f});')
+
     # 4) audio mix: game sound + voice + music (ducked) + sfx -> mix.wav at -14 LUFS
     adir = proj / "assets" / "audio"
     n = int(total * SR)
@@ -491,6 +673,9 @@ def build(plan_path: Path):
 
     for at, p, vol in [(a, b, c) for a, b, c in game_tracks]:
         add(game, p, at, vol)
+    srcmix = np.zeros((n, 2))
+    for at, p, vol in src_audio:  # Sagar's own track (his voice + game sound exactly as he recorded it)
+        add(srcmix, p, at, vol)
     for at, p in audio_events:
         add(voice, p, at, 1.0)
     for name, at, gain in sfx_events:
@@ -514,10 +699,12 @@ def build(plan_path: Path):
     win = int(0.05 * SR)
     env = np.convolve(env, np.ones(win) / win, mode="same")
     talking = (env > 0.01).astype(float)
+    for a_, b_ in speech_iv:  # his speech is in the same track as the game sound: duck by Whisper's word times
+        talking[int(a_ * SR):int(b_ * SR)] = 1.0
     sm = int(0.25 * SR)
     talking = np.convolve(talking, np.ones(sm) / sm, mode="same")
     duck = 1.0 - 0.55 * np.clip(talking, 0, 1)
-    mix = voice + fx + (music * plan.get("music_volume", 0.22) + game) * duck[:, None]
+    mix = voice + srcmix + fx + (music * plan.get("music_volume", 0.22) + game) * duck[:, None]
     raw = adir / "mix-raw.wav"
     sf.write(str(raw), np.clip(mix, -4, 4).astype(np.float32), SR, subtype="FLOAT")
     loudnorm_2pass(raw, adir / "mix.wav")

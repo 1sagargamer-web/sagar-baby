@@ -1,7 +1,7 @@
 """Word-level transcript of a video or audio file with faster-whisper (large-v3).
 
 Usage:
-    python3 scripts/transcribe.py Raw/my-reel.mp4 [out.json] [--language hi|en]
+    python3 scripts/transcribe.py Raw/my-reel.mp4 [out.json] [--language hi|en] [--prompt "Haan bhai, dekho..."]
 
 Writes JSON: {"language": ..., "words": [{"text", "start", "end", "prob"}], "segments": [...]}
 Leave out --language to let Whisper detect it (Hinglish usually works best detected or as "hi").
@@ -25,6 +25,12 @@ def main() -> None:
     if "--language" in args:
         i = args.index("--language")
         language = args[i + 1]
+        del args[i : i + 2]
+    # --prompt "<text>": a sample of the wanted writing (e.g. Roman Hinglish) so Whisper writes in that style
+    prompt = None
+    if "--prompt" in args:
+        i = args.index("--prompt")
+        prompt = args[i + 1]
         del args[i : i + 2]
     if not args:
         sys.exit(__doc__)
@@ -50,6 +56,7 @@ def main() -> None:
         word_timestamps=True,
         vad_filter=True,
         beam_size=5,
+        initial_prompt=prompt,
     )
     words, segs = [], []
     for seg in segments:
