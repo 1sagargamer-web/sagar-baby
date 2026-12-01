@@ -26,11 +26,11 @@ def main() -> None:
     with tempfile.NamedTemporaryFile(suffix=".png") as t:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(dur * at), "-i", video, "-frames:v", "1", t.name], check=True)
         im = Image.open(t.name).convert("RGB").resize((720, 1280))
-    px = im.load()
-    for y in ([] if noerase else range(160, 480)):                      # erase the caption box: copy each row's colour from the left edge
-        c = px[20, y]
-        for x in range(60, 665):
-            px[x, y] = c
+    if not noerase:                                # caption area: copy the background from frame 0 (no caption there yet)
+        with tempfile.NamedTemporaryFile(suffix=".png") as t0:
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "0.02", "-i", video, "-frames:v", "1", t0.name], check=True)
+            base = Image.open(t0.name).convert("RGB").resize((720, 1280))
+        im.paste(base.crop((0, 205, 720, 480)), (0, 205))
     d = ImageDraw.Draw(im)
     f = ImageFont.truetype(FONT, 118)
     def outlined(text, y, fill):
