@@ -1,0 +1,77 @@
+{
+  "title": "ep15-band-lifafa",
+  "heading": {
+    "yellow": "Band",
+    "white": "Lifafa",
+    "emoji": "✉️"
+  },
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": false,
+  "lines": [
+    {
+      "hi": "मेरे टीचर ने मुझसे एक सवाल पूछा... जिसका जवाब पाँच साल बाद मिला।",
+      "how": "hook, rahasya jaisa",
+      "prompt": "an Indian school teacher in a simple shirt smiling kindly at a young student in an empty classroom, warm light, two people",
+      "seed": 1501
+    },
+    {
+      "hi": "उन्होंने पूछा... पाँच साल बाद तुम कहाँ होगे? मैं हँस दिया।",
+      "how": "kahani, halka hansi",
+      "prompt": "a young Indian student laughing shyly in a classroom while the teacher watches patiently, two people",
+      "seed": 1502
+    },
+    {
+      "hi": "टीचर बोले... कागज़ पर लिखो, पर किसी को दिखाना मत।",
+      "how": "pyaar se",
+      "prompt": "a student writing on a paper while shielding it with his arm at a school desk, one person, warm light",
+      "seed": 1503
+    },
+    {
+      "hi": "मैंने लिखा, लिफ़ाफ़ा बंद किया... और टीचर ने उसे अलमारी में रख लिया।",
+      "how": "shaant",
+      "prompt": "a teacher placing a sealed white envelope into an old wooden cupboard in a classroom, warm light",
+      "seed": 1504
+    },
+    {
+      "hi": "पाँच साल गुज़र गए... और ज़िंदगी आसान नहीं थी। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "a calendar and seasons changing outside a window over five years, a tired young man at a small desk, warm light",
+      "seed": 1505,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "एक दिन टीचर का फ़ोन आया... बेटा, आज वो लिफ़ाफ़ा खोलते हैं।",
+      "how": "hairani",
+      "prompt": "a young man answering a phone call with a surprised face in a small room, evening light, one person",
+      "seed": 1506,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "मैंने लिखा था... मेरे पापा को अपना घर दिलाना है।",
+      "how": "emotional, dil se, dheere",
+      "prompt": "a close-up of hands opening a white envelope and holding a handwritten note, warm light, no readable text",
+      "seed": 1507,
+      "pause_before": 0.3
+    },
+    {
+      "hi": "उसी हफ़्ते मैंने... पापा के नाम की पहली किस्त भरी।",
+      "how": "himmat, khushi",
+      "prompt": "a young man handing papers to his proud smiling father in front of a small house, warm sunset light, two people",
+      "seed": 1508
+    },
+    {
+      "hi": "जो सपना कागज़ पर लिखा जाता है... वो आधा पूरा हो चुका होता है।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "a notebook and pen on a wooden table in golden morning sunlight with a sealed envelope, no people, hopeful",
+      "seed": 1509,
+      "seekh": true
+    },
+    {
+      "hi": "तुम पाँच साल बाद कहाँ हो? कमेंट में लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "a green sprout in the sunlight on a windowsill with an envelope beside it, hopeful warm mood",
+      "seed": 1510,
+      "cta": true
+    }
+  ]
+}

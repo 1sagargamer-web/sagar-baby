@@ -83,3 +83,9 @@ Already made (do not repeat these topics):
 - Ep13 "Phone Ka Rang" (video A): YouTube id pEtE16UPfQ0, scheduled tomorrow Wed 2 Dec 08:00 IST (02:30Z), 41.3 s, -14.0 LUFS, thumbnail ok at upload.
 - INCIDENT: the clone cleaning step (one long ffmpeg chain: silenceremove + areverse + loudnorm) hung forever on one clone file (Ep13 line 2); each stage alone was fine. It blocked the build for ~1.5 h. Fix in make_story.py: clean() now runs two separate ffmpeg steps with a timeout and stdin closed (-nostdin / stdin=DEVNULL). If a run is ever slow: look at `ps -ef | grep ffmpeg` for a stuck ffmpeg before waiting.
 - Quota estimate today: 2 x 1,650 = 3,300 + research 0 here (skipped); first channel 3,300 => about 6,600 / 10,000. Uploads today: 4 (limit 6).
+
+## 2026-12-02
+- Check: 12 videos public, channel total 38 views, 0 subscribers, 0 likes, 0 comments. Ep06 Papa Ki Cycle 27 views (71% of all), Ep09 4, Ep07 3, Ep02 3, rest 0-1. No restrictions on videos (status/processing fine).
+- containsSyntheticMedia: videos.update accepts it (response shows true) but reads back None; cannot be verified via API. Sagar should confirm the "altered content" label in YouTube Studio.
+- Run 1 done (08:30 IST). Video B (today 18:00): Ep14 "Bhaiya Ki Scooter". Video A (tomorrow Thu 08:00): Ep15 "Band Lifafa". Waiting for recordings until 12:10 IST.
+- Honest assessment sent to Sagar: 8 days, 12 videos, 38 views, 0 subs. Options proposed (pause or fewer videos, real voice, analytics scope).

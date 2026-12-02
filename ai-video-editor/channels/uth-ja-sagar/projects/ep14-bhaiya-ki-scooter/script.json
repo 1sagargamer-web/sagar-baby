@@ -1,0 +1,77 @@
+{
+  "title": "ep14-bhaiya-ki-scooter",
+  "heading": {
+    "yellow": "Bhaiya Ki",
+    "white": "Scooter",
+    "emoji": "🛵"
+  },
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": false,
+  "lines": [
+    {
+      "hi": "सोचो... भैया ने अपनी प्यारी स्कूटर अचानक क्यों बेच दी?",
+      "how": "hook sawaal, rahasya jaisa",
+      "prompt": "an old red Indian scooter parked outside a small house in warm morning light, no people",
+      "seed": 1401
+    },
+    {
+      "hi": "वो स्कूटर भैया की जान थी... रोज़ सुबह उसे साफ़ करते थे।",
+      "how": "kahani, pyaar se",
+      "prompt": "a young Indian man in a simple shirt lovingly wiping his red scooter with a cloth, morning light, one person",
+      "seed": 1402
+    },
+    {
+      "hi": "एक दिन स्कूटर घर से गायब थी... और भैया ने कुछ बताया नहीं।",
+      "how": "dheema, raaz jaisa",
+      "prompt": "an empty parking spot beside a house wall with a faint tyre mark on the ground, dusk, no people",
+      "seed": 1403
+    },
+    {
+      "hi": "वो पैदल ऑफ़िस जाने लगे... धूप में, बारिश में, चुपचाप।",
+      "how": "bhaavuk, dheere",
+      "prompt": "a young Indian man in office clothes walking alone on a road in the rain with a bag, seen from behind",
+      "seed": 1404
+    },
+    {
+      "hi": "मुझे लगा, भैया कंजूस हो गए हैं... मैं नाराज़ रहने लगा। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "a teenage Indian boy sitting at a window looking annoyed and sulking, evening light, one person",
+      "seed": 1405,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "फिर मेरा रिज़ल्ट आया... और एडमिशन की फ़ीस सामने थी।",
+      "how": "chinta",
+      "prompt": "a worried young man holding a result paper and a fee notice at a table, lamp light, one person, no readable text",
+      "seed": 1406
+    },
+    {
+      "hi": "भैया ने एक लिफ़ाफ़ा मेरे हाथ में रखा... उसमें पूरे पैसे थे।",
+      "how": "emotional, dil se, dheere",
+      "prompt": "an older brother placing a thick envelope into his younger brother's hands, warm light, two people",
+      "seed": 1407,
+      "pause_before": 0.3,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "मैं समझ गया... वो स्कूटर नहीं, मेरा सपना बचा रहे थे।",
+      "how": "dheere, bhaavuk",
+      "prompt": "a teary young man hugging his older brother tightly in a small living room, warm light, two people",
+      "seed": 1408
+    },
+    {
+      "hi": "कुछ लोग अपना सुख बेचकर... तुम्हारा भविष्य खरीदते हैं।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "an old red scooter in golden sunset light with a college bag resting on the seat, no people, hopeful",
+      "seed": 1409,
+      "seekh": true
+    },
+    {
+      "hi": "तुम्हारे भैया या दीदी ने क्या छोड़ा? कमेंट में नाम लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "two hands of brothers clasped together in warm sunset light, close-up",
+      "seed": 1410,
+      "cta": true
+    }
+  ]
+}
