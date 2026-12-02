@@ -23,3 +23,14 @@ characters/profile-photo.png
 sfx/
 projects/*/work/
 projects/*/edl-test.json
+projects/*/*/assets/*.mp4
+projects/*/*/assets/*.webm
+projects/*/*/assets/*.wav
+projects/*/*/assets/sfx/
+projects/*/*/assets/emoji/
+projects/*/*/assets/fonts/
+projects/*/*/snap/
+projects/*/*/work-snap/
+projects/*/*/.hyperframes/
+projects/*/assets/emoji/
+projects/*/assets/fonts/

@@ -1,0 +1,378 @@
+{
+ "duration": 36.0,
+ "plate": "assets/plate.mp4",
+ "media_duration": 36.0,
+ "voice": "assets/voice.wav",
+ "music": {
+  "src": "assets/music.wav",
+  "volume": 0.1
+ },
+ "letter_blips": false,
+ "cams": [
+  {
+   "t": 7.9,
+   "scale": 1.12,
+   "dur": 0.12,
+   "shake": true
+  },
+  {
+   "t": 9.3,
+   "scale": 1.0,
+   "cut": true
+  },
+  {
+   "t": 15.9,
+   "scale": 1.15,
+   "dur": 0.12,
+   "shake": true
+  },
+  {
+   "t": 19.3,
+   "scale": 1.0,
+   "cut": true
+  },
+  {
+   "t": 26.1,
+   "scale": 1.1,
+   "cut": true
+  },
+  {
+   "t": 30.6,
+   "scale": 1.0,
+   "cut": true
+  },
+  {
+   "t": 35.25,
+   "scale": 1.12,
+   "dur": 0.12,
+   "shake": true
+  }
+ ],
+ "words": [
+  {
+   "id": "like",
+   "text": "LIKE KAR DENA!",
+   "style": "gold",
+   "x": 1220,
+   "y": 880,
+   "size": 165,
+   "in": 7.9,
+   "out": 9.3,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "comment",
+   "text": "COMMENT!",
+   "style": "cyan",
+   "x": 1370,
+   "y": 330,
+   "size": 210,
+   "in": 9.4,
+   "out": 10.4,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "part2",
+   "text": "PART 2",
+   "style": "pink",
+   "x": 1400,
+   "y": 360,
+   "size": 300,
+   "in": 14.5,
+   "out": 15.85,
+   "enter": "zoom",
+   "exit": "up",
+   "rot": 4
+  },
+  {
+   "id": "l1000",
+   "text": "1000 LIKES",
+   "style": "gold",
+   "x": 1200,
+   "y": 880,
+   "size": 230,
+   "in": 15.9,
+   "out": 17.75,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "l1000b",
+   "text": "1000 LIKES",
+   "style": "lime",
+   "x": 1370,
+   "y": 300,
+   "size": 190,
+   "in": 26.1,
+   "out": 30.6,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "c100",
+   "text": "100 COMMENTS",
+   "style": "cyan",
+   "x": 1180,
+   "y": 880,
+   "size": 190,
+   "in": 29.2,
+   "out": 30.6,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "love",
+   "text": "LOVE YOU!",
+   "style": "neon",
+   "x": 1350,
+   "y": 380,
+   "size": 235,
+   "in": 35.25,
+   "out": 36.0,
+   "enter": "zoom",
+   "exit": "blur",
+   "rot": 3
+  }
+ ],
+ "captions": [
+  {
+   "text": "AAJ KI VIDEO KO END KARTE HAIN",
+   "in": 1.55,
+   "out": 4.2
+  },
+  {
+   "text": "PLEASE",
+   "in": 6.95,
+   "out": 7.85
+  },
+  {
+   "text": "KAUN SI REEL ACHHI LAGI?",
+   "in": 10.3,
+   "out": 11.6
+  },
+  {
+   "text": "PAKKA LAUNGA!",
+   "in": 17.8,
+   "out": 19.3
+  },
+  {
+   "text": "MAA KASAM!",
+   "in": 20.8,
+   "out": 21.7
+  },
+  {
+   "text": "PAKKA LAUNGA!",
+   "in": 25.2,
+   "out": 25.95
+  }
+ ],
+ "bursts": [
+  {
+   "t": 15.9,
+   "x": 1200,
+   "y": 860,
+   "layer": "behind",
+   "scale": 0.9
+  },
+  {
+   "t": 35.25,
+   "x": 1400,
+   "y": 380,
+   "layer": "behind",
+   "scale": 0.9
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 7.55,
+   "out": 7.95,
+   "items": [
+    [
+     "1f44d",
+     1420,
+     520,
+     380
+    ]
+   ]
+  },
+  {
+   "t": 16.0,
+   "out": 17.5,
+   "items": [
+    [
+     "1f525",
+     1600,
+     250,
+     240
+    ],
+    [
+     "1f4af",
+     1250,
+     300,
+     220
+    ]
+   ]
+  }
+ ],
+ "emoji_fields": [
+  {
+   "in": 7.95,
+   "out": 9.3,
+   "count": 30,
+   "layer": "behind",
+   "seed": 11,
+   "set": [
+    "1f44d",
+    "2764-fe0f",
+    "1f44d",
+    "1f970"
+   ]
+  },
+  {
+   "in": 35.3,
+   "out": 36.0,
+   "count": 20,
+   "layer": "behind",
+   "seed": 12,
+   "set": [
+    "2764-fe0f",
+    "1f970",
+    "1f60d"
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-pop",
+   1.55,
+   0.3
+  ],
+  [
+   "r-pop",
+   6.95,
+   0.3
+  ],
+  [
+   "r-pop-big",
+   7.55,
+   0.5
+  ],
+  [
+   "r-sub",
+   7.88,
+   0.55
+  ],
+  [
+   "r-sparkle",
+   7.95,
+   0.45
+  ],
+  [
+   "r-magic",
+   7.97,
+   0.35
+  ],
+  [
+   "r-boom",
+   7.95,
+   0.35
+  ],
+  [
+   "r-flyby",
+   9.34,
+   0.45
+  ],
+  [
+   "r-drop",
+   9.4,
+   0.55
+  ],
+  [
+   "r-pop",
+   10.3,
+   0.3
+  ],
+  [
+   "r-suck",
+   13.8,
+   0.45
+  ],
+  [
+   "r-drop",
+   14.5,
+   0.65
+  ],
+  [
+   "r-boom",
+   15.88,
+   0.45
+  ],
+  [
+   "r-impact",
+   15.9,
+   0.45
+  ],
+  [
+   "r-drop",
+   15.9,
+   0.55
+  ],
+  [
+   "r-sparkle",
+   16.0,
+   0.3
+  ],
+  [
+   "r-pop",
+   17.8,
+   0.3
+  ],
+  [
+   "r-pop",
+   20.8,
+   0.3
+  ],
+  [
+   "r-pop",
+   25.2,
+   0.3
+  ],
+  [
+   "r-flyby",
+   26.04,
+   0.45
+  ],
+  [
+   "r-drop",
+   26.1,
+   0.55
+  ],
+  [
+   "r-drop",
+   29.2,
+   0.5
+  ],
+  [
+   "r-swish",
+   34.99,
+   0.4
+  ],
+  [
+   "r-drop",
+   35.25,
+   0.65
+  ],
+  [
+   "r-sparkle",
+   35.3,
+   0.45
+  ]
+ ]
+}

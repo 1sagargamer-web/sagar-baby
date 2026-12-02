@@ -7,7 +7,7 @@ Usage:
 intro.json (all times in seconds on the edited timeline):
 {
   "duration": 7.0,
-  "plate": "assets/plate.mp4", "person": "assets/sagar-glow.webm", "media_duration": 6.633,
+  "plate": "assets/plate.mp4", "person": "assets/sagar-clean.webm", "media_duration": 6.633,  # person optional
   "voice": "assets/voice.wav", "music": {"src": "assets/music.wav", "volume": 0.14},
   "cams": [{"t": 1.24, "scale": 1.18, "dur": 0.14, "shake": true}, {"t": 3.62, "scale": 1.16, "cut": true}, ...],
   "words": [
@@ -101,7 +101,8 @@ def build(spec_path: Path) -> None:
         front_html.append(f'        <div id="cap{i}" class="cap">{escape(c["text"])}</div>')
     card = S.get("card")
     if card:
-        front_html.append(f'''        <div id="card">
+        cs = f' style="left: {card["left"]}px"' if "left" in card else ""
+        front_html.append(f'''        <div id="card"{cs}>
           <img src="{card.get('photo', 'assets/profile-photo.png')}" alt="" />
           <div>
             <div class="name">{escape(card['name'])} <span class="tick">&#10003;</span></div>
@@ -145,8 +146,11 @@ def build(spec_path: Path) -> None:
     filters = "\n".join(
         f'      <filter id="mb-{w["id"]}" x="-60%" y="-60%" width="220%" height="220%">'
         f'<feGaussianBlur stdDeviation="0 0" /></filter>' for w in words)
-    html = TEMPLATE.replace("{{FILTERS}}", filters).replace("{{T}}", str(T)).replace("{{MD}}", str(md)) \
-        .replace("{{PLATE}}", S["plate"]).replace("{{PERSON}}", S["person"]) \
+    person = (f'<video id="person" class="clip" src="{S["person"]}" data-start="0" data-media-start="0" '
+              f'data-duration="{md}" data-track-index="2" muted data-layout-allow-occlusion></video>'
+              if S.get("person") else "")  # no cut-out: everything sits over the plate
+    html = TEMPLATE.replace("{{PERSON_VIDEO}}", person).replace("{{FILTERS}}", filters).replace("{{T}}", str(T)).replace("{{MD}}", str(md)) \
+        .replace("{{PLATE}}", S["plate"]) \
         .replace("{{BEHIND}}", "\n".join(behind_html)).replace("{{FRONT}}", "\n".join(front_html)) \
         .replace("{{AUDIO}}", "\n".join(audio)).replace("{{DATA}}", json.dumps(data))
     (proj / "index.html").write_text(html)
@@ -253,7 +257,7 @@ TEMPLATE = r"""<!doctype html>
 {{BEHIND}}
       </div>
       <div id="cam-front" class="cam">
-        <video id="person" class="clip" src="{{PERSON}}" data-start="0" data-media-start="0" data-duration="{{MD}}" data-track-index="2" muted data-layout-allow-occlusion></video>
+        {{PERSON_VIDEO}}
       </div>
       <div id="front" class="clip layer" data-start="0" data-duration="{{T}}" data-track-index="3" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow>
 {{FRONT}}
@@ -358,7 +362,8 @@ TEMPLATE = r"""<!doctype html>
         const c = D.card;
         tl.fromTo("#card", { opacity: 0, y: 260, rotation: -8, filter: "blur(12px)" },
           { opacity: 1, y: 0, rotation: -3, filter: "blur(0px)", duration: 0.2, ease: "power3.out", ...IR }, c.in);
-        tl.fromTo("#cursor", { opacity: 0, x: 900, y: 1050 }, { opacity: 1, x: 520, y: 905, duration: 0.28, ease: "power2.out", ...IR }, c.in + 0.1);
+        const cx = (c.left || 70) + 330;  // the Subscribe button inside the card
+        tl.fromTo("#cursor", { opacity: 0, x: cx + 380, y: 1050 }, { opacity: 1, x: cx, y: 905, duration: 0.28, ease: "power2.out", ...IR }, c.in + 0.1);
         tl.to("#cursor", { scale: 0.8, duration: 0.05 }, c.click - 0.01);
         tl.to("#cursor", { scale: 1, duration: 0.06 }, c.click + 0.04);
         tl.to("#sub", { opacity: 0, duration: 0.05 }, c.click);

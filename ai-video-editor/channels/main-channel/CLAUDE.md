@@ -44,6 +44,23 @@ logos, channel cards, music, sound files, fonts, exact text or graphics.
    Layers: plate → words/emoji behind → clean cut-out → words/cards/emoji in front.
 - Not used any more (Sagar rejected): `scripts/room_composite.py` (new room), `scripts/person_glow.py` (face glow).
 
+## Full video workflow (ep01 onwards)
+1. Download Sagar's 3 files from `sagar5582/main-channel-raw` into `Raw/<ep>/` (full.mp4, memes.mkv = screen with
+   reels, face.mkv = face cam + voice). They are recorded together (same timeline).
+2. Signals into `projects/<ep>/work/`: `memes_stats.npy` (reel open / moving, every 0.5 s), `face_db.npy` (voice
+   level), `face_track.npy` (OpenCV Haar face centre each second; needs `pip install opencv-python-headless==4.10.0.84`).
+3. Intro: find the takes at the start, score them with Whisper (confidence + completeness), pick the best (tell
+   Sagar the scores), cut-out + `clean_matte.py`, word timings with Whisper (`--language en` gives Hinglish in Latin
+   letters), then `make_reaction_intro.py`.
+4. Body: `scripts/make_reaction_edl.py projects/<ep>/edl-config.json` → `edl.json`, then
+   `scripts/make_reaction_body.py projects/<ep>/edl.json` (split layout for reels, face layout for talk, meme sound
+   ducked under the voice). Pieces are cached; changed segments re-render only.
+5. Ending: outro footage with like-bubbles / PART 2 / LOVE YOU words (builder without cut-out), then black & white
+   shrink + BONUS + the best laugh clip.
+6. Level every piece to -14 LUFS, join, fade out, export `Export/<ep>-vN.mp4`.
+- Full-length Whisper on CPU is slow; run it detached (`setsid nohup`) with `scripts/transcribe_speech.py`
+  (only speech, resumable). Background shell tasks are killed after their time limit.
+
 ## Every video
 1. Download the raw video, transcribe it, and show Sagar the plan (intro words, cuts, clip layout, effects,
    ending) with timestamps. Wait for his OK.

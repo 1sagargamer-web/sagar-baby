@@ -114,8 +114,10 @@ def main() -> None:
         dur = round(b - a, 3)
         part = parts / f"p{k:04d}.mp4"
         names.append(part)
-        if part.exists() and seg.get("_done") == [a, b, seg["layout"], seg.get("zoom", 1.0)]:
-            continue
+        meta = part.with_suffix(".json")
+        key = json.dumps({k: seg.get(k) for k in ("in", "out", "layout", "zoom", "shake", "face")}, sort_keys=True)
+        if part.exists() and meta.exists() and meta.read_text() == key:
+            continue  # this piece is already made with the same settings
         vg, extra = video_graph(seg, spec, mask, border)
         vg = vg.replace("[0:v]", f"[0:v]{look},", 1)
         cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{a}", "-t", f"{dur}", "-i", str(face),
@@ -126,6 +128,7 @@ def main() -> None:
                 "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-g", "30",
                 "-c:a", "pcm_s16le", "-ar", "48000", "-t", f"{dur}", str(part)]
         subprocess.run(cmd, check=True)
+        meta.write_text(key)
         print(f"part {k + 1}/{len(spec['segments'])} {seg['layout']} {a:.2f}-{b:.2f}", flush=True)
     lst = parts / "list.txt"
     lst.write_text("".join(f"file '{p.name}'\n" for p in names))
