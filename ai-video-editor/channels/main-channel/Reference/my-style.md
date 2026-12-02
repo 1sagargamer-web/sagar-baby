@@ -21,6 +21,14 @@ files, fonts or exact text.
 9. Font Lilita One with glossy top, deep straight-down 3D and strong glow (not wide Poppins Black).
 10. Every word enters fast with directional motion blur, then stays almost still. No wobble / 3D spinning.
 11. Every big word = swish before + deep bass drop on the word.
+12. Sagar sends 3 files per video: (1) his face + the reels together, (2) only the memes/reels with their
+   sound, (3) only his face cam with his voice. Use (2) and (3) for the layout and the mix, (1) to check timing.
+   Sync the files by their audio.
+13. Sagar's voice is always clear and louder than the meme sound (meme audio ducked under his voice, about
+   8-10 dB lower while he talks); bring his voice up if he speaks softly.
+14. He records the intro 2-3 times: pick the best take (pick_takes-style scores) and tell him the scores.
+15. Cut every pause where he stops to read the script or looks away, and every fumble/repeat.
+16. Meme inserts only from clips Sagar gives; never cut memes/clips out of the reference videos.
 
 ## Format
 - YouTube long video, 1920x1080, 30 fps export, 10-12 min (depends on the recording). No watermark.
