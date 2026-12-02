@@ -105,3 +105,6 @@ Already made (do not repeat these topics):
 - Run 1: queue is now EMPTY. Ep27 "That one friendship" from ref-14 (scene gokul, Krishna: bharosa nahi hai, meme-ref8 ending). Ep28 "Subah ka alarm" is an original (scene vrindavan, snooze joke, meme-laugh-boy ending). Both end with a laughing meme (Sagar's rule 30 Nov, no laugh line). Trends today (Daddy Cool, GTA6 vice city, chess WCC, PMGC) not used for jokes. Told Sagar: "Aaj aapki reel nahi thi, isliye maine khud banayi" for Ep28.
 - Status 1 Dec ~11:40 IST: Ep25 v2 (5 Saal Single) public 82 views, Ep26 v2 (Bahut Personal) public 196 views.
 - Ep27 "That One Friendship": YouTube a-yHgGlzdos, 13:30 IST slot (08:00Z), 17.6 s, meme-ref8. Ep28 "Subah Ka Alarm": E-AAh8D01U4, 20:00 IST slot (14:30Z), 18.8 s, meme-laugh-boy. No recordings: clone + AI Bhagwan (synthetic). make_thumb.py now erases the caption by copying the background from frame 0 (works on trees too). Queue empty: from tomorrow original videos only (use trends / relatable evergreen), unless Sagar sends reels.
+
+## 2026-12-02 (Wed)
+- Run 1: queue empty, both videos original (told Sagar). Ep29 "Monday se diet" (scene yamuna, samosa/makhan joke, meme-ref8) and Ep30 "Chess ki chaal" (scene park, trend: Chess World Championship Gukesh vs Sindarov; pyaada/salary joke, meme-ref6). Built, check passed. Both end with a laughing meme.
