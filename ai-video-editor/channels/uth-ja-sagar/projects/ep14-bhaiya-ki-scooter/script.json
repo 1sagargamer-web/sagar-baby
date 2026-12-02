@@ -6,7 +6,7 @@
     "emoji": "🛵"
   },
   "watermark": "Made By Sagar Mishra",
-  "allow_clone": false,
+  "allow_clone": true,
   "lines": [
     {
       "hi": "सोचो... भैया ने अपनी प्यारी स्कूटर अचानक क्यों बेच दी?",

@@ -6,7 +6,7 @@
     "emoji": "✉️"
   },
   "watermark": "Made By Sagar Mishra",
-  "allow_clone": false,
+  "allow_clone": true,
   "lines": [
     {
       "hi": "मेरे टीचर ने मुझसे एक सवाल पूछा... जिसका जवाब पाँच साल बाद मिला।",
