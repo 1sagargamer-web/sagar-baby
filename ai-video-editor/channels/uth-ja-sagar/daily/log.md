@@ -89,3 +89,8 @@ Already made (do not repeat these topics):
 - containsSyntheticMedia: videos.update accepts it (response shows true) but reads back None; cannot be verified via API. Sagar should confirm the "altered content" label in YouTube Studio.
 - Run 1 done (08:30 IST). Video B (today 18:00): Ep14 "Bhaiya Ki Scooter". Video A (tomorrow Thu 08:00): Ep15 "Band Lifafa". Waiting for recordings until 12:10 IST.
 - Honest assessment sent to Sagar: 8 days, 12 videos, 38 views, 0 subs. Options proposed (pause or fewer videos, real voice, analytics scope).
+- Run 2 done (12:10 IST start, 2 Dec). No recordings, clone (option A), synthetic (flag sent; API cannot read it back).
+- Ep14 "Bhaiya Ki Scooter" (video B): YouTube id tybIZO9Cmsk, scheduled today 18:00 IST (12:30Z), 43.0 s, -14.1 LUFS, thumbnail ok at upload.
+- Ep15 "Band Lifafa" (video A): YouTube id Svo37m1fcyQ, scheduled tomorrow Thu 3 Dec 08:00 IST (02:30Z), 42.8 s, -14.2 LUFS, thumbnail ok at upload.
+- Build took 24 min (no hang after the make_story.py clean() fix). Title research skipped today.
+- Quota estimate today: 2 x 1,650 = 3,300 here; first channel 3,300 => about 6,600 / 10,000. Uploads today: 4 (limit 6).
