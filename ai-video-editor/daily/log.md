@@ -108,3 +108,5 @@ Already made (do not repeat these topics):
 
 ## 2026-12-02 (Wed)
 - Run 1: queue empty, both videos original (told Sagar). Ep29 "Monday se diet" (scene yamuna, samosa/makhan joke, meme-ref8) and Ep30 "Chess ki chaal" (scene park, trend: Chess World Championship Gukesh vs Sindarov; pyaada/salary joke, meme-ref6). Built, check passed. Both end with a laughing meme.
+- Status 2 Dec ~11:40 IST: Ep27 That one friendship public 326 views, Ep28 Subah ka alarm public 418 views.
+- Ep29 "Monday Se Diet": YouTube l_sQr8E60aE, 13:30 IST slot (08:00Z), 17.5 s, meme-ref8. Ep30 "Chess Mein Haar": 4IXdGWLclog, 20:00 IST slot (14:30Z), 19.7 s, meme-ref6. No recordings: clone + AI Bhagwan (synthetic). Queue empty.
