@@ -21,3 +21,5 @@ projects/*/work/
 projects/*/.hyperframes/
 characters/profile-photo.png
 sfx/
+projects/*/work/
+projects/*/edl-test.json
