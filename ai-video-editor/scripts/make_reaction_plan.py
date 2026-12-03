@@ -128,9 +128,15 @@ def main() -> None:
                 pal += 1
                 top = i % 2 == 0
                 size = 250 if len(txt) <= 6 else 210 if len(txt) <= 9 else 170
+                width = len(txt) * 0.5 * size  # Lilita One is about half as wide as tall per letter
+                if width > 900:
+                    size = int(900 / (len(txt) * 0.5))
+                    width = len(txt) * 0.5 * size
+                x = 1500 if top else 960
+                x = int(max(40 + width / 2, min(x, 1880 - width / 2)))  # keep the whole word on screen
                 spec["words"].append({
                     "id": f"w{i}", "text": txt, "style": style, "layer": "front",
-                    "x": 1500 if top else 960, "y": 300 if top else 900, "size": size, "in": a, "out": b,
+                    "x": x, "y": 300 if top else 900, "size": size, "in": a, "out": b,
                     "enter": ("fly-right" if i % 4 == 0 else "zoom") if top else "letters",
                     "exit": "right" if top else "sink", "rot": 3 if top else -2})
                 spec["sfx"] += [["r-swish", round(a - 0.26, 3), 0.35], ["r-drop", a, 0.55]]
@@ -172,6 +178,8 @@ def main() -> None:
     new["center_face"] = True
     new["feather"] = "projects/ep01/work/feather.png"
     new["out"] = cfg.get("body_out", edl["out"])
+    if cfg.get("parts"):
+        new["parts"] = cfg["parts"]
     (base / cfg["out"]).write_text(json.dumps(new, indent=1))
     body = sum(s["out"] - s["in"] for s in out_segs)
     print(f"{len(out_segs)} segments, {n_ov} overlays, body {body / 60:.1f} min")
