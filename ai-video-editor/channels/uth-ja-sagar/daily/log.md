@@ -99,3 +99,7 @@ Already made (do not repeat these topics):
 - Check: 14 videos public, channel total 40 views, 0 subscribers, 0 likes, 0 comments. Ep06 Papa Ki Cycle 30 views; the last 6 videos (Ep10-Ep15) have 0 views each. No answer from Sagar in 2 days to the analytics/real-voice/fewer-videos questions; no recording since 18 Nov.
 - Run 1 done (08:30 IST). Video B (today 18:00): Ep16 "Mummy Ka Khana". Video A (tomorrow Fri 08:00): Ep17 "Ek Galti Ka Fal". Waiting for recordings until 12:10 IST.
 - Recommendation to Sagar: pause or cut to 1 video/day until he checks Analytics and sends real recordings (saves his credits).
+- Run 2 done (12:10 IST start, 3 Dec). No recordings, clone (option A), synthetic flag sent.
+- Ep16 "Mummy Ka Khana" (video B): YouTube id mj3zbxgaFBc, scheduled today 18:00 IST (12:30Z), 45.9 s, -14.0 LUFS, thumbnail ok at upload.
+- Ep17 "Ek Galti Ka Fal" (video A): YouTube id K3ojFw_cBK0, scheduled tomorrow Fri 4 Dec 08:00 IST (02:30Z), 43.5 s, -14.1 LUFS, thumbnail ok at upload.
+- Quota estimate today: 2 x 1,650 = 3,300 here; first channel 3,300 => about 6,600 / 10,000. Uploads today: 4 (limit 6). Sagar has not answered the pause/analytics/real-voice questions yet; Run 1 and Run 2 keep running until he says "rok do".
