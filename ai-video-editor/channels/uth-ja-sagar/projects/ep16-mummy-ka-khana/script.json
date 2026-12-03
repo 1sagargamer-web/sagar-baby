@@ -1,0 +1,77 @@
+{
+  "title": "ep16-mummy-ka-khana",
+  "heading": {
+    "yellow": "Mummy Ka",
+    "white": "Khana",
+    "emoji": "🍛"
+  },
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": false,
+  "lines": [
+    {
+      "hi": "सोचो... मम्मी हमेशा सबसे आख़िर में खाना क्यों खाती थीं?",
+      "how": "hook sawaal, rahasya jaisa",
+      "prompt": "an Indian mother in a simple saree cooking rotis in a small kitchen at night while a family sits at a table behind, warm light",
+      "seed": 1601
+    },
+    {
+      "hi": "मैं सोचता था... शायद उन्हें भूख ही नहीं लगती।",
+      "how": "kahani, halka bholapan",
+      "prompt": "a young Indian boy at a dining table eating happily while his mother stands serving, warm evening light, two people",
+      "seed": 1602
+    },
+    {
+      "hi": "हर रात वो सबको गरम रोटी देतीं... और अपनी रोटी सबसे आख़िर में सेंकतीं।",
+      "how": "pyaar se",
+      "prompt": "an Indian mother making hot rotis on a tawa and serving a plate, steam, warm kitchen light, one person",
+      "seed": 1603
+    },
+    {
+      "hi": "एक रात मैं पानी पीने उठा... तो रसोई की बत्ती जल रही थी।",
+      "how": "dheema, raaz jaisa",
+      "prompt": "a dark hallway of an Indian home at night with a warm light spilling from the kitchen door, no people",
+      "seed": 1604
+    },
+    {
+      "hi": "मैंने झाँककर देखा... और मेरे पैर वहीं रुक गए। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "a teenage boy peeking through a kitchen doorway at night with a shocked soft face, warm light from inside, one person",
+      "seed": 1605,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "मम्मी एक ठंडी बासी रोटी खा रही थीं... चुपचाप, बिना शिकायत।",
+      "how": "bhaavuk, dheere",
+      "prompt": "an Indian mother sitting alone at a kitchen table eating a plain cold roti quietly, dim warm light, one person",
+      "seed": 1606
+    },
+    {
+      "hi": "मैंने पूछा... मम्मी ये क्यों? वो हँसीं... तुम सबका पेट भर जाए, मेरा अपने आप भर जाता है।",
+      "how": "emotional, dil se, dheere",
+      "prompt": "a mother smiling gently at her teenage son in a small kitchen at night, tears in his eyes, warm light, two people",
+      "seed": 1607,
+      "pause_before": 0.3,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "उस दिन के बाद... मैं हर रात सबसे पहले मम्मी को खाना परोसता हूँ।",
+      "how": "himmat, pyaar",
+      "prompt": "a young man serving food onto his mother's plate at a dining table, her surprised smile, warm light, two people",
+      "seed": 1608
+    },
+    {
+      "hi": "जो सबको खिलाकर खुद भूखा रहता है... उसे भी कोई परोसने वाला चाहिए।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "an empty steel plate with a glowing diya beside it on a wooden table in warm sunset light, no people, hopeful",
+      "seed": 1609,
+      "seekh": true
+    },
+    {
+      "hi": "आज मम्मी को पहले खिलाया? कमेंट में मम्मी लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "a mother's hand holding a son's hand over a table with a plate of rotis, warm sunset light, close-up",
+      "seed": 1610,
+      "cta": true
+    }
+  ]
+}

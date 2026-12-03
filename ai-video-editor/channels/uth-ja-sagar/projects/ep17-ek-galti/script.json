@@ -1,0 +1,77 @@
+{
+  "title": "ep17-ek-galti",
+  "heading": {
+    "yellow": "Ek Galti",
+    "white": "Ka Fal",
+    "emoji": "🤝"
+  },
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": false,
+  "lines": [
+    {
+      "hi": "मैंने इंटरव्यू में एक ग़लती की... और वही ग़लती मुझे नौकरी दिला गई।",
+      "how": "hook, hairani jaisa",
+      "prompt": "a young Indian man in a formal shirt sitting nervously in an interview room in front of a panel, bright office light",
+      "seed": 1701
+    },
+    {
+      "hi": "मैं छह महीने से तैयारी कर रहा था... और बहुत घबराया हुआ था।",
+      "how": "kahani, ghabrahat",
+      "prompt": "a young man studying late at night at a desk with notes and a lamp, determined and tired, one person",
+      "seed": 1702
+    },
+    {
+      "hi": "इंटरव्यू वाले ने एक सवाल पूछा... जिसका जवाब मुझे नहीं आता था।",
+      "how": "dheema",
+      "prompt": "a stern interviewer asking a question across a table to a nervous young man, formal office, two people",
+      "seed": 1703
+    },
+    {
+      "hi": "मेरे दिमाग़ में दो रास्ते थे... झूठ बोलकर संभाल लूँ, या सच बोल दूँ।",
+      "how": "soch mein",
+      "prompt": "a young man at a crossroads in an office hallway with two doors and a thoughtful face, symbolic, warm light",
+      "seed": 1704
+    },
+    {
+      "hi": "मैंने एक लंबी साँस ली... और कुछ ऐसा कहा, जो सब कहने से डरते हैं। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "a young man taking a deep breath with closed eyes before speaking, soft light, close-up face",
+      "seed": 1705,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "मैंने कहा... सर, मुझे इसका जवाब नहीं पता।",
+      "how": "seedha, himmat",
+      "prompt": "a young man looking honestly at the interviewer and speaking calmly, formal office, two people",
+      "seed": 1706
+    },
+    {
+      "hi": "कमरे में सन्नाटा छा गया... मुझे लगा सब ख़त्म।",
+      "how": "dheema, ghabrahat",
+      "prompt": "a silent interview room with the panel looking at the young man, tense mood, wide shot",
+      "seed": 1707,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "पर सर मुस्कुराए... बोले, हमें वही चाहिए जो मान ले कि उसे नहीं पता।",
+      "how": "hairani, muskaan",
+      "prompt": "a senior interviewer smiling warmly and nodding at a relieved young man, bright office, two people",
+      "seed": 1708,
+      "pause_before": 0.3
+    },
+    {
+      "hi": "झूठे जवाब से बेहतर... सच्चा पता नहीं होता है।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "a young man shaking hands with the interviewer in a bright office, honest smile, golden light",
+      "seed": 1709,
+      "seekh": true
+    },
+    {
+      "hi": "क्या तुमने कभी सच बोलकर कुछ पाया? कमेंट में लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "a small green sprout growing out of a crack in a sunlit stone floor, hopeful warm mood",
+      "seed": 1710,
+      "cta": true
+    }
+  ]
+}

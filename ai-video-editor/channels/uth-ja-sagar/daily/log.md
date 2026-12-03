@@ -94,3 +94,8 @@ Already made (do not repeat these topics):
 - Ep15 "Band Lifafa" (video A): YouTube id Svo37m1fcyQ, scheduled tomorrow Thu 3 Dec 08:00 IST (02:30Z), 42.8 s, -14.2 LUFS, thumbnail ok at upload.
 - Build took 24 min (no hang after the make_story.py clean() fix). Title research skipped today.
 - Quota estimate today: 2 x 1,650 = 3,300 here; first channel 3,300 => about 6,600 / 10,000. Uploads today: 4 (limit 6).
+
+## 2026-12-03
+- Check: 14 videos public, channel total 40 views, 0 subscribers, 0 likes, 0 comments. Ep06 Papa Ki Cycle 30 views; the last 6 videos (Ep10-Ep15) have 0 views each. No answer from Sagar in 2 days to the analytics/real-voice/fewer-videos questions; no recording since 18 Nov.
+- Run 1 done (08:30 IST). Video B (today 18:00): Ep16 "Mummy Ka Khana". Video A (tomorrow Fri 08:00): Ep17 "Ek Galti Ka Fal". Waiting for recordings until 12:10 IST.
+- Recommendation to Sagar: pause or cut to 1 video/day until he checks Analytics and sends real recordings (saves his credits).
