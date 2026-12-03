@@ -1,0 +1,65 @@
+{
+  "title": "Ep 32 - Padosi ka WiFi",
+  "scene": "city",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "Padosi ka Wi-Fi 📶",
+  "meme": "memes/meme-ref8.mp4",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, पड़ोसी ने वाईफाई का पासवर्ड बदल दिया!",
+      "caption": "Prabhu, padosi ne WiFi ka password badal diya!",
+      "face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o"
+      },
+      "krishna_face": {
+        "eyes": "open"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "वत्स, तूने कितनी बार बिना पूछे जोड़ा था?",
+      "caption": "Vatsa, tune kitni baar bina poochhe joda tha?",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "side",
+        "brows": "sad",
+        "mouth": "closed",
+        "sweat": true
+      },
+      "pause_before": 0.25
+    },
+    {
+      "who": "sagar",
+      "hi": "प्रभु, बस एक बार... रोज़!",
+      "caption": "Prabhu, bas ek baar... roz!",
+      "face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "smirk"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "मैं तो सबके दिल से जुड़ा हूँ, न पासवर्ड, न रिचार्ज!",
+      "caption": "Main toh sabke dil se juda hoon, na password, na recharge!",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "closed",
+        "brows": "sad",
+        "mouth": "sad",
+        "tears": true
+      }
+    }
+  ]
+}
