@@ -387,6 +387,7 @@ D.bursts.forEach((t, i) => {
     { opacity: 1, scale: 1, rotation: 8, duration: 0.25, ease: "back.out(2.6)", ...IR }, t);
   tl.to("#e" + i, { y: y - 120, opacity: 0, duration: 0.5, ease: "power1.in" }, t + 1.1);
 });
+tl.to("#bar", { opacity: 0, duration: 0.15 }, E0);
 tl.fromTo("#endc", { opacity: 0 }, { opacity: 1, duration: 0.25, ...IR }, E0);
 tl.fromTo(["#endc .l1", "#endc .l2"], { y: -60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, stagger: 0.1, ease: "back.out(2)", ...IR }, E0 + 0.05);
 tl.fromTo("#endc .yt", { scale: 0.3 }, { scale: 1, duration: 0.3, ease: "back.out(2.2)", ...IR }, E0 + 0.25);

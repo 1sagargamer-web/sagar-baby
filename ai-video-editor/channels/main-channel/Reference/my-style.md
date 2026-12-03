@@ -110,3 +110,10 @@ times and positions from the Whisper word timings).
   first 3 s; reel card over a blurred copy of the reel, Sagar's face in the bottom 690 px; Sagar full screen for
   his talk after the reel; word captions; 2.5 s end card (POORI VIDEO DEKHO 👇 THE REAL SAGAR, photo, SUBSCRIBE
   click). Under 60 s. Same file for YouTube Shorts and Instagram Reels.
+- **Shorts v2 (`scripts/make_short2.py`, Sagar's two reference Shorts; short 1 was rejected: face squeezed, weak font):**
+  style "stack" = gradient bg, reel card on top + Sagar's face card (yellow border) big below, talk = tall face card;
+  style "pop" = colourful tile bg, white caption bar + big reel card + face card overlapping bottom right, talk = big
+  face card. Sagar's face always big. Captions Poppins Black, white, word being said turns yellow, thick black
+  stroke. "WAIT FOR END 😂" tag, hook title, emoji bursts on laughs, soft sounds. Two endings per Short:
+  YouTube = FULL VIDEO 👇 YOUTUBE PE DEKHO / THE REAL SAGAR / SUBSCRIBE click; Instagram = same + LIKE COMMENT FOLLOW.
+  Crop the reel's player bar (reel_crop height 850).
