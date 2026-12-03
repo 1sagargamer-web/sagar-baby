@@ -1,0 +1,37 @@
+{
+ "face": "Raw/ep01/face.mkv",
+ "memes": "Raw/ep01/memes.mkv",
+ "reel_crop": [
+  558,
+  850,
+  681,
+  40
+ ],
+ "words": "projects/ep01/work/hinglish.jsonl",
+ "face_db": "projects/ep01/work/face_db.npy",
+ "channel": "THE REAL SAGAR",
+ "hook": "",
+ "style": "pop",
+ "bar": "Seedha kaun sota hai bhai? \ud83d\ude02",
+ "name": "s7-seedha-kaun-sota",
+ "segments": [
+  {
+   "in": 1274.3,
+   "out": 1289.3,
+   "layout": "reel",
+   "face": [
+    466,
+    456
+   ]
+  },
+  {
+   "in": 1289.3,
+   "out": 1305.21,
+   "layout": "talk",
+   "face": [
+    600,
+    374
+   ]
+  }
+ ]
+}

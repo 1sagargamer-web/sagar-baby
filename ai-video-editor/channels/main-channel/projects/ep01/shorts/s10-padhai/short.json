@@ -1,0 +1,37 @@
+{
+ "face": "Raw/ep01/face.mkv",
+ "memes": "Raw/ep01/memes.mkv",
+ "reel_crop": [
+  558,
+  850,
+  681,
+  40
+ ],
+ "words": "projects/ep01/work/hinglish.jsonl",
+ "face_db": "projects/ep01/work/face_db.npy",
+ "channel": "THE REAL SAGAR",
+ "hook": "",
+ "style": "stack",
+ "bar": "",
+ "name": "s10-padhai",
+ "segments": [
+  {
+   "in": 643.5,
+   "out": 656.3,
+   "layout": "reel",
+   "face": [
+    464,
+    438
+   ]
+  },
+  {
+   "in": 656.3,
+   "out": 675.51,
+   "layout": "talk",
+   "face": [
+    492,
+    442
+   ]
+  }
+ ]
+}

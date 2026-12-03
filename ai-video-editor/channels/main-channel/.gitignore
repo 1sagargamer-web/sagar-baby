@@ -58,3 +58,4 @@ projects/*/thumb/*.jpg
 projects/*/shorts/*/*.png
 projects/*/shorts/*/ov/
 projects/*/shorts/*/*.webm
+projects/*/shorts/*.log
