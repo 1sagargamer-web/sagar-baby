@@ -6,7 +6,7 @@
     "emoji": "🤝"
   },
   "watermark": "Made By Sagar Mishra",
-  "allow_clone": false,
+  "allow_clone": true,
   "lines": [
     {
       "hi": "मैंने इंटरव्यू में एक ग़लती की... और वही ग़लती मुझे नौकरी दिला गई।",

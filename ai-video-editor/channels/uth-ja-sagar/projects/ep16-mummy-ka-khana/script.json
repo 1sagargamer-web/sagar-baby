@@ -6,7 +6,7 @@
     "emoji": "🍛"
   },
   "watermark": "Made By Sagar Mishra",
-  "allow_clone": false,
+  "allow_clone": true,
   "lines": [
     {
       "hi": "सोचो... मम्मी हमेशा सबसे आख़िर में खाना क्यों खाती थीं?",
