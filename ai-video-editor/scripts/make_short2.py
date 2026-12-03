@@ -21,7 +21,8 @@ style "pop" (reference short 2): own colourful tile pattern; white caption bar +
 Overlay (HyperFrames, transparent): word-by-word captions (Poppins Black, white, the word being said in yellow,
 thick black stroke), hook title, 3D emoji bursts on Sagar's laughs, sound effects (soft, under the voice), and the
 end card: YouTube "FULL VIDEO YOUTUBE PE 👉 THE REAL SAGAR + SUBSCRIBE", Instagram "... + LIKE / COMMENT / FOLLOW".
-Writes Export/<name>-youtube.mp4 and Export/<name>-instagram.mp4.
+Writes ONE Export/<name>.mp4 for both YouTube Shorts and Instagram Reels (ending: SUBSCRIBE + LIKE/COMMENT/FOLLOW).
+"platforms": ["youtube", "instagram"] in short.json makes the old separate versions instead.
 """
 import json
 import os
@@ -246,7 +247,8 @@ def main() -> None:
     sfx += [["r-riser", round(total - END - 0.9, 2), 0.2], ["r-pop-big", round(total - END + 0.1, 2), 0.3]]
 
     ov_root = folder / "ov"
-    for platform in ("youtube", "instagram"):
+    # one video for YouTube Shorts AND Instagram Reels (Sagar): the ending shows SUBSCRIBE + LIKE / COMMENT / FOLLOW
+    for platform in S.get("platforms", ["both"]):
         ov = ov_root / platform
         (ov / "assets").mkdir(parents=True, exist_ok=True)
         for f in ["poppins-black.woff2", "anton.woff2"]:
@@ -260,7 +262,9 @@ def main() -> None:
         (ov / "assets" / "profile.png").write_bytes((CH / "projects/ep01/assets/profile-photo.png").read_bytes())
         (ov / "hyperframes.json").write_text((CH / "projects/ep01/intro/hyperframes.json").read_text())
         (ov / "package.json").write_text('{"name":"short-ov","private":true,"type":"module"}\n')
-        end_sfx = [["r-sub" if platform == "youtube" else "r-pop", round(total - END + 1.3, 2), 0.35]]
+        end_sfx = [["r-sub", round(total - END + 1.3, 2), 0.35]] if platform != "instagram" else []
+        if platform != "youtube":
+            end_sfx += [["r-pop", round(total - END + 1.75 + 0.22 * i, 2), 0.25] for i in range(3)]
         audio = "\n".join(
             f'<audio id="s{i}" class="clip" src="assets/{n}.wav" data-start="{max(0, at)}" data-duration="1.2" '
             f'data-track-index="{5 + i % 6}" data-volume="{v}"></audio>' for i, (n, at, v) in enumerate(sfx + end_sfx))
@@ -278,7 +282,7 @@ def main() -> None:
         env = {**os.environ, "HYPERFRAMES_NO_TELEMETRY": "1", "DO_NOT_TRACK": "1"}
         subprocess.run(HFCLI + ["render", "--format", "webm", "--fps", "30", "-o", f"../{platform}.webm"], cwd=ov,
                        check=True, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        out = CH / "Export" / f"{S['name']}-{platform}.mp4"
+        out = CH / "Export" / (f"{S['name']}.mp4" if platform == "both" else f"{S['name']}-{platform}.mp4")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(folder / "base.mkv"), "-c:v", "libvpx-vp9",
                         "-i", str(ov_root / f"{platform}.webm"), "-filter_complex",
                         "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v];"
@@ -327,7 +331,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: transp
   border: 10px solid #fff; object-fit: cover; }
 #endc .btn { position: absolute; left: 190px; top: 1160px; width: 700px; height: 140px; border-radius: 70px;
   background: #ff0033; color: #fff; font-size: 70px; line-height: 140px; text-align: center; white-space: nowrap; }
-#endc .ig { position: absolute; top: 1160px; width: 1080px; display: flex; justify-content: center; gap: 40px; }
+#endc .ig { position: absolute; top: 1340px; width: 1080px; display: flex; justify-content: center; gap: 40px; }
 #endc .ig div { width: 290px; padding: 24px 0; border-radius: 28px; background: #fff; color: #111; font-size: 46px;
   text-align: center; box-shadow: 0 8px 20px rgba(0,0,0,.4); opacity: 0; }
 #endc .ig b { display: block; font-size: 84px; line-height: 1.1; }
@@ -392,16 +396,18 @@ tl.fromTo("#endc", { opacity: 0 }, { opacity: 1, duration: 0.25, ...IR }, E0);
 tl.fromTo(["#endc .l1", "#endc .l2"], { y: -60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, stagger: 0.1, ease: "back.out(2)", ...IR }, E0 + 0.05);
 tl.fromTo("#endc .yt", { scale: 0.3 }, { scale: 1, duration: 0.3, ease: "back.out(2.2)", ...IR }, E0 + 0.25);
 tl.fromTo("#endc .pp", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(2.2)", ...IR }, E0 + 0.45);
-if (D.platform === "youtube") {
-  tl.set("#igb", { opacity: 0 }, 0);
+if (D.platform !== "instagram") {
+  if (D.platform === "youtube") tl.set("#igb", { opacity: 0 }, 0);
   tl.fromTo("#ytb", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.5)", ...IR }, E0 + 0.8);
   tl.to("#ytb", { scale: 0.9, duration: 0.07 }, E0 + 1.25);
   tl.set("#ytb", { opacity: 0 }, E0 + 1.32);
   tl.fromTo("#ytd", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.12, ...IR }, E0 + 1.32);
-} else {
-  tl.set(["#ytb", "#ytd"], { opacity: 0 }, 0);
+}
+if (D.platform !== "youtube") {
+  if (D.platform === "instagram") tl.set(["#ytb", "#ytd"], { opacity: 0 }, 0);
+  const t0 = D.platform === "instagram" ? E0 + 0.8 : E0 + 1.75;
   document.querySelectorAll("#igb div").forEach((el, i) =>
-    tl.fromTo(el, { opacity: 0, scale: 0.3, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.25, ease: "back.out(2.5)", ...IR }, E0 + 0.8 + i * 0.25));
+    tl.fromTo(el, { opacity: 0, scale: 0.3, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.25, ease: "back.out(2.5)", ...IR }, t0 + i * 0.22));
 }
 window.__timelines["main"] = tl;
 tl.seek(0);

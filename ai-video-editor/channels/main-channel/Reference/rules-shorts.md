@@ -15,9 +15,9 @@ Long-video rules are in `rules-long-video.md`; never mix them.
 - Captions: Poppins Black, white, the word being said turns yellow, thick black stroke, 2-3 words at a time.
 - "WAIT FOR END 😂" tag, 🤣😂 emoji bursts on his laughs, whoosh on layout change, soft sounds under his voice.
 - One reel + his reaction + his talk after it, 45-58 s.
-- Two endings (3.2 s) per Short:
-  - YouTube: FULL VIDEO 👇 / YOUTUBE PE DEKHO / THE REAL SAGAR / photo / 🔔 SUBSCRIBE → ✅ SUBSCRIBED.
-  - Instagram: same + ❤️ LIKE · 💬 COMMENT · ➕ FOLLOW.
+- **ONE video per Short for both YouTube and Instagram (Sagar: no separate versions).** Ending (3.2 s):
+  FULL VIDEO 👇 / YOUTUBE PE DEKHO / THE REAL SAGAR / photo / 🔔 SUBSCRIBE → ✅ SUBSCRIBED, then ❤️ LIKE ·
+  💬 COMMENT · ➕ FOLLOW below it. (Short A and B were made in two versions before this rule.)
 
 ## Sagar DISLIKES (never do again)
 - Face squeezed / cut at the bottom (short 1).
