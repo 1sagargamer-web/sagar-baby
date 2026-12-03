@@ -99,3 +99,14 @@ times and positions from the Whisper word timings).
 - Ending: bye → frame shrinks to a small black & white box → "BONUS" clip, and a "Like" tap that bursts into 3D
   like-bubbles (Sagar wants both).
 - Thumbnail like the references (discuss with Sagar). Shorts later, only when Sagar asks.
+
+## Thumbnails (ep01, from Sagar's reference channels; `projects/ep01/thumb/thumbs.html`, rendered with Playwright at 2x)
+- Host face 40-50 % of the frame on one side, big expression (laugh / shock), warm-graded skin (no blue cast),
+  sharpened, thick white outline + drop shadow; meme frames as tilted white-border cards on the other side;
+  2-3 huge words in Anton (skewed, black stroke + shadow), one line white, one yellow; 3D emoji in corners;
+  bright gradient background with rays. Deliver 1280x720 JPG (< 2 MB) + 2560x1440 PNG.
+## Shorts (`scripts/make_short.py projects/<ep>/shorts/<name>/short.json`)
+- 1080x1920: red pill banner "FULL VIDEO ON CHANNEL 👉 THE REAL SAGAR" on top the whole time; hook title for the
+  first 3 s; reel card over a blurred copy of the reel, Sagar's face in the bottom 690 px; Sagar full screen for
+  his talk after the reel; word captions; 2.5 s end card (POORI VIDEO DEKHO 👇 THE REAL SAGAR, photo, SUBSCRIBE
+  click). Under 60 s. Same file for YouTube Shorts and Instagram Reels.
