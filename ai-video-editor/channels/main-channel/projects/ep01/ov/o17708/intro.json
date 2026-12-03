@@ -1,0 +1,52 @@
+{
+ "duration": 3.72,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "CHALA!",
+   "style": "purple",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 250,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "KHATAM!",
+   "style": "neon",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 210,
+   "in": 2.57,
+   "out": 3.7,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  }
+ ],
+ "emoji_pops": [],
+ "sfx": [
+  [
+   "r-drop",
+   0.25,
+   0.55
+  ],
+  [
+   "r-swish",
+   2.31,
+   0.35
+  ],
+  [
+   "r-drop",
+   2.57,
+   0.55
+  ]
+ ]
+}

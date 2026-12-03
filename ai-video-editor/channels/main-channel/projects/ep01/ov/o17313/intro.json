@@ -1,0 +1,52 @@
+{
+ "duration": 3.27,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "LAPERTA",
+   "style": "cyan",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 210,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "BOHOT!",
+   "style": "lime",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 250,
+   "in": 1.87,
+   "out": 3.12,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  }
+ ],
+ "emoji_pops": [],
+ "sfx": [
+  [
+   "r-drop",
+   0.25,
+   0.55
+  ],
+  [
+   "r-swish",
+   1.61,
+   0.35
+  ],
+  [
+   "r-drop",
+   1.87,
+   0.55
+  ]
+ ]
+}

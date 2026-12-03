@@ -1,0 +1,118 @@
+{
+ "duration": 10.17,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "VIDEO!",
+   "style": "pink",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 250,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "BANAATA",
+   "style": "cyan",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 210,
+   "in": 1.91,
+   "out": 3.16,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "w2",
+   "text": "TUMHARI",
+   "style": "lime",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 210,
+   "in": 6.31,
+   "out": 7.56,
+   "enter": "zoom",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w3",
+   "text": "BAKCHODI",
+   "style": "red",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 210,
+   "in": 8.77,
+   "out": 10.02,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 6.359999999999999,
+   "out": 7.46,
+   "items": [
+    [
+     "1f525",
+     1720,
+     640,
+     230
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-drop",
+   0.25,
+   0.55
+  ],
+  [
+   "r-swish",
+   1.65,
+   0.35
+  ],
+  [
+   "r-drop",
+   1.91,
+   0.55
+  ],
+  [
+   "r-swish",
+   6.05,
+   0.35
+  ],
+  [
+   "r-drop",
+   6.31,
+   0.55
+  ],
+  [
+   "r-sparkle",
+   6.359999999999999,
+   0.3
+  ],
+  [
+   "r-swish",
+   8.51,
+   0.35
+  ],
+  [
+   "r-drop",
+   8.77,
+   0.55
+  ]
+ ]
+}

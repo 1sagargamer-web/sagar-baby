@@ -1,0 +1,94 @@
+{
+ "duration": 7.87,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "AATA!",
+   "style": "cyan",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 250,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "PEHLE!",
+   "style": "lime",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 250,
+   "in": 1.89,
+   "out": 3.14,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "w2",
+   "text": "PHOTO!",
+   "style": "red",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 250,
+   "in": 6.47,
+   "out": 7.72,
+   "enter": "zoom",
+   "exit": "right",
+   "rot": 3
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 6.52,
+   "out": 7.62,
+   "items": [
+    [
+     "1f525",
+     1720,
+     640,
+     230
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-drop",
+   0.25,
+   0.55
+  ],
+  [
+   "r-swish",
+   1.63,
+   0.35
+  ],
+  [
+   "r-drop",
+   1.89,
+   0.55
+  ],
+  [
+   "r-swish",
+   6.21,
+   0.35
+  ],
+  [
+   "r-drop",
+   6.47,
+   0.55
+  ],
+  [
+   "r-sparkle",
+   6.52,
+   0.3
+  ]
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "duration": 8.18,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "DON'T KNOW",
+   "style": "red",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 170,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "KNOW!",
+   "style": "purple",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 250,
+   "in": 2.63,
+   "out": 3.88,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "w2",
+   "text": "SLEEP STRAIGHT",
+   "style": "neon",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 170,
+   "in": 5.13,
+   "out": 6.38,
+   "enter": "zoom",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w3",
+   "text": "THIS!",
+   "style": "gold",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 250,
+   "in": 7.27,
+   "out": 8.16,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 5.18,
+   "out": 6.28,
+   "items": [
+    [
+     "1f525",
+     1720,
+     640,
+     230
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-drop",
+   0.25,
+   0.55
+  ],
+  [
+   "r-swish",
+   2.37,
+   0.35
+  ],
+  [
+   "r-drop",
+   2.63,
+   0.55
+  ],
+  [
+   "r-swish",
+   4.87,
+   0.35
+  ],
+  [
+   "r-drop",
+   5.13,
+   0.55
+  ],
+  [
+   "r-sparkle",
+   5.18,
+   0.3
+  ],
+  [
+   "r-swish",
+   7.01,
+   0.35
+  ],
+  [
+   "r-drop",
+   7.27,
+   0.55
+  ]
+ ]
+}

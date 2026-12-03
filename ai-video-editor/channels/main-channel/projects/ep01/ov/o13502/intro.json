@@ -1,0 +1,94 @@
+{
+ "duration": 6.11,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "TUMHARA",
+   "style": "purple",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 210,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "JAYE!",
+   "style": "neon",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 250,
+   "in": 2.95,
+   "out": 4.2,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "w2",
+   "text": "LEKIN!",
+   "style": "gold",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 250,
+   "in": 4.71,
+   "out": 5.96,
+   "enter": "zoom",
+   "exit": "right",
+   "rot": 3
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 4.76,
+   "out": 5.86,
+   "items": [
+    [
+     "1f525",
+     1720,
+     640,
+     230
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-drop",
+   0.25,
+   0.55
+  ],
+  [
+   "r-swish",
+   2.69,
+   0.35
+  ],
+  [
+   "r-drop",
+   2.95,
+   0.55
+  ],
+  [
+   "r-swish",
+   4.45,
+   0.35
+  ],
+  [
+   "r-drop",
+   4.71,
+   0.55
+  ],
+  [
+   "r-sparkle",
+   4.76,
+   0.3
+  ]
+ ]
+}
