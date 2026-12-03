@@ -1,0 +1,46 @@
+{
+ "face": "Raw/ep01/face.mkv",
+ "memes": "Raw/ep01/memes.mkv",
+ "reel_crop": [
+  558,
+  900,
+  681,
+  40
+ ],
+ "words": "projects/ep01/work/hinglish.jsonl",
+ "face_db": "projects/ep01/work/face_db.npy",
+ "channel": "THE REAL SAGAR",
+ "style": "pop",
+ "name": "short-B-cycle",
+ "bar": "Jab dost cycle sikhaye \ud83d\ude02\ud83d\ude2d",
+ "hook": "",
+ "segments": [
+  {
+   "in": 1690.5,
+   "out": 1731.3,
+   "layout": "reel",
+   "face": [
+    443,
+    401
+   ]
+  },
+  {
+   "in": 1731.3,
+   "out": 1738.2,
+   "layout": "talk",
+   "face": [
+    528,
+    441
+   ]
+  },
+  {
+   "in": 1739.1,
+   "out": 1744.2,
+   "layout": "talk",
+   "face": [
+    437,
+    455
+   ]
+  }
+ ]
+}

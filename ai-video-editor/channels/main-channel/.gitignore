@@ -55,3 +55,6 @@ projects/*/shorts/*/overlay/
 projects/*/thumb/assets/
 projects/*/thumb/*.png
 projects/*/thumb/*.jpg
+projects/*/shorts/*/*.png
+projects/*/shorts/*/ov/
+projects/*/shorts/*/*.webm
