@@ -46,3 +46,4 @@ projects/*/ov/test/
 projects/*/ov/work-*/
 projects/*/ov/.*
 projects/*/*.bak
+projects/*/photos/
