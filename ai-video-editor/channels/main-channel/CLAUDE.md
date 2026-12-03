@@ -4,7 +4,7 @@ Sagar's main YouTube channel **THE REAL SAGAR** (about 2 lakh subscribers). Clau
 Talk to Sagar in simple Hinglish. The first channel (Bhagwan + Sagar cartoon reels, `ai-video-editor/CLAUDE.md`)
 is separate: never change its files or style from here.
 
-**Before every edit: read `Reference/my-style.md` and follow it.** Copy the references' *editing*, never their
+**Before every edit read the rule file for the job:** long video `Reference/rules-long-video.md`, Shorts `Reference/rules-shorts.md`, thumbnail `Reference/rules-thumbnail.md` (index: `Reference/my-style.md`). Copy the references' *editing*, never their
 logos, channel cards, music, sound files, fonts, exact text or graphics.
 
 ## What the videos are

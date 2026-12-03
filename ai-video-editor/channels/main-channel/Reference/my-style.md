@@ -1,3 +1,15 @@
+# THE REAL SAGAR: rules index
+
+**Read the file for the job, they are separate on purpose (Sagar asked, so nothing gets mixed up):**
+- Long YouTube video → `Reference/rules-long-video.md`
+- Shorts / Reels → `Reference/rules-shorts.md`
+- Thumbnails → `Reference/rules-thumbnail.md`
+
+Below: the detailed history and technical notes of how the long-video style was learned (for reference only; if
+anything here disagrees with the three rule files, the rule files win).
+
+---
+
 # THE REAL SAGAR: editing style guide
 
 **Approved baseline: `Export/demo-intro-v7.mp4`** (project `projects/demo-intro/`, spec `intro.json`). Sagar said
