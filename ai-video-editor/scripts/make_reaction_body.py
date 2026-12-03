@@ -77,7 +77,11 @@ def video_graph(seg, spec, mask, border):
             f"[f1]scale=480:270,boxblur=12:2,scale={W}:{H},eq=brightness=-0.12:saturation=0.8[bg];"
             f"[f2]scale={sw}:{sh}[fs];"
             f"[bg][fs]overlay={ox}:{oy}[base];"
-            f"[1:v]crop={cw}:{ch}:{cx}:{cy},scale={card_w}:{card_h},format=rgba[c0];"
+            # hold the first/last real reel frame: just before the reel opens and after it closes the screen shows
+            # the chat app (green), which must never appear in the card
+            f"[1:v]trim=start=0.25:end={max(0.5, seg['out'] - seg['in'] - 0.5):.3f},setpts=PTS-STARTPTS,"
+            f"tpad=start_duration=0.25:start_mode=clone:stop_duration=0.6:stop_mode=clone,"
+            f"crop={cw}:{ch}:{cx}:{cy},scale={card_w}:{card_h},format=rgba[c0];"
             f"[2:v]scale={card_w}:{card_h},format=gray[mk];"
             f"[c0][mk]alphamerge[card];"
             f"[3:v]scale={card_w + 12}:{card_h + 12}[bd];"
@@ -141,7 +145,8 @@ def main() -> None:
         names.append(part)
         meta = part.with_suffix(".json")
         key = json.dumps({k: seg.get(k) for k in ("in", "out", "layout", "zoom", "shake", "face", "overlay", "sfx", "sad")}
-                         | {"center": spec.get("center_face", False), "v": 2}, sort_keys=True)
+                         | {"center": spec.get("center_face", False), "v": 2,
+                            "card": 2 if seg["layout"] == "split" else 0}, sort_keys=True)
         if part.exists() and meta.exists() and meta.read_text() == key:
             continue  # this piece is already made with the same settings
         vg, extra = video_graph(seg, spec, mask, border)
