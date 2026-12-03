@@ -44,3 +44,4 @@ projects/*/ov/*/package.json
 projects/*/ov/*/hyperframes.json
 projects/*/ov/test/
 projects/*/ov/work-*/
+projects/*/ov/.*
