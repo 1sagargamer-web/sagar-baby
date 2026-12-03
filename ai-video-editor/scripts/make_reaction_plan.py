@@ -32,6 +32,23 @@ WOW = ["1f631", "1f633", "1f92f"]
 FIRE = ["1f525", "1f4af"]
 
 
+_FONT = None
+
+
+def text_em(txt):
+    """Width of txt in em of Lilita One (fontTools), fallback 0.62 em per letter."""
+    global _FONT
+    try:
+        if _FONT is None:
+            from fontTools.ttLib import TTFont
+            f = TTFont(str(Path(__file__).resolve().parent.parent / "channels/main-channel/projects/ep01/assets/fonts/lilita-one.woff2"))
+            _FONT = (f.getBestCmap(), f["hmtx"], f["head"].unitsPerEm)
+        cmap, hm, upm = _FONT
+        return sum(hm[cmap[ord(c)]][0] if ord(c) in cmap else upm * 0.6 for c in txt) / upm
+    except Exception:
+        return len(txt) * 0.62
+
+
 def clean(t):
     return re.sub(r"[^A-Za-z0-9' ]", "", t).strip()
 
@@ -128,12 +145,13 @@ def main() -> None:
                 pal += 1
                 top = i % 2 == 0
                 size = 250 if len(txt) <= 6 else 210 if len(txt) <= 9 else 170
-                width = len(txt) * 0.5 * size  # Lilita One is about half as wide as tall per letter
-                if width > 900:
-                    size = int(900 / (len(txt) * 0.5))
-                    width = len(txt) * 0.5 * size
+                em = text_em(txt)  # real Lilita One advance widths
+                width = em * size * 1.12  # + slow push (1.05), letter spacing, rim
+                if width > 1000:
+                    size = int(1000 / (em * 1.12))
+                    width = em * size * 1.12
                 x = 1500 if top else 960
-                x = int(max(40 + width / 2, min(x, 1880 - width / 2)))  # keep the whole word on screen
+                x = int(max(60 + width / 2, min(x, 1860 - width / 2)))  # keep the whole word on screen
                 spec["words"].append({
                     "id": f"w{i}", "text": txt, "style": style, "layer": "front",
                     "x": x, "y": 300 if top else 900, "size": size, "in": a, "out": b,
