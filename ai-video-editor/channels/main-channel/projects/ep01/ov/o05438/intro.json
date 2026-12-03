@@ -1,0 +1,28 @@
+{
+ "duration": 1.65,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "MURE!",
+   "style": "neon",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 250,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  }
+ ],
+ "emoji_pops": [],
+ "sfx": [
+  [
+   "r-drop",
+   0.25,
+   0.55
+  ]
+ ]
+}

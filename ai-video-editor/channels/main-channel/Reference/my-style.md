@@ -28,7 +28,15 @@ files, fonts or exact text.
    8-10 dB lower while he talks); bring his voice up if he speaks softly.
 14. He records the intro 2-3 times: pick the best take (pick_takes-style scores) and tell him the scores.
 15. Cut every pause where he stops to read the script or looks away, and every fumble/repeat.
-16. Meme inserts only from clips Sagar gives; never cut memes/clips out of the reference videos.
+16. Meme inserts: Sagar says he has the creators' permission to use the funny meme inserts (not the reacted reels)
+   and sound effects from the reference videos. Their sounds are mixed with voice, so use matching CC0 sounds.
+17. Never show the OBS window: when the screen recording shows OBS (not a reel), use the face layout instead.
+18. Full-screen face shots: Sagar centred (crop around the tracked face, zoom >= 1.12) and always animated (slow
+   push-in, punch-ins on key words, quick zoom/whip on layout changes). Reel shots: the card slides in with motion
+   blur, Sagar zooms in on big laughs.
+19. 3D words (intro style) through the WHOLE video on Sagar's key words, plus emoji pops; sound on every one.
+20. Anything said or reacted to twice (same reel twice, same line twice) is kept only once; tell Sagar what was cut.
+21. Cold open: the 1-2 funniest moments of the first reels as a teaser before the intro.
 
 ## Format
 - YouTube long video, 1920x1080, 30 fps export, 10-12 min (depends on the recording). No watermark.

@@ -1,0 +1,144 @@
+{
+ "duration": 7.5,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "WAIT FOR IT...",
+   "style": "gold",
+   "layer": "front",
+   "x": 1290,
+   "y": 180,
+   "size": 150,
+   "in": 0.15,
+   "out": 2.4,
+   "enter": "letters",
+   "exit": "up",
+   "rot": -2
+  },
+  {
+   "id": "w1",
+   "text": "PADHA LIKHA?!",
+   "style": "cyan",
+   "layer": "front",
+   "x": 1290,
+   "y": 900,
+   "size": 170,
+   "in": 2.5,
+   "out": 4.25,
+   "enter": "zoom",
+   "exit": "sink",
+   "rot": 2
+  },
+  {
+   "id": "w2",
+   "text": "HASI NAHI RUKEGI!",
+   "style": "pink",
+   "layer": "front",
+   "x": 1290,
+   "y": 900,
+   "size": 140,
+   "in": 5.0,
+   "out": 7.45,
+   "enter": "letters",
+   "exit": "blur",
+   "rot": -2
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 2.55,
+   "out": 4.1,
+   "items": [
+    [
+     "1f923",
+     1700,
+     330,
+     240
+    ],
+    [
+     "1f602",
+     1080,
+     330,
+     200
+    ]
+   ]
+  },
+  {
+   "t": 5.1,
+   "out": 7.3,
+   "items": [
+    [
+     "1f62d",
+     1700,
+     300,
+     240
+    ],
+    [
+     "1f923",
+     1050,
+     380,
+     210
+    ],
+    [
+     "1f525",
+     1750,
+     640,
+     190
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-swish",
+   0.0,
+   0.35
+  ],
+  [
+   "r-pop",
+   0.2,
+   0.35
+  ],
+  [
+   "r-swish",
+   2.24,
+   0.35
+  ],
+  [
+   "r-drop",
+   2.5,
+   0.6
+  ],
+  [
+   "r-sparkle",
+   2.55,
+   0.3
+  ],
+  [
+   "r-boom",
+   4.3,
+   0.45
+  ],
+  [
+   "r-swish",
+   4.74,
+   0.35
+  ],
+  [
+   "r-drop",
+   5.0,
+   0.6
+  ],
+  [
+   "r-sparkle",
+   5.1,
+   0.3
+  ],
+  [
+   "r-riser",
+   6.6,
+   0.35
+  ]
+ ]
+}

@@ -34,3 +34,12 @@ projects/*/*/work-snap/
 projects/*/*/.hyperframes/
 projects/*/assets/emoji/
 projects/*/assets/fonts/
+projects/*/ov/*.webm
+projects/*/ov/*.png
+projects/*/ov/*/assets
+projects/*/ov/*/.hyperframes/
+projects/*/ov/*/index.html
+projects/*/ov/*/.done
+projects/*/ov/*/package.json
+projects/*/ov/*/hyperframes.json
+projects/*/ov/test/

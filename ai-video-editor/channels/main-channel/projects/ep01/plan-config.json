@@ -1,0 +1,3 @@
+{"edl": "projects/ep01/edl-v2.json", "words": "projects/ep01/work/hinglish.jsonl", "end": 1805.0,
+ "drop_phrases": ["ek second", "move it to the side", "script padh", "record ho", "aap sayiye", "yeah we see", "goodzinei", "abha neshtri"],
+ "out": "projects/ep01/edl-v3.json", "overlays": "projects/ep01/ov", "body_out": "projects/ep01/work/body.mp4"}

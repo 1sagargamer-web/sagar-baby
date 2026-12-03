@@ -1,0 +1,94 @@
+{
+ "duration": 6.73,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "MOOD!",
+   "style": "gold",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 250,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "BHAJI!",
+   "style": "pink",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 250,
+   "in": 3.69,
+   "out": 4.94,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "w2",
+   "text": "LAVANDIYA",
+   "style": "cyan",
+   "layer": "front",
+   "x": 1500,
+   "y": 300,
+   "size": 210,
+   "in": 5.33,
+   "out": 6.58,
+   "enter": "zoom",
+   "exit": "right",
+   "rot": 3
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 5.38,
+   "out": 6.48,
+   "items": [
+    [
+     "1f525",
+     1720,
+     640,
+     230
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-drop",
+   0.25,
+   0.55
+  ],
+  [
+   "r-swish",
+   3.43,
+   0.35
+  ],
+  [
+   "r-drop",
+   3.69,
+   0.55
+  ],
+  [
+   "r-swish",
+   5.07,
+   0.35
+  ],
+  [
+   "r-drop",
+   5.33,
+   0.55
+  ],
+  [
+   "r-sparkle",
+   5.38,
+   0.3
+  ]
+ ]
+}

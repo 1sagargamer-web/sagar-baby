@@ -1,0 +1,183 @@
+"""Turn a cut list into the final plan for a THE REAL SAGAR video: drop set-up talk, split talk into zoom steps,
+choose 3D words + emoji for every talk segment, add transition sounds, pick the cold-open teaser.
+
+Usage:
+    python3 scripts/make_reaction_plan.py projects/<ep>/plan-config.json
+
+plan-config.json:
+{ "edl": "projects/ep01/edl-v2.json", "words": "projects/ep01/work/hinglish.jsonl", "end": 1805.0,
+  "drop_phrases": ["ek second", "record ho", ...],      # talk with these (and little else) is set-up talk: cut
+  "out": "projects/ep01/edl-v3.json", "overlays": "projects/ep01/ov" }
+
+Writes the new edl (body tool input) and one overlay spec per talk segment: <overlays>/<name>/intro.json
+(transparent; build with make_reaction_intro.py, render --format webm to <overlays>/<name>.webm).
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+import numpy as np
+
+STOP = set("""hai hain ho hota hoti hote tha thi the ka ki ke ko se me mein mai main hum tum aap ye yeh wo woh vo
+is us iss uss ek do na nahi nhi to toh tho bhi aur ya par pe kya kyu kyun kaise jo jab tab ab bas hi
+kar karo karna karta karte kari raha rahi rahe rha rhi gaya gayi gaye liye lie wala wali wale sab kuch yaar
+the a an is it of and to in on so oh ah hmm haan ha ok okay sahi baat log bhai reel next think kahi chalega
+second first dekho dekhte dekh chalo matlab mat abhi phir fir aise waise isko usko inko unko mujhe tumhe""".split())
+HYPE = set("""literally mood pagal paagal legend op mast bandar katha dil impress taana mammi school
+reel sach scene bawal kamaal gazab dhamaal kasam emotional pyaar crush shaadi papa mummy""".split())
+PALETTE = ["gold", "pink", "cyan", "lime", "red", "purple", "neon"]
+LAUGH = ["1f602", "1f923", "1f606", "1f61d"]
+WOW = ["1f631", "1f633", "1f92f"]
+FIRE = ["1f525", "1f4af"]
+
+
+def clean(t):
+    return re.sub(r"[^A-Za-z0-9' ]", "", t).strip()
+
+
+def score(w, counts):
+    t = clean(w["text"]).lower()
+    if len(t) < 4 or t in STOP or w.get("prob", 1) < 0.8:
+        return -1
+    s = min(len(t), 9) / 9 + (1.2 if t in HYPE else 0) + 0.4 * (counts.get(t, 1) - 1) + 0.5 * w.get("prob", 0.5)
+    return s
+
+
+def main() -> None:
+    cfg_path = Path(sys.argv[1]).resolve()
+    base = cfg_path.parent.parent.parent
+    cfg = json.loads(cfg_path.read_text())
+    edl = json.loads((base / cfg["edl"]).read_text())
+    words = []
+    for line in (base / cfg["words"]).read_text().splitlines():
+        if line.strip():
+            words += json.loads(line)["words"]
+    words.sort(key=lambda w: w["start"])
+    dedup = []
+    for w in words:  # the same speech may be transcribed twice (overlapping segments)
+        if dedup and abs(w["start"] - dedup[-1]["start"]) < 0.05:
+            continue
+        dedup.append(w)
+    words = dedup
+    end = cfg.get("end", 1e9)
+    drop = [p.lower() for p in cfg.get("drop_phrases", [])]
+    ovdir = base / cfg["overlays"]
+    ovdir.mkdir(parents=True, exist_ok=True)
+    for old in ovdir.glob("o[0-9]*/intro.json"):
+        old.unlink()  # specs are rewritten every run
+
+    out_segs, dropped, n_ov = [], [], 0
+    prev_layout = None
+    pal = 0
+    for s in edl["segments"]:
+        if s["in"] >= end:
+            continue
+        s = dict(s, out=min(s["out"], end))
+        if s["layout"] == "split":
+            s["sfx"] = [["projects/ep01/assets/sfx/r-whoosh.wav", 0.0, 0.5]]  # card slides in
+            out_segs.append(s)
+            prev_layout = "split"
+            continue
+        ws = [w for w in words if s["in"] - 0.05 <= w["start"] < s["out"]]
+        text = " ".join(clean(w["text"]).lower() for w in ws)
+        if any(p in text for p in drop) and len(ws) <= 12:
+            dropped.append((s["in"], s["out"], text))
+            continue
+        # zoom steps: cut the talk at word gaps every 2-3.5 s
+        cuts = [s["in"]]
+        for w in ws:
+            if w["start"] - cuts[-1] >= 2.2 and w["start"] < s["out"] - 1.0:
+                cuts.append(round(w["start"] - 0.04, 3))
+        cuts.append(s["out"])
+        # key words: about one every 2.5 s of talk, best scored, not too close together
+        counts = {}
+        for w in ws:
+            t = clean(w["text"]).lower()
+            counts[t] = counts.get(t, 0) + 1
+        n_keys = max(1 if ws else 0, int((s["out"] - s["in"]) / 2.5))
+        cand = sorted([w for w in ws if score(w, counts) > 0], key=lambda w: -score(w, counts))
+        keys = []
+        for w in cand:
+            if len(keys) >= n_keys:
+                break
+            if all(abs(w["start"] - k["start"]) > 1.4 for k in keys) and clean(w["text"]).lower() not in \
+                    [clean(k["text"]).lower() for k in keys]:
+                keys.append(w)
+        keys.sort(key=lambda w: w["start"])
+        # overlay spec for this talk segment
+        ov = None
+        if keys:
+            t0 = keys[0]["start"] - 0.25
+            t1 = min(s["out"], keys[-1]["start"] + 1.4)
+            name = f"o{int(round(s['in'] * 10)):05d}"  # stable name: the talk segment's start time
+            n_ov += 1
+            spec = {"duration": round(t1 - t0, 3), "letter_blips": False, "words": [], "emoji_pops": [], "sfx": []}
+            for i, k in enumerate(keys):
+                txt = clean(k["text"]).upper()
+                # join with the next word if it is also a content word right after (e.g. LAVANDIYA BHAJI)
+                nxt = next((w for w in ws if w["start"] > k["start"]), None)
+                if (nxt and nxt["start"] - k["end"] < 0.25 and score(nxt, counts) > 1.3 and len(txt) < 9
+                        and nxt["start"] > k["start"] and clean(nxt["text"]).lower() not in ("next",)):
+                    txt += " " + clean(nxt["text"]).upper()
+                if not txt.endswith("!") and len(txt) <= 6:
+                    txt += "!"
+                a = round(k["start"] - t0, 3)
+                b = round(min(a + 1.25, t1 - t0 - 0.02), 3)
+                style = PALETTE[pal % len(PALETTE)]
+                pal += 1
+                top = i % 2 == 0
+                size = 250 if len(txt) <= 6 else 210 if len(txt) <= 9 else 170
+                spec["words"].append({
+                    "id": f"w{i}", "text": txt, "style": style, "layer": "front",
+                    "x": 1500 if top else 960, "y": 300 if top else 900, "size": size, "in": a, "out": b,
+                    "enter": ("fly-right" if i % 4 == 0 else "zoom") if top else "letters",
+                    "exit": "right" if top else "sink", "rot": 3 if top else -2})
+                spec["sfx"] += [["r-swish", round(a - 0.26, 3), 0.35], ["r-drop", a, 0.55]]
+                low = txt.lower()
+                if any(x in low for x in ("haha", "kasam", "bandar", "pagal", "paagal")):
+                    em = LAUGH
+                elif any(x in low for x in ("kya", "dil", "sach")):
+                    em = WOW
+                else:
+                    em = FIRE if i % 3 == 2 else None
+                if em:
+                    spec["emoji_pops"].append({"t": a + 0.05, "out": b - 0.1,
+                                               "items": [[em[i % len(em)], 1720, 640, 230]]})
+                    spec["sfx"].append(["r-sparkle", a + 0.05, 0.3])
+            spec["sfx"] = [x for x in spec["sfx"] if x[1] >= 0]
+            d = ovdir / name
+            d.mkdir(exist_ok=True)
+            (d / "intro.json").write_text(json.dumps(spec, indent=1))
+            ov = {"src": f"{cfg['overlays']}/{name}.webm", "start": t0}
+        zooms = [1.0, 1.15, 1.28, 1.15]
+        for i in range(len(cuts) - 1):
+            a, b = cuts[i], cuts[i + 1]
+            if b - a < 0.3:
+                continue
+            seg = {"in": round(a, 3), "out": round(b, 3), "layout": "face", "face": s["face"],
+                   "zoom": zooms[(i + len(out_segs)) % len(zooms)]}
+            if any(a <= k["start"] < b for k in keys) and i > 0:
+                seg["zoom"] = round(seg["zoom"] + 0.1, 2)
+                seg["shake"] = 9
+            if i == 0 and prev_layout == "split":
+                seg["sfx"] = [["projects/ep01/assets/sfx/r-flyby.wav", 0.0, 0.35]]
+            if ov:
+                seg["overlay"] = {"src": ov["src"], "t0": round(a - ov["start"], 3)}
+            out_segs.append(seg)
+        prev_layout = "face"
+
+    new = {k: v for k, v in edl.items() if k != "segments"}
+    new["segments"] = out_segs
+    new["center_face"] = True
+    new["feather"] = "projects/ep01/work/feather.png"
+    new["out"] = cfg.get("body_out", edl["out"])
+    (base / cfg["out"]).write_text(json.dumps(new, indent=1))
+    body = sum(s["out"] - s["in"] for s in out_segs)
+    print(f"{len(out_segs)} segments, {n_ov} overlays, body {body / 60:.1f} min")
+    for a, b, t in dropped:
+        print(f"  dropped set-up talk {a:.1f}-{b:.1f}: {t}")
+
+
+if __name__ == "__main__":
+    main()

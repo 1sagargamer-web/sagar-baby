@@ -10,10 +10,12 @@ edl.json:
   "reel_crop": [558, 992, 681, 40],       # w, h, x, y of the vertical reel on the screen recording
   "face_center": [490, 446],              # default face position; a segment may set "face": [x, y]
   "voice_gain_db": 6, "meme_gain_db": -5, # base levels before ducking
+  "center_face": true, "feather": "projects/ep01/work/feather.png",   # face layout: Sagar centred
   "out": "projects/ep01/work/body.mp4",
   "segments": [
     {"in": 96.0, "out": 118.0, "layout": "split"},            # reel card left, Sagar right
-    {"in": 118.0, "out": 124.5, "layout": "face", "zoom": 1.15, "shake": 0.0}   # Sagar full screen
+    {"in": 118.0, "out": 124.5, "layout": "face", "zoom": 1.15, "shake": 0.0,   # Sagar full screen
+     "overlay": {"src": "projects/ep01/ov/f12.webm", "delay": 0.4}}            # optional 3D words + sounds on top
   ]
 }
 Every segment is cut from both files at the same source time (the files were recorded together). The meme sound
@@ -79,10 +81,32 @@ def video_graph(seg, spec, mask, border):
             f"[2:v]scale={card_w}:{card_h},format=gray[mk];"
             f"[c0][mk]alphamerge[card];"
             f"[3:v]scale={card_w + 12}:{card_h + 12}[bd];"
-            f"[base][bd]overlay=34:31[b2];"
-            f"[b2][card]overlay=40:37:format=auto,format=yuv420p[v]",
+            f"[base][bd]overlay=x='34-660*pow(max(0\\,1-t/0.28)\\,3)':y=31:eval=frame[b2];"
+            f"[b2][card]overlay=x='40-660*pow(max(0\\,1-t/0.28)\\,3)':y=37:format=auto:eval=frame,format=yuv420p[v]",
             [str(mask), str(border)],
         )
+    if spec.get("center_face"):
+        # Sagar centred: frame scaled by the base zoom and shifted so the face sits at x ~ 870; a gap on the left
+        # is filled with the smeared, blurred left edge (wall), joined with an 80 px feather. Extra zoom on top.
+        bz = spec.get("center_base_zoom", 1.22)
+        sw, sh = round(W * bz / 2) * 2, round(H * bz / 2) * 2
+        shift = 870 - fx * bz
+        ox, cx0 = (int(shift), 0) if shift > 0 else (0, int(min(-shift, sw - W)))
+        oy = int(max(H - sh, min(0, 560 - fy * bz)))
+        fw = ox + 120
+        cwz, chz = round(W / zoom / 2) * 2, round(H / zoom / 2) * 2
+        x0, y0 = (W - cwz) // 2 + int((870 - W / 2) * (1 - 1 / zoom)), int((H - chz) * 0.42)
+        x0 = min(max(x0, 0), W - cwz)
+        shake = seg.get("shake", 0)
+        xs = f"{x0}+if(lt(t\\,0.3)\\,{shake}*sin(t*90)\\,0)" if shake else str(x0)
+        ys = f"{y0}+if(lt(t\\,0.3)\\,{shake}*cos(t*70)\\,0)" if shake else str(y0)
+        g = (f"[0:v]scale={sw}:{sh}:flags=lanczos,crop={W}:{H}:{cx0}:{-oy},split[fa][fb];"
+             f"[fa]crop=40:{H}:0:0,scale={max(fw, 2)}:{H},boxblur=20:3,eq=brightness=-0.03,pad={W}:{H}:0:0[fbg];"
+             f"[fb]crop={W - ox}:{H}:0:0,format=rgba[fm0];[4:v]scale={W - ox}:{H},format=gray[fmk];"
+             f"[fm0][fmk]alphamerge[fmv];[fbg][fmv]overlay={ox}:0[cen];"
+             f"[cen]crop={cwz}:{chz}:'max(0\\,min({W - cwz}\\,{xs}))':'max(0\\,min({H - chz}\\,{ys}))',"
+             f"scale={W}:{H}:flags=lanczos,format=yuv420p[v]")
+        return g, ["__mask__", "__border__", spec["feather"]]
     # face full screen, optional zoom (crop around the face) and a short shake at the start
     cwz, chz = round(W / zoom / 2) * 2, round(H / zoom / 2) * 2
     x0 = min(max(fx - cwz // 2, 0), W - cwz)
@@ -115,7 +139,8 @@ def main() -> None:
         part = parts / f"p{k:04d}.mp4"
         names.append(part)
         meta = part.with_suffix(".json")
-        key = json.dumps({k: seg.get(k) for k in ("in", "out", "layout", "zoom", "shake", "face")}, sort_keys=True)
+        key = json.dumps({k: seg.get(k) for k in ("in", "out", "layout", "zoom", "shake", "face", "overlay", "sfx")}
+                         | {"center": spec.get("center_face", False), "v": 2}, sort_keys=True)
         if part.exists() and meta.exists() and meta.read_text() == key:
             continue  # this piece is already made with the same settings
         vg, extra = video_graph(seg, spec, mask, border)
@@ -123,8 +148,39 @@ def main() -> None:
         cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{a}", "-t", f"{dur}", "-i", str(face),
                "-ss", f"{a}", "-t", f"{dur}", "-i", str(memes)]
         for e in extra:
+            e = {"__mask__": str(mask), "__border__": str(border)}.get(e, e)
             cmd += ["-loop", "1", "-t", f"{dur}", "-i", e]
-        cmd += ["-filter_complex", vg + ";" + audio_graph(dur, spec), "-map", "[v]", "-map", "[a]",
+        ov = seg.get("overlay")  # transparent 3D words / emoji for this segment (WebM with alpha)
+        if ov:
+            n_in = 2 + len(extra)
+            # t0 = position in the overlay at the start of this segment (negative: overlay starts later)
+            t0 = ov.get("t0", -ov.get("delay", 0))
+            delay = max(0.0, -t0)
+            if t0 > 0:
+                cmd += ["-ss", f"{t0}"]
+            cmd += ["-itsoffset", f"{delay}", "-c:v", "libvpx-vp9", "-i", str(base / ov["src"])]
+            vg = vg.replace("format=yuv420p[v]", "format=yuv420p[vb]", 1) + \
+                f";[vb][{n_in}:v]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]"
+            ov_audio = n_in
+        ag = audio_graph(dur, spec)
+        if ov:  # the overlay's own sound effects, mixed on top
+            d_ms = int(max(0.0, -ov.get("t0", -ov.get("delay", 0))) * 1000)
+            ag = ag.replace("[a]", "[a0]") + (f";[{ov_audio}:a]aresample=48000,aformat=channel_layouts=stereo,"
+                                              f"adelay={d_ms}|{d_ms},apad[ova];[a0][ova]amix=inputs=2:normalize=0:duration=first[a]")
+        sfx = seg.get("sfx", [])
+        if sfx:
+            first = len([c for c in cmd if c == "-i"])
+            chains, labels = [], []
+            for i, (wav, at, vol) in enumerate(sfx):
+                cmd += ["-i", str(base / wav)]
+                ms = int(max(0, at) * 1000)
+                chains.append(f"[{first + i}:a]aresample=48000,aformat=channel_layouts=stereo,volume={vol},"
+                              f"adelay={ms}|{ms}[sx{i}]")
+                labels.append(f"[sx{i}]")
+            assert ag.endswith("[a]")
+            ag = (ag[:-3] + "[a1];" + ";".join(chains) +
+                  f";[a1]{''.join(labels)}amix=inputs={len(labels) + 1}:normalize=0:duration=first[a]")
+        cmd += ["-filter_complex", vg + ";" + ag, "-map", "[v]", "-map", "[a]",
                 "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-g", "30",
                 "-c:a", "pcm_s16le", "-ar", "48000", "-t", f"{dur}", str(part)]
         subprocess.run(cmd, check=True)

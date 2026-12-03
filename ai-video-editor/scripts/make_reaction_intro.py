@@ -8,6 +8,7 @@ intro.json (all times in seconds on the edited timeline):
 {
   "duration": 7.0,
   "plate": "assets/plate.mp4", "person": "assets/sagar-clean.webm", "media_duration": 6.633,  # person optional
+  # no "plate" and no "voice": a transparent overlay (render with --format webm) of words, emoji and sound
   "voice": "assets/voice.wav", "music": {"src": "assets/music.wav", "volume": 0.14},
   "cams": [{"t": 1.24, "scale": 1.18, "dur": 0.14, "shake": true}, {"t": 3.62, "scale": 1.16, "cut": true}, ...],
   "words": [
@@ -122,8 +123,9 @@ def build(spec_path: Path) -> None:
                     sfx.append(["blip", round(w["in"] + k * LETTER_GAP, 3), 0.35])
     audio = []
     md = S.get("media_duration", T)
-    audio.append(f'      <audio id="voice" class="clip" src="{S["voice"]}" data-start="0" data-duration="{md}" '
-                 f'data-track-index="10" data-volume="1"></audio>')
+    if S.get("voice"):
+        audio.append(f'      <audio id="voice" class="clip" src="{S["voice"]}" data-start="0" data-duration="{md}" '
+                     f'data-track-index="10" data-volume="1"></audio>')
     if S.get("music"):
         m = S["music"]
         audio.append(f'      <audio id="music" class="clip" src="{m["src"]}" data-start="0" data-duration="{T}" '
@@ -150,7 +152,9 @@ def build(spec_path: Path) -> None:
               f'data-duration="{md}" data-track-index="2" muted data-layout-allow-occlusion></video>'
               if S.get("person") else "")  # no cut-out: everything sits over the plate
     html = TEMPLATE.replace("{{PERSON_VIDEO}}", person).replace("{{FILTERS}}", filters).replace("{{T}}", str(T)).replace("{{MD}}", str(md)) \
-        .replace("{{PLATE}}", S["plate"]) \
+        .replace("{{PLATE_VIDEO}}", (f'<video id="plate" class="clip" src="{S["plate"]}" data-start="0" '
+                                     f'data-duration="{md}" data-track-index="0" muted></video>') if S.get("plate") else "") \
+        .replace("{{BG}}", "#000" if S.get("plate") else "transparent") \
         .replace("{{BEHIND}}", "\n".join(behind_html)).replace("{{FRONT}}", "\n".join(front_html)) \
         .replace("{{AUDIO}}", "\n".join(audio)).replace("{{DATA}}", json.dumps(data))
     (proj / "index.html").write_text(html)
@@ -168,7 +172,7 @@ TEMPLATE = r"""<!doctype html>
       @font-face { font-family: "Lilita One"; src: url("assets/fonts/lilita-one.woff2") format("woff2"); }
       @font-face { font-family: "Poppins Black Italic"; src: url("assets/fonts/poppins-black-italic.woff2") format("woff2"); font-weight: 900; font-style: italic; }
       * { margin: 0; padding: 0; box-sizing: border-box; }
-      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: {{BG}}; }
       #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "Poppins Black", sans-serif; }
       .cam { position: absolute; inset: 0; transform-origin: 50% 32%; }
       .cam video { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; }
@@ -251,7 +255,7 @@ TEMPLATE = r"""<!doctype html>
     </svg>
     <div id="root" data-composition-id="main" data-start="0" data-duration="{{T}}" data-width="1920" data-height="1080">
       <div id="cam-back" class="cam">
-        <video id="plate" class="clip" src="{{PLATE}}" data-start="0" data-duration="{{MD}}" data-track-index="0" muted></video>
+        {{PLATE_VIDEO}}
       </div>
       <div id="behind" class="clip layer" data-start="0" data-duration="{{T}}" data-track-index="1" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow>
 {{BEHIND}}

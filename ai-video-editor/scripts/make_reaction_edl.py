@@ -47,8 +47,34 @@ def main() -> None:
     track = np.load(work / "face_track.npy")  # 1 per second
     left, _, mot = st.T
     moving = np.convolve(mot > 0.5, np.ones(5), "same") > 0
-    play = (left < 100) & moving
+    obs = np.abs(left - 38) < 3  # OBS window (dark UI) on the screen recording: never show it in the card
+    play = (left < 100) & moving & ~np.convolve(obs, np.ones(3), "same").astype(bool)
     reels = [r for r in runs(play, 0.5) if r[1] - r[0] >= cfg.get("min_reel", 3.5)]
+    # same reel played again: keep the first full play (fingerprints of the reel box, 1 per second)
+    if cfg.get("dedupe_reels", True):
+        import subprocess
+        memes = cfg_path.parent.parent.parent / cfg["memes"]
+        cw, ch, cx, cy = cfg["reel_crop"]
+        def fp(a, b):
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(a), "-t", str(b - a), "-i", str(memes), "-vf",
+                                  f"fps=1,crop={cw}:{ch}:{cx}:{cy},scale=16:28,format=gray", "-f", "rawvideo", "-"],
+                                 capture_output=True).stdout
+            m = np.frombuffer(raw, np.uint8).reshape(-1, 448).astype(float)
+            m = m - m.mean(1, keepdims=True)
+            return m / (np.linalg.norm(m, axis=1, keepdims=True) + 1e-6)
+        fps_ = [fp(a, b) for a, b in reels]
+        drop = set()
+        for i in range(len(reels)):
+            for j in range(i + 1, len(reels)):
+                if i in drop or j in drop or len(fps_[i]) == 0 or len(fps_[j]) == 0:
+                    continue
+                if ((fps_[i] @ fps_[j].T) > 0.97).sum() >= 3:
+                    li, lj = reels[i][1] - reels[i][0], reels[j][1] - reels[j][0]
+                    loser = j if li >= 0.6 * lj else i
+                    drop.add(loser)
+                    print(f"replay: {reels[j if loser == j else i]} dropped (same reel as {reels[i if loser == j else j]})")
+        reels = [r for k, r in enumerate(reels) if k not in drop]
+        cfg["_dropped_reels"] = sorted(drop)
     # pad reels a little and keep only the body range
     a0, a1 = cfg["start"], cfg["end"]
     reels = [[max(a0, a - 0.2), min(a1, b + 0.3)] for a, b in reels if b > a0 and a < a1]
