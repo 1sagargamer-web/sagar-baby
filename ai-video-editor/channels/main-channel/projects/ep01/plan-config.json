@@ -15,5 +15,56 @@
  "out": "projects/ep01/edl-v3.json",
  "overlays": "projects/ep01/ov",
  "body_out": "projects/ep01/work/body.mp4",
- "parts": "projects/ep01/work/pieces"
+ "parts": "projects/ep01/work/pieces",
+ "drop_ranges": [
+  [
+   128,
+   131.5
+  ],
+  [
+   133.5,
+   136.5
+  ],
+  [
+   141.5,
+   143.5
+  ],
+  [
+   144.5,
+   146.5
+  ],
+  [
+   155.5,
+   158.5
+  ],
+  [
+   183.5,
+   185.8
+  ],
+  [
+   222.5,
+   228.8
+  ],
+  [
+   312.5,
+   316.5
+  ],
+  [
+   565.5,
+   568.8
+  ],
+  [
+   639.5,
+   641.5
+  ],
+  [
+   1602.5,
+   1605.5
+  ],
+  [
+   1655.5,
+   1660.5
+  ]
+ ],
+ "sfx_volume": 0.4
 }

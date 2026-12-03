@@ -38,6 +38,14 @@ files, fonts or exact text.
 20. Anything said or reacted to twice (same reel twice, same line twice) is kept only once; tell Sagar what was cut.
 21. Cold open: the 1-2 funniest moments of the first reels as a teaser before the intro.
 
+22. Sound effects always clearly BELOW Sagar's voice (about -12 dB under it), and not the same sound again and
+   again: one soft sound per text, alternate pop / swish / bass, big sounds only on 2-3 big moments.
+23. No edge fill / blur when centring: zoom crops only (Sagar a bit off-centre is fine). The smeared side looked
+   like a blur when a hand or the head moved there.
+24. Sad moment: face goes dark / black & white + a sad sound.
+25. Girl / crush / shaadi / cringe moments: a big 3D sticker (girl, ring, bride, cringe face...) pops in with a bounce.
+26. Cut talk that is not a reaction (setup, OBS, "next reel" filler), never the reaction itself; list what was cut.
+27. Never cut Sagar mid-word or mid-reaction: generous padding around speech, short pauses kept.
 ## Format
 - YouTube long video, 1920x1080, 30 fps export, 10-12 min (depends on the recording). No watermark.
 - Meme / short-clip reaction: Sagar's face cam + the clip he reacts to.

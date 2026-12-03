@@ -1,15 +1,15 @@
 {
- "duration": 1.65,
+ "duration": 1.85,
  "letter_blips": false,
  "words": [
   {
    "id": "w0",
-   "text": "SAVE!",
-   "style": "gold",
+   "text": "CHAHIYE",
+   "style": "cyan",
    "layer": "front",
-   "x": 1492,
+   "x": 1384,
    "y": 300,
-   "size": 250,
+   "size": 210,
    "in": 0.25,
    "out": 1.5,
    "enter": "fly-right",
@@ -20,9 +20,9 @@
  "emoji_pops": [],
  "sfx": [
   [
-   "r-drop",
+   "r-pop",
    0.25,
-   0.55
+   0.2
   ]
  ]
 }

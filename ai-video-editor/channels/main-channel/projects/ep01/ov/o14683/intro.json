@@ -1,0 +1,71 @@
+{
+ "duration": 8.63,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "SARAM!",
+   "style": "purple",
+   "layer": "front",
+   "x": 1360,
+   "y": 300,
+   "size": 246,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "PHOTO!",
+   "style": "neon",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 250,
+   "in": 6.03,
+   "out": 7.28,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 7.03,
+   "out": 8.58,
+   "items": [
+    [
+     "1f483",
+     1560,
+     760,
+     340
+    ],
+    [
+     "1f60d",
+     1790,
+     860,
+     210
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-pop",
+   0.25,
+   0.2
+  ],
+  [
+   "r-swish",
+   5.77,
+   0.14
+  ],
+  [
+   "r-ooh",
+   7.03,
+   0.28
+  ]
+ ]
+}

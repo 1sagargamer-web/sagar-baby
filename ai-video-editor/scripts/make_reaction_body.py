@@ -118,7 +118,8 @@ def video_graph(seg, spec, mask, border):
         crop = f"crop={cwz}:{chz}:'max(0\\,min({W - cwz}\\,{xs}))':'max(0\\,min({H - chz}\\,{ys}))'"
     else:
         crop = f"crop={cwz}:{chz}:{x0}:{y0}"
-    return f"[0:v]{crop},scale={W}:{H}:flags=lanczos,format=yuv420p[v]", []
+    sad = ",hue=s=0,eq=brightness=-0.09:contrast=1.15,vignette=angle=0.7" if seg.get("sad") else ""
+    return f"[0:v]{crop},scale={W}:{H}:flags=lanczos{sad},format=yuv420p[v]", []
 
 
 def main() -> None:
@@ -139,7 +140,7 @@ def main() -> None:
         part = parts / (f"s{seg['in']:.2f}-{seg['out']:.2f}-{seg['layout'][0]}.mp4" if spec.get("parts") else f"p{k:04d}.mp4")
         names.append(part)
         meta = part.with_suffix(".json")
-        key = json.dumps({k: seg.get(k) for k in ("in", "out", "layout", "zoom", "shake", "face", "overlay", "sfx")}
+        key = json.dumps({k: seg.get(k) for k in ("in", "out", "layout", "zoom", "shake", "face", "overlay", "sfx", "sad")}
                          | {"center": spec.get("center_face", False), "v": 2}, sort_keys=True)
         if part.exists() and meta.exists() and meta.read_text() == key:
             continue  # this piece is already made with the same settings

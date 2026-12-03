@@ -1,0 +1,71 @@
+{
+ "duration": 5.42,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "LITERALLY",
+   "style": "cyan",
+   "layer": "front",
+   "x": 1361,
+   "y": 300,
+   "size": 194,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "MAJE!",
+   "style": "lime",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 250,
+   "in": 3.13,
+   "out": 4.38,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 3.99,
+   "out": 5.37,
+   "items": [
+    [
+     "1f470",
+     1560,
+     760,
+     340
+    ],
+    [
+     "1f48d",
+     1790,
+     860,
+     210
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-pop",
+   0.25,
+   0.2
+  ],
+  [
+   "r-swish",
+   2.87,
+   0.14
+  ],
+  [
+   "r-ooh",
+   3.99,
+   0.28
+  ]
+ ]
+}

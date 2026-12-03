@@ -1,28 +1,26 @@
 {
- "duration": 1.4,
+ "duration": 1.1,
  "letter_blips": false,
- "words": [
+ "words": [],
+ "emoji_pops": [
   {
-   "id": "w0",
-   "text": "CHALA!",
-   "style": "red",
-   "layer": "front",
-   "x": 1406,
-   "y": 300,
-   "size": 250,
-   "in": 0.25,
-   "out": 1.38,
-   "enter": "fly-right",
-   "exit": "right",
-   "rot": 3
+   "t": 0.25,
+   "out": 1.05,
+   "items": [
+    [
+     "1f494",
+     1560,
+     760,
+     340
+    ]
+   ]
   }
  ],
- "emoji_pops": [],
  "sfx": [
   [
-   "r-drop",
+   "r-sad",
    0.25,
-   0.55
+   0.28
   ]
  ]
 }

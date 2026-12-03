@@ -1,118 +1,46 @@
 {
- "duration": 9.85,
+ "duration": 6.97,
  "letter_blips": false,
  "words": [
   {
    "id": "w0",
-   "text": "LETA!",
-   "style": "cyan",
-   "layer": "front",
-   "x": 1500,
-   "y": 300,
-   "size": 250,
-   "in": 0.25,
-   "out": 1.5,
-   "enter": "fly-right",
-   "exit": "right",
-   "rot": 3
-  },
-  {
-   "id": "w1",
    "text": "PHONE!",
    "style": "lime",
    "layer": "front",
-   "x": 960,
-   "y": 900,
-   "size": 250,
-   "in": 3.75,
-   "out": 5.0,
-   "enter": "letters",
-   "exit": "sink",
-   "rot": -2
-  },
-  {
-   "id": "w2",
-   "text": "NORMAL!",
-   "style": "red",
-   "layer": "front",
-   "x": 1363,
+   "x": 1392,
    "y": 300,
-   "size": 210,
-   "in": 5.19,
-   "out": 6.44,
-   "enter": "zoom",
+   "size": 250,
+   "in": 5.37,
+   "out": 6.62,
+   "enter": "fly-right",
    "exit": "right",
    "rot": 3
-  },
-  {
-   "id": "w3",
-   "text": "DIKHAUNGA",
-   "style": "purple",
-   "layer": "front",
-   "x": 960,
-   "y": 900,
-   "size": 161,
-   "in": 8.45,
-   "out": 9.7,
-   "enter": "letters",
-   "exit": "sink",
-   "rot": -2
   }
  ],
  "emoji_pops": [
   {
-   "t": 5.24,
-   "out": 6.340000000000001,
+   "t": 0.25,
+   "out": 1.85,
    "items": [
     [
-     "1f525",
-     1720,
-     640,
-     230
+     "1f4f1",
+     1560,
+     760,
+     340
     ]
    ]
   }
  ],
  "sfx": [
   [
-   "r-drop",
+   "r-pop",
+   5.37,
+   0.2
+  ],
+  [
+   "r-pop",
    0.25,
-   0.55
-  ],
-  [
-   "r-swish",
-   3.49,
-   0.35
-  ],
-  [
-   "r-drop",
-   3.75,
-   0.55
-  ],
-  [
-   "r-swish",
-   4.93,
-   0.35
-  ],
-  [
-   "r-drop",
-   5.19,
-   0.55
-  ],
-  [
-   "r-sparkle",
-   5.24,
-   0.3
-  ],
-  [
-   "r-swish",
-   8.19,
-   0.35
-  ],
-  [
-   "r-drop",
-   8.45,
-   0.55
+   0.18
   ]
  ]
 }

@@ -1,0 +1,47 @@
+{
+ "duration": 8.07,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "IMPRESS",
+   "style": "lime",
+   "layer": "front",
+   "x": 1383,
+   "y": 300,
+   "size": 210,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "KAUR!",
+   "style": "red",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 250,
+   "in": 6.47,
+   "out": 7.72,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  }
+ ],
+ "emoji_pops": [],
+ "sfx": [
+  [
+   "r-pop",
+   0.25,
+   0.2
+  ],
+  [
+   "r-swish",
+   6.21,
+   0.14
+  ]
+ ]
+}

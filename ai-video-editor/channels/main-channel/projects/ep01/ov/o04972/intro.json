@@ -1,0 +1,28 @@
+{
+ "duration": 1.35,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "LITERALLY",
+   "style": "neon",
+   "layer": "front",
+   "x": 1361,
+   "y": 300,
+   "size": 194,
+   "in": 0.25,
+   "out": 1.33,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  }
+ ],
+ "emoji_pops": [],
+ "sfx": [
+  [
+   "r-pop",
+   0.25,
+   0.2
+  ]
+ ]
+}

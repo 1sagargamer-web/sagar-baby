@@ -1,52 +1,32 @@
 {
- "duration": 4.83,
+ "duration": 1.85,
  "letter_blips": false,
- "words": [
+ "words": [],
+ "emoji_pops": [
   {
-   "id": "w0",
-   "text": "THODA!",
-   "style": "pink",
-   "layer": "front",
-   "x": 1384,
-   "y": 300,
-   "size": 250,
-   "in": 0.25,
-   "out": 1.5,
-   "enter": "fly-right",
-   "exit": "right",
-   "rot": 3
-  },
-  {
-   "id": "w1",
-   "text": "REACTION",
-   "style": "cyan",
-   "layer": "front",
-   "x": 960,
-   "y": 900,
-   "size": 195,
-   "in": 3.43,
-   "out": 4.68,
-   "enter": "letters",
-   "exit": "sink",
-   "rot": -2
+   "t": 0.25,
+   "out": 1.8,
+   "items": [
+    [
+     "1f62d",
+     1560,
+     760,
+     340
+    ],
+    [
+     "1f622",
+     1790,
+     860,
+     210
+    ]
+   ]
   }
  ],
- "emoji_pops": [],
  "sfx": [
   [
-   "r-drop",
+   "r-sad",
    0.25,
-   0.55
-  ],
-  [
-   "r-swish",
-   3.17,
-   0.35
-  ],
-  [
-   "r-drop",
-   3.43,
-   0.55
+   0.28
   ]
  ]
 }

@@ -1,28 +1,32 @@
 {
- "duration": 0.89,
+ "duration": 1.75,
  "letter_blips": false,
- "words": [
+ "words": [],
+ "emoji_pops": [
   {
-   "id": "w0",
-   "text": "BINA!",
-   "style": "lime",
-   "layer": "front",
-   "x": 1494,
-   "y": 300,
-   "size": 250,
-   "in": 0.25,
-   "out": 0.87,
-   "enter": "fly-right",
-   "exit": "right",
-   "rot": 3
+   "t": 0.25,
+   "out": 1.7,
+   "items": [
+    [
+     "1f483",
+     1560,
+     760,
+     340
+    ],
+    [
+     "1f60d",
+     1790,
+     860,
+     210
+    ]
+   ]
   }
  ],
- "emoji_pops": [],
  "sfx": [
   [
-   "r-drop",
+   "r-ooh",
    0.25,
-   0.55
+   0.28
   ]
  ]
 }

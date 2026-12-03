@@ -81,10 +81,11 @@ def main() -> None:
 
     thr = max(np.percentile(db, 60), -45)
     speech = runs(db > thr, 0.02)
-    speech = [[a - 0.15, b + 0.25] for a, b in speech if b - a > 0.12]
+    pre, post, bridge = cfg.get("pad_pre", 0.25), cfg.get("pad_post", 0.45), cfg.get("bridge", 0.6)
+    speech = [[a - pre, b + post] for a, b in speech if b - a > 0.12]
     merged = []
     for a, b in speech:  # bridge pauses shorter than 0.35 s
-        if merged and a - merged[-1][1] < 0.35:
+        if merged and a - merged[-1][1] < bridge:
             merged[-1][1] = max(merged[-1][1], b)
         else:
             merged.append([a, b])

@@ -1,28 +1,32 @@
 {
- "duration": 1.65,
+ "duration": 1.85,
  "letter_blips": false,
- "words": [
+ "words": [],
+ "emoji_pops": [
   {
-   "id": "w0",
-   "text": "BOLNA!",
-   "style": "lime",
-   "layer": "front",
-   "x": 1395,
-   "y": 300,
-   "size": 250,
-   "in": 0.25,
-   "out": 1.5,
-   "enter": "fly-right",
-   "exit": "right",
-   "rot": 3
+   "t": 0.25,
+   "out": 1.8,
+   "items": [
+    [
+     "1f470",
+     1560,
+     760,
+     340
+    ],
+    [
+     "1f48d",
+     1790,
+     860,
+     210
+    ]
+   ]
   }
  ],
- "emoji_pops": [],
  "sfx": [
   [
-   "r-drop",
+   "r-ooh",
    0.25,
-   0.55
+   0.28
   ]
  ]
 }

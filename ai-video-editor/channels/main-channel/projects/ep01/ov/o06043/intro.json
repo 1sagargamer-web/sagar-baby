@@ -1,11 +1,11 @@
 {
- "duration": 1.56,
+ "duration": 6.8,
  "letter_blips": false,
  "words": [
   {
    "id": "w0",
    "text": "DHUN!",
-   "style": "red",
+   "style": "lime",
    "layer": "front",
    "x": 1464,
    "y": 300,
@@ -15,14 +15,51 @@
    "enter": "fly-right",
    "exit": "right",
    "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "KASAM!",
+   "style": "red",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 244,
+   "in": 5.2,
+   "out": 6.45,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
   }
  ],
- "emoji_pops": [],
+ "emoji_pops": [
+  {
+   "t": 5.25,
+   "out": 6.3500000000000005,
+   "items": [
+    [
+     "1f923",
+     1720,
+     640,
+     230
+    ]
+   ]
+  }
+ ],
  "sfx": [
   [
-   "r-drop",
+   "r-pop",
    0.25,
-   0.55
+   0.2
+  ],
+  [
+   "r-swish",
+   4.94,
+   0.14
+  ],
+  [
+   "r-sparkle",
+   5.25,
+   0.1
   ]
  ]
 }

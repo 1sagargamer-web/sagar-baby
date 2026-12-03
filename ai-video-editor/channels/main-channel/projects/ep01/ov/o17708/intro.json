@@ -1,52 +1,26 @@
 {
- "duration": 3.72,
+ "duration": 1.85,
  "letter_blips": false,
- "words": [
+ "words": [],
+ "emoji_pops": [
   {
-   "id": "w0",
-   "text": "CHALA!",
-   "style": "purple",
-   "layer": "front",
-   "x": 1406,
-   "y": 300,
-   "size": 250,
-   "in": 0.25,
-   "out": 1.5,
-   "enter": "fly-right",
-   "exit": "right",
-   "rot": 3
-  },
-  {
-   "id": "w1",
-   "text": "KHATAM!",
-   "style": "neon",
-   "layer": "front",
-   "x": 960,
-   "y": 900,
-   "size": 209,
-   "in": 2.57,
-   "out": 3.7,
-   "enter": "letters",
-   "exit": "sink",
-   "rot": -2
+   "t": 0.25,
+   "out": 1.8,
+   "items": [
+    [
+     "1f3eb",
+     1560,
+     760,
+     340
+    ]
+   ]
   }
  ],
- "emoji_pops": [],
  "sfx": [
   [
-   "r-drop",
+   "r-pop",
    0.25,
-   0.55
-  ],
-  [
-   "r-swish",
-   2.31,
-   0.35
-  ],
-  [
-   "r-drop",
-   2.57,
-   0.55
+   0.18
   ]
  ]
 }

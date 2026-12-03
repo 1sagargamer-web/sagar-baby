@@ -11,7 +11,7 @@
   490,
   446
  ],
- "center_face": true,
+ "center_face": false,
  "feather": "projects/ep01/work/feather.png",
  "out": "projects/ep01/work/teaser.mp4",
  "segments": [
