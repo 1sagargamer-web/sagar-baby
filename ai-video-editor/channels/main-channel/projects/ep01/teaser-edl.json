@@ -24,7 +24,7 @@
     461
    ],
    "overlay": {
-    "src": "projects/ep01/ov/teaser.webm",
+    "src": "projects/ep01/ov/oteaser.webm",
     "t0": 0.0
    }
   },
@@ -37,7 +37,7 @@
     450
    ],
    "overlay": {
-    "src": "projects/ep01/ov/teaser.webm",
+    "src": "projects/ep01/ov/oteaser.webm",
     "t0": 4.3
    }
   }

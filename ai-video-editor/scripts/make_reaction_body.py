@@ -127,7 +127,7 @@ def main() -> None:
     base = spec_path.parent.parent.parent  # channel folder
     face, memes = base / spec["face"], base / spec["memes"]
     out = base / spec["out"]
-    parts = Path(str(out) + ".parts")
+    parts = base / spec["parts"] if spec.get("parts") else Path(str(out) + ".parts")  # shared piece cache
     parts.mkdir(parents=True, exist_ok=True)
     cw, ch = spec["reel_crop"][:2]
     mask, border = card_assets(parts, round(cw * 1006 / ch / 2) * 2, 1006)
@@ -136,7 +136,7 @@ def main() -> None:
     for k, seg in enumerate(spec["segments"]):
         a, b = seg["in"], seg["out"]
         dur = round(b - a, 3)
-        part = parts / f"p{k:04d}.mp4"
+        part = parts / (f"s{seg['in']:.2f}-{seg['out']:.2f}-{seg['layout'][0]}.mp4" if spec.get("parts") else f"p{k:04d}.mp4")
         names.append(part)
         meta = part.with_suffix(".json")
         key = json.dumps({k: seg.get(k) for k in ("in", "out", "layout", "zoom", "shake", "face", "overlay", "sfx")}

@@ -3113,5 +3113,6 @@
   }
  ],
  "center_face": true,
- "feather": "projects/ep01/work/feather.png"
+ "feather": "projects/ep01/work/feather.png",
+ "parts": "projects/ep01/work/pieces"
 }
