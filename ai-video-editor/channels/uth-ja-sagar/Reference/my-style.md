@@ -133,3 +133,4 @@ title, character, picture, voice or channel name. Re-run the research once a day
 - **The videos are made from the research**, not from the old "motivation quote" idea: follow the VIRAL PLAYBOOK above, rotate categories,
   log every video in `experiments.csv`, judge only after >= 3 videos and >= 72 h per category.
 - `krishna-kahani` stays in the rotation as one category (Sagar did not object); it is judged like every other category.
+- **Clone voice APPROVED as it is (Sagar, 2026-12-04: "jaisa ab tak banate ho vahi sahi hai")**: keep option A settings in `make_story.py` (`CLONE`) unchanged; do not retune. A real recording from Sagar still replaces it.
