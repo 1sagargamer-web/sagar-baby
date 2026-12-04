@@ -103,3 +103,7 @@ Already made (do not repeat these topics):
 - Ep16 "Mummy Ka Khana" (video B): YouTube id mj3zbxgaFBc, scheduled today 18:00 IST (12:30Z), 45.9 s, -14.0 LUFS, thumbnail ok at upload.
 - Ep17 "Ek Galti Ka Fal" (video A): YouTube id K3ojFw_cBK0, scheduled tomorrow Fri 4 Dec 08:00 IST (02:30Z), 43.5 s, -14.1 LUFS, thumbnail ok at upload.
 - Quota estimate today: 2 x 1,650 = 3,300 here; first channel 3,300 => about 6,600 / 10,000. Uploads today: 4 (limit 6). Sagar has not answered the pause/analytics/real-voice questions yet; Run 1 and Run 2 keep running until he says "rok do".
+
+## 2026-12-04
+- Check: 16 videos public, channel total 45 views, 0 subscribers. Ep06 30 views; Ep09 4; Ep12 4; rest 0-3. Sagar has not answered for 3 days; tasks keep running as announced ("rok do" pauses them).
+- Run 1 done (08:30 IST). Video B (today 18:00): Ep18 "Purana Dost". Video A (tomorrow Sat 08:00): Ep19 "Fail Ki Mithai". Waiting for recordings until 12:10 IST.

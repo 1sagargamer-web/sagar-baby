@@ -1,0 +1,77 @@
+{
+  "title": "ep18-purana-dost",
+  "heading": {
+    "yellow": "Purana",
+    "white": "Dost",
+    "emoji": "🫂"
+  },
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": false,
+  "lines": [
+    {
+      "hi": "मेरा सबसे अच्छा दोस्त मुझसे बात करना क्यों छोड़ गया? जवाब मुझे बहुत देर से मिला।",
+      "how": "hook sawaal, rahasya jaisa",
+      "prompt": "a lonely young Indian man looking at his silent phone on a sofa in the evening, warm window light, one person",
+      "seed": 1801
+    },
+    {
+      "hi": "हम दोनों एक ही बेंच पर बैठते थे... एक ही थाली में खाते थे।",
+      "how": "kahani, pyaar se",
+      "prompt": "two Indian school friends sitting on the same bench sharing a lunch box and laughing, warm light, two people",
+      "seed": 1802
+    },
+    {
+      "hi": "फिर उसकी नौकरी लगी... और वो दूसरे शहर चला गया।",
+      "how": "dheema",
+      "prompt": "a young man with a suitcase waving goodbye at a railway platform to his friend, evening, two people",
+      "seed": 1803
+    },
+    {
+      "hi": "पहले रोज़ फ़ोन आता था... फिर हफ़्ते में एक बार... फिर कभी नहीं।",
+      "how": "udaas",
+      "prompt": "a phone on a table with a calendar pages falling away and an empty chair, dim warm light, no people",
+      "seed": 1804
+    },
+    {
+      "hi": "मुझे बहुत ग़ुस्सा आया... मैंने भी उसका नंबर डिलीट कर दिया। पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "an angry young man deleting a contact on his phone in a dim room, one person",
+      "seed": 1805,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "एक साल बाद वो अचानक मेरे दरवाज़े पर खड़ा था... हाथ में मिठाई लिए।",
+      "how": "hairani",
+      "prompt": "a young man standing at a house door holding a sweet box with a hesitant smile, evening light, one person",
+      "seed": 1806,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "उसने कहा... मैं शर्मिंदा था, तू संघर्ष कर रहा था और मैं आगे निकल गया।",
+      "how": "emotional, dil se, dheere",
+      "prompt": "two Indian friends standing at a doorway, one speaking with teary eyes, warm light, two people",
+      "seed": 1807,
+      "pause_before": 0.3
+    },
+    {
+      "hi": "हम दोनों गले लगकर बहुत रोए... सारी दूरी एक पल में मिट गई।",
+      "how": "bhaavuk",
+      "prompt": "two Indian young men hugging tightly at a doorway in warm sunset light, two people",
+      "seed": 1808
+    },
+    {
+      "hi": "कई बार लोग दूर नहीं जाते... बस शर्म में चुप हो जाते हैं।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "a phone lying on a windowsill in golden sunlight beside a small sweet box, no people, hopeful",
+      "seed": 1809,
+      "seekh": true
+    },
+    {
+      "hi": "तुम्हारा कौन सा दोस्त याद आ रहा है? कमेंट में उसका नाम लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "two cups of tea on a table at sunset with two chairs, hopeful warm mood, no people",
+      "seed": 1810,
+      "cta": true
+    }
+  ]
+}

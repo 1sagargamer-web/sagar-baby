@@ -1,0 +1,77 @@
+{
+  "title": "ep19-fail-ki-mithai",
+  "heading": {
+    "yellow": "Fail Ki",
+    "white": "Mithai",
+    "emoji": "🍬"
+  },
+  "watermark": "Made By Sagar Mishra",
+  "allow_clone": false,
+  "lines": [
+    {
+      "hi": "मेरे फ़ेल होने पर पापा मिठाई क्यों लाए? मुझे आज तक वो दिन याद है।",
+      "how": "hook sawaal, rahasya jaisa",
+      "prompt": "a sweet box in an Indian hand held up in warm evening light, close-up, no people",
+      "seed": 1901
+    },
+    {
+      "hi": "रिज़ल्ट वाला दिन था... मैं घर के बाहर घंटों बैठा रहा।",
+      "how": "kahani, udaas",
+      "prompt": "a teenage Indian boy sitting alone on the steps outside his house holding a result paper, evening, one person",
+      "seed": 1902
+    },
+    {
+      "hi": "मुझे डर था... आज पापा बहुत डाँटेंगे।",
+      "how": "ghabrahat",
+      "prompt": "a worried teenage boy hugging his knees on a doorstep looking at a gate, dusk, one person",
+      "seed": 1903
+    },
+    {
+      "hi": "शाम को पापा आए... और उनके हाथ में मिठाई का डिब्बा था।",
+      "how": "dheema, hairani",
+      "prompt": "an Indian father in simple clothes walking through a gate holding a sweet box, evening light, one person",
+      "seed": 1904
+    },
+    {
+      "hi": "मैं हैरान था... पर असली बात अभी बाकी है।",
+      "how": "teaser, thoda ruk ke",
+      "prompt": "a surprised teenage boy staring wide-eyed at his father, two people, warm light",
+      "seed": 1905,
+      "motion": "zoom-in"
+    },
+    {
+      "hi": "पापा ने मिठाई मेरे हाथ में रखी... और बोले, खा ले।",
+      "how": "pyaar se",
+      "prompt": "an Indian father placing a sweet into his son's hand with a gentle smile, warm light, two people",
+      "seed": 1906,
+      "sfx": "soft-whoosh"
+    },
+    {
+      "hi": "उन्होंने कहा... तूने पहली बार कुछ बड़ा करने की कोशिश की है।",
+      "how": "emotional, dil se, dheere",
+      "prompt": "a father speaking softly to his son with a proud smile, evening room, two people",
+      "seed": 1907,
+      "pause_before": 0.3
+    },
+    {
+      "hi": "कोशिश करने वाला कभी हारता नहीं... या तो जीतता है, या सीखता है।",
+      "how": "dheere, himmat",
+      "prompt": "a boy and his father sharing sweets on the doorstep at sunset, two people, warm golden light",
+      "seed": 1908
+    },
+    {
+      "hi": "फ़ेल होना गिरना नहीं है... कोशिश ही न करना गिरना है।",
+      "how": "seekh, dil se, dheere",
+      "prompt": "a young green plant growing from a crack in the ground at sunrise, hopeful golden light, no people",
+      "seed": 1909,
+      "seekh": true
+    },
+    {
+      "hi": "क्या तुम्हारे पापा ने कभी तुम्हें संभाला? कमेंट में लिखो... और फॉलो कर लो।",
+      "how": "emotional, dheere",
+      "prompt": "a father's hand and a son's hand holding a sweet box in warm sunset light, close-up",
+      "seed": 1910,
+      "cta": true
+    }
+  ]
+}
