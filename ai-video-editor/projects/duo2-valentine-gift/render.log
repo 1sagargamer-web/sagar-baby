@@ -1,0 +1,82 @@
+
+◆  Rendering duo2-valentine-gift → /home/user/sagar-baby/ai-video-editor/Export/duo2-valentine-gift-v1.mp4
+   30fps · looks (CRF 16) · auto workers (4 cores usable)
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 5 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+
+Checking browser...
+Browser: env
+[INFO] [Render] Pipeline started {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","platform":"linux","arch":"x64","nodeVersion":"v22.23.4","fps":{"num":30,"den":1},"format":"mp4","quality":"standard","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeout":300000,"browserTimeout":120000,"pageNavigationTimeout":60000,"playerReadyTimeout":45000}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"pipeline","status":"checkpoint","elapsedMs":3,"message":"started","format":"mp4","quality":"standard","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeoutMs":300000,"pageNavigationTimeoutMs":60000,"playerReadyTimeoutMs":45000,"requestedWorkers":"auto"}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"compile","status":"start","elapsedMs":5,"needsAlpha":false}
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+@hf-progress {"code":"compile","pct":5}
+[INFO] [Compiler] Fetched 11 font face(s) for "Poppins" from Google Fonts (cached to /root/.cache/hyperframes/fonts/poppins)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[INFO] Compiled composition metadata {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","entryFile":"index.html","staticDuration":52.4,"width":1080,"height":1920,"videoCount":0,"audioCount":1,"renderModeHints":{"recommendScreenshot":false,"reasons":[]}}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"compile","status":"end","elapsedMs":415,"durationMs":410,"needsAlpha":false}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"compile","status":"checkpoint","elapsedMs":415,"message":"composition metadata resolved","width":1080,"height":1920,"videoCount":0,"audioCount":1,"imageCount":0,"deviceScaleFactor":1,"forceScreenshot":false,"compositionHash":"79c9d7dc265680af"}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"browser_probe","status":"start","elapsedMs":416,"forceScreenshot":false,"stagePhase":"calibrating"}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"browser_probe","status":"end","elapsedMs":609,"durationMs":193,"forceScreenshot":false,"stagePhase":"calibrating"}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"browser_probe","status":"checkpoint","elapsedMs":610,"message":"duration resolved","durationSeconds":52.4,"totalFrames":1572,"compositionHash":"79c9d7dc265680af","beginFrameStalled":false}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"video_extract","status":"start","elapsedMs":610,"videoCount":0}
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+@hf-progress {"code":"extract_video","pct":10}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"video_extract","status":"end","elapsedMs":611,"durationMs":1,"videoCount":0}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"video_extract","status":"checkpoint","elapsedMs":626,"message":"frames resolved","videoCount":0,"extractedVideoCount":0,"totalFramesExtracted":0,"maxFramesPerVideo":0,"avgFramesPerExtractedVideo":null,"vfrPreflightCount":null,"vfrPreflightMs":null,"cacheHits":null,"cacheMisses":null,"transientRetries":null,"minVideoFrameCoverageRatio":null,"authoredTimedClipCount":20}
+[INFO] [Render] No HDR sources detected, rendering SDR {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35"}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"hdr_detection","status":"checkpoint","elapsedMs":627,"message":"resolved","requestedHdrMode":"auto","effectiveHdr":"sdr","nativeHdrVideoCount":0,"nativeHdrImageCount":0}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"audio_process","status":"start","elapsedMs":627,"audioCount":1}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"file_server","status":"start","elapsedMs":629,"reused":false}
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+@hf-progress {"code":"process_audio","pct":20}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"file_server","status":"end","elapsedMs":634,"durationMs":5}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+@hf-progress {"code":"start_browsers","pct":25}
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"capture_calibration","status":"start","elapsedMs":1059,"stagePhase":"calibrating","forceScreenshot":false,"totalFrames":1572,"framesCompleted":0,"captureMode":"beginframe","captureOperation":"beginFrame"}
+[INFO] [Render] Calibration config {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","protocolTimeout":30000,"parentProtocolTimeout":300000,"forceScreenshot":false,"totalFrames":1572}
+[INFO] Launching browser for capture calibration... {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35"}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Measuring capture speed
+@hf-progress {"code":"start_browsers","pct":25}
+[BrowserManager] HeadlessExperimental.beginFrame probe failed after 128ms: Protocol error (HeadlessExperimental.enable): 'HeadlessExperimental.enable' wasn't found; falling back to screenshot mode.
+[INFO] Initializing calibration session... {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35"}
+[non-blocking] Failed to load resource: the server responded with a status of 404 (Not Found)
+[INFO] Calibration session ready, capturing test frames... {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35"}
+[INFO] Calibration: capturing test frame 1/5... {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35"}
+[INFO] Calibration: capturing test frame 2/5... {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35"}
+[INFO] Calibration: capturing test frame 3/5... {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35"}
+[INFO] Calibration: capturing test frame 4/5... {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35"}
+[INFO] Calibration: capturing test frame 5/5... {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35"}
+[INFO] [audio] phases {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","prepare":237,"groups":0,"mix":144,"master":0,"encode":1647,"guard":1048}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"audio_process","status":"end","elapsedMs":3705,"durationMs":3078,"audioCount":1}
+[INFO] Calibration complete, estimated cost: 575ms/frame (p95) {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35"}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"capture_calibration","status":"end","elapsedMs":4096,"durationMs":3036,"stagePhase":"calibrating","forceScreenshot":false,"totalFrames":1572,"framesCompleted":0,"captureMode":"beginframe","captureOperation":"beginFrame"}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"capture_calibration","status":"checkpoint","elapsedMs":4096,"message":"resolved","forceScreenshot":false,"multiplier":1,"p95Ms":575,"medianMs":419}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"worker_resolution","status":"checkpoint","elapsedMs":4097,"message":"resolved","workerCount":1}
+[INFO] streaming-encode gate {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","enabled":true,"reason":"single_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":1,"durationSeconds":52.4,"maxDurationSeconds":240}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"capture_strategy","status":"checkpoint","elapsedMs":4098,"message":"resolved","workerCount":1,"forceScreenshot":false,"captureBeyondViewport":null,"useStreamingEncode":true,"useLayeredComposite":false,"usePageSideCompositing":false,"hasHdrContent":false,"hasShaderTransitions":false,"isPngSequence":false}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] [Render:trace] {"renderJobId":"d96bb66c-9306-47fe-9619-af0a9055af35","phase":"capture_streaming","status":"start","elapsedMs":4098,"stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":1572,"framesCompleted":0,"captureMode":"beginframe","captureOperation":"beginFrame"}
+[BrowserManager] HeadlessExperimental.beginFrame probe failed after 108ms: Protocol error (HeadlessExperimental.enable): 'HeadlessExperimental.enable' wasn't found; falling back to screenshot mode.
+[non-blocking] Failed to load resource: the server responded with a status of 404 (Not Found)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 1/1572
+@hf-progress {"code":"capture","done":1,"total":1572,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 2/1572
+@hf-progress {"code":"capture","done":2,"total":1572,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 3/1572
+@hf-progress {"code":"capture","done":3,"total":1572,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 5/1572
+@hf-progress {"code":"capture","done":5,"total":1572,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 6/1572
+@hf-progress {"code":"capture","done":6,"total":1572,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 7/1572
+@hf-progress {"code":"capture","done":7,"total":1572,"pct":25}

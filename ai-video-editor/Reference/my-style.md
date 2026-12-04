@@ -166,3 +166,9 @@ fixed in v7. He has NOT yet said to switch the daily 2 videos to this style - as
   typos); NO "Faceoff hogya"-type end texts; watermark "Made By Sagar Mishra" small at the top-left; spoken captions at the
   bottom in the speaker's colour (Krishna blue, Radha pink), keep them as they are.
 - Moods per segment: neutral happy sad shock angry smug (+ listener's mood), so the story's feelings show.
+
+### Duo video 2 (6 Dec 2026) - speaker check + acting
+- Speaker rule: `who_speaks.py` (voice gender) is the main source; `scripts/mouth_track.py` (Haar face + mouth motion) is only a weak cross-check (real people, camera moves). Always confirm turns with frame strips (`ffmpeg fps=3,crop`), especially crying/laughing parts (a crying boy can sound female).
+- If the speaker is out of frame (boy walked off but his voice goes on): show only the person in frame, caption in the speaker's colour, her mouth stays idle.
+- Builder now has per-segment `left` (who stands on the left), `prop` ({who: phone|money|bag}, use with arms `pray`), `tears` for any mood, and `moves` with `hold`/`back` (hug = walk close, then back).
+- Project: projects/duo2-valentine-gift (park = meadow, cafe/game = forest, bench = pond).

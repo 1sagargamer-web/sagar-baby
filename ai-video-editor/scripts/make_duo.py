@@ -85,7 +85,7 @@ def build(spec_path: Path) -> None:
         shot = s.get("shot") or ("both" if who in ("none", "both") or dur < 2.0 else who)
         shots.append(shot)
 
-    def pos(shot: str, who: str) -> dict:
+    def pos(shot: str, who: str, left: str = left) -> dict:
         if shot == "both":
             w, h = geom(W_BOTH)
             cx = 290 if who == left else 790
@@ -105,7 +105,7 @@ def build(spec_path: Path) -> None:
             ft = f / FPS
             si = next((i for i, s in enumerate(segs) if s["start"] <= ft < s["end"]), len(segs) - 1)
             s = segs[si]
-            pz = pos(shots[si], who)
+            pz = pos(shots[si], who, s.get("left", left))
             pkey = (pz["left"], pz["top"], pz["w"], pz["show"])
             if pkey != last_pos:
                 placed[who].append([round(ft, 3), pz["left"], pz["top"], pz["w"], pz["h"], pz["show"]])
@@ -130,8 +130,9 @@ def build(spec_path: Path) -> None:
             if eyes == "open" and ((ft - (1.3 if who == "radha" else 2.4)) % (3.4 if who == "radha" else 3.9)) < 0.13 and ft > 1.0:
                 eyes = "closed"
             arms = (s.get("arms") or {}).get(who) or ("wave" if (mood == "happy" and talking_seg and False) else "down")
-            tears = mood == "sad" and (s.get("tears") or {}).get(who, False)
-            st = (eyes, brows, mouth, arms, bool(tears))
+            tears = (s.get("tears") or {}).get(who, False)
+            prop = (s.get("prop") or {}).get(who, "")
+            st = (eyes, brows, mouth, arms, bool(tears), prop)
             if st != last:
                 keys[who].append([round(ft, 3), *st])
                 last = st
@@ -164,8 +165,16 @@ def build(spec_path: Path) -> None:
         scene_html.append(f'<div id="scf-{sn}" class="scenef">{th["front"]}</div>')
     seg_scenes = [{"start": s["start"], "scene": s.get("scene", base_scene)} for s in segs]
 
-    krishna = (HERE / "characters" / "krishna_full.svg").read_text()
-    radha = (HERE / "characters" / "radha_full.svg").read_text()
+    def props(p: str) -> str:
+        return (f'<g id="{p}-prop-phone" opacity="0"><rect x="152" y="452" width="96" height="46" rx="12" fill="#1c1c24" stroke="#555" stroke-width="3"/>'
+                f'<rect x="162" y="460" width="76" height="30" rx="6" fill="#3fa9ff"/><circle cx="164" cy="475" r="5" fill="#ff5a5a"/><circle cx="238" cy="470" r="4" fill="#ffd94d"/>'
+                f'<circle cx="238" cy="482" r="4" fill="#6fe07a"/></g>'
+                f'<g id="{p}-prop-money" opacity="0"><rect x="160" y="430" width="80" height="40" rx="5" fill="#5fbf6a" stroke="#2d7a38" stroke-width="3" transform="rotate(-8 200 450)"/>'
+                f'<circle cx="200" cy="450" r="11" fill="#c8f0c8" transform="rotate(-8 200 450)"/></g>'
+                f'<g id="{p}-prop-bag" opacity="0"><path d="M150 470 L250 470 L240 560 L160 560 Z" fill="#e0b070" stroke="#a87830" stroke-width="3"/>'
+                f'<circle cx="180" cy="458" r="14" fill="#4aa84a"/><circle cx="212" cy="452" r="14" fill="#e8582a"/><circle cx="236" cy="462" r="12" fill="#6fcf6f"/></g>')
+    krishna = (HERE / "characters" / "krishna_full.svg").read_text().replace("</svg>", props("kf") + "</svg>")
+    radha = (HERE / "characters" / "radha_full.svg").read_text().replace("</svg>", props("rf") + "</svg>")
     moves = spec.get("moves", [])
     data = {"moves": moves, "total": total, "keys": keys, "placed": placed, "nods": nods, "scenes": seg_scenes, "snames": scene_names,
             "shots": shots, "segs": [[s["start"], s["end"], s["who"]] for s in segs]}
@@ -239,12 +248,13 @@ TEMPLATE = """<!doctype html>
         MOUTH = ["smile", "flat", "aa", "o", "grin", "frown"], ARMS = ["down", "pray", "wave"];
       for (const who of ["radha", "krishna"]) {{
         const p = P[who];
-        for (const [t, eyes, brows, mouth, arms, tears] of D.keys[who]) {{
+        for (const [t, eyes, brows, mouth, arms, tears, prop] of D.keys[who]) {{
           for (const e of EYES) tl.set(`#${{p}}-eyes-${{e}}`, {{ opacity: e === eyes ? 1 : 0 }}, t);
           for (const b of BROWS) if (b !== "neutral") tl.set(`#${{p}}-brows-${{b}}`, {{ opacity: b === brows ? 1 : 0 }}, t);
           for (const m of MOUTH) tl.set(`#${{p}}-mouth-${{m}}`, {{ opacity: m === mouth ? 1 : 0 }}, t);
           for (const a of ARMS) tl.set(`#${{p}}-arms-${{a}}`, {{ opacity: a === arms ? 1 : 0 }}, t);
           tl.set(`#${{p}}-tears`, {{ opacity: tears ? 1 : 0 }}, t);
+          for (const pr of ["phone", "money", "bag"]) tl.set(`#${{p}}-prop-${{pr}}`, {{ opacity: pr === prop ? 1 : 0 }}, t);
         }}
         // placement: cut between shots (no camera zoom), small pop when a character appears
         let wasShown = false;
@@ -273,7 +283,8 @@ TEMPLATE = """<!doctype html>
       for (const m of D.moves) {{
         tl.to(SEL[m.who], {{ x: m.dx, duration: m.dur, ease: "power1.in" }}, m.at);
         tl.to(SEL[m.who], {{ y: -18, duration: 0.22, ease: "sine.inOut", yoyo: true, repeat: Math.floor(m.dur / 0.22) - 1 }}, m.at);
-        tl.set(SEL[m.who], {{ x: 0, y: 0 }}, m.at + m.dur + 0.01);
+        if (!m.hold) tl.set(SEL[m.who], {{ x: 0, y: 0 }}, m.at + m.dur + 0.01);
+        if (m.hold) {{ tl.set(SEL[m.who], {{ y: 0 }}, m.at + m.dur + 0.01); if (m.back) tl.to(SEL[m.who], {{ x: 0, duration: 0.4, ease: "power2.out" }}, m.back); }}
       }}
       // waving arm
       for (const who of ["radha", "krishna"]) {{
