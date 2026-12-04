@@ -5,23 +5,142 @@
   "collected": 500,
   "next_day": 2,
   "lines": [
-    {"id": 1, "hi": "दोस्तों, ये है डे वन।", "cap": ["Doston, ye hai", "DAY 1!"],
-     "face": {"eyes": "star", "mouth": "grin", "brows": "up", "arms": "cheer"}, "beat": "title"},
-    {"id": 2, "hi": "कभी मेरे पापा के पास अपना ऑटो था... लेकिन आज नहीं है।", "cap": ["Kabhi mere papa ka apna auto tha...", "lekin aaj nahi hai"],
-     "face": {"eyes": "sad", "mouth": "sad", "brows": "sad", "arms": "heart"}, "beat": "auto_lost"},
-    {"id": 3, "hi": "बस मैं चाहती हूँ, मेरे पापा के चेहरे पर फिर से मुस्कान आए।", "cap": ["Bas itna chahti hoon...", "papa ke chehre par muskaan aaye"],
-     "face": {"eyes": "cry", "mouth": "wobble", "brows": "sad", "arms": "heart"}, "beat": "smile"},
-    {"id": 4, "hi": "इसलिए मैं सौ दिन में उन्हें नया ऑटो दिलाना चाहती हूँ।", "cap": ["Isliye 100 din mein...", "papa ko naya auto dilana hai"],
-     "face": {"eyes": "open", "mouth": "smile", "brows": "normal", "arms": "pointL"}, "beat": "goal"},
-    {"id": 5, "hi": "आज जार में सिर्फ पाँच सौ रुपये हैं, जो मैंने अपनी तरफ से रखे हैं।", "cap": ["Aaj jar mein sirf ₹500 hain...", "jo maine khud rakhe hain"],
-     "face": {"eyes": "open", "mouth": "smile", "brows": "normal", "arms": "pointL"}, "beat": "jar"},
-    {"id": 6, "hi": "आप एक रुपया भी दोगे, तो आपका नाम कल की वीडियो में आएगा।", "cap": ["Aap ₹1 bhi doge...", "toh aapka naam kal ki video mein aayega"],
-     "face": {"eyes": "open", "mouth": "smile", "brows": "up", "arms": "pointL"}, "beat": "name_card"},
-    {"id": 7, "hi": "और जो सबसे ज़्यादा देगा, वो नंबर वन पर, क्राउन के साथ।", "cap": ["Aur jo sabse zyada dega...", "woh No.1 par, crown ke saath!"],
-     "face": {"eyes": "happy", "mouth": "grin", "brows": "up", "arms": "cheer"}, "beat": "crown"},
-    {"id": 8, "hi": "ये मेरा क्यू आर है। एक रुपया भी चलेगा।", "cap": ["Ye mera QR hai...", "₹1 bhi chalega"],
-     "face": {"eyes": "open", "mouth": "smile", "brows": "normal", "arms": "pointL"}, "beat": "qr"},
-    {"id": 9, "hi": "कल मिलते हैं, डे टू में।", "cap": ["Kal milte hain...", "Day 2 mein!"],
-     "face": {"eyes": "wink", "mouth": "grin", "brows": "up", "arms": "wave"}, "beat": "tomorrow"}
-  ]
+    {
+      "id": 1,
+      "hi": "दोस्तों, ये है डे वन।",
+      "cap": [
+        "Doston, ye hai",
+        "DAY 1!"
+      ],
+      "face": {
+        "eyes": "star",
+        "mouth": "grin",
+        "brows": "up",
+        "arms": "cheer"
+      },
+      "beat": "title"
+    },
+    {
+      "id": 2,
+      "hi": "कभी मेरे पापा के पास अपना ऑटो था... लेकिन आज नहीं है।",
+      "cap": [
+        "Kabhi mere papa ka apna auto tha...",
+        "lekin aaj nahi hai"
+      ],
+      "face": {
+        "eyes": "sad",
+        "mouth": "sad",
+        "brows": "sad",
+        "arms": "heart"
+      },
+      "beat": "auto_lost"
+    },
+    {
+      "id": 3,
+      "hi": "बस मैं चाहती हूँ, मेरे पापा के चेहरे पर फिर से मुस्कान आए।",
+      "cap": [
+        "Bas itna chahti hoon...",
+        "papa ke chehre par muskaan aaye"
+      ],
+      "face": {
+        "eyes": "cry",
+        "mouth": "wobble",
+        "brows": "sad",
+        "arms": "heart"
+      },
+      "beat": "smile"
+    },
+    {
+      "id": 4,
+      "hi": "इसलिए मैं सौ दिन में उन्हें नया ऑटो दिलाना चाहती हूँ।",
+      "cap": [
+        "Isliye 100 din mein...",
+        "papa ko naya auto dilana hai"
+      ],
+      "face": {
+        "eyes": "open",
+        "mouth": "smile",
+        "brows": "normal",
+        "arms": "pointL"
+      },
+      "beat": "goal"
+    },
+    {
+      "id": 5,
+      "hi": "आज जार में सिर्फ पाँच सौ रुपये हैं, जो मैंने अपनी तरफ से रखे हैं।",
+      "cap": [
+        "Aaj jar mein sirf ₹500 hain...",
+        "jo maine khud rakhe hain"
+      ],
+      "face": {
+        "eyes": "open",
+        "mouth": "smile",
+        "brows": "normal",
+        "arms": "pointL"
+      },
+      "beat": "jar"
+    },
+    {
+      "id": 6,
+      "hi": "आप एक रुपया भी दोगे, तो आपका नाम कल की वीडियो में आएगा।",
+      "cap": [
+        "Aap ₹1 bhi doge...",
+        "toh aapka naam kal ki video mein aayega"
+      ],
+      "face": {
+        "eyes": "open",
+        "mouth": "smile",
+        "brows": "up",
+        "arms": "pointL"
+      },
+      "beat": "name_card"
+    },
+    {
+      "id": 7,
+      "hi": "और जो सबसे ज़्यादा देगा, वो नंबर वन पर, क्राउन के साथ।",
+      "cap": [
+        "Aur jo sabse zyada dega...",
+        "woh No.1 par, crown ke saath!"
+      ],
+      "face": {
+        "eyes": "happy",
+        "mouth": "grin",
+        "brows": "up",
+        "arms": "cheer"
+      },
+      "beat": "crown"
+    },
+    {
+      "id": 8,
+      "hi": "ये मेरा क्यू आर है। एक रुपया भी चलेगा।",
+      "cap": [
+        "Ye mera QR hai...",
+        "₹1 bhi chalega"
+      ],
+      "face": {
+        "eyes": "open",
+        "mouth": "smile",
+        "brows": "normal",
+        "arms": "pointL"
+      },
+      "beat": "qr"
+    },
+    {
+      "id": 9,
+      "hi": "कल मिलते हैं, डे टू में।",
+      "cap": [
+        "Kal milte hain...",
+        "Day 2 mein!"
+      ],
+      "face": {
+        "eyes": "wink",
+        "mouth": "grin",
+        "brows": "up",
+        "arms": "wave"
+      },
+      "beat": "tomorrow"
+    }
+  ],
+  "music": "music-sad.wav",
+  "music_volume": 0.45
 }

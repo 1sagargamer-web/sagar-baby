@@ -112,7 +112,7 @@ SVG_JAR = '''<svg viewBox="0 0 260 330" width="260" height="330" xmlns="http://w
 
 
 def coin(i, x, y):
-    return (f'<div class="coin" style="position:absolute;left:{x}px;top:{y}px;width:64px;height:64px;border-radius:50%;background:#ffd23f;border:6px solid #1d2b3a;'
+    return (f'<div class="coin" data-layout-allow-occlusion style="position:absolute;left:{x}px;top:{y}px;width:64px;height:64px;border-radius:50%;background:#ffd23f;border:6px solid #1d2b3a;'
             f'font-weight:900;font-size:32px;line-height:52px;text-align:center;color:#1d2b3a">₹</div>')
 
 
@@ -234,7 +234,7 @@ def build(proj: Path):
     au = []
     for i, ln in enumerate(L):
         au.append(f'<audio id="vo{i + 1}" class="clip" src="assets/audio/line-{ln["id"]:02d}.wav" data-start="{ln["start"]}" data-duration="{ln["dur"]}" data-track-index="3" data-volume="1"></audio>')
-    au.append(f'<audio id="music" class="clip" src="assets/audio/music.wav" data-start="0" data-duration="{total}" data-track-index="6" data-volume="0.3"></audio>')
+    au.append(f'<audio id="music" class="clip" src="assets/audio/{d.get("music", "music.wav")}" data-start="0" data-duration="{total}" data-track-index="6" data-volume="{d.get("music_volume", 0.3)}"></audio>')
     sfx_plan = {"title": [("whoosh-short", 0.0, 0.5), ("shimmer", 0.15, 0.4)], "auto_lost": [("pop", 0.0, 0.5)], "smile": [("pop", 0.0, 0.4)], "goal": [("pop", 0.0, 0.5)],
                 "jar": [("pop", 0.0, 0.4), ("ding", 0.9, 0.5)], "name_card": [("pop", 0.0, 0.5)], "crown": [("shimmer", 0.35, 0.5), ("pop", 0.0, 0.4)],
                 "qr": [("whoosh-short", 0.0, 0.5), ("ding", 0.3, 0.4)], "tomorrow": [("pop", 0.0, 0.5)]}
@@ -246,7 +246,7 @@ def build(proj: Path):
 
     # confetti (deterministic)
     cols = ["#ff4d79", "#ffd23f", "#4cc9f0", "#6be38a", "#a78bfa"]
-    cf = "".join(f'<div class="cf" id="cf{i}" style="left:{(i * 67) % 1000 + 30}px;top:{480 + (i * 41) % 90}px;background:{cols[i % 5]}"></div>' for i in range(26))
+    cf = "".join(f'<div class="cf" data-layout-allow-occlusion id="cf{i}" style="left:{(i * 67) % 1000 + 30}px;top:{480 + (i * 41) % 90}px;background:{cols[i % 5]}"></div>' for i in range(26))
 
     fill_px = max(10, round(868 * coll / goal, 1))
     data = dict(total=total, ev=ev, beats=js_beats, fill=fill_px, coll=coll, nlines=len(L), starts=[l["start"] for l in L], durs=[l["dur"] for l in L])
