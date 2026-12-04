@@ -1,0 +1,68 @@
+{
+  "title": "Ep 31 - GTA 6 police",
+  "scene": "city",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "GTA 6 mein police 🚔",
+  "meme": "memes/meme-laugh-boy.mp4",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, जीटीए सिक्स में पुलिस ने पकड़ लिया, पाँच स्टार वांटेड!",
+      "caption": "Prabhu, GTA 6 mein police ne pakad liya, paanch star wanted!",
+      "face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      },
+      "krishna_face": {
+        "eyes": "open"
+      },
+      "keep_audio": true
+    },
+    {
+      "who": "krishna",
+      "hi": "वत्स, बिना हेलमेट बाइक चलाता है, तब कितने स्टार?",
+      "caption": "Vatsa, bina helmet bike chalata hai, tab kitne star?",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "closed"
+      },
+      "pause_before": 0.25
+    },
+    {
+      "who": "sagar",
+      "hi": "प्रभु, वहाँ तो मामा को फोन कर देता हूँ!",
+      "caption": "Prabhu, wahan toh mama ko phone kar deta hoon!",
+      "face": {
+        "eyes": "open",
+        "brows": "normal",
+        "mouth": "smirk",
+        "pose": "thumb"
+      },
+      "keep_audio": true
+    },
+    {
+      "who": "krishna",
+      "hi": "गेम में मामा नहीं चलता... असली रिकॉर्ड चित्रगुप्त के पास है!",
+      "caption": "Game mein mama nahi chalta... asli record Chitragupta ke paas hai!",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      }
+    }
+  ]
+}

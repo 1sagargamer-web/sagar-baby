@@ -1,0 +1,122 @@
+# Daily log (one entry per day; newest at the bottom)
+
+Already made (do not repeat these topics):
+- Ep01 exam ka aashirwad (temple/park) | Ep02 naseeb mein girlfriend | Ep03 pasand ki ladki (story mute) | Ep04 pasand ki ladki 2 (bhaiya kaun)
+- Ep05 shaadi season aunty (demo) | Ep06 reel ka nasha (demo)
+- YouTube: Ep04 uploaded privately as a test (video id xq8w6m3Hjgw)
+
+## 2026-11-21 (Sat)
+- Run 1 done (7:28 IST). Trends seen (YouTube India): GTA 6 gameplay, Tulsi Vivah / Dev Uthani geet (festive), Hindi comedy shorts (My Life Nowadays, School Lunch, Shadi with siblings).
+- Video A: Ep07 "GTA 6 cheat code" (trend, scene room, new expressions side + wink)
+- Video B: Ep08 "Mahine ka end, Maggi moksh" (evergreen, scene city, heart eyes)
+- Waiting for Sagar's recordings until 11:30 IST; otherwise clone + AI Bhagwan.
+- Run 2 done (11:33 IST). No recordings arrived, so both videos used clone + AI Bhagwan (marked synthetic).
+- Ep07 GTA 6 cheat code: YouTube id mSWWaeqh3BU, scheduled 13:30 IST (08:00Z), scene room, 23.2 s
+- Ep08 Maggi moksh: YouTube id usjU3BozST0, scheduled 20:00 IST (14:30Z), scene city, 22.3 s
+- Check later: did both become public by themselves at the slot? (un-audited API project; result goes here)
+- Yesterday's scheduled videos: none (no daily run yesterday). Ep04 test upload xq8w6m3Hjgw stays private.
+- Note: Hindi TTS mispronounces Latin "GTA 6"; write Hindi text as "जीटीए सिक्स" (caption keeps GTA 6).
+- Title fix (21 Nov): Sagar said titles were too long. Analysed 60 top Krishna/comedy Shorts (India, last 90 days): top-20 visible title median 32 chars / 6 words; <=35 chars averaged 38M views vs 22M for >45; 85% emoji; ~4 to 5 hashtags. Re-titled Ep07 "GTA 6 vs Asli Zindagi 😭 #shorts #gta6 #comedy #krishna" and Ep08 "Mahine ka End = Maggi Moksh 🍜 #shorts #comedy #krishna". New rule in DAILY_RUNBOOK.md and my-style.md.
+- CHECK 21 Nov 13:46 IST: Ep07 (mSWWaeqh3BU) became PUBLIC by itself at its 13:30 IST slot (no audit needed so far). Ep08 (usjU3BozST0) still private, scheduled 20:00 IST. The API did not echo containsSyntheticMedia back (shows None): verify the "altered/synthetic" label in YouTube Studio once.
+
+## 2026-11-22 (Sun)
+- Yesterday's result: both Ep07 (463 views) and Ep08 (82 views) went public by themselves at their slots. No manual step needed.
+- Run 1 done (7:28 IST). Trends: Tulsi Vivah/Dev Uthani (shaadi season starts), GTA 6 still big, Hindi comedy shorts.
+- Video A: Ep09 "Save the date" (trend: shaadi season, scene temple, heart eyes)
+- Video B: Ep10 "Sunday raat ka darr" (evergreen, scene night, tears + wink)
+- Run 2 done (11:33 IST, 22 Nov). No recordings arrived: clone + AI Bhagwan (marked synthetic). Fixed: "सोमवार" mispronounced by clone, so Hindi text uses "मंडे"; line 1 of Ep10 had stray babble, regenerated with exaggeration 0.5.
+- Ep09 Save the Date: YouTube id j_3i8ul9phQ, "Shaadi Season: Save the Date 😭 #shorts #comedy #krishna #shaadi", slot 13:30 IST (08:00Z), scene temple, 22.6 s
+- Ep10 Sunday night ka dard: YouTube id uxZJnQ0tJ68, "Sunday Night ka Dard 😭 #shorts #comedy #krishna #monday", slot 20:00 IST (14:30Z), scene night, 21.9 s
+- Title research numbers today: shaadi/family comedy top-20 visible title median 36 chars / 7 words, hashtags 5, emoji 2; Sunday/Monday niche has few big videos (0.0M), pattern = short title, 1 emoji, #shorts.
+- Titles of yesterday's videos could not be compared yet (views: Ep07 463, Ep08 82 on the morning of 22 Nov).
+
+## 2026-11-23 (Mon)
+- Performance on 23 Nov morning (views/likes): Ep08 Maggi moksh 1133/10, Ep10 Sunday night 661/15, Ep07 GTA 6 572/2, Ep09 Save the Date 423/1. Relatable everyday situations beat trend topics (small numbers, but matches Sagar's feedback). All four became public by themselves at their slots.
+- Run 1 done (7:28 IST), first run with the new rules (relatable story, laugh ending, Krishna-world scenes, 12 to 18 s).
+- Video A: Ep11 "Mummy ki chappal" (relatable, scene gokul, Maiya/okhli twist, Sagar's laugh at the end)
+- Video B: Ep12 "Paper ke baad roll number yaad" (relatable, scene govardhan, Geeta twist, Bhagwan laughs at the end)
+- Run 2 done (11:33 IST, 23 Nov). No recordings arrived: clone + AI Bhagwan (synthetic label), fixed laughs used (Sagar's in Ep11, Bhagwan's in Ep12). Fixed: Ep12 line 3 clone dropped "रोल नंबर" -> regenerated (exaggeration 0.5). Fixed: Govardhan mountain floated above the hills -> widened and joined to the ground in scripts/scenes.py.
+- Ep11 Mummy ki chappal: YouTube id voWzeEx8dd4, "Mummy ki Chappal 😱😭 #shorts #funny #maa #krishna", slot 13:30 IST (08:00Z), scene gokul, 13.8 s
+- Ep12 Paper ke baad roll number: YouTube id f9Y3rIFsmv8, "Paper ke Baad Roll Number 😭 #shorts #funny #exam #krishna", slot 20:00 IST (14:30Z), scene govardhan, 15.2 s
+- Title research numbers today: mummy/chappal top-20 visible title median 38 chars / 8 words, hashtags 2, emoji 1 (e.g. "Are meri chappal 😱😭"); exam/paper top-20 median 34 chars / 6 words, hashtags 5, emoji 2 (e.g. "Students in Exam Hall 📝").
+
+## 2026-11-24 (Tue)
+- Performance morning of 24 Nov (views/likes): Ep10 Sunday night 1383/28, Ep08 Maggi 1142/10, Ep07 GTA 588/2, Ep09 Save the Date 567/2, Ep11 Mummy chappal 336/1 (posted 13:30 IST yesterday), Ep12 Roll number 138/2 (posted 20:00 IST yesterday, only ~11 h old). All six public by themselves.
+- Run 1 done (7:28 IST). Trends: Avengers Doomsday trailer, Panchayat S5 trailer, GTA 6, Tulsi Vivah; winter starting.
+- Video A: Ep13 "Sardi mein razai" (relatable, scene yamuna, Sagar-manthan pun on Sagar's name, Bhagwan laughs)
+- Video B: Ep14 "Fridge baar baar" (relatable, scene vrindavan, makhan-chori twist, Sagar laughs)
+- Run 2 done (11:33 IST, 24 Nov). No recordings arrived: clone + AI Bhagwan (synthetic label); fixed laughs used (Bhagwan's in Ep13, Sagar's in Ep14). Voice clarity 94 to 99 %.
+- Ep13 Sardi mein razai: YouTube id YcPAIUED2iQ, "Sardi mein Razai se Nikalna 🥶😭 #shorts #funny #krishna", slot 13:30 IST (08:00Z), scene yamuna, 18.5 s. Thumbnail frame chosen at 80 % (earlier frames showed a tree trunk block behind the text).
+- Ep14 Fridge baar baar: YouTube id 3ZshxLTi_rg, "Fridge Baar Baar Kholna 😭 #shorts #funny #relatable", slot 20:00 IST (14:30Z), scene vrindavan, 17.6 s.
+- Title research numbers: winter/razai niche top-20 visible title median 53 chars (weak data, mostly tiny videos); fridge niche median 58 chars but nearly all under 1M views. Kept our titles at about 40 chars, 1 to 2 emoji, 3 hashtags (shorter titles did better in the 21 Nov analysis).
+- Note for the next run: thumbnails with a tree at the top-left can show a brown block behind the text; check the frame at 0.5/0.8 and look at it before uploading.
+
+## 2026-11-25 (Wed)
+- Performance morning of 25 Nov (views/likes): Ep10 Sunday night 1514/28, Ep08 Maggi 1145/10, Ep12 Roll number 1117/12, Ep11 Mummy chappal 974/7, Ep09 Save the Date 581/3, Ep07 GTA 587/2, Ep14 Fridge 369/6 (12 h old), Ep13 Razai 340/1. All eight public by themselves. Exam/Mummy (shared school-home situations) beat seasonal/trend ones.
+- Run 1 done (7:28 IST). Trends: Avengers Doomsday trailer, Panchayat S5 trailer, GTA 6, Tulsi Vivah, chess world championship.
+- Video A: Ep15 "Bijli ka bill" (relatable, scene gokul, Sagar laughs)
+- Video B: Ep16 "Group mein sabne seen kiya" (relatable, scene vrindavan, Sudama twist, Bhagwan laughs)
+- Run 2 done (11:33 IST, 25 Nov). No recordings arrived: clone + AI Bhagwan (synthetic label), fixed laughs (Sagar's in Ep15, Bhagwan's in Ep16). Fixed stray words in Ep15 line 1 ("काय थी") and Ep16 line 3 ("चाहिए", 6 s) by regenerating at exaggeration 0.5; both videos shrank to about 16 s.
+- Ep15 Bijli ka bill: YouTube id ie-6Cw2J_zs, "Bijli ka Bill 😱 #shorts #funny #comedy #krishna", slot 13:30 IST (08:00Z), scene gokul, 16.2 s
+- Ep16 Group mein seen no reply: YouTube id KTMfnD1q-Qw, "Group mein Seen, No Reply 😭 #shorts #funny #relatable", slot 20:00 IST (14:30Z), scene vrindavan, 16.1 s
+- Title research numbers: bijli-bill niche top titles are very short (e.g. "Ac ka bill" 10 chars 0.5M, "Tension nhi leni" 19 chars 0.3M), top-20 median 46 chars; group-chat niche has little data (8 videos). Kept ours at 30 to 40 chars.
+- Thumbnail lessons added to DAILY_RUNBOOK.md (no emoji in thumbnail text, choose frame with both characters and no brown block).
+
+## 2026-11-26 (Thu)
+- Performance morning of 26 Nov (views/likes): Ep10 Sunday night 1537/29, Ep12 Roll number 1160/12, Ep08 Maggi 1145/10, Ep11 Mummy chappal 1032/8, Ep14 Fridge 873/9, Ep13 Razai 749/5, Ep07 587/2, Ep09 582/3, Ep15 Bijli bill 507/2, Ep16 Group seen only 1 view (published 20:00 IST, ~11 h): watch it, maybe the topic/title/thumbnail was weak. All public by themselves.
+- Run 1 done (7:28 IST). Trends: Avengers Doomsday, Panchayat S5, GTA 6, Shinchan, Mummy ki galti comedy.
+- Video A: Ep17 "Charger ek percent" (relatable, scene temple, Sudarshan Chakra 100% twist, Bhagwan laughs)
+- Video B: Ep18 "Almari bhari, pehenne ko kuch nahi" (relatable, scene yamuna, Draupadi saree twist, Sagar laughs)
+- Run 2 done (26 Nov, finished ~12:46 IST, later than usual). No recordings arrived: clone + AI Bhagwan (synthetic label); fixed laughs (Bhagwan's in Ep17, Sagar's in Ep18).
+- BUG FIXED: one-pass ffmpeg chain (rubberband + areverse + loudnorm) hung forever on Ep18 line 3 (killed two background builds). scripts/make_reel.py clean() now runs 2 passes with a 180 s timeout each. If a build ever seems stuck, check `ps` for a hung ffmpeg.
+- Ep17 Charger 1 percent: YouTube id JYyrbdP_l8E, "Charger 1 Percent 😭 #shorts #funny #relatable #krishna", slot 13:30 IST (08:00Z), scene temple, 17.6 s
+- Ep18 Almari full pehenne ko kuch nahi: YouTube id FAoISpo7O3Q, "Almari Full, Pehenne Ko Kuch Nahi 😭 #shorts #funny #relatable", slot 20:00 IST (14:30Z), scene yamuna, 18.2 s
+- Title research: almari niche top title "Kiya phnu... Pehenne Ko Kuch Nahi?!" 36 chars 1.4M; charger niche top titles 11 to 48 chars, mostly under 0.7M.
+- NEW (Sagar, 26 Nov): reference reels ref-6/7/8 saved in sagar-private/reels, queue in daily/queue.md (F2, F3, F4 formats). From tomorrow: 2 videos a day made from the oldest reels in the queue, tell Sagar how many are left. Builder features still to add: top caption, tick-list overlay, situation scenes (exam hall, bedroom), sleep pose, meme-clip ending.
+
+## 2026-11-27 (Fri)
+- Status check 27 Nov ~11:35 IST: Ep17 public (263 views), Ep18 public (249), Ep16 Group seen 9 views (weak topic). Scheduled uploads become public by themselves.
+- Run 1: built from queue reels. Builder now has: meme-clip ending, top_caption, ticks (green tick list), sleep (Zzz), krishna_present (Krishna with Sagar from frame 0), exam_hall scene.
+- Ep19 "Itna kaam kyun?" (ref-6, F2): YouTube qqWaVCzzc-4, slot 13:30 IST (08:00Z), scene room, 18.6 s, meme-ref6 ending.
+- Ep20 "Exam hall, padhna bhool gaya" (ref-8, F4): YouTube b0YkHrAu3xA, slot 20:00 IST (14:30Z), scene exam_hall, 14.3 s, meme-ref8 ending.
+- Run 2: no recordings arrived, clone + AI Bhagwan (synthetic label). Titles "Itna kaam kyun? 😴" and "Exam Hall 📝😭". Thumbnails: make_thumb erase area now starts at y=160 (top caption).
+- Queue: 1 reel left (ref-7, F3). Next: ref-7 (Krishna teases, Sagar hides under blanket; may need blanket pose) + 1 original video.
+
+## 2026-11-28 (Sat)
+- Run 1: queue reels used: ref-9 (Ep21 "Chappal", scene yamuna, Krishna laughs, no meme) and ref-7 (Ep22 "Dost ki sacchi mohabbat", scene room, new `blanket` option: Sagar hides under quilt, Krishna teases, Krishna laughs). Reels ref-9..14 (sent 27 Nov) studied by transcript + frames, formats noted in queue.md.
+- Builder: new line option `blanket`. Top caption must stay one line (<= ~28 chars) or it overlaps the line caption.
+- Queue after today: 5 reels left (ref-10..14).
+- Status 28 Nov ~11:40 IST: Ep19 public (279 views), Ep20 public (373). Scheduled uploads become public by themselves.
+- Ep21 "Chappal ka sawal": YouTube WRSMcNpSOEM, slot 13:30 IST (08:00Z), 18.8 s. Ep22 "Girlfriend kha gayi?": rpPBDhCtV50, slot 20:00 IST (14:30Z), 16.5 s. No recordings arrived: clone + AI Bhagwan (synthetic label), Krishna's fixed laugh.
+- Title research: "Bhai ka Breakup hogya 😔" 23 ch 20.7M; "Mummy Ka Flying Chappal 2" 27 ch 14M; top-20 median 33 chars. Thumb note: make_thumb erase leaves a patch on tree backgrounds; pick a frame where the patch is on plain sky.
+
+## 2026-11-29 (Sun)
+- Run 1: queue reels ref-10 (Ep23 "Ghar mein rehna mushkil", scene room, phone/Mummy joke, Krishna Maya punchline, Krishna laughs) and ref-11 (Ep24 "Bro got too personal", scene night, ex-actress joke, Krishna laughs). Built, check passed, snapshots looked fine. No trend research today (queue mode). Queue left: 3 reels (ref-12, 13, 14).
+- Status 29 Nov ~11:40 IST: Ep21 Chappal public (171 views), Ep22 Girlfriend kha gayi public but 0 views after ~15 h (watch it: maybe topic/thumbnail weak, or YouTube slow stats).
+- Ep23 "Ghar mein rehna mushkil": YouTube gnF46Vz3zTM, 13:30 IST slot (08:00Z), 21.2 s. Ep24 "Fav actress? Meri ex": kBzIqBqSC-A, 20:00 IST slot (14:30Z), 15.8 s. No recordings: clone + AI Bhagwan (synthetic), Krishna's fixed laugh. Queue: 3 left (ref-12, 13, 14).
+
+## 2026-11-30 (Mon)
+- Run 1: queue reels ref-12 (Ep25 "Gyani baba", scene temple, 5 saal single joke, Sagar's fixed laugh) and ref-13 (Ep26 "Personal ho gaya", scene vrindavan, bachon ke naam sawal, clean version, Krishna laughs). Built, check passed. Queue left: 1 reel (ref-14, friendship bharosa). Tomorrow: ref-14 + 1 original video; tell Sagar the queue is nearly empty.
+- Status 30 Nov ~11:40 IST: Ep23 Ghar mein rehna mushkil public 989 views (best of the new batch), Ep24 Fav actress? Meri ex public 224, Ep22 Girlfriend kha gayi public but only 1 view (weak: skip "girlfriend" topics?).
+- Ep25 "5 Saal Single": YouTube UzH5fuOMQjc, 13:30 IST slot, 15.5 s. Ep26 "Bahut Personal Ho Gaya": 32I1NOMyeA4, 20:00 IST slot, 20.7 s. No recordings: clone + AI Bhagwan (synthetic), Sagar's fixed laugh in Ep25, Krishna's in Ep26. make_thumb.py now has --noerase (use on a late laugh frame when the scene has trees at the top). Queue: 1 left (ref-14).
+- 30 Nov, after Sagar's new ending rule (laughing meme instead of our laugh): Ep25 and Ep26 rebuilt as v2 with meme endings (Ep25 meme-laugh-boy, Ep26 meme-ref6). Old uploads UzH5fuOMQjc (Ep25, was public, 0 views) and 32I1NOMyeA4 (Ep26, scheduled) DELETED with Sagar's OK. New: Ep25 8fVXDEok_Yg slot 20:00 IST (14:30Z), Ep26 NkBqJIDUr5w slot 21:30 IST (16:00Z). API delete works (HTTP 204).
+
+## 2026-12-01 (Tue)
+- Run 1: queue is now EMPTY. Ep27 "That one friendship" from ref-14 (scene gokul, Krishna: bharosa nahi hai, meme-ref8 ending). Ep28 "Subah ka alarm" is an original (scene vrindavan, snooze joke, meme-laugh-boy ending). Both end with a laughing meme (Sagar's rule 30 Nov, no laugh line). Trends today (Daddy Cool, GTA6 vice city, chess WCC, PMGC) not used for jokes. Told Sagar: "Aaj aapki reel nahi thi, isliye maine khud banayi" for Ep28.
+- Status 1 Dec ~11:40 IST: Ep25 v2 (5 Saal Single) public 82 views, Ep26 v2 (Bahut Personal) public 196 views.
+- Ep27 "That One Friendship": YouTube a-yHgGlzdos, 13:30 IST slot (08:00Z), 17.6 s, meme-ref8. Ep28 "Subah Ka Alarm": E-AAh8D01U4, 20:00 IST slot (14:30Z), 18.8 s, meme-laugh-boy. No recordings: clone + AI Bhagwan (synthetic). make_thumb.py now erases the caption by copying the background from frame 0 (works on trees too). Queue empty: from tomorrow original videos only (use trends / relatable evergreen), unless Sagar sends reels.
+
+## 2026-12-02 (Wed)
+- Run 1: queue empty, both videos original (told Sagar). Ep29 "Monday se diet" (scene yamuna, samosa/makhan joke, meme-ref8) and Ep30 "Chess ki chaal" (scene park, trend: Chess World Championship Gukesh vs Sindarov; pyaada/salary joke, meme-ref6). Built, check passed. Both end with a laughing meme.
+- Status 2 Dec ~11:40 IST: Ep27 That one friendship public 326 views, Ep28 Subah ka alarm public 418 views.
+- Ep29 "Monday Se Diet": YouTube l_sQr8E60aE, 13:30 IST slot (08:00Z), 17.5 s, meme-ref8. Ep30 "Chess Mein Haar": 4IXdGWLclog, 20:00 IST slot (14:30Z), 19.7 s, meme-ref6. No recordings: clone + AI Bhagwan (synthetic). Queue empty.
+
+## 2026-12-03 (Thu)
+- Run 1: queue empty, both videos original. Ep31 "GTA 6 mein police" (trend: GTA 6 gameplay #7 "police caught us"; scene city, helmet/mama/Chitragupta joke, meme-laugh-boy, 23.9 s) and Ep32 "Padosi ka Wi-Fi" (evergreen, scene city, Krishna "na password, na recharge", meme-ref8, 16 s). Ep31 first build was 25 s, shortened two lines. Check passed on both.
+- Status 3 Dec ~11:40 IST: Ep29 Monday se diet public but only 2 views (weak), Ep30 Chess mein haar public 259 views.
+- Ep31 "GTA 6 Mein Police": YouTube OJw97gZyUp8, 13:30 IST slot (08:00Z), 23.9 s, meme-laugh-boy. Ep32 "Padosi Ka WiFi": B9izvdgB1nw, 20:00 IST slot (14:30Z), 16 s, meme-ref8. No recordings: clone + AI Bhagwan (synthetic). Queue empty.
+
+## 2026-12-04 (Fri)
+- Run 1: queue empty, both original. Ep33 "Shaadi mein rishtedaar" (scene temple, "chachi ji, pehle apne bete ki naukri batao", meme-ref6, 21 s) and Ep34 "Weekend ka plan" (scene beach, Sunday alarm joke, meme-laugh-boy, 17.6 s). Check passed. Best performers so far: Ep23 phone/Mummy 989, Ep28 alarm 418, Ep20 exam 373: family/daily-life relatable topics work best, "girlfriend" topics and Monday diet flopped.
+- Status 4 Dec ~11:40 IST: Ep31 GTA 6 mein police public 1243 views (new best: trend topic + meme ending), Ep32 Padosi ka WiFi public 53 views.
+- Ep33 "Shaadi Mein Rishtedaar": YouTube OoQ1SNY6NK8, 13:30 IST slot (08:00Z), 21 s, meme-ref6. Ep34 "Weekend Ka Plan": sbGZdkyiEQY, 20:00 IST slot (14:30Z), 17.6 s, meme-laugh-boy. No recordings: clone + AI Bhagwan (synthetic). Queue empty. Lesson: trend keywords (GTA 6) beat generic topics.
