@@ -19,3 +19,9 @@ round up or add numbers/names.** Nothing is uploaded anywhere by Claude; Claude 
 ## Daily input from Sagar (evening)
 Day number, total collected today, total so far, top 3 (name + amount), number of other supporters (+names if given),
 tomorrow's mini challenge, anything emotional to say.
+
+## Character (FINAL, chosen by Sagar)
+`characters/boy.py` = v2 chibi boy (teal hoodie, glossy eyes). Use ONLY this in every video; never change the design.
+v1 (`expressions-v1.png`) and v3 Krishna-style (`kanha.py`, `v3/`) were NOT chosen; keep for history only.
+Expressions: eyes open|happy|closed|sad|cry|shock|wink|star, mouth smile|grin|open|o|sad|wobble|cat, brows normal|sad|up|angry,
+arms down|cheer|pointL|pointR|heart|wave. Sheet: `characters/expressions-v2.png`.
