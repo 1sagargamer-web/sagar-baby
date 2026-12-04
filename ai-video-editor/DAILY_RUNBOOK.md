@@ -1,3 +1,5 @@
+> **STOPPED 5 Dec 2026 by Sagar: the two daily runs below are disabled. Videos are made ONLY from reels Sagar sends (duo style, original audio, no clone voice). See daily/log.md.**
+
 # Daily runbook (2 Shorts per day for @sagarkekrishna)
 
 Talk to Sagar in simple Hinglish. All the rules in `CLAUDE.md` and `Reference/my-style.md` apply to every video.
