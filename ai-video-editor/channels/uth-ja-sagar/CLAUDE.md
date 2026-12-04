@@ -51,6 +51,9 @@ change, add a new option or a new file instead.
 7. Send the video, list every change. Commit + push (no recordings, photos, voices or exports in git).
 8. Say plainly what was only measured, not heard or seen (music quality, voice naturalness).
 
+## Viral playbook and experiments (2026-12-04)
+Sagar ordered: research what goes viral, make that FORMAT (never copy content), match title/description/thumbnail style, and experiment daily across categories. See "VIRAL PLAYBOOK" in `Reference/my-style.md`, tools `scripts/yt_viral_research.py` and `scripts/yt_experiments.py`, log `experiments.csv`. Light horror allowed (max 1/week, suspense only). Analytics scope is impossible via device login: ask Sagar for Studio screenshots.
+
 ## Daily automation (set up 2026-11-24)
 Read `DAILY_RUNBOOK.md` in this folder. Roz 2 videos, public at 08:00 and 18:00 IST (02:30Z, 12:30Z; Run 2 uploads tomorrow's 08:00 video together with today's 18:00 one); research 08:30,
 build + upload 12:10 (recording cutoff). Upload with `--channel uth-ja-sagar` on every `yt_*.py` command: the login lives

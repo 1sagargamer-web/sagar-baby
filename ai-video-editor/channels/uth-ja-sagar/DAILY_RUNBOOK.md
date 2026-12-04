@@ -14,7 +14,13 @@ First channel runs at 07:30 and 11:30: keep at least 20 minutes between runs (th
 1. Read `CLAUDE.md`, `Reference/my-style.md`, `daily/log.md` (topics already made; never repeat).
 2. Trends (real data, YouTube India): `python3 scripts/yt_trends.py --channel uth-ja-sagar --n 25`, plus `--category 22`
    (People & Blogs) and `--category 27` (Education). WebSearch only as a second source. Write the findings in 3 lines.
-3. Pick 2 topics. Motivation stories must start from a REAL, everyday situation of Indian 18-30 year olds (result ke
+3. **Viral research + experiment (Sagar's order 2026-12-04, read the VIRAL PLAYBOOK in `Reference/my-style.md`):** once a day run
+   `python3 scripts/yt_viral_research.py --channel uth-ja-sagar --out research/<date>.json`, update the playbook if something clearly changed,
+   run `python3 scripts/yt_experiments.py --channel uth-ja-sagar` and look at the category table. Then pick TWO DIFFERENT categories for
+   today's two videos (rotate through the list; `light-horror` at most once a week; double down on categories that beat the others over >= 3 videos
+   and >= 72 h). For `facts-mystery` verify every fact with WebSearch. Write the chosen categories in the chat and in `daily/log.md`.
+   After uploading, add each video: `python3 scripts/yt_experiments.py --channel uth-ja-sagar --add EPxx <date> A|B <category> "<title>" <youtube_id>`.
+3b. Pick 2 topics. Motivation stories must start from a REAL, everyday situation of Indian 18-30 year olds (result ke
    baad ka darr, "log kya kahenge", naukri/paise, rejection, comparison, thakaan, 5 saal baad bhi wahin) and use the
    trend only as a twist. Test every script: "kya koi ise bhejke bolega: bhai ye meri baat hai?" If not, rewrite.
    Skip politics, real people, religion-bashing, medical or money-making promises.
@@ -43,7 +49,7 @@ First channel runs at 07:30 and 11:30: keep at least 20 minutes between runs (th
    because YouTube also builds a 9:16 `shortsAspectRatio` version (405x720) by cropping the centre. LOOK at it and also at
    `ffmpeg -i thumb.jpg -vf crop=405:720:437:0 crop.jpg` (text must be fully visible in both). Upload with `--thumb thumb.jpg
    --require-thumb`; the print-out must say `thumbnail: ok`. If it fails, retry/fix; do not finish the run without it.
-5. YouTube metadata from DATA: `python3 scripts/yt_title_research.py --channel uth-ja-sagar "<topic> motivation hindi" "motivational shorts hindi"`.
+5. YouTube metadata: follow the title/description/tags format in the VIRAL PLAYBOOK (long description, 10-15 hashtags, 3-8 tags). Older rule for reference: `python3 scripts/yt_title_research.py --channel uth-ja-sagar "<topic> motivation hindi" "motivational shorts hindi"`.
    Rule: visible title <= 35 characters (<= 6 words), topic keyword first, 1-2 emoji, then 3-4 hashtags starting with
    `#shorts` (e.g. `#shorts #motivation #life`). Description: 2-3 Hinglish lines + "Made By Sagar Mishra" + 5-8
    hashtags. Tags 8-12. State the numbers you found.

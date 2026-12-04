@@ -95,3 +95,34 @@ exact lines.
 ## Ending
 - Lesson line, then the emotional comment + follow line(s) (see Script), end on the last word with only a short
   breath (~0.6 s). No separate end card.
+
+## VIRAL PLAYBOOK (Sagar's order, 2026-12-04: "research what goes viral, make that type, title/description/thumbnail like it, experiment daily across categories")
+Source: `scripts/yt_viral_research.py` (148 Shorts, India, 30 days; data in `research/`). Learn the FORMAT, never copy: no one else's story,
+title, character, picture, voice or channel name. Re-run the research once a day (about 1,250 quota units) and update this section.
+- **What wins for small channels (2K-20K subs, 2-10M views):** animated stories. Animal moral stories ("Kachua / Kutta / Barahsinga ki
+  kahani"), cartoon suspense/horror, 3D cartoon moral, relatable family, history/mystery facts. **Quote-style "life lesson" and "gyan"
+  videos get almost nothing (median 3K-62K).** Median Short length of winners: 51 s (41-67 s).
+- **Categories to rotate (log each in `experiments.csv`):** `moral-animal` (Panchatantra / Aesop / Jataka folk tales retold in our own
+  words: they are public domain), `emotional-human` (our current stories), `facts-mystery` (a place / event / science fact, ONLY facts
+  verified with WebSearch, no rumours), `krishna-kahani` (a Krishna / Mahabharat / Ramayan lesson story, respectful, never mocking),
+  `relatable-family` (everyday Indian family situation), `light-horror` (**Sagar allowed it, max 1 per week: suspense/mystery only,
+  no blood, no real person, no real crime, no religion or caste, nothing a child should not see**), `motivation-quote` (only as control).
+  Two videos a day = two DIFFERENT categories; do not repeat a category on consecutive slots. After >= 3 videos and >= 72 h per category,
+  compare median views/day (`python3 scripts/yt_experiments.py --channel uth-ja-sagar`), then give the winners more slots. Never judge on 1 video.
+- **Length:** aim 45-55 s (our 40 s was short). 125-150 clone words, 9-11 lines.
+- **Title (all categories):** topic or character FIRST, then ONE emoji (😱 😳 ❤️ 🥹 🐢 are common), then a short curiosity/moral tail:
+  `<Character/Topic> Ki Kahani 🐢 | <moral or mystery hook> | Moral Story in Hindi #shorts #moralstory`. Visible part <= 55 chars, no question
+  mark needed (the question lives in the video's first line and the thumbnail), 2-3 hashtags in the title. Examples of the SHAPE only:
+  `Bolne Se Pehle Socho 🐢 | Moral Story in Hindi`, `Qile Ka Raaz 😱 | 3 Facts`.
+- **Description (long, like the winners; median 986 chars):** 1) two-line hook, 2) 3-4 line summary of the story WITHOUT the ending,
+  3) a line with search words in Hinglish (kahani, moral story, hindi story, <topic words>), 4) comment + follow line, 5) "Made By Sagar Mishra",
+  6) 10-15 hashtags (#shorts #hindistory #moralstory + topic). 3-8 tags (winners use few).
+- **Thumbnail:** same centre layout (`make_thumb_story.py`), 3 short lines. For cartoon stories use a close-up of the main character's
+  EMOTION or the key object; the text is the question or the cliffhanger. Always check the 405x720 crop.
+- **Hook:** first line is a question or a shocking claim, answer withheld until the end (already our rule). For animal stories the first line
+  can name the dilemma ("Kachua ne apni zubaan se kya khoya?").
+- **Kids caution:** animal stories attract children. Do not tag videos as made-for-kids unless Sagar says so; keep every story harmless.
+- **Pictures:** animals and objects stay consistent better than faces; keep the SAME character description text in every scene prompt
+  ("a small green tortoise with a red scarf"). Add "Indian village" or "Indian" cues for human scenes.
+- **Analytics:** impressions / CTR / swiped-away are NOT readable by us (Google device login does not allow the analytics scope). Ask Sagar
+  for a screenshot of Studio > Analytics (Reach: impressions, CTR; Engagement: viewed vs swiped away) when we need it.
