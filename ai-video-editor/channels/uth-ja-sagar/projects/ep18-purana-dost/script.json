@@ -9,7 +9,7 @@
   "allow_clone": false,
   "lines": [
     {
-      "hi": "मेरा सबसे अच्छा दोस्त मुझसे बात करना क्यों छोड़ गया? जवाब मुझे बहुत देर से मिला।",
+      "hi": "मेरा सबसे अच्छा दोस्त मुझसे बात क्यों छोड़ गया? जवाब बहुत देर से मिला।",
       "how": "hook sawaal, rahasya jaisa",
       "prompt": "a lonely young Indian man looking at his silent phone on a sofa in the evening, warm window light, one person",
       "seed": 1801
@@ -27,13 +27,13 @@
       "seed": 1803
     },
     {
-      "hi": "पहले रोज़ फ़ोन आता था... फिर हफ़्ते में एक बार... फिर कभी नहीं।",
+      "hi": "पहले रोज़ फ़ोन आता था... फिर हफ़्ते में एक... फिर कभी नहीं।",
       "how": "udaas",
       "prompt": "a phone on a table with a calendar pages falling away and an empty chair, dim warm light, no people",
       "seed": 1804
     },
     {
-      "hi": "मुझे बहुत ग़ुस्सा आया... मैंने भी उसका नंबर डिलीट कर दिया। पर असली बात अभी बाकी है।",
+      "hi": "मुझे ग़ुस्सा आया... मैंने उसका नंबर डिलीट कर दिया। पर असली बात अभी बाकी है।",
       "how": "teaser, thoda ruk ke",
       "prompt": "an angry young man deleting a contact on his phone in a dim room, one person",
       "seed": 1805,
@@ -47,7 +47,7 @@
       "sfx": "soft-whoosh"
     },
     {
-      "hi": "उसने कहा... मैं शर्मिंदा था, तू संघर्ष कर रहा था और मैं आगे निकल गया।",
+      "hi": "उसने कहा... मैं शर्मिंदा था, तू संघर्ष कर रहा था, मैं आगे निकल गया।",
       "how": "emotional, dil se, dheere",
       "prompt": "two Indian friends standing at a doorway, one speaking with teary eyes, warm light, two people",
       "seed": 1807,
