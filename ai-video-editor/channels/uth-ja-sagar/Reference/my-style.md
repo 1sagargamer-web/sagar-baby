@@ -126,3 +126,10 @@ title, character, picture, voice or channel name. Re-run the research once a day
   ("a small green tortoise with a red scarf"). Add "Indian village" or "Indian" cues for human scenes.
 - **Analytics:** impressions / CTR / swiped-away are NOT readable by us (Google device login does not allow the analytics scope). Ask Sagar
   for a screenshot of Studio > Analytics (Reach: impressions, CTR; Engagement: viewed vs swiped away) when we need it.
+
+## DECISION 2026-12-04 (Sagar): voice and content
+- **The voice is ALWAYS Sagar's** ("voice meri rahega"): his real recording when he sends one (best take via `pick_takes.py`), otherwise the
+  clone of his voice (option A, `"allow_clone": true`, synthetic label). No other voice, no other narrator, not even for animal or horror stories.
+- **The videos are made from the research**, not from the old "motivation quote" idea: follow the VIRAL PLAYBOOK above, rotate categories,
+  log every video in `experiments.csv`, judge only after >= 3 videos and >= 72 h per category.
+- `krishna-kahani` stays in the rotation as one category (Sagar did not object); it is judged like every other category.
