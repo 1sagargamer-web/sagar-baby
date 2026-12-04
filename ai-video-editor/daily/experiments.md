@@ -1,0 +1,20 @@
+# YouTube experiments (Sagar, 5 Dec 2026: "har video ke saath experiment, sab same mat rakho")
+
+Rule: EVERY new video changes at least one thing (category, title style, description length/style, tags set) and is logged here.
+Check results with `python3 scripts/yt_stats.py` (views per video after 24-48 h) and write the winner at the bottom.
+Audience note: our videos look like cartoons, so kids/families search "krishna cartoon", "radha krishna cartoon",
+"little krishna", "bal krishna cartoon", "hindi cartoon". Use those keywords in title/description/tags (only honest ones).
+Default category is now People & Blogs (22), set by Sagar; other categories to test: 24 Entertainment, 23 Comedy, 1 Film & Animation.
+
+Baseline (5 Dec 2026): all 31 earlier videos were category 23 (Comedy), title = topic + emoji + #shorts #comedy, description 160-330 chars, 7-11 tags.
+Best earlier: Sunday Night 1558, Almari Full 1218, Paper ke baad Roll Number 1162, Chess 1134, GTA 6 Police 1131 views. All changed to category 22 on 5 Dec (to see if views change after the switch; compare views/day before vs after).
+
+| Video | Slot | Category | Title style | Description | Tags |
+|---|---|---|---|---|---|
+| NnGA4497CuM Chat Par Badi Baatein (duo1) | 5 Dec 11:00 IST | 22 | keyword first: "Radha Krishna Cartoon Comedy" | long, keyword-rich (3 lines + 6 hashtags) | 12 cartoon-focused |
+| QZRW0z4sJGY Valentine Day Pe Gift (duo2) | 5 Dec 18:00 IST | 22 | "Krishna Cartoon" + topic | short (1 line + 4 hashtags) | 8 mixed |
+
+Next videos: try category 24 for one, 1 (Film & Animation) for another, titles in Devanagari vs Roman, long vs short description, with/without trend keyword.
+
+## Results
+(fill in after 48 h)

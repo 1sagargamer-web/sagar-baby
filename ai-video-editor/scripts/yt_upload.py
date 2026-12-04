@@ -38,7 +38,7 @@ def main() -> None:
     if a.synthetic:
         status["containsSyntheticMedia"] = True
     body = {"snippet": {"title": m["title"][:100], "description": m["description"], "tags": m.get("tags", []),
-                        "categoryId": m.get("categoryId", "23"), "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
+                        "categoryId": m.get("categoryId", "22"), "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
             "status": status}
     size = os.path.getsize(a.video)
     hdr = curl("-D", "-", "-o", "/dev/null", "-X", "POST",
