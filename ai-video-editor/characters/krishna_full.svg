@@ -1,0 +1,62 @@
+<svg id="kf" viewBox="0 0 400 760" xmlns="http://www.w3.org/2000/svg">
+  <!-- Krishna ji, full-body chibi (original art for this channel). Ids: kf-body, kf-head, kf-eyes-(open|closed|half),
+       kf-mouth-(closed|open) -->
+  <ellipse cx="200" cy="738" rx="105" ry="14" fill="#000" opacity="0.22"/>
+  <g id="kf-body">
+    <!-- feet -->
+    <ellipse cx="160" cy="722" rx="30" ry="15" fill="#4f7fd0"/><ellipse cx="240" cy="722" rx="30" ry="15" fill="#4f7fd0"/>
+    <!-- dhoti -->
+    <path d="M120 520 Q110 640 128 712 L195 712 L200 600 L205 712 L272 712 Q290 640 280 520 Z" fill="#ffc83d" stroke="#d99a1c" stroke-width="4"/>
+    <path d="M170 540 Q165 620 168 700 M230 540 Q235 620 232 700 M200 560 L200 705" stroke="#e7a928" stroke-width="4" fill="none"/>
+    <!-- torso -->
+    <path d="M132 430 Q128 500 128 525 L272 525 Q272 500 268 430 Z" fill="#5a8fdc"/>
+    <path d="M150 432 Q200 505 250 432" stroke="#f2b632" stroke-width="9" fill="none"/>
+    <circle cx="200" cy="488" r="9" fill="#ffd94d" stroke="#c98a1c" stroke-width="3"/>
+    <rect x="118" y="506" width="164" height="26" rx="10" fill="#ff8a3a" stroke="#d6601c" stroke-width="3"/>
+    <!-- arms -->
+    <path d="M132 440 Q96 480 100 520" stroke="#5a8fdc" stroke-width="30" stroke-linecap="round" fill="none"/>
+    <path d="M268 440 Q304 480 300 520" stroke="#5a8fdc" stroke-width="30" stroke-linecap="round" fill="none"/>
+    <circle cx="100" cy="526" r="17" fill="#5a8fdc"/><circle cx="300" cy="526" r="17" fill="#5a8fdc"/>
+    <rect x="112" y="452" width="26" height="12" rx="5" fill="#ffd94d" transform="rotate(-30 125 458)"/>
+    <rect x="262" y="452" width="26" height="12" rx="5" fill="#ffd94d" transform="rotate(30 275 458)"/>
+    <rect x="86" y="505" width="28" height="9" rx="4" fill="#ffd94d"/><rect x="286" y="505" width="28" height="9" rx="4" fill="#ffd94d"/>
+  </g>
+  <g id="kf-head">
+    <!-- ears + earrings -->
+    <circle cx="52" cy="285" r="26" fill="#5a8fdc"/><circle cx="348" cy="285" r="26" fill="#5a8fdc"/>
+    <circle cx="50" cy="322" r="11" fill="#ffd94d" stroke="#c98a1c" stroke-width="3"/>
+    <circle cx="350" cy="322" r="11" fill="#ffd94d" stroke="#c98a1c" stroke-width="3"/>
+    <!-- hair back, bun, feather -->
+    <circle cx="200" cy="95" r="52" fill="#16161c"/>
+    <path d="M150 112 Q200 70 250 112" stroke="#ffd94d" stroke-width="10" fill="none"/>
+    <path d="M214 60 C240 10 280 0 300 14 C292 50 258 78 214 66 Z" fill="#1d9a64" stroke="#0f6a42" stroke-width="3"/>
+    <ellipse cx="270" cy="38" rx="14" ry="19" fill="#2a63c9" transform="rotate(30 270 38)"/>
+    <ellipse cx="270" cy="38" rx="6" ry="9" fill="#ffd94d" transform="rotate(30 270 38)"/>
+    <!-- face -->
+    <ellipse cx="200" cy="275" rx="150" ry="140" fill="#5a8fdc"/>
+    <path d="M52 250 Q60 120 200 118 Q340 120 348 250 Q320 170 200 168 Q80 170 52 250 Z" fill="#16161c"/>
+    <path d="M52 250 Q40 330 70 380 Q64 320 80 270 Z M348 250 Q360 330 330 380 Q336 320 320 270 Z" fill="#16161c"/>
+    <path d="M200 150 L200 192" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="200" cy="200" r="5" fill="#ffd0d0"/>
+    <!-- blush -->
+    <ellipse cx="108" cy="318" rx="42" ry="30" fill="#e8587a" opacity="0.65"/><ellipse cx="292" cy="318" rx="42" ry="30" fill="#e8587a" opacity="0.65"/>
+    <!-- eyes -->
+    <g id="kf-eyes-open">
+      <ellipse cx="140" cy="275" rx="30" ry="38" fill="#14141c"/><ellipse cx="260" cy="275" rx="30" ry="38" fill="#14141c"/>
+      <circle cx="150" cy="262" r="11" fill="#fff"/><circle cx="270" cy="262" r="11" fill="#fff"/>
+      <circle cx="130" cy="290" r="5" fill="#fff"/><circle cx="250" cy="290" r="5" fill="#fff"/>
+      <path d="M104 238 Q140 218 172 238 M228 238 Q260 218 296 238" stroke="#14141c" stroke-width="7" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="kf-eyes-closed" opacity="0">
+      <path d="M108 282 Q140 308 172 282 M228 282 Q260 308 292 282" stroke="#14141c" stroke-width="9" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="kf-eyes-half" opacity="0">
+      <path d="M110 275 Q140 262 170 275 L170 285 Q140 310 110 285 Z M230 275 Q260 262 290 275 L290 285 Q260 310 230 285 Z" fill="#14141c"/>
+      <path d="M104 262 L176 262 M224 262 L296 262" stroke="#5a8fdc" stroke-width="14"/>
+      <path d="M104 262 L176 262 M224 262 L296 262" stroke="#14141c" stroke-width="5"/>
+    </g>
+    <!-- mouth -->
+    <g id="kf-mouth-closed"><path d="M178 352 Q200 370 222 352" stroke="#8a2a3a" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g id="kf-mouth-open" opacity="0"><ellipse cx="200" cy="360" rx="22" ry="20" fill="#7a1f2e"/><ellipse cx="200" cy="370" rx="12" ry="8" fill="#e8587a"/></g>
+  </g>
+</svg>

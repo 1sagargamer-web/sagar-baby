@@ -1,0 +1,61 @@
+<svg id="rf" viewBox="0 0 400 760" xmlns="http://www.w3.org/2000/svg">
+  <!-- Radha ji, full-body chibi (original art for this channel). Ids: rf-body, rf-head, rf-eyes-(open|closed|half),
+       rf-mouth-(closed|open) -->
+  <ellipse cx="200" cy="738" rx="115" ry="14" fill="#000" opacity="0.22"/>
+  <g id="rf-body">
+    <!-- braid hanging down the back-left -->
+    <path d="M92 330 Q50 450 76 600 Q84 650 100 640 Q110 560 112 450 Z" fill="#14141c"/>
+    <path d="M70 520 L104 520 M66 560 L100 560 M70 600 L100 600" stroke="#c98a1c" stroke-width="5"/>
+    <!-- feet -->
+    <ellipse cx="165" cy="724" rx="26" ry="12" fill="#f3c8a0"/><ellipse cx="235" cy="724" rx="26" ry="12" fill="#f3c8a0"/>
+    <!-- lehenga -->
+    <path d="M140 505 Q70 620 62 715 L338 715 Q330 620 260 505 Z" fill="#2a68c4" stroke="#1b4a96" stroke-width="4"/>
+    <path d="M70 670 L330 670 M66 698 L334 698" stroke="#ffd94d" stroke-width="8"/>
+    <path d="M78 640 L110 622 L142 640 L174 622 L206 640 L238 622 L270 640 L302 622 L330 640" stroke="#ffd94d" stroke-width="4" fill="none"/>
+    <circle cx="150" cy="580" r="3" fill="#ffd94d"/><circle cx="250" cy="590" r="3" fill="#ffd94d"/><circle cx="200" cy="620" r="3" fill="#ffd94d"/>
+    <!-- choli (teal) + midriff -->
+    <path d="M140 440 L260 440 L266 478 L134 478 Z" fill="#1fa7a0" stroke="#127a74" stroke-width="3"/>
+    <rect x="144" y="478" width="112" height="30" fill="#f3c8a0"/>
+    <path d="M150 442 Q200 520 250 442" stroke="#ffd94d" stroke-width="8" fill="none"/>
+    <path d="M160 442 Q200 500 240 442" stroke="#ffe9a0" stroke-width="5" fill="none"/>
+    <!-- arms -->
+    <path d="M140 450 Q104 490 124 530" stroke="#f3c8a0" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M260 450 Q296 490 276 530" stroke="#f3c8a0" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="126" cy="536" r="15" fill="#f3c8a0"/><circle cx="274" cy="536" r="15" fill="#f3c8a0"/>
+    <rect x="108" y="514" width="30" height="9" rx="4" fill="#ffd94d"/><rect x="262" y="514" width="30" height="9" rx="4" fill="#ffd94d"/>
+  </g>
+  <g id="rf-head">
+    <!-- ears + jhumkas -->
+    <circle cx="56" cy="290" r="24" fill="#ffdcbc"/><circle cx="344" cy="290" r="24" fill="#ffdcbc"/>
+    <path d="M50 312 L64 312 L57 352 Z M336 312 L350 312 L343 352 Z" fill="#ffd94d" stroke="#c98a1c" stroke-width="3"/>
+    <!-- hair + face -->
+    <ellipse cx="200" cy="262" rx="152" ry="150" fill="#14141c"/>
+    <ellipse cx="200" cy="288" rx="136" ry="126" fill="#ffdcbc"/>
+    <path d="M64 270 Q70 140 200 138 Q330 140 336 270 Q300 190 200 186 Q100 190 64 270 Z" fill="#14141c"/>
+    <path d="M200 140 L200 188" stroke="#ffd94d" stroke-width="5"/>
+    <path d="M200 206 C186 214 190 232 200 240 C210 232 214 214 200 206 Z" fill="#ffd94d" stroke="#c98a1c" stroke-width="3"/>
+    <path d="M136 150 Q200 118 264 150" stroke="#ffd94d" stroke-width="9" fill="none"/>
+    <path d="M200 188 L200 206" stroke="#ffd94d" stroke-width="4"/>    <circle cx="200" cy="244" r="5" fill="#d8344c"/>
+    <!-- blush -->
+    <ellipse cx="110" cy="325" rx="40" ry="28" fill="#ff7c8a" opacity="0.55"/><ellipse cx="290" cy="325" rx="40" ry="28" fill="#ff7c8a" opacity="0.55"/>
+    <!-- eyes -->
+    <g id="rf-eyes-open">
+      <ellipse cx="142" cy="288" rx="28" ry="37" fill="#14141c"/><ellipse cx="258" cy="288" rx="28" ry="37" fill="#14141c"/>
+      <circle cx="152" cy="275" r="11" fill="#fff"/><circle cx="268" cy="275" r="11" fill="#fff"/>
+      <circle cx="132" cy="302" r="5" fill="#fff"/><circle cx="248" cy="302" r="5" fill="#fff"/>
+      <path d="M106 252 Q142 232 172 250 M228 250 Q258 232 294 252" stroke="#14141c" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M110 262 L102 252 M290 262 L298 252" stroke="#14141c" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="rf-eyes-closed" opacity="0">
+      <path d="M110 295 Q142 320 172 295 M228 295 Q258 320 290 295" stroke="#14141c" stroke-width="9" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="rf-eyes-half" opacity="0">
+      <path d="M112 288 Q142 275 172 288 L172 298 Q142 322 112 298 Z M228 288 Q258 275 288 288 L288 298 Q258 322 228 298 Z" fill="#14141c"/>
+      <path d="M106 275 L178 275 M222 275 L294 275" stroke="#ffdcbc" stroke-width="14"/>
+      <path d="M106 275 L178 275 M222 275 L294 275" stroke="#14141c" stroke-width="5"/>
+    </g>
+    <!-- mouth -->
+    <g id="rf-mouth-closed"><path d="M180 362 Q200 378 220 362" stroke="#c0334a" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g id="rf-mouth-open" opacity="0"><ellipse cx="200" cy="368" rx="20" ry="18" fill="#7a1f2e"/><ellipse cx="200" cy="377" rx="11" ry="7" fill="#ff7c8a"/></g>
+  </g>
+</svg>

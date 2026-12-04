@@ -174,6 +174,27 @@ THEMES["exam_hall"] = dict(
 <rect x="760" y="70" width="14" height="76" rx="7" fill="#e2453c"/><rect x="790" y="70" width="14" height="76" rx="7" fill="#1f5fbf"/></svg>""",
 )
 
+THEMES["car"] = dict(
+    shade=0.1,
+    sky="linear-gradient(#0b1030 0%, #1a2150 40%, #26244a 70%)",
+    back="""<svg class="bg-svg" id="clouds" style="top:0px;height:1500px" viewBox="0 0 1080 1500">
+<rect width="1080" height="1500" fill="#1c1a2e"/>
+<rect x="60" y="300" width="960" height="420" rx="30" fill="#0e1a3c" stroke="#2a2840" stroke-width="18"/>
+<g opacity="0.9"><circle cx="160" cy="560" r="26" fill="#ffb347"/><circle cx="280" cy="520" r="18" fill="#ff6b6b"/><circle cx="420" cy="580" r="30" fill="#ffe27a"/>
+<circle cx="600" cy="540" r="20" fill="#7fd1ff"/><circle cx="760" cy="590" r="28" fill="#ffb347"/><circle cx="900" cy="530" r="22" fill="#ff6b6b"/></g>
+<path d="M60 640 H1020 V700 H60 Z" fill="#14122a" opacity="0.7"/>
+<rect x="400" y="170" width="280" height="40" rx="20" fill="#fff6d0"/>
+<ellipse cx="540" cy="215" rx="260" ry="60" fill="#fff6d0" opacity="0.25"/>
+<rect x="0" y="760" width="1080" height="740" fill="#2a1d1f"/>
+<rect x="30" y="820" width="1020" height="720" rx="60" fill="#5b3a2b"/>
+<g stroke="#4a2f22" stroke-width="6"><path d="M360 840 V1500 M720 840 V1500"/></g></svg>""",
+    mid="",
+    front="",
+    over="""<svg class="bg-svg" style="top:1430px;height:490px" viewBox="0 0 1080 490">
+<rect x="0" y="40" width="1080" height="450" fill="#6a4332"/><rect x="0" y="40" width="1080" height="46" rx="20" fill="#7d5139"/>
+<g stroke="#563626" stroke-width="6"><path d="M360 86 V490 M720 86 V490"/></g></svg>""",
+)
+
 KRISHNA_ORDER = ["vrindavan", "gokul", "yamuna", "govardhan", "temple", "park"]
 
 ORDER = KRISHNA_ORDER
