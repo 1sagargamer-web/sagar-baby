@@ -214,3 +214,112 @@ def pick(name, title):
     if name in THEMES:
         return name
     return ORDER[sum(map(ord, title)) % len(ORDER)]
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Painterly old-style Vrindavan scenes (own art, inspired by the soft forest/meadow look Sagar likes).
+# Each theme: sky css, `back` = a full-canvas SVG behind the characters, `front` = grass/flowers in front of the feet.
+# ---------------------------------------------------------------------------------------------------------------
+import random as _random
+
+
+def _grass(seed, y0, y1, n, colors):
+    r = _random.Random(seed)
+    out = []
+    for _ in range(n):
+        x = r.randint(-20, 1100)
+        y = r.randint(y0, y1)
+        h = r.randint(26, 70)
+        c = r.choice(colors)
+        out.append(f'<path d="M{x} {y} Q{x + r.randint(-14, 14)} {y - h * 0.6:.0f} {x + r.randint(-18, 18)} {y - h}" stroke="{c}" stroke-width="{r.randint(4, 8)}" fill="none" stroke-linecap="round"/>')
+    return "".join(out)
+
+
+def _flowers(seed, y0, y1, n, cols):
+    r = _random.Random(seed)
+    out = []
+    for _ in range(n):
+        x, y = r.randint(10, 1070), r.randint(y0, y1)
+        c = r.choice(cols)
+        rad = r.randint(7, 13)
+        out.append(f'<circle cx="{x}" cy="{y}" r="{rad}" fill="{c}"/><circle cx="{x}" cy="{y}" r="{rad * 0.38:.1f}" fill="#fff6c8"/>')
+    return "".join(out)
+
+
+def _tree(x, base, h, w, canopy="#3f9a45", trunk="#7a4a26", lean=0):
+    top = base - h
+    blobs = "".join(
+        f'<circle cx="{x + dx * w}" cy="{top + dy * w}" r="{rr * w}" fill="url(#cg)"/>'
+        for dx, dy, rr in [(-0.9, 0.5, 0.95), (0.9, 0.55, 0.9), (0, -0.1, 1.15), (-0.5, -0.7, 0.8), (0.55, -0.8, 0.85), (0, 0.9, 0.8)]
+    )
+    return (f'<path d="M{x - w * 0.22} {base} Q{x - w * 0.12 + lean} {base - h * 0.5} {x - w * 0.1} {top + w * 0.5} L{x + w * 0.1} {top + w * 0.5} '
+            f'Q{x + w * 0.14 + lean} {base - h * 0.5} {x + w * 0.24} {base} Z" fill="url(#tr)"/>' + blobs)
+
+
+_DEFS = """<defs>
+<radialGradient id="cg" cx="0.4" cy="0.35" r="0.75"><stop offset="0" stop-color="#7fd16a"/><stop offset="0.6" stop-color="#3f9a45"/><stop offset="1" stop-color="#26703a"/></radialGradient>
+<linearGradient id="tr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5a30"/><stop offset="0.5" stop-color="#6b3f1f"/><stop offset="1" stop-color="#4c2c14"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd26a"/><stop offset="0.5" stop-color="#4fb04a"/><stop offset="1" stop-color="#2e8a3c"/></linearGradient>
+<linearGradient id="gr2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fbf55"/><stop offset="1" stop-color="#2f8f3e"/></linearGradient>
+<linearGradient id="pathg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1c27d"/><stop offset="1" stop-color="#d79a54"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd6ee"/><stop offset="1" stop-color="#2f9bd6"/></linearGradient>
+<filter id="bl8"><feGaussianBlur stdDeviation="9"/></filter><filter id="bl4"><feGaussianBlur stdDeviation="4"/></filter><filter id="bl14"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>"""
+
+_MIST_TREES = "".join(
+    f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="{c}" opacity="0.8"/>'
+    for x, y, rx, ry, c in [(120, 760, 150, 230, "#6fb59a"), (360, 720, 130, 260, "#79c0a2"), (620, 780, 160, 240, "#68ad94"),
+                            (880, 730, 140, 270, "#7cc3a6"), (1040, 790, 130, 220, "#6fb59a")])
+
+THEMES["meadow"] = dict(
+    sky="linear-gradient(#59b8f2 0%, #a7defa 45%, #e7f7ff 62%)",
+    back=_DEFS and f"""<svg class="bg-svg" style="top:0;height:1920px" viewBox="0 0 1080 1920">{_DEFS}
+<g fill="#fff" opacity="0.95" id="clouds"><ellipse cx="220" cy="360" rx="150" ry="52"/><ellipse cx="310" cy="330" rx="90" ry="58"/><ellipse cx="160" cy="342" rx="70" ry="42"/>
+<ellipse cx="860" cy="520" rx="170" ry="56"/><ellipse cx="950" cy="488" rx="100" ry="60"/><ellipse cx="780" cy="500" rx="80" ry="44"/></g>
+<g filter="url(#bl8)">{_MIST_TREES}</g>
+<g filter="url(#bl4)" opacity="0.9"><path d="M-40 1050 C200 930 420 960 600 1010 C800 940 980 950 1140 1030 L1140 1300 L-40 1300Z" fill="#8fd27a"/></g>
+<path d="M-40 1130 C260 1050 520 1090 760 1130 C900 1150 1020 1140 1140 1120 L1140 1920 L-40 1920Z" fill="url(#gr)"/>
+<path d="M360 1130 C470 1190 330 1250 420 1320 C520 1400 250 1470 360 1560 C440 1640 200 1700 260 1920 L760 1920 C720 1760 880 1700 780 1590 C700 1500 900 1450 780 1370 C680 1300 820 1240 700 1180 C640 1150 560 1140 480 1130Z" fill="url(#pathg)" opacity="0.95"/>
+{_tree(70, 1330, 760, 140, lean=14)}{_tree(1030, 1280, 700, 130, lean=-14)}
+<path d="M-40 1420 C200 1380 420 1410 600 1400 C800 1380 960 1410 1140 1400 L1140 1920 L-40 1920Z" fill="url(#gr2)" opacity="0.55"/>
+</svg>""",
+    mid="",
+    front=f"""<svg class="bg-svg" style="top:1380px;height:540px" viewBox="0 0 1080 540">
+<path d="M-40 150 C200 110 420 150 640 125 C820 105 980 145 1140 120 L1140 540 L-40 540Z" fill="url(#gr)"/>
+<g>{_grass(3, 150, 520, 120, ["#2e8a3c", "#3fa04a", "#58b84f", "#237a35"])}</g>{_flowers(7, 200, 500, 16, ["#ff7eb6", "#ffd24d", "#ffffff", "#ff9d5c"])}</svg>""".replace("<svg", "<svg", 1),
+)
+THEMES["meadow"]["front"] = THEMES["meadow"]["front"].replace('<svg class="bg-svg"', '<svg class="bg-svg"', 1)
+
+THEMES["forest"] = dict(
+    sky="linear-gradient(#b8dccf 0%, #d7efe3 50%, #e8f6ee 70%)",
+    back=f"""<svg class="bg-svg" style="top:0;height:1920px" viewBox="0 0 1080 1920">{_DEFS}
+<rect width="1080" height="1920" fill="#cfe9dc"/>
+<g filter="url(#bl14)" opacity="0.9"><rect x="80" y="200" width="120" height="1100" fill="#6aa58a"/><rect x="300" y="100" width="90" height="1100" fill="#7bb79b"/><rect x="560" y="150" width="110" height="1100" fill="#5f9c84"/>
+<rect x="820" y="80" width="100" height="1100" fill="#78b499"/><ellipse cx="540" cy="260" rx="620" ry="280" fill="#8fc7ac"/></g>
+<g fill="#fff" opacity="0.28" filter="url(#bl8)"><polygon points="240,0 380,0 700,1300 420,1300"/><polygon points="620,0 720,0 1000,1250 800,1250"/></g>
+<g filter="url(#bl4)"><rect x="-30" y="0" width="190" height="1500" fill="url(#tr)"/><rect x="900" y="0" width="210" height="1500" fill="url(#tr)"/></g>
+<path d="M-40 1180 C260 1110 520 1150 760 1180 C900 1195 1020 1185 1140 1170 L1140 1920 L-40 1920Z" fill="url(#gr)"/>
+<path d="M-40 1400 C200 1360 420 1390 600 1380 C800 1360 960 1390 1140 1380 L1140 1920 L-40 1920Z" fill="url(#gr2)" opacity="0.6"/>
+</svg>""",
+    mid="",
+    front=THEMES["meadow"]["front"],
+)
+
+THEMES["pond"] = dict(
+    sky="linear-gradient(#a9d8f0 0%, #d8f0f6 55%, #eef9f4 75%)",
+    back=f"""<svg class="bg-svg" style="top:0;height:1920px" viewBox="0 0 1080 1920">{_DEFS}
+<rect width="1080" height="1920" fill="#d6eef5"/>
+<g fill="#fff" opacity="0.9" id="clouds"><ellipse cx="260" cy="420" rx="160" ry="50"/><ellipse cx="780" cy="560" rx="150" ry="48"/></g>
+<g filter="url(#bl8)">{_MIST_TREES}</g>
+{_tree(110, 1150, 800, 150, lean=10)}{_tree(990, 1150, 760, 140, lean=-10)}
+<path d="M-40 1100 C260 1060 520 1090 760 1070 C900 1060 1020 1080 1140 1070 L1140 1920 L-40 1920Z" fill="url(#gr)"/>
+<ellipse cx="540" cy="1280" rx="640" ry="190" fill="url(#wat)"/>
+<g stroke="#fff" stroke-width="5" opacity="0.5" fill="none" stroke-linecap="round"><path d="M200 1250 Q260 1236 320 1250"/><path d="M600 1300 Q680 1284 760 1300"/><path d="M380 1340 Q450 1326 520 1340"/><path d="M780 1240 Q840 1226 900 1240"/></g>
+<path d="M-40 1450 C200 1410 420 1440 600 1430 C800 1410 960 1440 1140 1430 L1140 1920 L-40 1920Z" fill="url(#gr2)"/>
+</svg>""",
+    mid="",
+    front=THEMES["meadow"]["front"],
+)
+
+KRISHNA_ORDER = ["meadow", "forest", "pond"] + KRISHNA_ORDER
+ORDER = KRISHNA_ORDER

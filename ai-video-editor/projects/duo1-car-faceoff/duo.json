@@ -2,18 +2,18 @@
   "title": "duo1-car-faceoff",
   "source": "/root/.claude/uploads/ab0f2ed2-ddd6-567f-8063-3c1079e3de33/95f6bafd-6095688079228543166.mp4",
   "start": 0, "end": 30,
-  "scene": "car",
-  "left": "krishna",
+  "scene": "meadow", "left": "krishna",
   "top_caption": "Chat par badhi badhi baatein krne k baad",
   "bottom_caption": "Faceoff hogya 🙂",
   "segments": [
-    {"start": 0.0, "end": 2.3, "who": "none", "caption": ""},
-    {"start": 2.3, "end": 4.0, "who": "radha", "caption": "Karo na, karo na...", "shot": "close"},
-    {"start": 4.1, "end": 9.2, "who": "radha", "caption": "Chat mein to bahut bol liye, ab vocal karo na", "shot": "mid"},
-    {"start": 9.6, "end": 10.3, "who": "krishna", "caption": "Hello?", "shot": "close"},
-    {"start": 10.8, "end": 12.4, "who": "krishna", "caption": "Kya? Haan mummy", "shot": "close"},
-    {"start": 12.5, "end": 17.7, "who": "krishna", "caption": "Haan mummy, pyaaz le raha hu mummy", "shot": "mid"},
-    {"start": 18.0, "end": 21.7, "who": "krishna", "caption": "Lauki bhi le raha hu mummy", "shot": "close"},
-    {"start": 22.0, "end": 30.0, "who": "radha", "caption": "Mummy ne saaman mangaya... mummy laya, mummy laya", "shot": "close"}
+    {"start": 0.0,  "who": "none",    "caption": "", "mood": {"radha": "smug", "krishna": "neutral"}},
+    {"start": 1.0,  "who": "radha",   "caption": "Karo na, karo na...", "shot": "both", "mood": {"radha": "sad", "krishna": "smug"}},
+    {"start": 4.1,  "who": "radha",   "caption": "Chat mein to bahut bol liye, ab vocal karo na", "scene": "forest", "shot": "radha", "mood": {"radha": "angry"}},
+    {"start": 9.6,  "who": "krishna", "caption": "Hello?", "scene": "meadow", "shot": "krishna", "mood": {"krishna": "shock"}},
+    {"start": 10.8, "who": "radha",   "caption": "Kya?", "shot": "radha", "mood": {"radha": "shock"}},
+    {"start": 11.5, "who": "krishna", "caption": "Haan mummy", "shot": "both", "mood": {"krishna": "happy", "radha": "sad"}},
+    {"start": 12.5, "who": "krishna", "caption": "Haan mummy, pyaaz le raha hu mummy", "scene": "pond", "shot": "krishna", "mood": {"krishna": "happy"}, "arms": {"krishna": "pray"}},
+    {"start": 18.0, "who": "krishna", "caption": "Lauki bhi le raha hu mummy", "scene": "meadow", "shot": "both", "mood": {"krishna": "happy", "radha": "angry"}},
+    {"start": 22.0, "who": "radha",   "caption": "Mummy ne saaman mangaya... mummy laya, mummy laya", "scene": "forest", "shot": "radha", "mood": {"radha": "angry"}, "arms": {"radha": "wave"}}
   ]
 }

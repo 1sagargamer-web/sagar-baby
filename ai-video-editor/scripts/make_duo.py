@@ -1,29 +1,22 @@
-"""Build a Krishna ji + Radha ji full-body cartoon Short (HyperFrames project) from a reel's own audio.
+"""Krishna ji + Radha ji Short from a reel's ORIGINAL audio (voice + song), with our own drawn characters
+(`characters/krishna_full.svg`, `radha_full.svg`, made by scripts/gen_chars.py) on our own painterly Vrindavan scenes.
 
-New style (Sagar, 5 Dec 2026): the reel he sends has a boy and a girl. We redo it with Krishna ji (boy) and Radha ji
-(girl), FULL body, FULL background, and the reel's ORIGINAL audio (voice + song, unchanged). When the girl speaks the
-camera goes to Radha ji's face, when the boy speaks to Krishna ji's face, when both speak it shows both.
+Rules (Sagar, 5 Dec 2026): boy speaks -> Krishna ji speaks (lip-sync), girl speaks -> Radha ji speaks. Happy moment -> they
+look happy, etc. No fussy zoom: a shot is either BOTH characters together, or ONLY Radha ji, or ONLY Krishna ji.
 
-Usage:
-    python3 scripts/make_duo.py projects/<name>/duo.json
-
+Usage: python3 scripts/make_duo.py projects/<name>/duo.json
 duo.json:
 {
-  "title": "radha-krishna-test",
-  "source": "/path/to/reel.mp4",       # audio is taken from here (any video/audio file)
-  "start": 0, "end": 40,                # window of the source in seconds (<= 59 for a Short)
-  "scene": "vrindavan",                 # scenes.THEMES name
-  "top_caption": "Optional line on top",
-  "watermark": "Made By Sagar Mishra",
-  "segments": [                         # times in seconds from the START OF THE WINDOW
-    {"start": 0.0, "end": 3.2, "who": "radha", "caption": "Kanha, kahan the tum?", "shot": "wide|mid|close"},
-    {"start": 3.4, "end": 6.0, "who": "krishna", "caption": "Yahin hu Radhe!"},
-    {"start": 6.2, "end": 8.0, "who": "both", "caption": "Haha!"},
-    {"start": 8.0, "end": 12.0, "who": "none", "caption": "..."}     # narrator / song: nobody's mouth moves
+  "title": "...", "source": "<reel with the audio>", "start": 0, "end": 30,
+  "scene": "meadow|forest|pond",          # default scene; a segment can override with "scene"
+  "top_caption": "...", "bottom_caption": "...", "watermark": "Made By Sagar Mishra", "left": "krishna",
+  "segments": [                           # each lasts until the next starts
+    {"start": 0.0, "who": "none|radha|krishna|both", "caption": "Hinglish",
+     "shot": "both|radha|krishna",        # default: speaker alone if the line is >= 2 s, else both
+     "mood": {"radha": "happy", "krishna": "sad"},   # neutral happy sad shock angry smug
+     "arms": {"radha": "wave"}}           # down pray wave (optional)
   ]
 }
-Draft segments (speech boundaries, guessed boy/girl by voice pitch, Devanagari text) come from
-`python3 scripts/duo_analyze.py <source> <out.json> --start S --end E`; then fix `who` and write Roman Hinglish captions.
 """
 import json
 import subprocess
@@ -37,102 +30,111 @@ HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE / "scripts"))
 FPS = 30
 
-# character placement (world pixels, 1080x1920 canvas). SVG viewBox 400x760 drawn at 500x950.
-CH_TOP, CH_W, CH_H = 740, 500, 950
-POS = {"radha": 40, "krishna": 540}  # left edge
-SC = CH_W / 400
+# canvas placement. SVG viewBox 400x760.
+W_BOTH, W_SOLO = 480, 540  # drawn widths
+BOTTOM = 1540  # feet line
 
 
-def head_xy(who: str) -> tuple[float, float]:
-    return POS[who] + 200 * SC, CH_TOP + 275 * SC
+def geom(width: int) -> tuple[int, int]:
+    return width, round(width * 760 / 400)
 
 
-def body_xy(who: str) -> tuple[float, float]:
-    return POS[who] + 200 * SC, CH_TOP + 520 * SC
+MOODS = {  # eyes, brows, idle mouth, talking mouth style
+    "neutral": ("open", "neutral", "smile", "plain"),
+    "happy": ("happy", "up", "smile", "grin"),
+    "sad": ("sad", "sad", "frown", "plain"),
+    "shock": ("wide", "up", "o", "plain"),
+    "angry": ("half", "angry", "flat", "plain"),
+    "smug": ("half", "neutral", "smile", "plain"),
+}
 
 
-def mouth_env(wav: Path, total: float) -> list[int]:
-    """1 where the audio is loud enough to move a mouth, per frame."""
+def env_levels(wav: Path, total: float) -> np.ndarray:
+    """per-frame loudness 0..1 (relative to the loud parts), lightly smoothed"""
     data, rate = sf.read(str(wav))
     if data.ndim > 1:
         data = data.mean(axis=1)
     hop = rate // FPS
     n = int(total * FPS) + 2
-    rms = np.array([np.sqrt(np.mean(data[i * hop:(i + 1) * hop] ** 2)) if (i + 1) * hop <= len(data) else 0.0
-                    for i in range(n)])
-    ref = np.percentile(rms[rms > 0], 85) if (rms > 0).any() else 1.0
-    on = (rms > 0.30 * ref).astype(int)
-    # a mouth flap needs to close between syllables: force a close after 4 open frames in a row
-    run = 0
-    for i in range(n):
-        run = run + 1 if on[i] else 0
-        if run > 4:
-            on[i] = 0
-            run = 0
-    return on.tolist()
+    rms = np.array([np.sqrt(np.mean(data[i * hop:(i + 1) * hop] ** 2)) if (i + 1) * hop <= len(data) else 0.0 for i in range(n)])
+    ref = np.percentile(rms[rms > 0], 90) if (rms > 0).any() else 1.0
+    return np.clip(rms / ref, 0, 1.5)
 
 
 def build(spec_path: Path) -> None:
     proj = spec_path.parent
     spec = json.loads(spec_path.read_text())
-    audio_dir = proj / "assets" / "audio"
-    audio_dir.mkdir(parents=True, exist_ok=True)
-    if spec.get("left") == "krishna":  # the boy is on the left in the source reel
-        POS["krishna"], POS["radha"] = 40, 540
+    adir = proj / "assets" / "audio"
+    adir.mkdir(parents=True, exist_ok=True)
     start, end = float(spec.get("start", 0)), float(spec["end"])
-    clip = audio_dir / "clip.wav"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(start), "-t", str(end - start), "-i", spec["source"],
-                    "-vn", "-af", "loudnorm=I=-14:TP=-1.5", "-ac", "2", "-ar", "48000", str(clip)], check=True, timeout=300)
     total = round(end - start, 2)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(start), "-t", str(total), "-i", spec["source"], "-vn",
+                    "-af", "loudnorm=I=-14:TP=-1.5", "-ac", "2", "-ar", "48000", str(adir / "clip.wav")], check=True, timeout=300)
+    lv = env_levels(adir / "clip.wav", total)
     segs = spec["segments"]
-    env = mouth_env(clip, total)
-    nframes = int(total * FPS) + 1
+    for i, s in enumerate(segs):
+        s["end"] = segs[i + 1]["start"] if i + 1 < len(segs) else total
+    left = spec.get("left", "krishna")
+    right = "radha" if left == "krishna" else "krishna"
 
-    # ---- face keyframes per character ------------------------------------------------------
+    # ---- shots + positions -----------------------------------------------------------------
+    shots = []
+    for s in segs:
+        dur = s["end"] - s["start"]
+        who = s["who"]
+        shot = s.get("shot") or ("both" if who in ("none", "both") or dur < 2.0 else who)
+        shots.append(shot)
+
+    def pos(shot: str, who: str) -> dict:
+        if shot == "both":
+            w, h = geom(W_BOTH)
+            cx = 290 if who == left else 790
+        else:
+            w, h = geom(W_SOLO)
+            cx = 540
+        return {"left": round(cx - w / 2), "top": BOTTOM - h, "w": w, "h": h, "show": shot in ("both", who)}
+
+    # ---- per-character face keyframes --------------------------------------------------------
     keys = {"radha": [], "krishna": []}
+    placed = {"radha": [], "krishna": []}  # [t, left, top, w, h, show]
     for who in keys:
-        last = None
-        off, period = (1.3, 3.4) if who == "radha" else (2.4, 3.9)
-        for f in range(nframes):
+        P = "rf" if who == "radha" else "kf"
+        last, last_pos = None, None
+        flip = 0
+        for f in range(int(total * FPS)):
             ft = f / FPS
-            seg = next((s for s in segs if s["start"] <= ft < s["end"]), None)
-            talking = bool(seg and seg["who"] in (who, "both") and f < len(env) and env[f])
-            eyes = "open"
-            if seg and seg.get("mood", {}).get(who) == "half":
-                eyes = "half"
-            if eyes == "open" and ft > off and ((ft - off) % period) < 0.13:
+            si = next((i for i, s in enumerate(segs) if s["start"] <= ft < s["end"]), len(segs) - 1)
+            s = segs[si]
+            pz = pos(shots[si], who)
+            pkey = (pz["left"], pz["top"], pz["w"], pz["show"])
+            if pkey != last_pos:
+                placed[who].append([round(ft, 3), pz["left"], pz["top"], pz["w"], pz["h"], pz["show"]])
+                last_pos = pkey
+            mood = (s.get("mood") or {}).get(who, "neutral")
+            eyes, brows, idle_mouth, talk_style = MOODS[mood]
+            talking_seg = s["who"] in (who, "both")
+            level = float(lv[f]) if f < len(lv) else 0.0
+            mouth = idle_mouth
+            if talking_seg and level > 0.28:
+                if talk_style == "grin" and level > 0.6:
+                    mouth = "grin"
+                elif level > 0.75:
+                    mouth = "aa"
+                else:
+                    mouth = "o" if (f // 2) % 3 == 0 else "aa"
+                    if level < 0.45:
+                        mouth = "o"
+            elif mood == "happy" and talking_seg:
+                mouth = "smile"
+            # blink (never on the happy ^^ eyes)
+            if eyes == "open" and ((ft - (1.3 if who == "radha" else 2.4)) % (3.4 if who == "radha" else 3.9)) < 0.13 and ft > 1.0:
                 eyes = "closed"
-            st = (eyes, "open" if talking else "closed")
+            arms = (s.get("arms") or {}).get(who) or ("wave" if (mood == "happy" and talking_seg and False) else "down")
+            tears = mood == "sad" and (s.get("tears") or {}).get(who, False)
+            st = (eyes, brows, mouth, arms, bool(tears))
             if st != last:
                 keys[who].append([round(ft, 3), *st])
                 last = st
-
-    # ---- camera shots ----------------------------------------------------------------------
-    cycle = ["wide", "close", "mid", "close", "wide", "mid"]
-    shots, n = [], 0
-    for s in segs:
-        who = s["who"]
-        kind = s.get("shot")
-        if not kind:
-            kind = "wide" if who in ("both", "none") else cycle[n % len(cycle)]
-            n += 1 if who in ("radha", "krishna") else 0
-        if who in ("both", "none"):
-            kind = "wide"
-        who_t = who if who in ("radha", "krishna") else "radha"
-        hx, hy = head_xy(who_t)
-        bx, by = body_xy(who_t)
-        def clamp(sc, ox, oy, cx, cy, fx, fy):
-            # keep the scene edges off-screen: translation limits for scale sc about (ox, oy)
-            tx = min(max(fx - cx, -(1080 - ox) * (sc - 1)), ox * (sc - 1))
-            ty = min(max(fy - cy, -(1920 - oy) * (sc - 1)), oy * (sc - 1))
-            return {"s": sc, "ox": ox, "oy": oy, "x": tx, "y": ty}
-        if kind == "close":
-            tgt = clamp(2.0, hx, hy, hx, hy, 540, 1030)
-        elif kind == "mid":
-            tgt = clamp(1.55, bx, by - 100, bx, by - 100, 540, 1100)
-        else:
-            tgt = {"s": 1.0, "ox": 540, "oy": 1200, "x": 0, "y": 0}
-        shots.append({"t": round(max(0.0, s["start"] - 0.05), 3), **tgt})
 
     nods = [[s["start"], round(s["end"] - s["start"], 3), s["who"]] for s in segs if s["who"] != "none"]
 
@@ -140,36 +142,39 @@ def build(spec_path: Path) -> None:
     for i, s in enumerate(segs):
         if not s.get("caption"):
             continue
-        cs = max(0.05, round(s["start"] - 0.05, 3))
-        ce = round(min(total, s["end"] + 0.25), 3)
-        caps.append(f'        <div id="cap-{i + 1}" class="clip cap cap-{s["who"]}" data-start="{cs}" data-duration="{round(ce - cs, 3)}" '
+        cs = max(0.05, round(s["start"] - 0.03, 3))
+        ce = round(min(total, s["end"] + 0.15), 3)
+        caps.append(f'      <div id="cap-{i + 1}" class="clip cap cap-{s["who"]}" data-start="{cs}" data-duration="{round(ce - cs, 3)}" '
                     f'data-track-index="5"><span>{s["caption"]}</span></div>')
-    topcap = spec.get("top_caption")
-    topcap_block = ""
-    if topcap:
-        topcap_block = (f'      <div id="topcap" class="clip" data-start="0" data-duration="{total}" data-track-index="9">'
-                        f'<span>{topcap}</span></div>')
+    extra = ""
+    if spec.get("top_caption"):
+        extra += (f'      <div id="topcap" class="clip" data-start="0" data-duration="{total}" data-track-index="9">'
+                  f'<span>{spec["top_caption"]}</span></div>\n')
+    if spec.get("bottom_caption"):
+        extra += (f'      <div id="botcap" class="clip" data-start="0" data-duration="{total}" data-track-index="10">'
+                  f'<span>{spec["bottom_caption"]}</span></div>\n')
 
-    bottom = spec.get("bottom_caption")
-    if bottom:
-        topcap_block += (f'\n      <div id="botcap" class="clip" data-start="0" data-duration="{total}" data-track-index="10">'
-                         f'<span>{bottom}</span></div>')
     import scenes
-    theme = scenes.THEMES[scenes.pick(spec.get("scene"), spec.get("title", proj.name))]
+    base_scene = spec.get("scene", "meadow")
+    scene_names = list(dict.fromkeys([s.get("scene", base_scene) for s in segs]))
+    scene_html, scene_clips = [], []
+    for sn in scene_names:
+        th = scenes.THEMES[sn]
+        scene_html.append(f'<div id="sc-{sn}" class="scene" style="background:{th["sky"]}">{th["back"]}{th["mid"]}</div>')
+        scene_html.append(f'<div id="scf-{sn}" class="scenef">{th["front"]}</div>')
+    seg_scenes = [{"start": s["start"], "scene": s.get("scene", base_scene)} for s in segs]
+
     krishna = (HERE / "characters" / "krishna_full.svg").read_text()
     radha = (HERE / "characters" / "radha_full.svg").read_text()
-    data = {"total": total, "keys": keys, "shots": shots, "nods": nods}
-    html = TEMPLATE.format(
-        sky_css=theme["sky"], scene_back=theme["back"], scene_mid=theme["mid"], scene_front=theme["front"],
-        total=total, watermark=spec.get("watermark", "Made By Sagar Mishra"),
-        scene_over=theme.get("over", ""), cap_top=440 if topcap else 330, shade=theme.get("shade", 0),
-        krishna=krishna, radha=radha, captions="\n".join(caps), extra_blocks=topcap_block,
-        audio=f'      <audio id="vo" class="clip" src="assets/audio/clip.wav" data-start="0" data-duration="{total}" '
-              f'data-track-index="3" data-volume="1"></audio>',
-        data=json.dumps(data), top=CH_TOP, w=CH_W, h=CH_H, lx=POS["radha"], rx=POS["krishna"],
-    )
+    data = {"total": total, "keys": keys, "placed": placed, "nods": nods, "scenes": seg_scenes, "snames": scene_names,
+            "shots": shots, "segs": [[s["start"], s["end"], s["who"]] for s in segs]}
+    html = TEMPLATE.format(total=total, watermark=spec.get("watermark", "Made By Sagar Mishra"),
+                           scenes="\n".join(h for h in scene_html if 'class="scene"' in h),
+                           fronts="\n".join(h for h in scene_html if 'class="scenef"' in h),
+                           krishna=krishna, radha=radha, captions="\n".join(caps), extra=extra,
+                           data=json.dumps(data))
     (proj / "index.html").write_text(html)
-    print(f"built {proj / 'index.html'}  duration={total}s  segments={len(segs)}")
+    print(f"built {proj / 'index.html'} duration={total}s segments={len(segs)} shots={shots}")
 
 
 TEMPLATE = """<!doctype html>
@@ -182,102 +187,103 @@ TEMPLATE = """<!doctype html>
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
       html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #8fd6ff; }}
       #root {{ position: relative; width: 100%; height: 100%; font-family: "Poppins", sans-serif; }}
-      #world {{ position: absolute; inset: 0; transform-origin: 540px 1200px; }}
-      #sky {{ position: absolute; inset: 0; background: {sky_css}; }}
+      #world {{ position: absolute; inset: 0; }}
+      .scene, .scenef {{ position: absolute; inset: 0; opacity: 0; }}
+      .scenef {{ z-index: 5; pointer-events: none; }}
       .bg-svg {{ position: absolute; left: 0; width: 1080px; }}
-      #char-radha, #char-krishna {{ position: absolute; top: {top}px; width: {w}px; height: {h}px; }}
-      #char-radha {{ left: {lx}px; }} #char-krishna {{ left: {rx}px; }}
-      #char-radha svg, #char-krishna svg {{ width: 100%; height: 100%; overflow: visible; }}
-      .cap {{ position: absolute; left: 0; top: {cap_top}px; width: 1080px; padding: 0 100px; text-align: center; z-index: 30; }}
-      .cap span {{
-        display: inline-block; background: #ffffff; color: #141414; font-weight: 700; font-size: 54px;
-        line-height: 1.25; padding: 22px 34px; border-radius: 26px; border: 5px solid #141414;
-        box-shadow: 0 8px 0 rgba(0,0,0,0.18);
-      }}
+      #char-radha, #char-krishna {{ position: absolute; z-index: 3; filter: drop-shadow(0 14px 14px rgba(0,0,0,0.30)); }}
+      #char-radha svg, #char-krishna svg {{ width: 100%; height: 100%; overflow: visible; display: block; }}
+      .cap {{ position: absolute; left: 0; top: 1585px; width: 1080px; padding: 0 90px; text-align: center; z-index: 30; }}
+      .cap span {{ display: inline-block; background: #ffffff; color: #141414; font-weight: 700; font-size: 52px;
+        line-height: 1.25; padding: 16px 32px; border-radius: 26px; border: 5px solid #141414; box-shadow: 0 8px 0 rgba(0,0,0,0.18); }}
       .cap-krishna span {{ background: #dbe9ff; border-color: #2a4a8c; }}
       .cap-radha span {{ background: #ffe3ef; border-color: #a02f5c; }}
       .cap-none span, .cap-both span {{ background: #fff6c8; border-color: #8a6a1a; }}
-      #topcap {{ position: absolute; left: 0; top: 252px; width: 1080px; text-align: center; z-index: 30; }}
-      #topcap span {{ display: inline-block; font-weight: 800; font-size: 40px; color: #ffffff; background: rgba(15, 15, 25, 0.62);
-        padding: 8px 26px; border-radius: 16px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }}
-      #botcap {{ position: absolute; left: 0; top: 1590px; width: 1080px; text-align: center; z-index: 30; }}
-      #botcap span {{ display: inline-block; font-weight: 800; font-size: 46px; color: #ffffff; background: rgba(15,15,25,0.62);
-        padding: 8px 28px; border-radius: 18px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }}
-      #shade {{ position: absolute; inset: -400px; background: rgba(8,10,40,{shade}); pointer-events: none; }}
+      #topcap {{ position: absolute; left: 0; top: 250px; width: 1080px; padding: 0 70px; text-align: center; z-index: 30; }}
+      #topcap span {{ display: inline-block; font-weight: 800; font-size: 46px; line-height: 1.25; color: #ffffff;
+        background: rgba(15, 15, 25, 0.66); padding: 10px 28px; border-radius: 18px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }}
+      #botcap {{ position: absolute; left: 0; top: 400px; width: 1080px; text-align: center; z-index: 29; }}
+      #botcap span {{ display: inline-block; font-weight: 800; font-size: 44px; color: #ffffff; background: rgba(15,15,25,0.66);
+        padding: 6px 26px; border-radius: 18px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }}
       #watermark {{ position: absolute; left: 0; top: 196px; width: 1080px; text-align: center; z-index: 60; }}
-      #watermark span {{
-        display: inline-block; font-weight: 700; font-size: 32px; letter-spacing: 0.04em; color: #ffffff;
-        background: rgba(20, 20, 30, 0.38); padding: 8px 24px; border-radius: 40px;
-        text-shadow: 0 2px 4px rgba(0,0,0,0.45);
-      }}
+      #watermark span {{ display: inline-block; font-weight: 700; font-size: 32px; letter-spacing: 0.04em; color: #ffffff;
+        background: rgba(20, 20, 30, 0.38); padding: 8px 24px; border-radius: 40px; text-shadow: 0 2px 4px rgba(0,0,0,0.45); }}
     </style>
   </head>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="1080" data-height="1920">
       <div id="scene" class="clip" data-start="0" data-duration="{total}" data-track-index="0" data-layout-allow-overlap>
         <div id="world">
-          <div id="sky"></div>
-          {scene_back}
-          {scene_mid}
-          {scene_front}
+{scenes}
           <div id="char-radha">{radha}</div>
           <div id="char-krishna">{krishna}</div>
-          {scene_over}
-          <div id="shade"></div>
+{fronts}
         </div>
       </div>
       <div id="captions" class="clip" data-start="0" data-duration="{total}" data-track-index="2" data-layout-allow-overlap>
 {captions}
       </div>
       <div id="watermark" class="clip" data-start="0" data-duration="{total}" data-track-index="8"><span>{watermark}</span></div>
-{extra_blocks}
-{audio}
+{extra}
+      <audio id="vo" class="clip" src="assets/audio/clip.wav" data-start="0" data-duration="{total}" data-track-index="3" data-volume="1"></audio>
     </div>
     <script>
       const D = {data};
       const tl = gsap.timeline({{ paused: true }});
       const P = {{ radha: "rf", krishna: "kf" }};
+      const SEL = {{ radha: "#char-radha", krishna: "#char-krishna" }};
+      const EYES = ["open", "closed", "happy", "half", "sad", "wide"], BROWS = ["neutral", "up", "sad", "angry"],
+        MOUTH = ["smile", "flat", "aa", "o", "grin", "frown"], ARMS = ["down", "pray", "wave"];
       for (const who of ["radha", "krishna"]) {{
         const p = P[who];
-        for (const [t, eyes, mouth] of D.keys[who]) {{
-          for (const e of ["open", "closed", "half"]) tl.set(`#${{p}}-eyes-${{e}}`, {{ opacity: e === eyes ? 1 : 0 }}, t);
-          for (const m of ["closed", "open"]) tl.set(`#${{p}}-mouth-${{m}}`, {{ opacity: m === mouth ? 1 : 0 }}, t);
+        for (const [t, eyes, brows, mouth, arms, tears] of D.keys[who]) {{
+          for (const e of EYES) tl.set(`#${{p}}-eyes-${{e}}`, {{ opacity: e === eyes ? 1 : 0 }}, t);
+          for (const b of BROWS) if (b !== "neutral") tl.set(`#${{p}}-brows-${{b}}`, {{ opacity: b === brows ? 1 : 0 }}, t);
+          for (const m of MOUTH) tl.set(`#${{p}}-mouth-${{m}}`, {{ opacity: m === mouth ? 1 : 0 }}, t);
+          for (const a of ARMS) tl.set(`#${{p}}-arms-${{a}}`, {{ opacity: a === arms ? 1 : 0 }}, t);
+          tl.set(`#${{p}}-tears`, {{ opacity: tears ? 1 : 0 }}, t);
         }}
+        // placement: cut between shots (no camera zoom), small pop when a character appears
+        let wasShown = false;
+        for (const [t, l, tp, w, h, show] of D.placed[who]) {{
+          tl.set(SEL[who], {{ left: l, top: tp, width: w, height: h, opacity: show ? 1 : 0 }}, t);
+          if (show) tl.fromTo(SEL[who], {{ scale: 0.93, transformOrigin: "50% 100%" }}, {{ scale: 1, duration: 0.22, ease: "back.out(2)" }}, t);
+          wasShown = show;
+        }}
+        // idle breathing
+        const per = who === "radha" ? 2.6 : 3.1;
+        tl.fromTo(`#${{p}}-body`, {{ scaleY: 1 }}, {{ scaleY: 1.012, duration: per / 2, ease: "sine.inOut", yoyo: true, repeat: Math.floor(D.total / per) * 2, transformOrigin: "50% 100%" }}, 0);
       }}
-      // idle breathing
-      const breath = (sel, amt, per, delay) => {{
-        const n = Math.max(1, Math.floor((D.total - delay) / per));
-        tl.fromTo(sel, {{ scaleY: 1 }}, {{ scaleY: amt, duration: per / 2, ease: "sine.inOut", yoyo: true, repeat: n * 2 - 1,
-          transformOrigin: "50% 100%" }}, delay);
-      }};
-      breath("#rf-body", 1.012, 2.6, 0); breath("#kf-body", 1.01, 3.1, 0.4);
-      // head nods / sways while a character speaks
+      // head nods / small sway while a character speaks
       for (const [s, d, who] of D.nods) {{
-        const whos = who === "both" ? ["radha", "krishna"] : [who];
-        for (const w of whos) {{
+        for (const w of who === "both" ? ["radha", "krishna"] : [who]) {{
           const head = `#${{P[w]}}-head`;
           let t = s, dir = w === "radha" ? 1 : -1, i = 0;
           while (t + 0.36 < s + d) {{
-            tl.to(head, {{ rotation: dir * (i % 2 ? 1.6 : 3.4), y: i % 2 ? 0 : -5, duration: 0.36, ease: "sine.inOut",
-              svgOrigin: "200 380" }}, t);
+            tl.to(head, {{ rotation: dir * (i % 2 ? 1.6 : 3.2), y: i % 2 ? 0 : -5, duration: 0.36, ease: "sine.inOut", svgOrigin: "200 380" }}, t);
             t += 0.36; dir *= -1; i++;
           }}
           tl.to(head, {{ rotation: 0, y: 0, duration: 0.25, ease: "sine.out", svgOrigin: "200 380" }}, s + d);
         }}
       }}
-      // clouds drift
-      tl.fromTo("#clouds", {{ x: 0 }}, {{ x: 60, duration: D.total, ease: "none" }}, 0);
-      // camera shots
-      D.shots.forEach((c, i) => {{
-        const vars = {{ scale: c.s, x: c.x, y: c.y, transformOrigin: `${{c.ox}}px ${{c.oy}}px`, duration: i === 0 ? 0.01 : 0.45,
-          ease: "power2.inOut" }};
-        tl.to("#world", vars, c.t);
+      // waving arm
+      for (const who of ["radha", "krishna"]) {{
+        const p = P[who];
+        tl.to(`#${{p}}-wavearm`, {{ rotation: 14, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: Math.floor(D.total / 0.3), svgOrigin: who === "radha" ? "260 450" : "268 440" }}, 0);
+      }}
+      // scenes (cut with the shot, slow drift)
+      D.scenes.forEach((s, i) => {{
+        const end = i + 1 < D.scenes.length ? D.scenes[i + 1].start : D.total;
+        for (const n of D.snames) {{
+          tl.set(`#sc-${{n}}`, {{ opacity: n === s.scene ? 1 : 0 }}, s.start);
+          tl.set(`#scf-${{n}}`, {{ opacity: n === s.scene ? 1 : 0 }}, s.start);
+        }}
+        tl.fromTo(`#sc-${{s.scene}}`, {{ scale: 1.0, transformOrigin: "50% 60%" }}, {{ scale: 1.05, duration: end - s.start, ease: "none" }}, s.start);
       }});
-      // captions pop in
+      tl.fromTo("#clouds", {{ x: 0 }}, {{ x: 50, duration: D.total, ease: "none" }}, 0);
       document.querySelectorAll(".cap").forEach((el) => {{
         const s = parseFloat(el.dataset.start);
-        tl.fromTo(el.querySelector("span"), {{ scale: 0.7, opacity: 0 }}, {{ scale: 1, opacity: 1, duration: 0.22,
-          ease: "back.out(2.2)" }}, s);
+        tl.fromTo(el.querySelector("span"), {{ scale: 0.7, opacity: 0 }}, {{ scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.2)" }}, s);
       }});
       window.__timelines["main"] = tl;
       tl.seek(0);
