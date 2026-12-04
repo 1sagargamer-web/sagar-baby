@@ -1,0 +1,21 @@
+# Channel: Papa Ki Auto (100 Days Challenge)
+
+Owner: Sagar Mishra. Talk in simple Hinglish. This channel is SEPARATE from the Bhagwan + Sagar channel
+(`../../CLAUDE.md`). Never change that channel's files/style. Shared tools live in `../../scripts/`,
+`../../.agents/skills/`, `../../models/`, `../../sfx/`; to change a shared script add a new flag/option only.
+
+## Story (REAL, so honest)
+Sagar's papa has no auto. Sagar is raising Rs 3,00,000 in 100 days (internet support) to buy papa an auto and make papa happy.
+Emotional tone, but never fake. **All amounts, supporter names and counts come ONLY from Sagar each evening. Never invent,
+round up or add numbers/names.** Nothing is uploaded anywhere by Claude; Claude only delivers the mp4 to Sagar.
+
+## Format
+- 1080x1920 vertical, 30 fps, 35-60 s, one continuous shot, one cartoon character (Sagar's own), no watermark.
+- See `Reference/my-style.md` for layout, captions, music, voice. Read it before every video.
+- Builder: `../../scripts/make_challenge.py` (to be written), project in `projects/dayNN/` with `data.json`.
+- Exports: `Export/dayNN-v1.mp4`, never overwrite (v2, v3...).
+- QR: `assets/qr.jpg` (Sagar's real UPI QR, gitignored). Use the image as given, never regenerate it.
+
+## Daily input from Sagar (evening)
+Day number, total collected today, total so far, top 3 (name + amount), number of other supporters (+names if given),
+tomorrow's mini challenge, anything emotional to say.

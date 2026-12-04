@@ -1,0 +1,10 @@
+# private: raw footage, recordings, UPI QR, big exports
+Raw/*
+!Raw/.gitkeep
+Export/*
+!Export/.gitkeep
+voices/*private*
+assets/qr.jpg
+Reference/*.mp4
+projects/*/assets/audio/
+Reference/art-style-ref-*.jpg
