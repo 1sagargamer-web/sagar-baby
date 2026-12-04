@@ -33,3 +33,10 @@ Music: own synth `voices/make_music.py` (warm, hopeful). GSAP is vendored in `as
 Daily build: write `projects/dayNN/data.json`, run the two voice steps, `python3 scripts/make_challenge.py channels/papa-ki-auto/projects/dayNN`,
 then in that folder `check`, `snapshot`, `render --quality looks --fps 30 -o ../../Export/dayNN-v1.mp4`.
 Day 1 built (v1). Beats for Day 2+ (podium, supporters, battle, totals) still to be added to make_challenge.py.
+
+## UPDATE (Sagar, 4 Dec): VOICE = Sagar's OWN recording; MUSIC = SAD
+- The AI girl voice was rejected. The owner now records every line herself (script in `Reference/day01-script-recording.md`,
+  with how to say each line). Recordings go in `Raw/` (gitignored, private: never commit, upload or share).
+- Pick the best take per line (`../../scripts/pick_takes.py` or Whisper scoring), clean/trim, tell her the scores, and update
+  each line's `hi`/`cap` in `data.json` to the words she actually said.
+- Background music is now SAD (slow minor piano + strings): `voices/make_music.py ... --mood sad --bpm 62`. Keep the voice on top (music about 14 dB under it).
