@@ -166,7 +166,8 @@ def build(spec_path: Path) -> None:
 
     krishna = (HERE / "characters" / "krishna_full.svg").read_text()
     radha = (HERE / "characters" / "radha_full.svg").read_text()
-    data = {"total": total, "keys": keys, "placed": placed, "nods": nods, "scenes": seg_scenes, "snames": scene_names,
+    moves = spec.get("moves", [])
+    data = {"moves": moves, "total": total, "keys": keys, "placed": placed, "nods": nods, "scenes": seg_scenes, "snames": scene_names,
             "shots": shots, "segs": [[s["start"], s["end"], s["who"]] for s in segs]}
     html = TEMPLATE.format(total=total, watermark=spec.get("watermark", "Made By Sagar Mishra"),
                            scenes="\n".join(h for h in scene_html if 'class="scene"' in h),
@@ -199,15 +200,17 @@ TEMPLATE = """<!doctype html>
       .cap-krishna span {{ background: #dbe9ff; border-color: #2a4a8c; }}
       .cap-radha span {{ background: #ffe3ef; border-color: #a02f5c; }}
       .cap-none span, .cap-both span {{ background: #fff6c8; border-color: #8a6a1a; }}
-      #topcap {{ position: absolute; left: 0; top: 250px; width: 1080px; padding: 0 70px; text-align: center; z-index: 30; }}
-      #topcap span {{ display: inline-block; font-weight: 800; font-size: 46px; line-height: 1.25; color: #ffffff;
-        background: rgba(15, 15, 25, 0.66); padding: 10px 28px; border-radius: 18px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }}
-      #botcap {{ position: absolute; left: 0; top: 400px; width: 1080px; text-align: center; z-index: 29; }}
-      #botcap span {{ display: inline-block; font-weight: 800; font-size: 44px; color: #ffffff; background: rgba(15,15,25,0.66);
-        padding: 6px 26px; border-radius: 18px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }}
-      #watermark {{ position: absolute; left: 0; top: 196px; width: 1080px; text-align: center; z-index: 60; }}
-      #watermark span {{ display: inline-block; font-weight: 700; font-size: 32px; letter-spacing: 0.04em; color: #ffffff;
-        background: rgba(20, 20, 30, 0.38); padding: 8px 24px; border-radius: 40px; text-shadow: 0 2px 4px rgba(0,0,0,0.45); }}
+      #topcap {{ position: absolute; left: 0; top: 262px; width: 1080px; padding: 0 56px; text-align: center; z-index: 30; }}
+      #topcap span {{ display: inline-block; font-weight: 800; font-size: 56px; line-height: 1.22; letter-spacing: 0.01em; color: #ffffff;
+        padding: 22px 38px 24px; border-radius: 34px;
+        background: linear-gradient(135deg, rgba(20,16,40,0.82), rgba(60,24,70,0.78));
+        border: 3px solid rgba(255, 214, 102, 0.9); box-shadow: 0 10px 30px rgba(0,0,0,0.35), inset 0 0 0 2px rgba(255,255,255,0.08);
+        text-shadow: 0 3px 8px rgba(0,0,0,0.55); }}
+      #topcap b {{ color: #ffd666; font-weight: 800; }}
+      #watermark {{ position: absolute; left: 34px; top: 176px; z-index: 60; }}
+      #watermark span {{ display: inline-block; font-weight: 700; font-size: 27px; letter-spacing: 0.06em; color: #ffffff;
+        background: linear-gradient(135deg, rgba(20,16,40,0.55), rgba(60,24,70,0.5)); border: 2px solid rgba(255,214,102,0.7);
+        padding: 7px 20px; border-radius: 40px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }}
     </style>
   </head>
   <body>
@@ -265,6 +268,12 @@ TEMPLATE = """<!doctype html>
           }}
           tl.to(head, {{ rotation: 0, y: 0, duration: 0.25, ease: "sine.out", svgOrigin: "200 380" }}, s + d);
         }}
+      }}
+      // walk-outs: slide out of frame with a little walking bob
+      for (const m of D.moves) {{
+        tl.to(SEL[m.who], {{ x: m.dx, duration: m.dur, ease: "power1.in" }}, m.at);
+        tl.to(SEL[m.who], {{ y: -18, duration: 0.22, ease: "sine.inOut", yoyo: true, repeat: Math.floor(m.dur / 0.22) - 1 }}, m.at);
+        tl.set(SEL[m.who], {{ x: 0, y: 0 }}, m.at + m.dur + 0.01);
       }}
       // waving arm
       for (const who of ["radha", "krishna"]) {{
