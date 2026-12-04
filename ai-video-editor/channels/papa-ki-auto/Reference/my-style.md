@@ -24,21 +24,7 @@ lines/jokes or music. Art-style inspiration pics (cute chibi look, big shiny eye
 Day 1 (intro) is different: story of papa, goal Rs 3,00,000 in 100 days, "Rs 1 bhi do = naam kal ki video mein",
 "top par crown", QR, "kal milte hain Day 2".
 
-## Voice
-- Male, realistic, natural Hindi/Hinglish, warm and emotional; ONE fixed voice for every video (not Sagar's voice).
-- 2-3 options are made and Sagar chooses; chosen reference saved in `voices/` and never changed.
-
-## Captions / text language
-- Hinglish in Roman letters, short, same words as the voice. Money always as "Rs"/rupee sign with Indian commas.
-
-## Sound
-- Reference-like: light upbeat background music under the voice (original, synthesised), pop/ding/whoosh/confetti sfx on
-  each graphic. Loudness about -14 LUFS, music never covers the voice.
-
-## Hard rules
-- Real data only (from Sagar). No invented amounts/names. No watermark. No uploading by Claude. Versions v1, v2, never overwrite.
-
-## UPDATE 4 Dec (final rules, see CLAUDE.md "ALL RULES")
-- Voice: Sagar's own recording, sped up 1.1x. Music: sad piano/strings. Mix: voice 1, music 0.22, sfx x0.45 (voice always clearly loudest).
-- Character: girl v3 (`characters/girl3.py`). Safe layout: top block above y430, captions y~1325.
-- Final loudness -14 LUFS, peak <= -1.5 dB.
+## Voice, sound, rules
+All voice, speed, music, mix, loudness and layout rules are ONLY in `../CLAUDE.md` ("ALL RULES"). Do not duplicate them here.
+- Captions: Hinglish in Roman letters, short, same words as the voice. Money as "Rs" with Indian commas.
+- Hard rules: real data only, no watermark, no upload, versions never overwritten.

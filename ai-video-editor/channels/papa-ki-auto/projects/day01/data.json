@@ -6,21 +6,6 @@
   "next_day": 2,
   "lines": [
     {
-      "id": 1,
-      "hi": "ये है डे वन।",
-      "cap": [
-        "Ye hai",
-        "DAY 1!"
-      ],
-      "face": {
-        "eyes": "star",
-        "mouth": "grin",
-        "brows": "up",
-        "arms": "cheer"
-      },
-      "beat": "title"
-    },
-    {
       "id": 2,
       "hi": "कभी मेरे पापा के पास अपना ऑटो था... लेकिन आज नहीं है।",
       "cap": [

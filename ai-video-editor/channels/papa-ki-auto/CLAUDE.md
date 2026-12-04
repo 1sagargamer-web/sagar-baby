@@ -20,28 +20,24 @@ round up or add numbers/names.** Nothing is uploaded anywhere by Claude; Claude 
 Day number, total collected today, total so far, top 3 (name + amount), number of other supporters (+names if given),
 tomorrow's mini challenge, anything emotional to say.
 
-## Character (FINAL, chosen by Sagar)
-`characters/girl3.py` = girl v3 (pink kurti, pigtails with bows, side-swept bangs, jhumka, bindi). Use ONLY this in every video; never change the design.
-Older boy/girl/Krishna versions were NOT chosen; history only. Parts: `eyes_svg`, `mouth_svg`, `brows_svg`, arms, tears, sweat, blush.
+## ALL RULES (final, 4 Dec; older notes were deleted, only these count)
+1. VOICE = Sagar's OWN original recording, nothing added: no echo, no effects, no AI voice, no extra words. Raw file in `Raw/`
+   (gitignored, private, never commit/upload/share).
+2. START: no greeting and no "Ye hai Day N". Video starts straight with "Kabhi mere papa ke paas apna auto tha..." (the top block already shows DAY N).
+3. SPEED: only a TINY speed-up, `rubberband tempo=1.04` (formant preserved), on the whole take at once (never line by line, else it sounds cut).
+   If Sagar says it sounds bad, use tempo 1.0 (no speed change). Only level-normalise (loudnorm -14), nothing else on the voice.
+4. CUTS: cut lines in the middle of the natural pauses (fade 0.03/0.05, no silence trimming, GAP 0). Old line files go to `assets/audio/orig-vN/`.
+5. MIX: voice_volume 1, music_volume 0.22, sfx_gain 0.45. Voice must always be clearly loudest. Lower music/sfx first if voice feels low.
+6. MUSIC = SAD (slow minor piano + strings, no drums): `voices/make_music.py --mood sad --bpm 62`.
+7. LOUDNESS: final mp4 -14 LUFS, peak <= -1.5 dB. Tell Sagar duration + LUFS every time.
+8. VERSIONS: `Export/dayNN-vK.mp4`, never overwrite. Commit + push to `claude/busy-curie-wl53b0` (no recordings, QR, mp4 in git).
+9. DATA: numbers/names only from Sagar. Captions = words she actually said (2-line Hinglish).
+10. QR: only the QR image, no name, end card. No watermark. Nothing uploaded anywhere; only deliver the mp4 to Sagar.
+11. LAYOUT: top block (hashtag, DAY N, progress bar, amount/goal) above y430, character in middle, captions y~1325, clear of bottom 15%.
+12. HONEST: Claude cannot hear audio; say what could not be checked. Answer "kitna hua" with done/remaining/time.
+13. BUILD: `python3 scripts/make_challenge.py channels/papa-ki-auto/projects/dayNN`, then `check`, `snapshot`, `render --quality looks --fps 30`, then `loudnorm`.
+14. Talk in simple Hinglish. Never touch the first (Bhagwan + Sagar) channel.
 
-## ALL RULES (final, 4 Dec) - follow in every video
-1. VOICE = Sagar's OWN recording (never AI voice). Raw file goes in `Raw/` (gitignored, private, never commit/upload/share).
-   NO greeting: never start with "hello / namaste / doston"; first words are straight the point ("Ye hai Day N").
-   Process the WHOLE recording once (not line by line, else it sounds cut): highpass 80, rubberband tempo 1.08 (formant preserved),
-   light compressor, tiny room echo, loudnorm -14. Only then cut at the middle of the pauses between lines (fade 0.03/0.05,
-   no silence trimming, GAP 0 so the natural pauses stay). Keep old line files in `assets/audio/orig-vN/`. Keep her own voice, never AI.
-2. MIX (voice must be clearly on top): voice `voice_volume` 1; music `music_volume` 0.22 (about 18 dB under voice);
-   sfx `sfx_gain` 0.45 (sfx always well below voice). Never raise music/sfx without Sagar asking. If she says voice is low, lower music/sfx first.
-3. MUSIC = SAD (slow minor piano + strings, no drums): `voices/make_music.py --mood sad --bpm 62`.
-4. LOUDNESS: final mp4 normalised to -14 LUFS, peak <= -1.5 dB. Report duration + LUFS to Sagar every time.
-5. VERSIONS: `Export/dayNN-vK.mp4`, never overwrite. Commit + push to `claude/busy-curie-wl53b0` (no recordings, QR, mp4 in git).
-6. DATA: numbers/names only from Sagar. Captions = words she actually said (2-line Hinglish). No invented facts.
-7. QR: only the QR image (no name), end card. No watermark. Nothing uploaded anywhere; only deliver mp4 to Sagar.
-8. LAYOUT: top block (hashtag, big DAY N, progress bar, amount/goal) y<=430, character in middle, captions at y~1325, away from bottom 15%.
-9. Be honest: Claude cannot hear audio; say what could not be checked (pronunciation, sync). Answer "kitna hua" with done/remaining/time.
-10. Build: `python3 ../../scripts/make_challenge.py channels/papa-ki-auto/projects/dayNN`, then `check`, `snapshot`, `render --quality looks --fps 30`, then `loudnorm`.
-11. Talk in simple Hinglish. Never touch the first (Bhagwan + Sagar) channel.
-
-## Daily build notes
-GSAP is vendored in `assets/gsap.min.js`. Day 1 built (v1 AI voice, v2 own voice, v3 faster + louder voice, v4 smooth whole-take voice, no greeting).
-Beats for Day 2+ (podium, supporters, battle, totals) still to be added to make_challenge.py.
+Character: `characters/girl3.py` (girl v3, FINAL). GSAP vendored in `assets/gsap.min.js`.
+Day 1 exports: v1 AI voice, v2 own voice, v3 faster/louder, v4 smooth, v5 starts at "Kabhi", tiny speed-up.
+Day 2+ beats (podium, supporters, battle, totals) still to be added to make_challenge.py.
