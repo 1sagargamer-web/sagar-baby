@@ -1,130 +1,25 @@
 {
- "title": "duo1-car-faceoff",
- "source": "/root/.claude/uploads/ab0f2ed2-ddd6-567f-8063-3c1079e3de33/95f6bafd-6095688079228543166.mp4",
- "start": 0,
- "end": 30,
- "scene": "meadow",
- "left": "krishna",
- "top_caption": "Chat par <b>badi badi baatein</b> karne ke baad…",
- "moves": [
-  {
-   "who": "krishna",
-   "at": 24.3,
-   "dur": 2.4,
-   "dx": -700
-  }
- ],
- "segments": [
-  {
-   "start": 0.0,
-   "who": "none",
-   "shot": "both",
-   "caption": "",
-   "mood": {
-    "radha": "smug",
-    "krishna": "neutral"
-   }
-  },
-  {
-   "start": 1.0,
-   "who": "radha",
-   "shot": "both",
-   "caption": "Karo na, karo na...",
-   "mood": {
-    "radha": "sad",
-    "krishna": "smug"
-   }
-  },
-  {
-   "start": 4.1,
-   "who": "radha",
-   "shot": "both",
-   "caption": "Chat mein to bahut bol liye, ab vocal karo na",
-   "mood": {
-    "radha": "angry",
-    "krishna": "smug"
-   },
-   "arms": {
-    "radha": "wave"
-   }
-  },
-  {
-   "start": 9.6,
-   "who": "krishna",
-   "shot": "both",
-   "caption": "Hello?",
-   "mood": {
-    "krishna": "shock",
-    "radha": "angry"
-   }
-  },
-  {
-   "start": 10.8,
-   "who": "radha",
-   "shot": "both",
-   "caption": "Kya?",
-   "mood": {
-    "radha": "shock",
-    "krishna": "neutral"
-   }
-  },
-  {
-   "start": 11.5,
-   "who": "krishna",
-   "shot": "both",
-   "caption": "Haan mummy",
-   "mood": {
-    "krishna": "happy",
-    "radha": "angry"
-   }
-  },
-  {
-   "start": 12.5,
-   "who": "krishna",
-   "shot": "both",
-   "caption": "Haan mummy, pyaaz le raha hu mummy",
-   "mood": {
-    "krishna": "happy",
-    "radha": "angry"
-   },
-   "arms": {
-    "krishna": "wave"
-   }
-  },
-  {
-   "start": 18.0,
-   "who": "krishna",
-   "shot": "both",
-   "caption": "Lauki bhi le raha hu mummy",
-   "mood": {
-    "krishna": "happy",
-    "radha": "smug"
-   },
-   "arms": {
-    "krishna": "wave"
-   }
-  },
-  {
-   "start": 22.0,
-   "who": "radha",
-   "shot": "both",
-   "caption": "Mummy ne saaman mangaya... mummy laya, mummy laya",
-   "mood": {
-    "radha": "smug",
-    "krishna": "sad"
-   }
-  },
-  {
-   "start": 26.8,
-   "who": "radha",
-   "shot": "radha",
-   "caption": "Mummy laya, mummy laya...",
-   "mood": {
-    "radha": "angry"
-   },
-   "arms": {
-    "radha": "wave"
-   }
-  }
- ]
+  "title": "duo1-car-faceoff",
+  "source": "/root/.claude/uploads/ab0f2ed2-ddd6-567f-8063-3c1079e3de33/95f6bafd-6095688079228543166.mp4",
+  "start": 0, "end": 30,
+  "scene": "meadow", "left": "krishna",
+  "top_caption": "Chat par <b>badi badi baatein</b> karne ke baad…",
+  "moves": [{"who": "krishna", "at": 24.3, "dur": 2.4, "dx": -700}],
+  "segments": [
+    {"start": 0.0,  "who": "none",    "shot": "both", "caption": "", "mood": {"radha": "smug", "krishna": "neutral"}},
+    {"start": 1.0,  "who": "radha",   "shot": "both", "caption": "", "mood": {"radha": "sad", "krishna": "smug"}},
+    {"start": 1.7,  "who": "none",    "shot": "both", "caption": "", "mood": {"radha": "sad", "krishna": "smug"}},
+    {"start": 2.4,  "who": "radha",   "shot": "both", "caption": "Karo, karo na...", "mood": {"radha": "sad", "krishna": "smug"}},
+    {"start": 3.9,  "who": "radha",   "shot": "both", "caption": "Chat mein to bahut bhool liye...", "mood": {"radha": "angry", "krishna": "smug"}, "arms": {"radha": "wave"}},
+    {"start": 6.6,  "who": "krishna", "shot": "both", "caption": "Kar dunga vocal na... karo", "mood": {"krishna": "neutral", "radha": "angry"}},
+    {"start": 9.6,  "who": "krishna", "shot": "both", "caption": "Hello?", "mood": {"krishna": "shock", "radha": "smug"}},
+    {"start": 10.5, "who": "krishna", "shot": "both", "caption": "Kya? Haan mummy", "mood": {"krishna": "happy", "radha": "angry"}},
+    {"start": 11.9, "who": "radha",   "shot": "both", "caption": "", "mood": {"radha": "angry", "krishna": "happy"}},
+    {"start": 12.5, "who": "krishna", "shot": "both", "caption": "Haan mummy, pyaaz le raha hu mummy", "mood": {"krishna": "happy", "radha": "angry"}, "arms": {"krishna": "wave"}},
+    {"start": 18.0, "who": "krishna", "shot": "both", "caption": "Lauki bhi le raha hu mummy", "mood": {"krishna": "happy", "radha": "smug"}, "arms": {"krishna": "wave"}},
+    {"start": 20.6, "who": "radha",   "shot": "both", "caption": "Jab mera phone tha ye...", "mood": {"radha": "sad", "krishna": "happy"}},
+    {"start": 21.7, "who": "none",    "shot": "both", "caption": "", "mood": {"radha": "sad", "krishna": "neutral"}},
+    {"start": 22.5, "who": "krishna", "shot": "both", "caption": "Mummy ne saaman mangaya... mummy laya, mummy laya", "mood": {"krishna": "smug", "radha": "sad"}},
+    {"start": 26.9, "who": "radha",   "shot": "radha", "caption": "Gaadi tumhare jaa kar...", "mood": {"radha": "angry"}, "arms": {"radha": "wave"}}
+  ]
 }
