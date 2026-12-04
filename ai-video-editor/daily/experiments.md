@@ -14,6 +14,8 @@ Best earlier: Sunday Night 1558, Almari Full 1218, Paper ke baad Roll Number 116
 | NnGA4497CuM Chat Par Badi Baatein (duo1) | 5 Dec 11:00 IST | 22 | keyword first: "Radha Krishna Cartoon Comedy" | long, keyword-rich (3 lines + 6 hashtags) | 12 cartoon-focused |
 | QZRW0z4sJGY Valentine Day Pe Gift (duo2) | 5 Dec 18:00 IST | 22 | "Krishna Cartoon" + topic | short (1 line + 4 hashtags) | 8 mixed |
 
+Thumbnail styles (Sagar 5 Dec: experiment on thumbnails too): T1 = big outlined 2-line text at the top (duo1 NnGA4497CuM); T2 = red banner with gold edges at the bottom, text 'GIFT MILA? / DORAEMON!' (duo2 QZRW0z4sJGY). Next: T3 = no text, only big faces; T4 = question + arrow; one new style per video.
+
 Next videos: try category 24 for one, 1 (Film & Animation) for another, titles in Devanagari vs Roman, long vs short description, with/without trend keyword.
 
 ## Results
