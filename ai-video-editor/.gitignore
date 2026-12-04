@@ -28,3 +28,4 @@ voices/sagar*
 
 # meme clips belong to other people: never in the public repo
 projects/*/assets/meme/
+.venv-parler/
