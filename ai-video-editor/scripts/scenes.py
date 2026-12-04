@@ -175,24 +175,34 @@ THEMES["exam_hall"] = dict(
 )
 
 THEMES["car"] = dict(
-    shade=0.1,
-    sky="linear-gradient(#0b1030 0%, #1a2150 40%, #26244a 70%)",
+    shade=0.08,
+    sky="linear-gradient(#070b24 0%, #141a44 45%, #241f40 75%)",
     back="""<svg class="bg-svg" id="clouds" style="top:0px;height:1500px" viewBox="0 0 1080 1500">
-<rect width="1080" height="1500" fill="#1c1a2e"/>
-<rect x="60" y="300" width="960" height="420" rx="30" fill="#0e1a3c" stroke="#2a2840" stroke-width="18"/>
-<g opacity="0.9"><circle cx="160" cy="560" r="26" fill="#ffb347"/><circle cx="280" cy="520" r="18" fill="#ff6b6b"/><circle cx="420" cy="580" r="30" fill="#ffe27a"/>
-<circle cx="600" cy="540" r="20" fill="#7fd1ff"/><circle cx="760" cy="590" r="28" fill="#ffb347"/><circle cx="900" cy="530" r="22" fill="#ff6b6b"/></g>
-<path d="M60 640 H1020 V700 H60 Z" fill="#14122a" opacity="0.7"/>
-<rect x="400" y="170" width="280" height="40" rx="20" fill="#fff6d0"/>
-<ellipse cx="540" cy="215" rx="260" ry="60" fill="#fff6d0" opacity="0.25"/>
-<rect x="0" y="760" width="1080" height="740" fill="#2a1d1f"/>
-<rect x="30" y="820" width="1020" height="720" rx="60" fill="#5b3a2b"/>
-<g stroke="#4a2f22" stroke-width="6"><path d="M360 840 V1500 M720 840 V1500"/></g></svg>""",
+<defs>
+<linearGradient id="car-win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1238"/><stop offset="1" stop-color="#2b2a63"/></linearGradient>
+<linearGradient id="car-seat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4d37"/><stop offset="1" stop-color="#4a2c20"/></linearGradient>
+<radialGradient id="car-dome" cx="0.5" cy="0" r="1"><stop offset="0" stop-color="#fff2c0" stop-opacity="0.75"/><stop offset="1" stop-color="#fff2c0" stop-opacity="0"/></radialGradient>
+<filter id="car-blur"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="1080" height="1500" fill="#1a1530"/>
+<rect x="70" y="280" width="940" height="460" rx="40" fill="url(#car-win)" stroke="#2c2744" stroke-width="22"/>
+<g filter="url(#car-blur)" opacity="0.95">
+<circle cx="150" cy="590" r="34" fill="#ffb347"/><circle cx="270" cy="540" r="24" fill="#ff6b6b"/><circle cx="400" cy="610" r="40" fill="#ffe27a"/>
+<circle cx="560" cy="560" r="28" fill="#7fd1ff"/><circle cx="700" cy="620" r="38" fill="#ffb347"/><circle cx="850" cy="550" r="30" fill="#ff6b6b"/>
+<circle cx="950" cy="610" r="26" fill="#9ef0b4"/></g>
+<path d="M70 690 H1010 V740 H70Z" fill="#0d0a1e" opacity="0.8"/>
+<path d="M300 150 H780 L900 700 H180 Z" fill="url(#car-dome)"/>
+<rect x="400" y="160" width="280" height="44" rx="22" fill="#fff6d0"/>
+<rect x="0" y="760" width="1080" height="740" fill="#2a1d24"/>
+<rect x="30" y="800" width="1020" height="700" rx="70" fill="url(#car-seat)"/>
+<g stroke="#3a2118" stroke-width="7" opacity="0.8"><path d="M360 830 V1500 M720 830 V1500"/></g>
+<g fill="#fff" opacity="0.07"><ellipse cx="200" cy="1000" rx="110" ry="260"/><ellipse cx="880" cy="1000" rx="110" ry="260"/></g></svg>""",
     mid="",
     front="",
     over="""<svg class="bg-svg" style="top:1430px;height:490px" viewBox="0 0 1080 490">
-<rect x="0" y="40" width="1080" height="450" fill="#6a4332"/><rect x="0" y="40" width="1080" height="46" rx="20" fill="#7d5139"/>
-<g stroke="#563626" stroke-width="6"><path d="M360 86 V490 M720 86 V490"/></g></svg>""",
+<defs><linearGradient id="car-cush" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a40"/><stop offset="1" stop-color="#55331f"/></linearGradient></defs>
+<rect x="0" y="40" width="1080" height="450" fill="url(#car-cush)"/><rect x="0" y="40" width="1080" height="48" rx="22" fill="#9a6849"/>
+<g stroke="#4a2c1c" stroke-width="7"><path d="M360 88 V490 M720 88 V490"/></g></svg>""",
 )
 
 KRISHNA_ORDER = ["vrindavan", "gokul", "yamuna", "govardhan", "temple", "park"]

@@ -1,4 +1,10 @@
 <svg id="kf" viewBox="0 0 400 760" xmlns="http://www.w3.org/2000/svg">
+<defs>
+    <radialGradient id="kf-face-g" cx="0.5" cy="0.38" r="0.7"><stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#1a1030" stop-opacity="0.28"/></radialGradient>
+    <linearGradient id="kf-body-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0.18"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <filter id="kf-soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <!-- shade-g -->
   <!-- Krishna ji, full-body chibi (original art for this channel). Ids: kf-body, kf-head, kf-eyes-(open|closed|half),
        kf-mouth-(closed|open) -->
   <ellipse cx="200" cy="738" rx="105" ry="14" fill="#000" opacity="0.22"/>
@@ -21,6 +27,7 @@
     <rect x="262" y="452" width="26" height="12" rx="5" fill="#ffd94d" transform="rotate(30 275 458)"/>
     <rect x="86" y="505" width="28" height="9" rx="4" fill="#ffd94d"/><rect x="286" y="505" width="28" height="9" rx="4" fill="#ffd94d"/>
   </g>
+  <rect x="60" y="420" width="280" height="300" fill="url(#kf-body-g)" opacity="0.5" pointer-events="none"/>
   <g id="kf-head">
     <!-- ears + earrings -->
     <circle cx="52" cy="285" r="26" fill="#5a8fdc"/><circle cx="348" cy="285" r="26" fill="#5a8fdc"/>
@@ -40,6 +47,9 @@
     <circle cx="200" cy="200" r="5" fill="#ffd0d0"/>
     <!-- blush -->
     <ellipse cx="108" cy="318" rx="42" ry="30" fill="#e8587a" opacity="0.65"/><ellipse cx="292" cy="318" rx="42" ry="30" fill="#e8587a" opacity="0.65"/>
+    <ellipse cx="200" cy="275" rx="150" ry="140" fill="url(#kf-face-g)" pointer-events="none"/>
+    <path d="M110 160 Q200 128 290 160" stroke="#fff" stroke-opacity="0.35" stroke-width="12" fill="none" stroke-linecap="round" filter="url(#kf-soft)"/>
+    <ellipse cx="200" cy="395" rx="70" ry="10" fill="#000" opacity="0.10" filter="url(#kf-soft)"/>
     <!-- eyes -->
     <g id="kf-eyes-open">
       <ellipse cx="140" cy="275" rx="30" ry="38" fill="#14141c"/><ellipse cx="260" cy="275" rx="30" ry="38" fill="#14141c"/>
