@@ -24,7 +24,7 @@ CH = HERE / "channels" / "papa-ki-auto"
 sys.path.insert(0, str(CH / "characters"))
 from girl3 import girl_svg  # noqa: E402  (final character: girl v3)
 
-GAP, LEAD, TAIL = 0.38, 0.45, 1.7
+GAP, LEAD, TAIL = 0.0, 0.3, 1.7
 INR = lambda n: "₹" + format(int(n), ",") if int(n) < 1000 else "₹" + _indian(int(n))
 
 

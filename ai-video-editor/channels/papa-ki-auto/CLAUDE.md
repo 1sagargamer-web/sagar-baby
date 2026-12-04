@@ -26,8 +26,10 @@ Older boy/girl/Krishna versions were NOT chosen; history only. Parts: `eyes_svg`
 
 ## ALL RULES (final, 4 Dec) - follow in every video
 1. VOICE = Sagar's OWN recording (never AI voice). Raw file goes in `Raw/` (gitignored, private, never commit/upload/share).
-   Cut at word gaps with `voices/split_lines.py`, then speed up to 1.1x (pitch kept): `rubberband=tempo=1.1`, normalise each line
-   to about -14 LUFS, keep originals in `assets/audio/orig-v2/` style backup folder. Sagar finds her natural speed slow, so ALWAYS 1.1x.
+   NO greeting: never start with "hello / namaste / doston"; first words are straight the point ("Ye hai Day N").
+   Process the WHOLE recording once (not line by line, else it sounds cut): highpass 80, rubberband tempo 1.08 (formant preserved),
+   light compressor, tiny room echo, loudnorm -14. Only then cut at the middle of the pauses between lines (fade 0.03/0.05,
+   no silence trimming, GAP 0 so the natural pauses stay). Keep old line files in `assets/audio/orig-vN/`. Keep her own voice, never AI.
 2. MIX (voice must be clearly on top): voice `voice_volume` 1; music `music_volume` 0.22 (about 18 dB under voice);
    sfx `sfx_gain` 0.45 (sfx always well below voice). Never raise music/sfx without Sagar asking. If she says voice is low, lower music/sfx first.
 3. MUSIC = SAD (slow minor piano + strings, no drums): `voices/make_music.py --mood sad --bpm 62`.
@@ -41,5 +43,5 @@ Older boy/girl/Krishna versions were NOT chosen; history only. Parts: `eyes_svg`
 11. Talk in simple Hinglish. Never touch the first (Bhagwan + Sagar) channel.
 
 ## Daily build notes
-GSAP is vendored in `assets/gsap.min.js`. Day 1 built (v1 AI voice, v2 own voice, v3 faster + louder voice).
+GSAP is vendored in `assets/gsap.min.js`. Day 1 built (v1 AI voice, v2 own voice, v3 faster + louder voice, v4 smooth whole-take voice, no greeting).
 Beats for Day 2+ (podium, supporters, battle, totals) still to be added to make_challenge.py.
