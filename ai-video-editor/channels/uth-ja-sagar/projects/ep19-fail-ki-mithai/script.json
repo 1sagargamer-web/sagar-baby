@@ -6,7 +6,7 @@
     "emoji": "🍬"
   },
   "watermark": "Made By Sagar Mishra",
-  "allow_clone": false,
+  "allow_clone": true,
   "lines": [
     {
       "hi": "मेरे फ़ेल होने पर पापा मिठाई क्यों लाए? मुझे आज तक वो दिन याद है।",
