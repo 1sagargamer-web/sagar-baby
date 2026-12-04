@@ -107,3 +107,7 @@ Already made (do not repeat these topics):
 ## 2026-12-04
 - Check: 16 videos public, channel total 45 views, 0 subscribers. Ep06 30 views; Ep09 4; Ep12 4; rest 0-3. Sagar has not answered for 3 days; tasks keep running as announced ("rok do" pauses them).
 - Run 1 done (08:30 IST). Video B (today 18:00): Ep18 "Purana Dost". Video A (tomorrow Sat 08:00): Ep19 "Fail Ki Mithai". Waiting for recordings until 12:10 IST.
+- Run 2 done (12:10 IST start, 4 Dec). No recordings, clone (option A), synthetic flag sent.
+- Ep18 "Purana Dost" (video B): YouTube id wlSkfQfHHY8, scheduled today 18:00 IST (12:30Z), 43.9 s, -14.1 LUFS, thumbnail ok at upload.
+- Ep19 "Fail Ki Mithai" (video A): YouTube id NYJ_bHEoaT8, scheduled tomorrow Sat 5 Dec 08:00 IST (02:30Z), 38.9 s, -14.1 LUFS, thumbnail ok at upload.
+- Quota estimate today: 2 x 1,650 = 3,300 here; first channel 3,300 => about 6,600 / 10,000. Uploads today: 4 (limit 6). Sagar still silent (4 days); tasks continue until he writes "rok do".
