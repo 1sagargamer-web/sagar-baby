@@ -233,7 +233,7 @@ def build(proj: Path):
         shutil.copy(HERE / "sfx" / f"{n}.wav", sfxdir / f"sfx-{n}.wav")
     au = []
     for i, ln in enumerate(L):
-        au.append(f'<audio id="vo{i + 1}" class="clip" src="assets/audio/line-{ln["id"]:02d}.wav" data-start="{ln["start"]}" data-duration="{ln["dur"]}" data-track-index="3" data-volume="1"></audio>')
+        au.append(f'<audio id="vo{i + 1}" class="clip" src="assets/audio/line-{ln["id"]:02d}.wav" data-start="{ln["start"]}" data-duration="{ln["dur"]}" data-track-index="3" data-volume="{d.get('voice_volume', 1)}"></audio>')
     au.append(f'<audio id="music" class="clip" src="assets/audio/{d.get("music", "music.wav")}" data-start="0" data-duration="{total}" data-track-index="6" data-volume="{d.get("music_volume", 0.3)}"></audio>')
     sfx_plan = {"title": [("whoosh-short", 0.0, 0.5), ("shimmer", 0.15, 0.4)], "auto_lost": [("pop", 0.0, 0.5)], "smile": [("pop", 0.0, 0.4)], "goal": [("pop", 0.0, 0.5)],
                 "jar": [("pop", 0.0, 0.4), ("ding", 0.9, 0.5)], "name_card": [("pop", 0.0, 0.5)], "crown": [("shimmer", 0.35, 0.5), ("pop", 0.0, 0.4)],
@@ -242,7 +242,7 @@ def build(proj: Path):
     for bt in js_beats:
         for name, off, vol in sfx_plan.get(bt["beat"], []):
             k += 1
-            au.append(f'<audio id="sfx{k}" class="clip" src="assets/audio/sfx-{name}.wav" data-start="{round(bt["start"] + off, 3)}" data-duration="0.9" data-track-index="7" data-volume="{vol}"></audio>')
+            au.append(f'<audio id="sfx{k}" class="clip" src="assets/audio/sfx-{name}.wav" data-start="{round(bt["start"] + off, 3)}" data-duration="0.9" data-track-index="7" data-volume="{round(vol * d.get('sfx_gain', 1), 3)}"></audio>')
 
     # confetti (deterministic)
     cols = ["#ff4d79", "#ffd23f", "#4cc9f0", "#6be38a", "#a78bfa"]

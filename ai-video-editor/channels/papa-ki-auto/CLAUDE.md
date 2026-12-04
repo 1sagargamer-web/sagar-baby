@@ -21,22 +21,25 @@ Day number, total collected today, total so far, top 3 (name + amount), number o
 tomorrow's mini challenge, anything emotional to say.
 
 ## Character (FINAL, chosen by Sagar)
-`characters/boy.py` = v2 chibi boy (teal hoodie, glossy eyes). Use ONLY this in every video; never change the design.
-v1 (`expressions-v1.png`) and v3 Krishna-style (`kanha.py`, `v3/`) were NOT chosen; keep for history only.
-Expressions: eyes open|happy|closed|sad|cry|shock|wink|star, mouth smile|grin|open|o|sad|wobble|cat, brows normal|sad|up|angry,
-arms down|cheer|pointL|pointR|heart|wave. Sheet: `characters/expressions-v2.png`.
+`characters/girl3.py` = girl v3 (pink kurti, pigtails with bows, side-swept bangs, jhumka, bindi). Use ONLY this in every video; never change the design.
+Older boy/girl/Krishna versions were NOT chosen; history only. Parts: `eyes_svg`, `mouth_svg`, `brows_svg`, arms, tears, sweat, blush.
 
-## Voice (FINAL, chosen by Sagar: option B)
-Girl voice = Kokoro Hindi `hf_beta` reference (`voices/girl-ref.wav`, synthetic) cloned with Chatterbox (exaggeration 0.42, cfg 0.3).
-Per line: `voices/make_lines.py gen` (run with `.venv-tts`) then `pick` (Whisper picks the best of 3 seeds). Never change the voice.
-Music: own synth `voices/make_music.py` (warm, hopeful). GSAP is vendored in `assets/gsap.min.js` (the proxy blocks the CDN).
-Daily build: write `projects/dayNN/data.json`, run the two voice steps, `python3 scripts/make_challenge.py channels/papa-ki-auto/projects/dayNN`,
-then in that folder `check`, `snapshot`, `render --quality looks --fps 30 -o ../../Export/dayNN-v1.mp4`.
-Day 1 built (v1). Beats for Day 2+ (podium, supporters, battle, totals) still to be added to make_challenge.py.
+## ALL RULES (final, 4 Dec) - follow in every video
+1. VOICE = Sagar's OWN recording (never AI voice). Raw file goes in `Raw/` (gitignored, private, never commit/upload/share).
+   Cut at word gaps with `voices/split_lines.py`, then speed up to 1.1x (pitch kept): `rubberband=tempo=1.1`, normalise each line
+   to about -14 LUFS, keep originals in `assets/audio/orig-v2/` style backup folder. Sagar finds her natural speed slow, so ALWAYS 1.1x.
+2. MIX (voice must be clearly on top): voice `voice_volume` 1; music `music_volume` 0.22 (about 18 dB under voice);
+   sfx `sfx_gain` 0.45 (sfx always well below voice). Never raise music/sfx without Sagar asking. If she says voice is low, lower music/sfx first.
+3. MUSIC = SAD (slow minor piano + strings, no drums): `voices/make_music.py --mood sad --bpm 62`.
+4. LOUDNESS: final mp4 normalised to -14 LUFS, peak <= -1.5 dB. Report duration + LUFS to Sagar every time.
+5. VERSIONS: `Export/dayNN-vK.mp4`, never overwrite. Commit + push to `claude/busy-curie-wl53b0` (no recordings, QR, mp4 in git).
+6. DATA: numbers/names only from Sagar. Captions = words she actually said (2-line Hinglish). No invented facts.
+7. QR: only the QR image (no name), end card. No watermark. Nothing uploaded anywhere; only deliver mp4 to Sagar.
+8. LAYOUT: top block (hashtag, big DAY N, progress bar, amount/goal) y<=430, character in middle, captions at y~1325, away from bottom 15%.
+9. Be honest: Claude cannot hear audio; say what could not be checked (pronunciation, sync). Answer "kitna hua" with done/remaining/time.
+10. Build: `python3 ../../scripts/make_challenge.py channels/papa-ki-auto/projects/dayNN`, then `check`, `snapshot`, `render --quality looks --fps 30`, then `loudnorm`.
+11. Talk in simple Hinglish. Never touch the first (Bhagwan + Sagar) channel.
 
-## UPDATE (Sagar, 4 Dec): VOICE = Sagar's OWN recording; MUSIC = SAD
-- The AI girl voice was rejected. The owner now records every line herself (script in `Reference/day01-script-recording.md`,
-  with how to say each line). Recordings go in `Raw/` (gitignored, private: never commit, upload or share).
-- Pick the best take per line (`../../scripts/pick_takes.py` or Whisper scoring), clean/trim, tell her the scores, and update
-  each line's `hi`/`cap` in `data.json` to the words she actually said.
-- Background music is now SAD (slow minor piano + strings): `voices/make_music.py ... --mood sad --bpm 62`. Keep the voice on top (music about 14 dB under it).
+## Daily build notes
+GSAP is vendored in `assets/gsap.min.js`. Day 1 built (v1 AI voice, v2 own voice, v3 faster + louder voice).
+Beats for Day 2+ (podium, supporters, battle, totals) still to be added to make_challenge.py.

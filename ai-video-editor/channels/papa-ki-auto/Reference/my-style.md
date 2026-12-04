@@ -37,3 +37,8 @@ Day 1 (intro) is different: story of papa, goal Rs 3,00,000 in 100 days, "Rs 1 b
 
 ## Hard rules
 - Real data only (from Sagar). No invented amounts/names. No watermark. No uploading by Claude. Versions v1, v2, never overwrite.
+
+## UPDATE 4 Dec (final rules, see CLAUDE.md "ALL RULES")
+- Voice: Sagar's own recording, sped up 1.1x. Music: sad piano/strings. Mix: voice 1, music 0.22, sfx x0.45 (voice always clearly loudest).
+- Character: girl v3 (`characters/girl3.py`). Safe layout: top block above y430, captions y~1325.
+- Final loudness -14 LUFS, peak <= -1.5 dB.

@@ -142,5 +142,7 @@
     }
   ],
   "music": "music-sad.wav",
-  "music_volume": 0.45
+  "music_volume": 0.22,
+  "sfx_gain": 0.45,
+  "voice_volume": 1
 }
