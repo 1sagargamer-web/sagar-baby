@@ -1,4 +1,5 @@
 > **STOPPED 5 Dec 2026 by Sagar: the two daily runs below are disabled. Videos are made ONLY from reels Sagar sends (duo style, original audio, no clone voice). See daily/log.md.**
+> **NEW SLOTS (Sagar, 5 Dec 2026): 11:00 IST (05:30Z) and 18:00 IST (12:30Z), not 13:30/20:00.**
 
 # Daily runbook (2 Shorts per day for @sagarkekrishna)
 
