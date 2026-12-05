@@ -38,6 +38,21 @@ def main() -> None:
         i = args.index("--vad-silence")
         vad_ms = int(args[i + 1])
         del args[i : i + 2]
+    # --beam N, --no-condition, --progress FILE: optional (defaults unchanged). --no-condition stops Whisper from
+    # looping on game sound; --progress prints each finished segment so a long run can be watched.
+    beam = 5
+    if "--beam" in args:
+        i = args.index("--beam")
+        beam = int(args[i + 1])
+        del args[i : i + 2]
+    no_condition = "--no-condition" in args
+    if no_condition:
+        args.remove("--no-condition")
+    progress = None
+    if "--progress" in args:
+        i = args.index("--progress")
+        progress = args[i + 1]
+        del args[i : i + 2]
     if not args:
         sys.exit(__doc__)
     src = Path(args[0])
@@ -62,12 +77,16 @@ def main() -> None:
         word_timestamps=True,
         vad_filter=True,
         vad_parameters={"min_silence_duration_ms": vad_ms} if vad_ms else None,
-        beam_size=5,
+        beam_size=beam,
         initial_prompt=prompt,
+        condition_on_previous_text=not no_condition,
     )
     words, segs = [], []
     for seg in segments:
         segs.append({"start": round(seg.start, 3), "end": round(seg.end, 3), "text": seg.text.strip()})
+        if progress:
+            with open(progress, "a") as pf:
+                pf.write(f"{seg.end:.1f}/{len(audio) / 16000:.0f}s {seg.text.strip()[:60]}\n")
         for w in seg.words or []:
             words.append(
                 {"text": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3), "prob": round(w.probability, 3)}
