@@ -1,0 +1,269 @@
+{
+ "title": "Breakup bolne wali",
+ "source": "/home/user/sagar-private/reels/duo-q02-r_shree08.mp4",
+ "start": 0,
+ "end": 31.9,
+ "scene": "meadow",
+ "left": "radha",
+ "watermark": "Made By Sagar Mishra",
+ "top_caption": "Jab bola <b>'breakup kar le'</b>… toh mila <b>aisa jawab</b>!",
+ "moves": [
+  {
+   "who": "radha",
+   "at": 21.8,
+   "dur": 1.4,
+   "dx": -260,
+   "hold": true,
+   "back": null
+  },
+  {
+   "who": "radha",
+   "at": 28.2,
+   "dur": 0.7,
+   "dx": -700
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Dekh le, tu ja! Mujhe farak nahi padta!",
+   "mood": {
+    "radha": "sad",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 2.1,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Itni buri lag rahi hu to chhod de na…",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 3.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Tu breakup kar le na mujhse!",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 5.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Ae, idhar aa! Main breakup kar lunga…",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 6.5,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "…aur tu chhod ke chali jayegi?",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 7.9,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Nahi…",
+   "mood": {
+    "radha": "sad",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 8.5,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "To baar-baar kyun bolti rehti hai?",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 10.2,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Mujhe maza aata hai tujhe challenge karne mein!",
+   "mood": {
+    "radha": "happy",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 12.6,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Main kahin nahi jaungi, yahin teri chhati par baithi rahungi!",
+   "mood": {
+    "radha": "happy",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 14.6,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Jeena haram kar dungi main!",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 16.1,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 17.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Dimaag mat kharab kar, chali ja, ja!",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 18.8,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Nahi jaungi!",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 19.7,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Ja bola na, ja!",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 21.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "sad",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 23.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Ae, idhar aa, idhar aa!",
+   "mood": {
+    "radha": "sad",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 24.3,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "sad",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 25.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Mujhe maar le, gaadi ko kuch mat karna, samjhi?",
+   "mood": {
+    "radha": "sad",
+    "krishna": "angry"
+   }
+  },
+  {
+   "start": 27.9,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "sad",
+    "krishna": "neutral"
+   }
+  },
+  {
+   "start": 28.9,
+   "who": "krishna",
+   "shot": "krishna",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "sad",
+    "krishna": "neutral"
+   },
+   "arms": {
+    "krishna": "pray"
+   },
+   "prop": {
+    "krishna": "phone"
+   }
+  }
+ ]
+}

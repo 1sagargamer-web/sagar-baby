@@ -16,6 +16,9 @@ Best earlier: Sunday Night 1558, Almari Full 1218, Paper ke baad Roll Number 116
 
 Thumbnail styles (Sagar 5 Dec: experiment on thumbnails too): T1 = big outlined 2-line text at the top (duo1 NnGA4497CuM); T2 = red banner with gold edges at the bottom, text 'GIFT MILA? / DORAEMON!' (duo2 QZRW0z4sJGY). Next: T3 = no text, only big faces; T4 = question + arrow; one new style per video.
 
+| duo3 Best Friend Se Shaadi (q01, 64 s) | 6 Dec 11:00 IST | 24 Entertainment | keyword style, English | medium | 7 | T3 = no text, big faces + gold border |
+| duo4 Breakup bike (q02, 32 s) | 6 Dec 18:00 IST | 22 | Devanagari title | short | 7 incl. Hindi tags | T4 = 'BREAKUP?' + red ? badge |
+
 Next videos: try category 24 for one, 1 (Film & Animation) for another, titles in Devanagari vs Roman, long vs short description, with/without trend keyword.
 
 ## Results

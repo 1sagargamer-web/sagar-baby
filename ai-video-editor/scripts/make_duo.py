@@ -46,6 +46,7 @@ MOODS = {  # eyes, brows, idle mouth, talking mouth style
     "shock": ("wide", "up", "o", "plain"),
     "angry": ("half", "angry", "flat", "plain"),
     "smug": ("half", "neutral", "smile", "plain"),
+    "sleep": ("closed", "neutral", "flat", "plain"),
 }
 
 
