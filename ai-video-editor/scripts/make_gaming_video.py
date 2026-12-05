@@ -54,6 +54,8 @@ EDIT MODE (Sagar delivers one file = gameplay + his own voiceover). Run scripts/
        "captions": [{"src_at": 80, "dur": 1.1, "text": "BHAI BHAI BHAI", "color": "yellow"}],
        "sfx": [{"name": "ding", "src_at": 61}],
        "reveals": [{"src_at": 590.0, "music": "suspense", "then_music": "ending", "music_for": 14}],
+       "caption_ranges": [[1.6, 14], [218, 236]],  # optional: captions only in these source stretches (default: everywhere)
+       "caption_min_prob": 0.4,             # optional: skip words Whisper was unsure of (default 0 = show all)
        "subscribe": 120, "badge": "HOUR 1"},   # subscribe/badge times are in edited seconds
       {"type": "endcard", "lines": [...], "dur": 8}]
 Captions are written automatically from his words (Roman Hinglish via scripts/hinglish.py; fixes for odd words in a
@@ -306,6 +308,12 @@ def edit_captions(an, keeps, mapper, plan_seg):
     caps, cur = [], []
     ws = [w for w in an["words"] if any(a - 0.05 <= w["start"] and w["end"] <= b + 0.1 for a, b in keeps)
           and "\ufffd" not in w["hi"] and "\ufffd" not in w["roman"] and w["roman"].strip()]
+    # optional: caption only chosen stretches (source seconds) and drop words Whisper was unsure of (defaults: all words)
+    rngs = plan_seg.get("caption_ranges")
+    if rngs:
+        ws = [w for w in ws if any(a <= w["start"] < b for a, b in rngs)]
+    minp = plan_seg.get("caption_min_prob", 0.0)
+    ws = [w for w in ws if w.get("prob", 1.0) >= minp]
     for k, w in enumerate(ws):
         t0, t1 = mapper(w["start"]), mapper(w["end"])
         if t0 is None or t1 is None:
