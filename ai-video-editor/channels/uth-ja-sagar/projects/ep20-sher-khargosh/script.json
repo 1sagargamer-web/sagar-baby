@@ -1,0 +1,84 @@
+{
+ "title": "ep20-sher-khargosh",
+ "heading": {
+  "yellow": "Sher Aur",
+  "white": "Khargosh",
+  "emoji": "🐰"
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "एक छोटे से खरगोश ने जंगल के सबसे ताक़तवर शेर को कैसे हरा दिया?",
+   "how": "hook sawaal, rahasya",
+   "prompt": "a small brown hare with long ears sitting in front of a golden lion with a big mane, cartoon jungle, close-up",
+   "seed": 20001
+  },
+  {
+   "hi": "जंगल में एक शेर था... रोज़ किसी न किसी जानवर को पकड़ लेता था।",
+   "how": "kahani, daravna",
+   "prompt": "a golden lion with a big mane roaring on a rock, scared small animals hiding behind trees, cartoon jungle",
+   "seed": 20002
+  },
+  {
+   "hi": "आख़िर सबने मिलकर शेर से कहा... महाराज, रोज़ एक जानवर खुद आपके पास आ जाएगा।",
+   "how": "dheema, samjhauta",
+   "prompt": "a small deer, a rabbit and a monkey bowing in front of one big golden lion, cartoon jungle",
+   "seed": 20103
+  },
+  {
+   "hi": "फिर एक दिन खरगोश की बारी आई... पर वो जान-बूझकर देर से चला।",
+   "how": "hairani",
+   "prompt": "a small brown hare with long ears walking slowly and calmly through a green forest path",
+   "seed": 20004,
+   "sfx": "soft-whoosh"
+  },
+  {
+   "hi": "उसके दिमाग़ में एक चाल थी... और असली बात अभी बाकी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "close-up of a small brown hare with long ears with a thoughtful clever smile",
+   "seed": 20005,
+   "motion": "zoom-in"
+  },
+  {
+   "hi": "शेर गुस्से में दहाड़ा... इतनी देर क्यों हुई?",
+   "how": "gussa",
+   "prompt": "angry a golden lion with a big mane roaring, close-up, cartoon jungle",
+   "seed": 20006,
+   "pause_before": 0.3
+  },
+  {
+   "hi": "खरगोश बोला... महाराज, रास्ते में एक दूसरा शेर मिला। वो कहता है, इस जंगल का राजा वो है।",
+   "how": "dar ka natak",
+   "prompt": "a small brown hare with long ears bowing politely in front of one big golden lion with a big mane, cartoon jungle",
+   "seed": 20107
+  },
+  {
+   "hi": "खरगोश उसे एक गहरे कुएँ के पास ले गया... और बोला, वो अंदर है।",
+   "how": "dheere, suspense",
+   "prompt": "one small brown hare with long ears pointing at a round old stone well with a rope, one big golden lion standing next to it, cartoon forest",
+   "seed": 20109
+  },
+  {
+   "hi": "शेर ने कुएँ में झाँका... उसे पानी में अपनी ही परछाई दिखी... उसने दहाड़ा... और कूद पड़ा।",
+   "how": "tez phir ruk ke",
+   "prompt": "one golden lion with a big mane leaning over a round stone well and looking down at his own reflection in dark water, cartoon",
+   "seed": 20110,
+   "sfx": "soft-bell"
+  },
+  {
+   "hi": "ताक़त से बड़ी होती है अक़्ल... शांत दिमाग़ हर मुसीबत का हल निकाल लेता है।",
+   "how": "seekh, dil se, dheere",
+   "prompt": "a glowing golden light bulb above a green forest at sunrise, no people, cartoon",
+   "seed": 20011,
+   "seekh": true
+  },
+  {
+   "hi": "तुम्हें इस कहानी में सबसे अच्छा क्या लगा? कमेंट में लिखो... और फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "a small brown hare with long ears sitting happily on a rock in sunrise light, cartoon forest",
+   "seed": 20012,
+   "cta": true
+  }
+ ]
+}

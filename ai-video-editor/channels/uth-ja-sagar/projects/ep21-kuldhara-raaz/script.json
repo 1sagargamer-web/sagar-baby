@@ -1,0 +1,84 @@
+{
+ "title": "ep21-kuldhara-raaz",
+ "heading": {
+  "yellow": "Khaali",
+  "white": "Gaon Ka Raaz",
+  "emoji": "🏚️"
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "राजस्थान का एक पूरा गाँव खाली क्यों पड़ा है? आज भी इसका पक्का जवाब कोई नहीं जानता।",
+   "how": "hook sawaal, rahasya",
+   "prompt": "a ruined golden sandstone village in the Thar desert, empty stone houses, no people, wide view, dusk, mysterious",
+   "seed": 21001
+  },
+  {
+   "hi": "जैसलमेर से करीब अठारह किलोमीटर दूर है कुलधरा... एक सुनसान गाँव।",
+   "how": "kahani, dheere",
+   "prompt": "empty sandy street between old sandstone houses, desert, golden light, no people",
+   "seed": 21002
+  },
+  {
+   "hi": "यहाँ कभी पालीवाल ब्राह्मण रहते थे... गाँव खुशहाल था।",
+   "how": "khush",
+   "prompt": "a busy Indian desert village with simple sandstone houses, villagers' market, warm light, cartoon",
+   "seed": 21003
+  },
+  {
+   "hi": "पर करीब दो सौ साल पहले... लोग इसे छोड़कर चले गए।",
+   "how": "udaas",
+   "prompt": "a family with bundles walking away across the desert at sunset, seen from behind, cartoon",
+   "seed": 21004
+  },
+  {
+   "hi": "और सिर्फ़ यही गाँव नहीं... आसपास के और भी कई गाँव खाली हो गए।",
+   "how": "hairani",
+   "prompt": "many tiny empty villages across a wide desert at dusk, aerial view, no people",
+   "seed": 21005,
+   "sfx": "soft-whoosh"
+  },
+  {
+   "hi": "लोग कई कहानियाँ सुनाते हैं... पर असली बात अभी बाकी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "a closed old wooden door in a sandstone wall, dusk light, close-up",
+   "seed": 21006,
+   "motion": "zoom-in"
+  },
+  {
+   "hi": "एक कहानी कहती है... मंत्री के ज़ुल्म से लोग रातों-रात निकल गए। पर ये सिर्फ़ कहानी है... पक्का सबूत नहीं।",
+   "how": "sambhal ke, saaf",
+   "prompt": "an old king's minister in a turban in a palace hall, shadowy, cartoon",
+   "seed": 21007,
+   "pause_before": 0.3
+  },
+  {
+   "hi": "दूसरी बात कहती है... पानी कम हो गया था, और गंदा भी।",
+   "how": "dheere",
+   "prompt": "a dry empty stone well in the desert, cracked ground, no people",
+   "seed": 21008
+  },
+  {
+   "hi": "और कुछ लोग भूकंप की बात भी करते हैं।",
+   "how": "dheere",
+   "prompt": "cracked sandstone wall with fallen stones, desert, dusk, no people",
+   "seed": 21009,
+   "sfx": "soft-bell"
+  },
+  {
+   "hi": "हर सुनी हुई कहानी सच नहीं होती... पहले सबूत देखो, फिर यक़ीन करो।",
+   "how": "seekh, dil se, dheere",
+   "prompt": "an open old book with a glowing lantern on a wooden table, no people, warm light",
+   "seed": 21010,
+   "seekh": true
+  },
+  {
+   "hi": "तुम्हें कौन-सी वजह सही लगती है? कमेंट में लिखो... और फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "sunrise over the ruined sandstone village, soft golden light, no people",
+   "seed": 21011,
+   "cta": true
+  }
+ ]
+}

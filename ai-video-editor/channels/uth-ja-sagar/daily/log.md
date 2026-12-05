@@ -118,3 +118,9 @@ Already made (do not repeat these topics):
 - Best categories by median views: moral story 2.8M, emotional story 2.65M, kahani animation 2.1M, interesting facts 2.0M, history story 1.15M, motivational story 1.3M, Krishna 0.8M, success story 0.67M, life lesson 0.06M, gyan 0.003M.
 - Format patterns (top 37): length median 51 s (41-67), visible title median 51 chars / 10 words, 1 emoji (😱 😳 very common), 2 hashtags in title, NO question marks, topic/character first ("<Character> Ki Kahani 🐢 | <moral> | Moral Story in Hindi"), description long (median 986 chars) with hashtags in 33/37, tags few (median 3). Our videos: 40 s, ~35 char titles, 300-char descriptions.
 - Limits: thumbnails of other videos cannot be downloaded (ytimg blocked); impressions/CTR of OUR channel need the analytics scope (not granted yet).
+
+## 2026-12-05 Run 1
+- Kal ke numbers: Ep02-Ep19 emotional-human median 0.2 views/day, motivation-quote 0.1 (n=8 / n=4). Best: Ep17 7.8/day, Ep06 4.5/day. Still nothing useful from these two categories.
+- Research (159 Shorts, 12 queries): winners again = animated animal moral stories, cartoon horror, mystery/history facts (Mehrangarh, empty village). Quote videos weak.
+- Today's experiment: Ep20 `moral-animal` (Sher aur Khargosh, own retelling of the Panchatantra hare-and-lion tale, 56 s) + Ep21 `facts-mystery` (Kuldhara, 47 s). Facts verified by WebSearch: about 18 km from Jaisalmer, Paliwal Brahmins, abandoned about 200 years ago, reasons unproven (minister legend = no proof, water shortage, earthquake). Script says clearly which parts are legend.
+- Pictures checked; Ep20 re-rolled 4 pictures and cut one line (61 s -> 56 s).
