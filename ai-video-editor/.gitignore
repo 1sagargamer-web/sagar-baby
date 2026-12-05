@@ -41,3 +41,7 @@ channels/*/voices/
 
 # Internal test projects (may use reference footage), never commit
 channels/*/projects/_*/
+
+# per-video analysis of Sagar's footage (transcript, frame sheets): private, never push
+channels/*/projects/*/analysis/
+channels/*/projects/*/assets/
