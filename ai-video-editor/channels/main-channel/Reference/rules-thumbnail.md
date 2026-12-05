@@ -21,3 +21,7 @@ Template `projects/ep01/thumbtext/text.html` (Playwright, 2x, transparent PNG 25
   thick black outline (20 px) + hard black drop + soft shadow. Lines auto-shrink to fit 1180 px.
 - Clickbait, 2-4 words a line: challenge ("HASI ROK KE DIKHAO!"), shock ("MUMMY NE DEKH LIYA!"),
   "YE MEMES BAN KARO!", "1 MEME = 1 THAPPAD", "BHAI YE KYA DEKH LIYA?!". Give 5-6 options.
+- Researched hooks that work for meme-reaction thumbnails: big expressive face + 2-4 bold words that match it;
+  challenge ("TRY NOT TO LAUGH", "HASI ROK KE DIKHAO"), disbelief ("WHO APPROVED THIS?!", "PLEASE STOP!",
+  "BHAI ITNA CRINGE?!"), superlative ("MOST CURSED MEMES EVER", "INDIA KA PEAK BRAINROT"), warning ("DON'T WATCH IN
+  PUBLIC!"). Keep it honest to the video (no fake promises). Offer Hinglish and English options.
