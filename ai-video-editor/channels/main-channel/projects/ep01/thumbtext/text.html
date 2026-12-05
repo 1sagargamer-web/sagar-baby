@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8" />
+<style>
+  @font-face { font-family: "PB"; src: url("poppins-black.woff2") format("woff2"); font-weight: 900; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: transparent; }
+  .t { position: relative; width: 1280px; height: 720px; overflow: hidden; }
+  .t.prev { background: url("base.jpg") center / cover; }
+  .wrap { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; font-family: "PB", sans-serif; font-weight: 900;
+    text-transform: uppercase; line-height: 1.0; }
+  .ln { display: block; position: relative; letter-spacing: -1px; }
+  /* layered: black outline + drop shadow underneath, gradient fill on top */
+  .ln .s, .ln .f { display: inline-block; }
+  .ln .s { color: #000; -webkit-text-stroke: 20px #000; paint-order: stroke fill;
+    text-shadow: 0 10px 0 #000, 0 16px 26px rgba(0,0,0,.75); }
+  .ln .f { position: absolute; left: 50%; top: 0; transform: translateX(-50%); white-space: nowrap;
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .w .f { background-image: linear-gradient(180deg, #ffffff 0%, #ffffff 45%, #c9ced6 62%, #ffffff 80%, #e6e9ee 100%); }
+  .y .f { background-image: linear-gradient(180deg, #fffbe0 0%, #ffe600 30%, #ffd000 55%, #ff9a00 85%, #ff7a00 100%); }
+  .w { font-size: 86px; } .y { font-size: 124px; margin-top: -6px; }
+  /* inner white rim on the yellow line for the premium look */
+  .y .f::after { content: none; }
+</style></head>
+<body>
+<!-- each option: top line (white), bottom line (yellow) -->
+<script>
+const OPTS = [
+  ["HASI ROK KE", "DIKHAO!"],
+  ["MUMMY NE", "DEKH LIYA!"],
+  ["YE MEMES", "BAN KARO!"],
+  ["1 MEME =", "1 THAPPAD"],
+  ["SABSE FUNNY", "MEMES 2026"],
+  ["BHAI YE KYA", "DEKH LIYA?!"],
+];
+for (const [i, [a, b]] of OPTS.entries()) {
+  for (const prev of [false, true]) {
+    const d = document.createElement("div");
+    d.className = "t" + (prev ? " prev" : "");
+    d.id = (prev ? "p" : "o") + (i + 1);
+    d.innerHTML = `<div class="wrap"><span class="ln w"><span class="s">${a}</span><span class="f">${a}</span></span>` +
+      `<span class="ln y"><span class="s">${b}</span><span class="f">${b}</span></span></div>`;
+    document.body.appendChild(d);
+  }
+}
+// shrink any line wider than 1180 px
+document.querySelectorAll(".ln").forEach((ln) => {
+  const w = ln.querySelector(".s").getBoundingClientRect().width;
+  if (w > 1180) ln.style.fontSize = (parseFloat(getComputedStyle(ln).fontSize) * 1180 / w) + "px";
+});
+</script>
+</body></html>

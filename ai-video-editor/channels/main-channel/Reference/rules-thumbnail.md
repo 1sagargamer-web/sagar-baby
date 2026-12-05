@@ -13,3 +13,11 @@ Playwright at 2x. Deliver 1280x720 JPG (< 2 MB) + 2560x1440 PNG, 3 options to ch
 - Bright gradient background with rays.
 - Photos: best sharp laugh / shock frames from the face cam (`Export/ep01-thumbnail-photos/`, with cut-outs).
   Webcam frames are not 4K: for sharper thumbnails ask Sagar for 3-4 phone-camera photos.
+
+## Thumbnail TEXT only (Sagar makes the image himself; he may ask for text)
+Template `projects/ep01/thumbtext/text.html` (Playwright, 2x, transparent PNG 2560x1440 + preview on his image).
+- Like his thumbnails / references: wide heavy font **Poppins Black**, two lines centred at the bottom:
+  top line white→silver gradient (~86 px at 1280 wide), bottom line bigger yellow→orange gradient (~124 px),
+  thick black outline (20 px) + hard black drop + soft shadow. Lines auto-shrink to fit 1180 px.
+- Clickbait, 2-4 words a line: challenge ("HASI ROK KE DIKHAO!"), shock ("MUMMY NE DEKH LIYA!"),
+  "YE MEMES BAN KARO!", "1 MEME = 1 THAPPAD", "BHAI YE KYA DEKH LIYA?!". Give 5-6 options.
