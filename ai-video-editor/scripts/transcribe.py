@@ -45,6 +45,11 @@ def main() -> None:
         i = args.index("--beam")
         beam = int(args[i + 1])
         del args[i : i + 2]
+    model_dir = None  # --model DIR: another faster-whisper model folder (e.g. models/faster-whisper-large-v3-turbo)
+    if "--model" in args:
+        i = args.index("--model")
+        model_dir = args[i + 1]
+        del args[i : i + 2]
     no_condition = "--no-condition" in args
     if no_condition:
         args.remove("--no-condition")
@@ -59,7 +64,7 @@ def main() -> None:
     out = Path(args[1]) if len(args) > 1 else src.with_suffix(".transcript.json")
 
     model = WhisperModel(
-        str(MODEL_DIR) if MODEL_DIR.exists() else "large-v3",
+        model_dir or (str(MODEL_DIR) if MODEL_DIR.exists() else "large-v3"),
         device="cpu",
         compute_type="int8",
         cpu_threads=os.cpu_count() or 4,
