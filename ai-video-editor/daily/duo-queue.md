@@ -1,0 +1,16 @@
+# Duo reel queue (Sagar, 5 Dec 2026)
+Reels live in the PRIVATE repo: /home/user/sagar-private/reels/<id>-<name>.mp4 (never copy them into this public repo).
+Rule: build 2 videos per day from the oldest waiting reels (duo style, original audio, no clone voice), upload scheduled for the
+next day's slots 11:00 IST (05:30Z) and 18:00 IST (12:30Z). Tell Sagar when the queue is finished.
+
+| id | file | length | status |
+|---|---|---|---|
+| duo-q01 | duo-q01-pragyaverma16.mp4 | 64 s | waiting |
+| duo-q02 | duo-q02-r_shree08.mp4 | 31 s | waiting |
+| duo-q03 | duo-q03-giraffe.40644124.mp4 | 30 s | waiting |
+| duo-q04 | duo-q04-chiragchouhan__.mp4 | 59 s | waiting |
+| duo-q05 | duo-q05-are_ksv09.mp4 | 32 s | waiting |
+| duo-q06 | duo-q06-sumanyadavbackup.mp4 | 48 s | waiting |
+| duo-q07 | duo-q07-realdrjjj.mp4 | 83 s | waiting |
+| duo-q08 | duo-q08-ankyghunia.mp4 | 30 s | waiting |
+| duo-q09 | duo-q09-khubisenofficial.mp4 | 62 s | waiting |
