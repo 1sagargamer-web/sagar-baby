@@ -45,3 +45,5 @@ channels/*/projects/_*/
 # per-video analysis of Sagar's footage (transcript, frame sheets): private, never push
 channels/*/projects/*/analysis/
 channels/*/projects/*/assets/
+channels/*/projects/*/index.html
+channels/*/projects/*/.hyperframes/
