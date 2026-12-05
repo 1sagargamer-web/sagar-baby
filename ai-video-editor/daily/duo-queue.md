@@ -5,8 +5,8 @@ next day's slots 11:00 IST (05:30Z) and 18:00 IST (12:30Z). Tell Sagar when the 
 
 | id | file | length | status |
 |---|---|---|---|
-| duo-q01 | duo-q01-pragyaverma16.mp4 | 64 s | waiting |
-| duo-q02 | duo-q02-r_shree08.mp4 | 31 s | waiting |
+| duo-q01 | duo-q01-pragyaverma16.mp4 | 64 s | done 5 Dec (duo3, Lj-MZ-ja74s, 6 Dec 11:00 IST) |
+| duo-q02 | duo-q02-r_shree08.mp4 | 31 s | done 5 Dec (duo4, Yt61YNn0WNA, 6 Dec 18:00 IST) |
 | duo-q03 | duo-q03-giraffe.40644124.mp4 | 30 s | waiting |
 | duo-q04 | duo-q04-chiragchouhan__.mp4 | 59 s | waiting |
 | duo-q05 | duo-q05-are_ksv09.mp4 | 32 s | waiting |
