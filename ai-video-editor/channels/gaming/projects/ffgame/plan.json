@@ -1,0 +1,45 @@
+{
+  "title": "ffgame-2026-12-05",
+  "game_volume": 0.3,
+  "sources": {"v": "Raw/ffgame/lv_0_20261205034731.mp4"},
+  "segments": [
+    {"type": "disclaimer", "dur": 4},
+    {"type": "hook", "cards": [
+      {"text": "AAJ", "color": "white", "dur": 0.7},
+      {"text": "FREE FIRE", "color": "yellow", "clip": {"src": "v", "in": 49.5}, "dur": 1.0},
+      {"text": "NAYA PANEL", "color": "white", "clip": {"src": "v", "in": 91.0}, "dur": 1.1},
+      {"text": "TEST KIYA", "color": "white", "clip": {"src": "v", "in": 219.5}, "dur": 1.0},
+      {"text": "16 KILL", "color": "yellow", "clip": {"src": "v", "in": 221.0}, "dur": 1.0},
+      {"text": "AUR FIR?", "color": "white", "dur": 0.9},
+      {"text": "KYA ID", "color": "white", "clip": {"src": "v", "in": 226.0}, "dur": 1.0},
+      {"text": "BAN HOGI?", "color": "red", "dur": 1.4}
+    ]},
+    {"type": "title", "text": "PANEL TEST", "sub": "CS RANK + BR RANK", "dur": 2.4},
+    {"type": "edit", "src": "v", "analysis": "analysis/analysis.json", "start": 1.62, "end": 949.3, "cuts": "auto",
+     "yellow_words": ["headshot", "booyah", "kill", "16", "ace", "rank", "head", "shot"],
+     "fill_words": ["DEKHO", "WAIT FOR IT", "BHAI!"],
+     "auto_pace": true,
+     "caption_ranges": [[1.6, 14], [139, 150], [218, 236], [243, 250], [352, 360], [438, 445], [760, 768], [884, 892], [925, 949.3]],
+     "caption_min_prob": 0.4,
+     "zooms": [{"src_at": 222.0, "dur": 1.4, "x": 0.5, "y": 0.4, "scale": 1.3},
+               {"src_at": 353.8, "dur": 1.2, "x": 0.5, "y": 0.45, "scale": 1.3},
+               {"src_at": 440.8, "dur": 1.2, "x": 0.5, "y": 0.45, "scale": 1.3}],
+     "captions": [{"src_at": 143.0, "dur": 1.0, "text": "ACE!", "color": "yellow"},
+                  {"src_at": 219.3, "dur": 1.1, "text": "BOOYAH!", "color": "yellow"},
+                  {"src_at": 229.3, "dur": 1.0, "text": "BR RANK", "color": "white"},
+                  {"src_at": 352.3, "dur": 1.0, "text": "HEADSHOT", "color": "yellow"},
+                  {"src_at": 439.5, "dur": 1.0, "text": "HEADSHOT", "color": "yellow"},
+                  {"src_at": 886.2, "dur": 1.0, "text": "TRAINING", "color": "white"}],
+     "sfx": [{"name": "ding", "src_at": 219.2}, {"name": "ding", "src_at": 353.8}, {"name": "ding", "src_at": 440.8}],
+     "reveals": [{"src_at": 226.7, "music": "suspense", "then_music": "hype", "music_for": 7}],
+     "subscribe": 200},
+    {"type": "edit", "src": "v", "analysis": "analysis/analysis.json", "start": 1024.48, "end": 1046.0, "cuts": "auto",
+     "caption_min_prob": 0.4, "auto_pace": false, "fx": "glitch", "music": "ending",
+     "yellow_words": ["subscribe", "like", "comment", "bell"]},
+    {"type": "endcard", "head": "SABAK", "lines": [
+      "Cheat panel = ID ban ka khatra",
+      "Main ID par kabhi mat chalao",
+      "Panel kharidne mein scam hota hai",
+      "Cheater dikhe to report karo"], "dur": 8}
+  ]
+}
