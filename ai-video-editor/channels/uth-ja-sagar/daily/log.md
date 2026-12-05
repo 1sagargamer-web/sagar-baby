@@ -124,3 +124,10 @@ Already made (do not repeat these topics):
 - Research (159 Shorts, 12 queries): winners again = animated animal moral stories, cartoon horror, mystery/history facts (Mehrangarh, empty village). Quote videos weak.
 - Today's experiment: Ep20 `moral-animal` (Sher aur Khargosh, own retelling of the Panchatantra hare-and-lion tale, 56 s) + Ep21 `facts-mystery` (Kuldhara, 47 s). Facts verified by WebSearch: about 18 km from Jaisalmer, Paliwal Brahmins, abandoned about 200 years ago, reasons unproven (minister legend = no proof, water shortage, earthquake). Script says clearly which parts are legend.
 - Pictures checked; Ep20 re-rolled 4 pictures and cut one line (61 s -> 56 s).
+
+## 2026-12-05 Run 2
+- No new recordings from Sagar: both videos use the clone (option A), uploaded with the synthetic label.
+- Ep20 moral-animal "Sher Aur Khargosh Ki Kahani": 56.4 s, -14.1 LUFS, id 469e8jDI6hw, public 5 Dec 18:00 IST (12:30Z), thumbnail ok.
+- Ep21 facts-mystery "Khaali Gaon Ka Raaz" (Kuldhara): 47.5 s, -14.0 LUFS, id Mbz9-jGooKg, public 6 Dec 08:00 IST (02:30Z), thumbnail ok.
+- Incident: first Ep20 render was cancelled when the parallel shell exited; re-rendered in foreground.
+- Quota estimate: research ~1,250 + 2 uploads x 1,650 = ~4,550 units (this channel); first channel runs separately.
