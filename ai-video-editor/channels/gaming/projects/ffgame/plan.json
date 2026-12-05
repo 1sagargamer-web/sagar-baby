@@ -19,7 +19,7 @@
      "yellow_words": ["headshot", "booyah", "kill", "16", "ace", "rank", "head", "shot"],
      "fill_words": ["DEKHO", "WAIT FOR IT", "BHAI!"],
      "auto_pace": true,
-     "caption_ranges": [[1.6, 14], [139, 150], [218, 236], [243, 250], [352, 360], [438, 445], [760, 768], [884, 892], [925, 949.3]],
+     "caption_ranges": [[1.6, 14], [139, 150], [218, 236], [243, 250], [352, 360], [440.4, 445], [760, 768], [884, 892], [925, 934]],
      "caption_min_prob": 0.4,
      "zooms": [{"src_at": 222.0, "dur": 1.4, "x": 0.5, "y": 0.4, "scale": 1.3},
                {"src_at": 353.8, "dur": 1.2, "x": 0.5, "y": 0.45, "scale": 1.3},
