@@ -18,6 +18,8 @@ Thumbnail styles (Sagar 5 Dec: experiment on thumbnails too): T1 = big outlined 
 
 | Lj-MZ-ja74s duo3 Best Friend Se Shaadi (q01, 64 s) | 6 Dec 11:00 IST | 24 Entertainment | keyword style, English | medium | 7 | T3 = no text, big faces + gold border |
 | Yt61YNn0WNA duo4 Breakup bike (q02, 32 s) | 6 Dec 18:00 IST | 22 | Devanagari title | short | 7 incl. Hindi tags | T4 = 'BREAKUP?' + red ? badge |
+| BqtJlrWS-jY duo5 4 Saal Ki Shaadi (q03, 31 s) | 7 Dec 11:00 IST | 22 | Hinglish topic + 'Krishna Cartoon Comedy' | VERY long (5 paragraphs + keyword list) | 17 | T5 = dark ribbon, gold '4 SAAL BAAD' + 'LADAI = CHAI' |
+| FHM-697Amq4 duo6 School Nahi Gaye (q04, 59 s) | 7 Dec 18:00 IST | 1 Film & Animation | English keyword-first + question | short | only 5 | T6 = black bottom bar 'SCHOOL NAHI GAYE?' + red LOL badge |
 
 Next videos: try category 24 for one, 1 (Film & Animation) for another, titles in Devanagari vs Roman, long vs short description, with/without trend keyword.
 

@@ -127,3 +127,7 @@ Already made (do not repeat these topics):
 - 5 Dec 2026 (Sagar): NEW SLOTS for all future videos: 11:00 IST (05:30Z) and 18:00 IST (12:30Z). Rescheduled: NnGA4497CuM -> 5 Dec 11:00 IST, QZRW0z4sJGY -> 5 Dec 18:00 IST (API videos.update OK).
 - 5 Dec 2026: Sagar sent 9 reels ("abhi mat banao, bas save karo, daily banao"). Saved in sagar-private/reels (duo-q01..q09), queue in daily/duo-queue.md. Plan: 2 per day, built the evening before, uploaded for 11:00 and 18:00 IST. 9 reels = about 4.5 days (first build 5 Dec evening for 6 Dec).
 - 5 Dec 2026 evening build: q01 -> duo3 "Best Friend Se Shaadi" Lj-MZ-ja74s (64 s, 6 Dec 11:00 IST, category 24, no-text thumbnail T3); q02 -> duo4 "Breakup bike" Yt61YNn0WNA (32 s, 6 Dec 18:00 IST, category 22, Devanagari title, thumbnail T4). Original audio, no clone. Speaker turns: gender classifier + Whisper; q02 checked on 2 fps strips; q01 less sure in 39-58 s (eating/laughing). 7 reels left (q03-q09).
+
+## 6 Dec 2026 (evening build, 20:07 IST trigger)
+- Built duo5 (q03 '4 saal ki shaadi', 31 s) and duo6 (q04 'school nahi gaye', 59 s) with original audio. Speakers by voice gender + pitch + Whisper (10-17 s of q03 is crying, no words; q04 12-27 s Whisper garbled, captions kept to clear words). Uncertain: q03 'Theek hai' (24.7 s) assumed wife; q04 26.2 'Haan!' short.
+- Uploaded: BqtJlrWS-jY (7 Dec 11:00 IST), FHM-697Amq4 (7 Dec 18:00 IST). Experiments logged. Queue: 5 reels left (q05-q09).
