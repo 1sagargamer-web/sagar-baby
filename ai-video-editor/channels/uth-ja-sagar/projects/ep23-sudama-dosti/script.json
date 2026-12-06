@@ -1,0 +1,95 @@
+{
+ "title": "ep23-sudama-dosti",
+ "heading": {
+  "yellow": "Sudama Ki",
+  "white": "Dosti",
+  "emoji": "🙏"
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "कृष्ण ने अपने सबसे ग़रीब दोस्त को क्या दिया, कि वो हैरान रह गया?",
+   "how": "hook sawaal, rahasya",
+   "prompt": "adult Krishna with blue skin, peacock feather crown, yellow dhoti, kind smile, close-up portrait, golden palace background, cartoon, one person only",
+   "seed": 23101,
+   "keep_audio": true
+  },
+  {
+   "hi": "सुदामा बहुत ग़रीब ब्राह्मण थे... घर में खाने को भी कुछ नहीं था।",
+   "how": "udaas, dheere",
+   "prompt": "a poor small hut in an Indian village with a thin man and woman sitting outside, cartoon, evening",
+   "seed": 23002,
+   "keep_audio": true
+  },
+  {
+   "hi": "पत्नी ने कहा... अपने बचपन के दोस्त कृष्ण से मिल आइए।",
+   "how": "pyaar se",
+   "prompt": "an Indian village woman gently talking to her husband, small hut, cartoon, warm light",
+   "seed": 23003,
+   "keep_audio": true
+  },
+  {
+   "hi": "सुदामा के पास देने को कुछ नहीं था... बस एक पोटली में मुट्ठी भर पोहा।",
+   "how": "jhijhak",
+   "prompt": "thin poor Sudama in a simple white dhoti holding a small cloth bundle walking on a long dusty road, cartoon, sunset",
+   "seed": 23004,
+   "keep_audio": true
+  },
+  {
+   "hi": "द्वारका के महल में पहुँचकर... सुदामा शर्म से पोटली छुपाने लगे।",
+   "how": "sharmindgi",
+   "prompt": "thin poor Sudama in a simple white dhoti holding a small cloth bundle standing at the gate of a grand golden palace, hiding the bundle behind his back, cartoon",
+   "seed": 23005,
+   "motion": "zoom-in",
+   "keep_audio": true
+  },
+  {
+   "hi": "पर कृष्ण ने जो किया... वो अभी बाकी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "close-up of young Krishna with blue skin and a peacock feather crown and yellow dhoti with a loving surprised smile, cartoon, golden palace",
+   "seed": 23006,
+   "pause_before": 0.3,
+   "keep_audio": true
+  },
+  {
+   "hi": "कृष्ण दौड़कर आए... और अपने दोस्त को गले लगा लिया।",
+   "how": "khushi, dil se",
+   "prompt": "adult Krishna with blue skin, peacock feather crown, yellow dhoti, kind smile hugging old thin Sudama with white beard, white dhoti, holding a small cloth bundle tightly in a palace hall, two people only, cartoon, warm light",
+   "seed": 23107,
+   "sfx": "soft-whoosh",
+   "keep_audio": true
+  },
+  {
+   "hi": "उन्होंने प्यार से सुदामा के पैर धोए... और पोटली से पोहा लेकर खुशी से खाया।",
+   "how": "bhavuk",
+   "prompt": "adult Krishna with blue skin, peacock feather crown, yellow dhoti, kind smile sitting and happily eating from a small cloth bundle held by old thin Sudama with white beard, white dhoti, holding a small cloth bundle, two people only, cartoon, tearful smile",
+   "seed": 23108,
+   "keep_audio": true
+  },
+  {
+   "hi": "सुदामा ने कुछ माँगा नहीं... पर जब वो गाँव लौटे, उनकी झोपड़ी की जगह एक सुंदर घर खड़ा था।",
+   "how": "hairani, khushi",
+   "prompt": "a beautiful new house in an Indian village at sunrise, thin poor Sudama in a simple white dhoti holding a small cloth bundle standing in front in surprise, cartoon",
+   "seed": 23009,
+   "sfx": "soft-bell",
+   "keep_audio": true
+  },
+  {
+   "hi": "सच्ची दोस्ती चीज़ें नहीं देखती... सिर्फ़ दिल देखती है।",
+   "how": "seekh, dil se, dheere",
+   "prompt": "two friends' hands holding each other in golden sunrise light, close-up, cartoon, no faces",
+   "seed": 23010,
+   "seekh": true,
+   "keep_audio": true
+  },
+  {
+   "hi": "तुम्हारा सबसे सच्चा दोस्त कौन है? कमेंट में लिखो... और फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "old thin Sudama with white beard, white dhoti, holding a small cloth bundle and adult Krishna with blue skin, peacock feather crown, yellow dhoti, kind smile walking side by side at sunrise, seen from behind, two people only, cartoon",
+   "seed": 23111,
+   "cta": true,
+   "keep_audio": true
+  }
+ ]
+}

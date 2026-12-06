@@ -131,3 +131,9 @@ Already made (do not repeat these topics):
 - Ep21 facts-mystery "Khaali Gaon Ka Raaz" (Kuldhara): 47.5 s, -14.0 LUFS, id Mbz9-jGooKg, public 6 Dec 08:00 IST (02:30Z), thumbnail ok.
 - Incident: first Ep20 render was cancelled when the parallel shell exited; re-rendered in foreground.
 - Quota estimate: research ~1,250 + 2 uploads x 1,650 = ~4,550 units (this channel); first channel runs separately.
+
+## 2026-12-06 Run 1
+- Kal ke numbers: Ep20/Ep21 public but 0 views (stats can lag); older: emotional-human n=10 median 0.2 views/day, motivation-quote n=4 median 0.1. Honest: nothing is working yet; too early for moral-animal and facts-mystery (n=1 each).
+- Research (145 Shorts): same picture again. Top small-channel hits: horror cartoon (11.5M, 6.8M), Mehrangarh mystery 9.8M, stag-reflection animal story 5.4M, relatable-family median very low (3K), krishna median 265K.
+- Today: Ep22 `light-horror` "Raat 2 Baje Kaun Tha?" (suspense only, ends with a puppy at the door, 47 s) + Ep23 `krishna-kahani` "Sudama Ki Dosti" (Sudama and Krishna, respectful, 48 s). Light-horror used now: next one not before 13 Dec.
+- Ep23 pictures: Krishna look is not always consistent (SDXL), re-rolled twice; kept the better set.

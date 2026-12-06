@@ -1,0 +1,95 @@
+{
+ "title": "ep22-raat-do-baje",
+ "heading": {
+  "yellow": "Raat 2 Baje",
+  "white": "Kaun Tha?",
+  "emoji": "🌙"
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "रात के दो बजे... दादी के घर का दरवाज़ा कौन खटखटा रहा था?",
+   "how": "hook sawaal, rahasya",
+   "prompt": "a closed old wooden door of a village house at night, moonlight, cartoon, mysterious, no people",
+   "seed": 22001,
+   "keep_audio": true
+  },
+  {
+   "hi": "मैं छुट्टियों में दादी के गाँव गया था... पूरे घर में अँधेरा था।",
+   "how": "dheere, kahani",
+   "prompt": "an Indian boy in a white t-shirt lying awake in a dark village room, only moonlight, scared worried face, dark blue night colors, cartoon",
+   "seed": 22102,
+   "keep_audio": true
+  },
+  {
+   "hi": "तभी दरवाज़े पर... खट, खट, खट। तीन बार।",
+   "how": "dheema, daravna",
+   "prompt": "close-up of a wooden door shaking slightly at night, moonlight, cartoon",
+   "seed": 22003,
+   "sfx": "soft-whoosh",
+   "pause_before": 0.3,
+   "keep_audio": true
+  },
+  {
+   "hi": "मैं डर के मारे रज़ाई में छुप गया... दिल ज़ोर से धड़क रहा था।",
+   "how": "ghabrahat",
+   "prompt": "an Indian boy in a white t-shirt hiding under a blanket with wide scared eyes, dark room, cartoon",
+   "seed": 22004,
+   "keep_audio": true
+  },
+  {
+   "hi": "मैंने खिड़की से झाँका... और जो देखा, वो अभी बाकी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "an Indian boy in a white t-shirt with scared wide eyes peeking through a small window at night, dark blue colors, cartoon",
+   "seed": 22105,
+   "motion": "zoom-in",
+   "keep_audio": true
+  },
+  {
+   "hi": "आँगन में चाँदनी थी... और दरवाज़े के पास एक छोटी सी परछाई खड़ी थी।",
+   "how": "dheere, suspense",
+   "prompt": "a small dark shadow standing near a village door in a moonlit courtyard, cartoon, no people",
+   "seed": 22006,
+   "keep_audio": true
+  },
+  {
+   "hi": "मैं धीरे-धीरे दरवाज़े तक गया... और उसे खोला।",
+   "how": "dheere",
+   "prompt": "an Indian boy in a white t-shirt slowly opening an old wooden door at night, one lantern, cartoon",
+   "seed": 22007,
+   "keep_audio": true
+  },
+  {
+   "hi": "बाहर एक छोटा सा भीगा हुआ पिल्ला काँप रहा था... वो अपने सिर से दरवाज़ा खटखटा रहा था।",
+   "how": "narm, hairani",
+   "prompt": "a tiny wet brown puppy shivering at a wooden door at night, cartoon, cute",
+   "seed": 22008,
+   "sfx": "soft-bell",
+   "keep_audio": true
+  },
+  {
+   "hi": "मैंने उसे गोद में उठा लिया... दादी मुस्कुराईं और बोलीं, डर की आँखें बड़ी होती हैं।",
+   "how": "pyaar se",
+   "prompt": "an Indian boy in a white t-shirt holding a small brown puppy, an old Indian grandmother in a white sari smiling next to him, warm lantern light, cartoon",
+   "seed": 22109,
+   "keep_audio": true
+  },
+  {
+   "hi": "जिससे हम डरते हैं... वो अक्सर बस मदद माँग रहा होता है।",
+   "how": "seekh, dil se, dheere",
+   "prompt": "a small brown puppy sleeping in a warm blanket by a lantern, cozy, cartoon, no people",
+   "seed": 22010,
+   "seekh": true,
+   "keep_audio": true
+  },
+  {
+   "hi": "क्या तुम्हें कभी रात में ऐसा डर लगा? कमेंट में लिखो... और फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "an Indian boy in a white t-shirt sitting with a small brown puppy on a village doorstep at sunrise, cartoon",
+   "seed": 22111,
+   "cta": true,
+   "keep_audio": true
+  }
+ ]
+}
