@@ -137,3 +137,10 @@ Already made (do not repeat these topics):
 - Research (145 Shorts): same picture again. Top small-channel hits: horror cartoon (11.5M, 6.8M), Mehrangarh mystery 9.8M, stag-reflection animal story 5.4M, relatable-family median very low (3K), krishna median 265K.
 - Today: Ep22 `light-horror` "Raat 2 Baje Kaun Tha?" (suspense only, ends with a puppy at the door, 47 s) + Ep23 `krishna-kahani` "Sudama Ki Dosti" (Sudama and Krishna, respectful, 48 s). Light-horror used now: next one not before 13 Dec.
 - Ep23 pictures: Krishna look is not always consistent (SDXL), re-rolled twice; kept the better set.
+
+## 2026-12-06 Run 2
+- No new recordings: both videos use the clone (option A), uploaded with the synthetic label.
+- Ep22 light-horror "Raat 2 Baje Kaun Tha": 47.1 s, -14.1 LUFS, id CdJmOqIlzIM, public 6 Dec 18:00 IST (12:30Z), thumbnail ok.
+- Ep23 krishna-kahani "Sudama Ki Dosti": 47.9 s, -14.0 LUFS, id V2Q2gCqylbo, public 7 Dec 08:00 IST (02:30Z), thumbnail ok.
+- Ep22 pictures are cozy rather than scary (SDXL), the suspense lives in the words. Light-horror used on 6 Dec: next not before 13 Dec.
+- Quota estimate: research ~1,250 + 2 uploads x 1,650 = ~4,550 units (this channel).
