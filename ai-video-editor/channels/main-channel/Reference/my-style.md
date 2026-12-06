@@ -4,6 +4,7 @@
 - Long YouTube video → `Reference/rules-long-video.md`
 - Shorts / Reels → `Reference/rules-shorts.md`
 - Thumbnails → `Reference/rules-thumbnail.md`
+- YouTube SEO (title, description, tags) → `Reference/rules-seo.md`
 
 Below: the detailed history and technical notes of how the long-video style was learned (for reference only; if
 anything here disagrees with the three rule files, the rule files win).
