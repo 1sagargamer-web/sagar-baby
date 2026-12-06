@@ -1,0 +1,194 @@
+{
+ "title": "4 saal ki shaadi",
+ "source": "/home/user/sagar-private/reels/duo-q03-giraffe.40644124.mp4",
+ "start": 0,
+ "end": 30.9,
+ "scene": "meadow",
+ "left": "krishna",
+ "watermark": "Made By Sagar Mishra",
+ "top_caption": "<b>4 saal</b> ki <b>shaadi</b> ke baad… ladai ke baad <b>chai</b>!",
+ "moves": [
+  {
+   "who": "krishna",
+   "at": 26.8,
+   "dur": 0.9,
+   "dx": 150,
+   "hold": true,
+   "back": null
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "none",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   }
+  },
+  {
+   "start": 0.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   },
+   "caption": "Haan to saari galti meri hai!"
+  },
+  {
+   "start": 1.6,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   },
+   "caption": "Haan to kiski?"
+  },
+  {
+   "start": 3.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   },
+   "caption": "Tum na ek number ki ghatiya ho!"
+  },
+  {
+   "start": 4.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   },
+   "caption": "Tum bhi ek number ke ghatiya insaan ho!"
+  },
+  {
+   "start": 6.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "angry"
+   },
+   "caption": "Pata nahi kis manhoos ghadi me shaadi kar li tumse!"
+  },
+  {
+   "start": 8.8,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Main bhi us ghadi ki Diwali nahi mana rahi hu!"
+  },
+  {
+   "start": 10.4,
+   "who": "radha",
+   "shot": "radha",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "sad",
+    "krishna": "shock"
+   },
+   "caption": "Hu hu hu… 😭",
+   "tears": {
+    "radha": true
+   }
+  },
+  {
+   "start": 17.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "sad",
+    "krishna": "happy"
+   },
+   "caption": "Baby, chai piyogi?",
+   "tears": {
+    "radha": true
+   }
+  },
+  {
+   "start": 20.5,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "happy"
+   },
+   "caption": "Main bhi lunga ek cup, cheeni kam daalna lekin thoda…"
+  },
+  {
+   "start": 24.7,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Theek hai."
+  },
+  {
+   "start": 26.5,
+   "who": "none",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 27.0,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Love you!"
+  },
+  {
+   "start": 27.9,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Love you too!"
+  }
+ ]
+}

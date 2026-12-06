@@ -1,0 +1,277 @@
+{
+ "title": "School nahi gaye",
+ "source": "/home/user/sagar-private/reels/duo-q04-chiragchouhan__.mp4",
+ "start": 0,
+ "end": 59.4,
+ "scene": "meadow",
+ "left": "krishna",
+ "watermark": "Made By Sagar Mishra",
+ "top_caption": "<b>Online</b> chat ka <b>location</b>… phir <b>school</b> ka sawal!",
+ "moves": [
+  {
+   "who": "krishna",
+   "at": 26.8,
+   "dur": 1.0,
+   "dx": 150,
+   "hold": true,
+   "back": null
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "sad"
+   },
+   "caption": "Yaar, aapki bheji location pe aa gaya, par aap kahin dikh nahi rahe!",
+   "prop": {
+    "krishna": "phone",
+    "radha": "phone"
+   },
+   "arms": {
+    "krishna": "pray",
+    "radha": "pray"
+   }
+  },
+  {
+   "start": 5.3,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "sad"
+   },
+   "caption": "Main bhi usi location pe hu! Ek khamba hai, uske paas khadi hu.",
+   "prop": {
+    "krishna": "phone",
+    "radha": "phone"
+   },
+   "arms": {
+    "krishna": "pray",
+    "radha": "pray"
+   }
+  },
+  {
+   "start": 9.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "shock"
+   },
+   "caption": "Khamba to bahut bada hai… uske side me Doraemon ki height ki ladki, black top!",
+   "prop": {
+    "krishna": "phone",
+    "radha": "phone"
+   },
+   "arms": {
+    "krishna": "pray",
+    "radha": "pray"
+   }
+  },
+  {
+   "start": 17.6,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "shock",
+    "krishna": "shock"
+   },
+   "caption": "Black top to maine bhi pehna hai!",
+   "prop": {
+    "krishna": "phone",
+    "radha": "phone"
+   },
+   "arms": {
+    "krishna": "pray",
+    "radha": "pray"
+   }
+  },
+  {
+   "start": 19.9,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Idhar… idhar! Haan, aap!",
+   "prop": {
+    "krishna": "phone",
+    "radha": "phone"
+   },
+   "arms": {
+    "krishna": "pray",
+    "radha": "pray"
+   }
+  },
+  {
+   "start": 26.2,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Haan!"
+  },
+  {
+   "start": 27.4,
+   "who": "none",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 29.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "smug"
+   },
+   "caption": "Beta, aaj aap school nahi gaye?"
+  },
+  {
+   "start": 31.8,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "School? Main college kar rahi hu!"
+  },
+  {
+   "start": 33.9,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "smug"
+   },
+   "caption": "College! Aap yahan aayi kaise?"
+  },
+  {
+   "start": 38.8,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "shock"
+   },
+   "caption": "Main meri scooty se aayi hu."
+  },
+  {
+   "start": 40.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "shock"
+   },
+   "caption": "Scooty?! Gharwalon ne scooty de kaise di?"
+  },
+  {
+   "start": 45.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Main bachchi nahi hu yaar!"
+  },
+  {
+   "start": 46.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   },
+   "caption": "Jaldi number bolo mummy-papa ka! Main ghar chhod deta hu."
+  },
+  {
+   "start": 50.2,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Main itni bhi bachchi nahi hu!"
+  },
+  {
+   "start": 51.8,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   },
+   "caption": "Beta, zidd mat karo, number do mummy-papa ka!"
+  },
+  {
+   "start": 54.7,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "smug"
+   },
+   "caption": "Main chhod ke aata hu."
+  },
+  {
+   "start": 57.6,
+   "who": "none",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Hahaha 😂"
+  }
+ ]
+}
