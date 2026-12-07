@@ -150,3 +150,10 @@ Already made (do not repeat these topics):
 - Research (150 Shorts): same as before; Mehrangarh fort mystery video 10M from a 21K channel, stag-reflection animal story 5.7M, relatable-family median 2K (weak), krishna median 621K.
 - Today: second sample for the two categories that had 1 video each: Ep24 `moral-animal` "Pyaasa Kauwa Aur Ghada" (Aesop crow and pitcher, own words, 43 s) + Ep25 `facts-mystery` "Mehrangarh Itna Ooncha?" (47 s -> 55 s after one line was cut to fit). Facts verified by WebSearch: Rao Jodha founded Jodhpur and the fort on 12 May 1459 (some sources 1460), hill about 122 m (400 ft), Fateh Pol marks a victory over the Mughals (Ajit Singh, 1707); gate count differs between sources, so the script says "kai darwaze"; "ऊँचाई = defence" is worded as "maana jaata hai".
 - Pictures are generic fort drawings, not an exact copy of Mehrangarh. Ep24: two crow pictures re-rolled (toucan-like beak).
+
+## 2026-12-07 Run 2
+- No new recordings: both videos use the clone (option A), synthetic label.
+- Ep25 facts-mystery "Mehrangarh Ka Raaz": 55.2 s, -14.0 LUFS, id a4i2GvYClmY, public 7 Dec 18:00 IST (12:30Z). Thumbnail 403 right after upload (transient), second try with yt_set_thumb.py: ok (shorts version yes).
+- Ep24 moral-animal "Pyaasa Kauwa Aur Ghada": 43.3 s, -14.1 LUFS, id FPXZmEiECU0, public 8 Dec 08:00 IST (02:30Z), thumbnail ok.
+- Fix: both headings wrapped to 2 lines (emoji alone on line 2); shortened to "Kauwa Aur Ghada" / "Qila Itna Ooncha?" and re-rendered. Lesson: keep heading <= ~17 chars of wide letters.
+- Quota estimate: research ~1,250 + 2 uploads x 1,650 + 1 thumbnail retry 50 = ~4,600 units (this channel).

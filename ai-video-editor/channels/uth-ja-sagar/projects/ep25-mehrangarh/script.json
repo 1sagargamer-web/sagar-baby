@@ -1,8 +1,8 @@
 {
  "title": "ep25-mehrangarh",
  "heading": {
-  "yellow": "Mehrangarh",
-  "white": "Itna Ooncha?",
+  "yellow": "Qila Itna",
+  "white": "Ooncha?",
   "emoji": "🏰"
  },
  "watermark": "Made By Sagar Mishra",
@@ -73,14 +73,16 @@
    "how": "seekh, dil se, dheere",
    "prompt": "a golden flag on top of a high stone tower at sunrise, cartoon, no people",
    "seed": 25010,
-   "seekh": true
+   "seekh": true,
+   "keep_audio": true
   },
   {
    "hi": "तुम्हें राजस्थान का कौन-सा किला सबसे पसंद है? कमेंट में लिखो... और फॉलो कर लो।",
    "how": "emotional, dheere",
    "prompt": "Mehrangarh fort on a tall rocky hill above a city of blue houses, Rajasthan, cartoon, no people, sunset glow",
    "seed": 25011,
-   "cta": true
+   "cta": true,
+   "keep_audio": true
   }
  ]
 }
