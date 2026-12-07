@@ -131,3 +131,7 @@ Already made (do not repeat these topics):
 ## 6 Dec 2026 (evening build, 20:07 IST trigger)
 - Built duo5 (q03 '4 saal ki shaadi', 31 s) and duo6 (q04 'school nahi gaye', 59 s) with original audio. Speakers by voice gender + pitch + Whisper (10-17 s of q03 is crying, no words; q04 12-27 s Whisper garbled, captions kept to clear words). Uncertain: q03 'Theek hai' (24.7 s) assumed wife; q04 26.2 'Haan!' short.
 - Uploaded: BqtJlrWS-jY (7 Dec 11:00 IST), FHM-697Amq4 (7 Dec 18:00 IST). Experiments logged. Queue: 5 reels left (q05-q09).
+
+## 7 Dec 2026 (evening build, 20:07 IST trigger)
+- Built duo7 (q05 'Ye Ruhi kaun hai', 32 s) and duo8 (q06 'Ladki ki height', 48 s), original audio. q05: crying girl voice is misclassified as male by the gender model, speakers set from frames + Whisper; rant 5-21 s kept as 'Hu hu hu'. q06: Whisper 9-30 s partly garbled, so 29-34 s and a few short boy replies have no caption.
+- Uploaded: NQpdabFlgGw (8 Dec 11:00 IST), OZdGesM_dww (8 Dec 18:00 IST). Queue: 3 reels left (q07-q09).

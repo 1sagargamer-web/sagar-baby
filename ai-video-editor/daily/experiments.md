@@ -20,6 +20,8 @@ Thumbnail styles (Sagar 5 Dec: experiment on thumbnails too): T1 = big outlined 
 | Yt61YNn0WNA duo4 Breakup bike (q02, 32 s) | 6 Dec 18:00 IST | 22 | Devanagari title | short | 7 incl. Hindi tags | T4 = 'BREAKUP?' + red ? badge |
 | BqtJlrWS-jY duo5 4 Saal Ki Shaadi (q03, 31 s) | 7 Dec 11:00 IST | 22 | Hinglish topic + 'Krishna Cartoon Comedy' | VERY long (5 paragraphs + keyword list) | 17 | T5 = dark ribbon, gold '4 SAAL BAAD' + 'LADAI = CHAI' |
 | FHM-697Amq4 duo6 School Nahi Gaye (q04, 59 s) | 7 Dec 18:00 IST | 1 Film & Animation | English keyword-first + question | short | only 5 | T6 = black bottom bar 'SCHOOL NAHI GAYE?' + red LOL badge |
+| NQpdabFlgGw duo7 Ye Ruhi Kaun Hai (q05, 32 s) | 8 Dec 11:00 IST | 22 | emoji first + question + 'Radha Krishna Cartoon' | long, comment-bait question | 12 | T7 = white speech bubble 'YE RUHI KAUN HAI?' |
+| OZdGesM_dww duo8 Ladki Ki Height (q06, 48 s) | 8 Dec 18:00 IST | 23 Comedy | Devanagari only | short | 6 | T8 = gold bottom bar 'BAUNA' + red 'MAT BOLNA!' tag |
 
 Next videos: try category 24 for one, 1 (Film & Animation) for another, titles in Devanagari vs Roman, long vs short description, with/without trend keyword.
 
