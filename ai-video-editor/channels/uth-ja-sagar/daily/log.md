@@ -144,3 +144,9 @@ Already made (do not repeat these topics):
 - Ep23 krishna-kahani "Sudama Ki Dosti": 47.9 s, -14.0 LUFS, id V2Q2gCqylbo, public 7 Dec 08:00 IST (02:30Z), thumbnail ok.
 - Ep22 pictures are cozy rather than scary (SDXL), the suspense lives in the words. Light-horror used on 6 Dec: next not before 13 Dec.
 - Quota estimate: research ~1,250 + 2 uploads x 1,650 = ~4,550 units (this channel).
+
+## 2026-12-07 Run 1
+- Kal ke numbers (views): Ep21 facts-mystery 9 (8.8/day, best of the new ones), Ep16 emotional 19 (5.3/day), Ep20 moral-animal 0, Ep22 light-horror 0, Ep23 krishna 0 (public only hours). Categories older than 3 days: emotional-human n=11 median 0.3/day, motivation-quote n=5 median 0.3/day. Still very weak; n=1 per new category, no conclusion.
+- Research (150 Shorts): same as before; Mehrangarh fort mystery video 10M from a 21K channel, stag-reflection animal story 5.7M, relatable-family median 2K (weak), krishna median 621K.
+- Today: second sample for the two categories that had 1 video each: Ep24 `moral-animal` "Pyaasa Kauwa Aur Ghada" (Aesop crow and pitcher, own words, 43 s) + Ep25 `facts-mystery` "Mehrangarh Itna Ooncha?" (47 s -> 55 s after one line was cut to fit). Facts verified by WebSearch: Rao Jodha founded Jodhpur and the fort on 12 May 1459 (some sources 1460), hill about 122 m (400 ft), Fateh Pol marks a victory over the Mughals (Ajit Singh, 1707); gate count differs between sources, so the script says "kai darwaze"; "ऊँचाई = defence" is worded as "maana jaata hai".
+- Pictures are generic fort drawings, not an exact copy of Mehrangarh. Ep24: two crow pictures re-rolled (toucan-like beak).

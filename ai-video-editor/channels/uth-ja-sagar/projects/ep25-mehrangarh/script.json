@@ -1,0 +1,86 @@
+{
+ "title": "ep25-mehrangarh",
+ "heading": {
+  "yellow": "Mehrangarh",
+  "white": "Itna Ooncha?",
+  "emoji": "🏰"
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "जोधपुर का मेहरानगढ़ किला इतनी ऊँचाई पर क्यों बना है?",
+   "how": "hook sawaal, rahasya",
+   "prompt": "Mehrangarh fort on a tall rocky hill above a city of blue houses, Rajasthan, cartoon, no people, wide view, golden morning light",
+   "seed": 25001,
+   "keep_audio": true
+  },
+  {
+   "hi": "साल 1459... राव जोधा ने जोधपुर शहर बसाया और इस किले की नींव रखी।",
+   "how": "kahani, dheere",
+   "prompt": "a Rajput king in a turban pointing at a rocky hill, cartoon, golden light",
+   "seed": 25002,
+   "keep_audio": true
+  },
+  {
+   "hi": "ये किला एक पथरीली पहाड़ी पर है... जो मैदान से क़रीब चार सौ फ़ीट ऊँची है।",
+   "how": "hairani",
+   "prompt": "tall rocky hill with a sandstone fort at the top, clouds, cartoon, no people",
+   "seed": 25003,
+   "keep_audio": true
+  },
+  {
+   "hi": "नीचे से देखो... तो लगता है जैसे चट्टान खुद किला बन गई हो।",
+   "how": "dheere",
+   "prompt": "view from below looking up at huge fort walls on a cliff, cartoon, no people",
+   "seed": 25004,
+   "motion": "zoom-in",
+   "keep_audio": true
+  },
+  {
+   "hi": "किले तक पहुँचने के लिए कई बड़े दरवाज़े पार करने पड़ते हैं... जिन्हें पोल कहते हैं।",
+   "how": "samjhate hue",
+   "prompt": "a huge old stone gate with iron spikes in a fort wall, cartoon, no people",
+   "seed": 25005,
+   "keep_audio": true
+  },
+  {
+   "hi": "लेकिन इतनी ऊँचाई चुनने की वजह... अभी बाकी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "close-up of a stone cliff with a fort tower, dramatic sky, cartoon, no people",
+   "seed": 25006,
+   "pause_before": 0.3,
+   "sfx": "soft-whoosh",
+   "keep_audio": true
+  },
+  {
+   "hi": "माना जाता है... ऊँचाई से दूर-दूर तक दुश्मन आता दिख जाता था, और ऊपर चढ़ना उसके लिए मुश्किल था।",
+   "how": "saaf, dheere",
+   "prompt": "view from a fort tower over a wide desert plain with a far horizon, cartoon, no people",
+   "seed": 25007,
+   "keep_audio": true
+  },
+  {
+   "hi": "फ़तेह पोल... मुग़लों पर जीत की याद में बनाया गया था।",
+   "how": "garv",
+   "prompt": "a grand victory gate of a fort with flags, cartoon, no people, golden light",
+   "seed": 25008,
+   "sfx": "soft-bell",
+   "keep_audio": true
+  },
+  {
+   "hi": "सही जगह चुनना भी... आधी जीत होती है।",
+   "how": "seekh, dil se, dheere",
+   "prompt": "a golden flag on top of a high stone tower at sunrise, cartoon, no people",
+   "seed": 25010,
+   "seekh": true
+  },
+  {
+   "hi": "तुम्हें राजस्थान का कौन-सा किला सबसे पसंद है? कमेंट में लिखो... और फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "Mehrangarh fort on a tall rocky hill above a city of blue houses, Rajasthan, cartoon, no people, sunset glow",
+   "seed": 25011,
+   "cta": true
+  }
+ ]
+}

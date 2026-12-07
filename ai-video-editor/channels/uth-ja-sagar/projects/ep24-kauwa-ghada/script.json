@@ -1,0 +1,88 @@
+{
+ "title": "ep24-kauwa-ghada",
+ "heading": {
+  "yellow": "Pyaasa Kauwa",
+  "white": "Aur Ghada",
+  "emoji": "🐦"
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "प्यासे कौवे ने बिना घड़ा तोड़े... उसमें से पानी कैसे पिया?",
+   "how": "hook sawaal, rahasya",
+   "prompt": "a small black crow with grey neck looking at an old brown clay pot in a dry field, cartoon, close-up",
+   "seed": 24001,
+   "keep_audio": true
+  },
+  {
+   "hi": "गर्मी का दिन था... एक कौवा पानी की तलाश में दूर तक उड़ता रहा। उसका गला सूख गया था।",
+   "how": "kahani, thaka hua",
+   "prompt": "a small black crow with grey neck flying tired over a dry hot field, big sun, cartoon",
+   "seed": 24002,
+   "keep_audio": true
+  },
+  {
+   "hi": "तभी उसे एक पुराना मिट्टी का घड़ा दिखा... उसमें थोड़ा सा पानी था।",
+   "how": "umeed",
+   "prompt": "a small black crow with grey neck standing happily next to an old brown clay pot under a tree, cartoon",
+   "seed": 24003,
+   "keep_audio": true
+  },
+  {
+   "hi": "पर पानी बहुत नीचे था... उसकी चोंच वहाँ तक पहुँचती ही नहीं थी।",
+   "how": "nirasha",
+   "prompt": "a small black crow with grey neck bending down to look into an old clay pot, sad face, dry field, cartoon",
+   "seed": 24104,
+   "keep_audio": true
+  },
+  {
+   "hi": "कौवा हार मानने वाला नहीं था... उसके दिमाग़ में एक तरकीब आई। और असली बात अभी बाकी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "close-up of a small black crow with grey neck with a clever smile, cartoon, warm sunny background",
+   "seed": 24105,
+   "motion": "zoom-in",
+   "sfx": "soft-whoosh",
+   "keep_audio": true
+  },
+  {
+   "hi": "उसने आसपास पड़े छोटे-छोटे कंकड़ चुने।",
+   "how": "dheere, soch ke",
+   "prompt": "a small black crow with grey neck picking up a small pebble with its beak, many pebbles on the ground, cartoon",
+   "seed": 24006,
+   "pause_before": 0.3,
+   "keep_audio": true
+  },
+  {
+   "hi": "एक-एक करके वो कंकड़ घड़े में डालता गया... और पानी धीरे-धीरे ऊपर आने लगा।",
+   "how": "utsaah",
+   "prompt": "a small black crow with grey neck dropping a pebble into an old brown clay pot, water rising near the top, cartoon",
+   "seed": 24007,
+   "keep_audio": true
+  },
+  {
+   "hi": "फिर कौवे ने जी भरकर पानी पिया।",
+   "how": "khushi",
+   "prompt": "a small black crow with grey neck happily drinking water from an old brown clay pot, cartoon, bright sunny day",
+   "seed": 24008,
+   "sfx": "soft-bell",
+   "keep_audio": true
+  },
+  {
+   "hi": "मुश्किल में घबराओ मत... सब्र और अक़्ल से हर रास्ता निकल आता है।",
+   "how": "seekh, dil se, dheere",
+   "prompt": "a glowing golden light bulb above a green field at sunrise, no people, cartoon",
+   "seed": 24009,
+   "seekh": true,
+   "keep_audio": true
+  },
+  {
+   "hi": "तुम मुश्किल में क्या करते हो? कमेंट में लिखो... और फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "a small black crow with grey neck sitting happily on an old brown clay pot in a sunny green field, cartoon",
+   "seed": 24010,
+   "cta": true,
+   "keep_audio": true
+  }
+ ]
+}
