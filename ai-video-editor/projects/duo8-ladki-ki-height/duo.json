@@ -1,0 +1,224 @@
+{
+ "title": "Ladki ki height",
+ "source": "/home/user/sagar-private/reels/duo-q06-sumanyadavbackup.mp4",
+ "start": 0,
+ "end": 48.0,
+ "scene": "meadow",
+ "left": "krishna",
+ "watermark": "Made By Sagar Mishra",
+ "top_caption": "<b>Ladki</b> ki <b>height</b> pe <b>na</b> bolna!",
+ "moves": [],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "none",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 0.9,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "smug"
+   },
+   "caption": "Hi!"
+  },
+  {
+   "start": 2.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Hi!"
+  },
+  {
+   "start": 3.2,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Tune mere saath aisa mazaak kiya na?!"
+  },
+  {
+   "start": 6.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Paon phaad dungi, samjha?!"
+  },
+  {
+   "start": 9.2,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   },
+   "caption": "Hum toh tere level pe aakar baat kar rahe hain!"
+  },
+  {
+   "start": 13.4,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 14.3,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Ye dekh, idhar dekh!"
+  },
+  {
+   "start": 21.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   },
+   "caption": "Mere ko bauna-bauna mat bol!"
+  },
+  {
+   "start": 24.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   },
+   "caption": "Chhati phaad dungi teri! Ab bolega?"
+  },
+  {
+   "start": 29.0,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Zebra!"
+  },
+  {
+   "start": 30.2,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 34.2,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Chale ja yahan se! Phir bauna bola?"
+  },
+  {
+   "start": 37.2,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   },
+   "caption": "Sorry bolna pade aisi harkaten mat kiya karo!"
+  },
+  {
+   "start": 40.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   },
+   "caption": "Chale ja meri nazron se, dikhna mat!"
+  },
+  {
+   "start": 43.0,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   },
+   "caption": "Jala dungi yahin, chale ja!"
+  },
+  {
+   "start": 44.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   }
+  },
+  {
+   "start": 46.6,
+   "who": "none",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   }
+  }
+ ]
+}
