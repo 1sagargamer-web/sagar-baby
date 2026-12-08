@@ -32,6 +32,13 @@ demo Sagar approves, this file is updated with "Approved: ..." and his likes / d
 ## Ending (3 s, no name / logo)
 🔔 SUBSCRIBE (button presses, turns to ✅ SUBSCRIBED) with ❤️ LIKE · 💬 COMMENT · ➕ FOLLOW below. Nothing else behind it.
 
+## LATEST RULES from Sagar (2026-12-08, override anything above that disagrees)
+- **NO background music and NO sound effects** in his Shorts. Only his own voice (cleaned + levelled to about -14 LUFS).
+  (Earlier he said yes to soft music / effects; the newer instruction wins. If he wants them back he will say so.)
+- **A line said 3-4 times: keep only the single best take**, cut the rest. Never keep the same thing twice
+  (same line, same point). Tell Sagar which take was chosen and the scores.
+- Everything else stays: motion graphics, cuts / zooms, Hinglish captions, ending.
+
 ## Sagar LIKES (so far)
 - Reference style: facecam + motion graphics, "ekdam mast edit".
 - Different sound effects, not repeated.

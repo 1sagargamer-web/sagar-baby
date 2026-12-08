@@ -18,8 +18,8 @@ Shared scripts in `ai-video-editor/scripts/`: only add new options, never break 
    `sagar5582/Sagarnewshortavideomotion`, folder `raw/`. Finished full-quality files go to `final/` there.
 4. **No channel name, logo, photo or channel card until Sagar says so.**
 5. Sagar speaks Hindi (= Hinglish). **Captions and keyword text in Hinglish (Roman letters).**
-6. Voice: Sagar's own recording only (clean + level). Music: light, under the voice (calm lo-fi for tips, a bit more
-   energy for motivation). Sound effects: different soft sounds, never the same one again and again.
+6. Voice: Sagar's own recording only (clean + level). **LATEST: NO background music and NO sound effects** (Sagar,
+   2026-12-08). Repeated takes of a line: keep only the best one, never the same thing twice.
 7. Ending (about 3 s, no name / logo): 🔔 SUBSCRIBE (pressed) with ❤️ LIKE · 💬 COMMENT · ➕ FOLLOW below it. One file
    for YouTube + Instagram + Facebook.
 8. Length: 30-60 s, follows the video. Best take of repeated lines, remove "umm", stumbles and set-up talk.
