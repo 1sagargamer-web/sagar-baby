@@ -14,7 +14,7 @@ next day's slots 11:00 IST (05:30Z) and 18:00 IST (12:30Z). Tell Sagar when the 
 | duo-q07 | duo-q07-realdrjjj.mp4 | 83 s | waiting |
 | duo-q08 | duo-q08-ankyghunia.mp4 | 30 s | waiting |
 | duo-q09 | duo-q09-khubisenofficial.mp4 | 62 s | waiting |
-| duo-q10 | duo-q10-mohit_jain_09.mp4 | 13 s | demo build (new rule: real scenes ghar/maarna etc.) |
+| duo-q10 | duo-q10-mohit_jain_09.mp4 | 13 s | done 8 Dec (duo9 NEW WAY demo, FjQay4-nTMw, 9 Dec 11:00 IST) |
 | duo-q11 | duo-q11-latiyannn.mp4 | 15 s | waiting |
 | duo-q12 | duo-q12-kavyasharma_365.mp4 | 17 s | waiting |
 | duo-q13 | duo-q13-abhi_doings.mp4 | 54 s | waiting |

@@ -135,3 +135,6 @@ Already made (do not repeat these topics):
 ## 7 Dec 2026 (evening build, 20:07 IST trigger)
 - Built duo7 (q05 'Ye Ruhi kaun hai', 32 s) and duo8 (q06 'Ladki ki height', 48 s), original audio. q05: crying girl voice is misclassified as male by the gender model, speakers set from frames + Whisper; rant 5-21 s kept as 'Hu hu hu'. q06: Whisper 9-30 s partly garbled, so 29-34 s and a few short boy replies have no caption.
 - Uploaded: NQpdabFlgGw (8 Dec 11:00 IST), OZdGesM_dww (8 Dec 18:00 IST). Queue: 3 reels left (q07-q09).
+
+## 8 Dec
+Sagar sent q10-q15 and set the NEW WAY (daily/scene-rules.md): scenes/actions follow the reel, old videos not redone. Built duo9 (q10) with new `ghar` scene + fx; uploaded for 9 Dec 11:00 IST.
