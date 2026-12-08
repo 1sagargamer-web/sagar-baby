@@ -1,0 +1,254 @@
+{
+ "duration": 10.8,
+ "cut": "assets/cut",
+ "lines": [
+  {
+   "id": "L1",
+   "tokens": [
+    "ek",
+    "mature",
+    "banda",
+    "aur",
+    "ek",
+    "immature",
+    "bande",
+    "mein",
+    "kya",
+    "difference",
+    "hoti",
+    "hai?"
+   ],
+   "take_words": [
+    {
+     "start": 16.05,
+     "end": 16.27
+    },
+    {
+     "start": 16.27,
+     "end": 16.47
+    },
+    {
+     "start": 16.47,
+     "end": 16.91
+    },
+    {
+     "start": 16.91,
+     "end": 17.15
+    },
+    {
+     "start": 17.15,
+     "end": 17.27
+    },
+    {
+     "start": 17.27,
+     "end": 17.45
+    },
+    {
+     "start": 17.45,
+     "end": 17.93
+    },
+    {
+     "start": 17.93,
+     "end": 18.13
+    },
+    {
+     "start": 18.13,
+     "end": 18.27
+    },
+    {
+     "start": 18.27,
+     "end": 18.49
+    },
+    {
+     "start": 18.49,
+     "end": 18.87
+    },
+    {
+     "start": 18.87,
+     "end": 19.09
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "tokens": [
+    "mature",
+    "banda",
+    "kabhi",
+    "nahi",
+    "dikhata",
+    "ki",
+    "wo",
+    "mature",
+    "hai"
+   ],
+   "take_words": [
+    {
+     "start": 38.83,
+     "end": 39.27
+    },
+    {
+     "start": 39.27,
+     "end": 39.47
+    },
+    {
+     "start": 39.47,
+     "end": 39.73
+    },
+    {
+     "start": 39.73,
+     "end": 39.91
+    },
+    {
+     "start": 39.91,
+     "end": 40.25
+    },
+    {
+     "start": 40.25,
+     "end": 40.35
+    },
+    {
+     "start": 40.35,
+     "end": 40.47
+    },
+    {
+     "start": 40.47,
+     "end": 40.87
+    },
+    {
+     "start": 40.87,
+     "end": 41.01
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "tokens": [
+    "wo",
+    "bachchon",
+    "jaisi",
+    "harkatein",
+    "karta",
+    "hai"
+   ],
+   "take_words": [
+    {
+     "start": 53.57,
+     "end": 53.77
+    },
+    {
+     "start": 53.77,
+     "end": 54.09
+    },
+    {
+     "start": 54.09,
+     "end": 54.29
+    },
+    {
+     "start": 54.29,
+     "end": 54.61
+    },
+    {
+     "start": 54.61,
+     "end": 54.97
+    },
+    {
+     "start": 54.97,
+     "end": 55.05
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "tokens": [
+    "wo",
+    "tumhe",
+    "ye",
+    "feel",
+    "karayega",
+    "ki",
+    "wo",
+    "kitna",
+    "bewakoof",
+    "hai"
+   ],
+   "take_words": [
+    {
+     "start": 66.63,
+     "end": 66.85
+    },
+    {
+     "start": 66.85,
+     "end": 67.07
+    },
+    {
+     "start": 67.07,
+     "end": 67.19
+    },
+    {
+     "start": 67.19,
+     "end": 67.37
+    },
+    {
+     "start": 67.37,
+     "end": 67.77
+    },
+    {
+     "start": 67.77,
+     "end": 67.89
+    },
+    {
+     "start": 67.89,
+     "end": 68.01
+    },
+    {
+     "start": 68.01,
+     "end": 68.29
+    },
+    {
+     "start": 68.29,
+     "end": 68.77
+    },
+    {
+     "start": 68.77,
+     "end": 68.87
+    }
+   ]
+  }
+ ],
+ "zoom": {
+  "L1": [
+   1.0,
+   0.05
+  ],
+  "L2": [
+   1.1,
+   0.05
+  ],
+  "L3": [
+   1.0,
+   0.05
+  ],
+  "L4": [
+   1.12,
+   0.05
+  ]
+ },
+ "scenes": [
+  {
+   "type": "versus",
+   "start": 1.3,
+   "end": 3.44,
+   "top": "MATURE",
+   "bottom": "IMMATURE"
+  }
+ ],
+ "keywords": [
+  {
+   "text": "ACTING",
+   "line": "L4",
+   "word": 8,
+   "dur": 1.4
+  }
+ ]
+}

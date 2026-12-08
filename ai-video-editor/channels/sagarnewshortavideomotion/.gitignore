@@ -2,3 +2,6 @@ Raw/*
 Export/*
 Reference/refs/
 work/
+projects/*/assets/cut/
+projects/*/.hyperframes/
+projects/*/snapshots/
