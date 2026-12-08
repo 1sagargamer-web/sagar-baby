@@ -1,0 +1,95 @@
+{
+ "title": "ep27-papa-ki-light",
+ "heading": {
+  "yellow": "Papa Ki",
+  "white": "Raat Ki Light",
+  "emoji": "💡"
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "पापा रोज़ रात मेरे कमरे की लाइट बंद करने क्यों आते थे?",
+   "how": "hook sawaal, rahasya",
+   "prompt": "a lit lamp in a dark room at night with a door ajar, cartoon, warm light, no people",
+   "seed": 27001,
+   "keep_audio": true
+  },
+  {
+   "hi": "मैं सोचता था... उन्हें बस बिजली के बिल की चिंता है।",
+   "how": "chidh ke",
+   "prompt": "a teenage Indian boy studying at a desk at night with a lamp, cartoon, one person",
+   "seed": 27002,
+   "keep_audio": true
+  },
+  {
+   "hi": "वो हर रात आते... लाइट बंद करते... और बिना कुछ बोले चले जाते।",
+   "how": "dheere",
+   "prompt": "an Indian father in simple clothes standing in a doorway of a dark room reaching for a switch, cartoon, back lit",
+   "seed": 27003,
+   "keep_audio": true
+  },
+  {
+   "hi": "मैं चिढ़ता था... मुझे लगता था वो मुझ पर नज़र रखते हैं।",
+   "how": "gussa",
+   "prompt": "a teenage Indian boy frowning angrily under a blanket, night, cartoon",
+   "seed": 27004,
+   "keep_audio": true
+  },
+  {
+   "hi": "फिर एक रात मैंने सोने का नाटक किया... और असली बात अभी बाकी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "a teenage Indian boy lying alone in bed with closed eyes pretending to sleep, night lamp, cartoon, one person only",
+   "seed": 27205,
+   "motion": "zoom-in",
+   "pause_before": 0.3,
+   "keep_audio": true
+  },
+  {
+   "hi": "दरवाज़ा धीरे से खुला... पापा आए।",
+   "how": "dheema, dhadkan",
+   "prompt": "a bedroom door slowly opening with soft light, cartoon, a silhouette of an Indian father in simple clothes",
+   "seed": 27006,
+   "sfx": "soft-whoosh",
+   "keep_audio": true
+  },
+  {
+   "hi": "उन्होंने मेरी किताबें समेटीं... और मुझ पर चादर ओढ़ाई।",
+   "how": "narm",
+   "prompt": "an Indian father in simple clothes gently pulling a blanket over his sleeping teenage son, books on the bed, night, cartoon, two people only",
+   "seed": 27207,
+   "keep_audio": true
+  },
+  {
+   "hi": "और धीरे से बोले... सो जा बेटा, कल फिर मेहनत करनी है।",
+   "how": "pyaar se, dheere",
+   "prompt": "close-up of an Indian father in simple clothes with a soft loving smile looking down, warm night lamp, cartoon, one person only",
+   "seed": 27208,
+   "sfx": "soft-bell",
+   "keep_audio": true
+  },
+  {
+   "hi": "मेरी आँखें भर आईं... वो बिजली नहीं बचा रहे थे, मुझे सुला रहे थे।",
+   "how": "emotional, bhaari",
+   "prompt": "a teenage Indian boy with tears in his eyes under a blanket, a lit door crack behind, cartoon",
+   "seed": 27009,
+   "keep_audio": true
+  },
+  {
+   "hi": "माँ-बाप की परवाह... अक्सर बिना बोले होती है।",
+   "how": "seekh, dil se, dheere",
+   "prompt": "a warm lamp glowing in a dark room beside a folded blanket and a stack of books, no people, cartoon",
+   "seed": 27210,
+   "seekh": true,
+   "keep_audio": true
+  },
+  {
+   "hi": "क्या तुम्हारे पापा भी ऐसा करते थे? कमेंट में लिखो... और फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "an Indian father in simple clothes and a teenage Indian boy sitting together on a doorstep at sunrise, cartoon",
+   "seed": 27011,
+   "cta": true,
+   "keep_audio": true
+  }
+ ]
+}

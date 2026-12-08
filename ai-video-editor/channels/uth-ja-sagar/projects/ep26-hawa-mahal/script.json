@@ -1,0 +1,78 @@
+{
+ "title": "ep26-hawa-mahal",
+ "heading": {
+  "yellow": "Hawa Mahal",
+  "white": "953 Khidki?",
+  "emoji": "🪟"
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "जयपुर के हवा महल में नौ सौ तिरपन खिड़कियाँ क्यों हैं?",
+   "how": "hook sawaal, rahasya",
+   "prompt": "Hawa Mahal pink sandstone palace with many small jharokha windows, Jaipur, front view, golden morning light, cartoon, no people",
+   "seed": 26001
+  },
+  {
+   "hi": "साल 1799... महाराजा सवाई प्रताप सिंह ने ये महल बनवाया।",
+   "how": "kahani, dheere",
+   "prompt": "a Rajput king in a turban looking at a pink palace, cartoon, golden light",
+   "seed": 26002
+  },
+  {
+   "hi": "इसे डिज़ाइन किया था लाल चंद उस्ताद ने।",
+   "how": "dheere",
+   "prompt": "an Indian architect in a turban holding rolled plans in front of a pink palace, cartoon",
+   "seed": 26003
+  },
+  {
+   "hi": "बाहर से देखो तो ये एक बड़े छत्ते जैसा लगता है... छोटी-छोटी जालीदार खिड़कियाँ, जिन्हें झरोखे कहते हैं।",
+   "how": "hairani",
+   "prompt": "close-up of rows of small carved sandstone jharokha windows on a pink palace wall, cartoon, no people",
+   "seed": 26004,
+   "motion": "zoom-in"
+  },
+  {
+   "hi": "लेकिन इतनी सारी खिड़कियों की असली वजह... अभी बाकी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "a single small carved window with a shadow behind it, pink wall, cartoon, no faces",
+   "seed": 26005,
+   "pause_before": 0.3,
+   "sfx": "soft-whoosh"
+  },
+  {
+   "hi": "कहा जाता है... उस ज़माने में राजघराने की महिलाएँ पर्दा करती थीं, और आम लोगों के सामने नहीं आती थीं।",
+   "how": "saaf, dheere",
+   "prompt": "two royal Rajasthani women in ghoonghat sitting inside a palace room, cartoon, soft light",
+   "seed": 26006
+  },
+  {
+   "hi": "इन जालियों के पीछे बैठकर... वो बिना किसी के देखे सड़क का जुलूस और त्योहार देख सकती थीं।",
+   "how": "utsaah",
+   "prompt": "view through a carved stone window looking down at a festive street procession in old Jaipur, cartoon",
+   "seed": 26007
+  },
+  {
+   "hi": "और ये झरोखे हवा भी अंदर आने देते हैं... इसीलिए नाम पड़ा हवा महल।",
+   "how": "dheere, samjhate hue",
+   "prompt": "Hawa Mahal pink sandstone palace with many small jharokha windows, Jaipur, soft breeze with curtains fluttering, cartoon, no people, sunset",
+   "seed": 26008,
+   "sfx": "soft-bell"
+  },
+  {
+   "hi": "हर पुरानी इमारत के पीछे... एक सोच छुपी होती है।",
+   "how": "seekh, dil se, dheere",
+   "prompt": "an old pink stone wall with a glowing lantern at dusk, no people, cartoon",
+   "seed": 26009,
+   "seekh": true
+  },
+  {
+   "hi": "तुम्हें जयपुर में क्या सबसे अच्छा लगता है? कमेंट में लिखो... और फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "Hawa Mahal pink sandstone palace with many small jharokha windows, Jaipur, sunrise, cartoon",
+   "seed": 26010,
+   "cta": true
+  }
+ ]
+}

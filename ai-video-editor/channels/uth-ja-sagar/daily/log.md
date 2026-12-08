@@ -157,3 +157,10 @@ Already made (do not repeat these topics):
 - Ep24 moral-animal "Pyaasa Kauwa Aur Ghada": 43.3 s, -14.1 LUFS, id FPXZmEiECU0, public 8 Dec 08:00 IST (02:30Z), thumbnail ok.
 - Fix: both headings wrapped to 2 lines (emoji alone on line 2); shortened to "Kauwa Aur Ghada" / "Qila Itna Ooncha?" and re-rendered. Lesson: keep heading <= ~17 chars of wide letters.
 - Quota estimate: research ~1,250 + 2 uploads x 1,650 + 1 thumbnail retry 50 = ~4,600 units (this channel).
+
+## 2026-12-08 Run 1
+- Kal ke numbers (views): Ep25 facts-mystery 13 in < 1 day (21.5/day, best of all), Ep21 facts-mystery 14 (6.9/day), Ep16 emotional 26 (5.6/day). Moral-animal Ep20/Ep24, light-horror Ep22, krishna Ep23 all 0. Categories older than 3 days: emotional-human n=13 median 0.3/day, motivation-quote n=5 median 0.3/day.
+- First signal: facts-mystery is the only new category with views (2 videos; need a 3rd and 72 h before calling it a winner). Others have 0 views, possibly no impressions at all (needs Studio screenshot).
+- Research (150 Shorts): same as before; interesting-facts median 3.3M, moral story 3.7M (n=2), relatable-family median 2K.
+- Today: Ep26 `facts-mystery` "Hawa Mahal 953 Khidki?" (3rd sample, 49 s) + Ep27 `relatable-family` "Papa Ki Raat Ki Light" (43 s, first try of this category). Hawa Mahal facts verified by WebSearch: built 1799 by Maharaja Sawai Pratap Singh, designed by Lal Chand Ustad, 953 jharokhas, purpose = royal women could watch street life under purdah (worded "kaha jaata hai"), airflow/cooling.
+- Ep27 pictures: 4 re-rolled for consistency; father/son look still varies a bit.
