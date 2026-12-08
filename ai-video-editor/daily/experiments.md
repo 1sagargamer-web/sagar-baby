@@ -29,3 +29,4 @@ Next videos: try category 24 for one, 1 (Film & Animation) for another, titles i
 (fill in after 48 h)
 
 | duo9 | FjQay4-nTMw | 9 Dec 11:00 IST | 22 | Roman title + emoji + 'Radha Krishna Cartoon Comedy' | long description | 9 cartoon tags | T9 red banner top + THAAP burst frame | first NEW-WAY (scene-matched, ghar) video |
+| duo10 | y-x6GXlaT3s | 9 Dec 18:00 IST | 22 | Roman title + emoji, short | SHORT description | 5 tags | T10 navy bottom bar 'Tu meri mummy hai kya?' | NEW WAY, scene bazaar (mall) |

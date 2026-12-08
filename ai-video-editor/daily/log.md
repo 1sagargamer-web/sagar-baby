@@ -138,3 +138,4 @@ Already made (do not repeat these topics):
 
 ## 8 Dec
 Sagar sent q10-q15 and set the NEW WAY (daily/scene-rules.md): scenes/actions follow the reel, old videos not redone. Built duo9 (q10) with new `ghar` scene + fx; uploaded for 9 Dec 11:00 IST.
+- 8 Dec evening: q08 built NEW WAY (duo10, new `bazaar` scene) and uploaded for 9 Dec 18:00 IST. q07 (83 s) still being analysed.
