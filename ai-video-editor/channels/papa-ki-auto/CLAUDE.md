@@ -14,7 +14,7 @@ round up or add numbers/names.** Nothing is uploaded anywhere by Claude; Claude 
 - See `Reference/my-style.md` for layout, captions, music, voice. Read it before every video.
 - Builder: `../../scripts/make_challenge.py` (to be written), project in `projects/dayNN/` with `data.json`.
 - Exports: `Export/dayNN-v1.mp4`, never overwrite (v2, v3...).
-- QR: `assets/qr.jpg` (Sagar's real UPI QR, gitignored). Use the image as given, never regenerate it.
+- QR: `assets/qr.jpg` = NEW QR (sent 8 Dec, no name shown, no problem). Old one is `assets/qr-old.jpg`: do NOT use. Use as given, never regenerate.
 
 ## Daily input from Sagar (evening)
 Day number, total collected today, total so far, top 3 (name + amount), number of other supporters (+names if given),
