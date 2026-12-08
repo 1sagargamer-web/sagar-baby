@@ -72,3 +72,11 @@ Write the day's estimate in the log.
 - Never use Sagar's real face in pictures. Never fake accounts or bypass platform rules.
 - Never overwrite an exported version (v2, v3). Never publish the same video twice.
 - If something fails: fix it if you can, otherwise write it in the log and tell Sagar in one clear Hinglish line.
+
+## NEW RULE (Sagar, 8 Dec 2026): ONLY HORROR "NIYAM" REELS
+From now on EVERY video on this channel is a horror niyam reel in the style Sagar sent (see section HORROR "NIYAM" REELS in
+`Reference/my-style.md`; builder `"layout": "horror"`, reference project `projects/ep28-lift-ka-button`). No more normal
+categories (moral-animal, facts-mystery, krishna-kahani, relatable-family, motivation-quote are stopped). Experiment category
+is `horror-niyam`; vary only the theme (lift, hostel, school, train, hospital, mirror, phone, lane, etc.), the hook and the thumbnail.
+Suspense only, no gore, 47-65 s, 3 niyam + teaser + scare + seekh + follow ending. Voice = Sagar's (recording, else clone). Thumbnail mandatory.
+Ep27 (Papa Ki Light) stays unused. The 1/week horror limit and the category rotation in Run 1 are cancelled.
