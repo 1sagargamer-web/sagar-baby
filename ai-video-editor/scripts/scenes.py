@@ -374,3 +374,43 @@ THEMES["ghar"] = dict(
 )
 KRISHNA_ORDER = ["ghar"] + KRISHNA_ORDER
 ORDER = KRISHNA_ORDER
+
+
+# ---- bazaar: old Vrindavan market lane (mela / mall / market / shopping scenes) ----------------------
+def _stall(x, w, awn1, awn2, goods):
+    stripes = "".join(
+        f'<path d="M{x + i * w / 6} 760 L{x + (i + 1) * w / 6} 760 L{x + (i + 1) * w / 6 + 6} 830 Q{x + (i + 0.5) * w / 6} 850 {x + i * w / 6 - 6} 830 Z" fill="{awn1 if i % 2 else awn2}"/>'
+        for i in range(6))
+    return (f'<rect x="{x}" y="830" width="{w}" height="360" fill="#8a5528"/><rect x="{x + 14}" y="850" width="{w - 28}" height="190" fill="#4a2a14"/>'
+            f'<rect x="{x - 6}" y="1030" width="{w + 12}" height="30" fill="#b87a45"/>{stripes}'
+            f'<rect x="{x - 4}" y="750" width="{w + 8}" height="14" fill="#6b3f1f"/>{goods}')
+
+
+def _goods(x, w, cols):
+    out = []
+    for i in range(7):
+        cx = x + 40 + i * (w - 80) / 6
+        out.append(f'<circle cx="{cx:.0f}" cy="1000" r="26" fill="{cols[i % len(cols)]}"/><circle cx="{cx - 8:.0f}" cy="992" r="7" fill="#ffffff66"/>')
+    return "".join(out)
+
+
+THEMES["bazaar"] = dict(
+    sky="linear-gradient(#ffb36b 0%, #ffd9a0 40%, #fff0d0 62%)",
+    back=f"""<svg class="bg-svg" style="top:0;height:1920px" viewBox="0 0 1080 1920">{_DEFS}
+<g fill="#fff" opacity="0.8" id="clouds"><ellipse cx="240" cy="330" rx="160" ry="46"/><ellipse cx="820" cy="470" rx="150" ry="44"/></g>
+<g filter="url(#bl8)" opacity="0.8"><ellipse cx="200" cy="700" rx="200" ry="150" fill="#e0b48a"/><ellipse cx="900" cy="680" rx="210" ry="170" fill="#d9a87c"/></g>
+{_stall(20, 460, "#e8452c", "#ffd24d", _goods(20, 460, ["#ff9d2a", "#e8452c", "#ffd24d", "#7fd26a"]))}
+{_stall(600, 460, "#2f9bd6", "#ffffff", _goods(600, 460, ["#c9703a", "#ffb02a", "#e85a8a", "#9a4a22"]))}
+<g stroke="#4a2a14" stroke-width="3"><path d="M0 250 Q540 330 1080 250" fill="none"/></g>
+{"".join(f'<path d="M{60 + i * 100} {262 + (i % 5) * 4 + 22 * (1 - abs(i - 5) / 5)} l22 0 l-11 44 Z" fill="{["#e8452c", "#ffd24d", "#2f9bd6", "#7fd26a", "#e85a8a"][i % 5]}"/>' for i in range(11))}
+<g>{"".join(f'<g transform="translate({90 + i * 240} {560})"><line x1="0" y1="-110" x2="0" y2="-40" stroke="#4a2a14" stroke-width="3"/><rect x="-30" y="-40" width="60" height="70" rx="22" fill="#ff8a1f"/><circle cx="0" cy="-5" r="40" fill="url(#glow)"/></g>' for i in range(4))}</g>
+<rect x="0" y="1180" width="1080" height="740" fill="url(#pathg)"/>
+<path d="M-40 1330 C240 1300 520 1330 760 1310 C900 1300 1020 1320 1140 1310" stroke="#b9803f" stroke-width="6" fill="none" opacity="0.5"/>
+<path d="M-40 1520 C240 1490 520 1520 760 1500 C900 1490 1020 1510 1140 1500" stroke="#b9803f" stroke-width="6" fill="none" opacity="0.4"/>
+</svg>""",
+    mid="",
+    front=f"""<svg class="bg-svg" style="top:1560px;height:360px" viewBox="0 0 1080 360">{_DEFS}
+{_pot(70, 350, 0.9)}{_pot(1010, 360, 1.0, "#d98a4a", "#a85a28")}</svg>""",
+)
+KRISHNA_ORDER = ["bazaar"] + KRISHNA_ORDER
+ORDER = KRISHNA_ORDER
