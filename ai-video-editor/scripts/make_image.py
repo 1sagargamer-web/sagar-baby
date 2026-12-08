@@ -71,8 +71,10 @@ def main() -> None:
         if faces:  # the adapter is loaded: give every job an image, scale 0 = no effect for jobs without a face
             pipe.set_ip_adapter_scale(job.get("face_scale", 0.55) if job.get("face") else 0.0)
             extra["ip_adapter_image"] = Image.open(job["face"]).convert("RGB") if job.get("face") else blank
-        img = pipe(prompt=f"{a.style}, {job['prompt']}", num_inference_steps=job.get("steps", a.steps),
-                   guidance_scale=0.0, width=a.size, height=a.size, generator=g, **extra).images[0]
+        # optional per-job "style", "width", "height" (the horror reels use portrait flat-vector pictures)
+        img = pipe(prompt=f"{job.get('style', a.style)}, {job['prompt']}", num_inference_steps=job.get("steps", a.steps),
+                   guidance_scale=0.0, width=job.get("width", a.size), height=job.get("height", a.size),
+                   generator=g, **extra).images[0]
         img.save(job["out"])
         print(f"saved {job['out']} in {time.time() - t:.0f}s", flush=True)
 

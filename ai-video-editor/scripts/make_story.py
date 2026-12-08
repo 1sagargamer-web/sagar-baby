@@ -203,6 +203,8 @@ def build(script_path: Path) -> None:
         elif not img.exists():
             prompt = l["prompt"].replace("{SAGAR}", sagar.get("prompt", "a young Indian man"))
             job = {"prompt": prompt, "out": str(img), "seed": l.get("seed", i + 1)}
+            if spec.get("layout") == "horror":  # portrait flat-vector pictures that fill the whole screen
+                job.update(style=HORROR_STYLE, width=576, height=1024)
             face = cpath(sagar["face_ref"]) if sagar.get("face_ref") else None  # off for Uth Ja Sagar: no real face
             if "{SAGAR}" in l["prompt"] and face and l.get("face", True):
                 if face.exists() and (HERE / "models" / "ip-adapter").exists():
@@ -293,11 +295,15 @@ def build(script_path: Path) -> None:
                      f'data-start="{l["_start"]}" data-duration="{l["_dur"]}" data-track-index="3" data-volume="1"></audio>')
     seekh = next((l for l in lines if l.get("seekh")), None)
     music = spec.get("music", {})
+    horror_music = spec.get("layout") == "horror"
     if music is not False:
         seed = music.get("seed", sum(map(ord, spec.get("title", proj.name))) % 1000)
         raw, mwav = adir / "music-raw.wav", adir / "music.wav"
-        run([sys.executable, HERE / "scripts" / "make_piano.py", raw, "--seconds", total, "--seed", seed,
-             "--lift", seekh["_start"] if seekh else total * 0.72])
+        if horror_music:
+            run([sys.executable, HERE / "scripts" / "make_drone.py", raw, "--seconds", total, "--seed", seed])
+        else:
+            run([sys.executable, HERE / "scripts" / "make_piano.py", raw, "--seconds", total, "--seed", seed,
+                 "--lift", seekh["_start"] if seekh else total * 0.72])
         duck(raw, mwav, [(l["_start"], l["_start"] + l["_dur"]) for l in lines])
         raw.unlink()
         audio.append(f'      <audio id="music" class="clip" src="{mwav.relative_to(proj).as_posix()}" data-start="0" '
@@ -322,19 +328,124 @@ def build(script_path: Path) -> None:
                          f'data-start="{max(0.0, round(at, 3))}" data-duration="{round(sf.info(str(dst)).duration, 3)}" '
                          f'data-track-index="7" data-volume="{vols.get(name, 0.5)}"></audio>')
 
+    horror = spec.get("layout") == "horror"
+    extra_html, scares = [], []
+    if horror:
+        for i, l in enumerate(lines):
+            end = starts[i + 1] if i + 1 < len(lines) else total  # no overlap with the next line's label
+            for kind in ("tag", "label"):
+                if l.get(kind):
+                    col = l.get("label_color", "#ff9a2e") if kind == "label" else "#ffcf3a"
+                    extra_html.append(f'      <div id="{kind}-{i + 1}" class="clip {kind}" data-start="{starts[i]}" '
+                                      f'data-duration="{round(end - starts[i], 3)}" data-track-index="{9 if kind == "tag" else 10}" '
+                                      f'style="color:{col}">{l[kind]}</div>')
+            if l.get("scare"):
+                scares.append({"id": f"pic-{i + 1}", "at": l["_start"]})
+
     # ---- fonts + HTML -----------------------------------------------------------------------------------------
     fdir = proj / "assets" / "fonts"
     shutil.copytree(chan / "assets" / "fonts", fdir, dirs_exist_ok=True)
     h = spec.get("heading", {"yellow": spec.get("title", ""), "white": "", "emoji": ""})
-    html = TEMPLATE.format(
+    html = (TEMPLATE_H if horror else TEMPLATE).format(
+        series=spec.get("series", "UTH JA SAGAR"), extra="\n".join(extra_html),
         total=total, yellow=h.get("yellow", ""), white=h.get("white", ""), emoji=h.get("emoji", ""),
         watermark=spec.get("watermark", "Made By Sagar Mishra"), pics="\n".join(pic_html),
         captions="\n".join(cap_html), audio="\n".join(audio),
-        data=json.dumps({"total": total, "pics": pics, "caps": cap_keys}, ensure_ascii=False),
+        data=json.dumps({"total": total, "pics": pics, "caps": cap_keys, "scares": scares}, ensure_ascii=False),
     )
     (proj / "index.html").write_text(html)
     print(f"built {proj / 'index.html'}  duration={total}s  lines={len(lines)}")
 
+
+HORROR_STYLE = ("flat vector illustration, minimal dark night scene, deep navy blue and purple colors, soft rim light, "
+                "simple shapes, eerie mood, no text")
+
+TEMPLATE_H = """<!doctype html>
+<html lang="hi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {{ margin: 0; padding: 0; box-sizing: border-box; }}
+      html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #05060d; }}
+      #root {{ position: relative; width: 100%; height: 100%; font-family: "Baloo2", "Noto Color Emoji", sans-serif; }}
+      #frame {{ position: absolute; inset: 0; overflow: hidden; background: #05060d; z-index: 0; }}
+      .pic {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }}
+      #shade {{ position: absolute; inset: 0; z-index: 2; pointer-events: none;
+        background: linear-gradient(180deg, rgba(3,4,10,0.75) 0%, rgba(3,4,10,0) 18%, rgba(3,4,10,0) 58%, rgba(3,4,10,0.88) 82%, rgba(3,4,10,0.95) 100%); }}
+      #flash {{ position: absolute; inset: 0; z-index: 3; background: #b3001b; opacity: 0; pointer-events: none; }}
+      #series {{ position: absolute; top: 96px; left: 0; width: 1080px; text-align: center; z-index: 5; color: rgba(255,255,255,0.7);
+        font-weight: 700; font-size: 30px; letter-spacing: 8px; }}
+      .tag {{ position: absolute; top: 150px; left: 0; width: 1080px; text-align: center; z-index: 5; font-weight: 800; font-size: 32px;
+        letter-spacing: 3px; }}
+      .tag::before {{ content: ""; }}
+      .label {{ position: absolute; top: 1470px; left: 0; width: 1080px; padding: 0 60px; text-align: center; z-index: 5; font-weight: 800;
+        font-size: 56px; letter-spacing: 3px; line-height: 1.15; text-transform: uppercase; text-shadow: 0 3px 14px #000; }}
+      @font-face {{ font-family: "Noto Color Emoji"; src: local("Noto Color Emoji"), local("NotoColorEmoji"); }}
+      #watermark {{ position: absolute; top: 1790px; left: 0; width: 1080px; text-align: center; z-index: 6; }}
+      #watermark span {{ display: inline-block; font-weight: 600; font-size: 28px; color: rgba(255,255,255,0.8);
+        background: rgba(0,0,0,0.42); padding: 2px 20px; border-radius: 30px; }}
+      .cap {{ position: absolute; top: 1600px; left: 0; width: 1080px; padding: 0 70px; text-align: center; z-index: 5;
+        font-weight: 800; font-size: 64px; line-height: 1.25; text-shadow: 0 3px 14px #000; }}
+      .cap span {{ color: rgba(255,255,255,0.3); }}
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="1080" data-height="1920">
+      <div id="frame" class="clip" data-start="0" data-duration="{total}" data-track-index="0" data-layout-allow-overlap>
+{pics}
+      </div>
+      <div id="shade" class="clip" data-start="0" data-duration="{total}" data-track-index="11" data-layout-allow-overlap></div>
+      <div id="flash" class="clip" data-start="0" data-duration="{total}" data-track-index="12" data-layout-allow-overlap></div>
+      <div id="series" class="clip" data-start="0" data-duration="{total}" data-track-index="1">{series}</div>
+{extra}
+      <div id="watermark" class="clip" data-start="0" data-duration="{total}" data-track-index="8"><span>{watermark}</span></div>
+      <div id="captions" class="clip" data-start="0" data-duration="{total}" data-track-index="2" data-layout-allow-overlap>
+{captions}
+      </div>
+{audio}
+    </div>
+    <script>
+      const D = {data};
+      const tl = gsap.timeline({{ paused: true }});
+      D.pics.forEach((p, i) => {{
+        const el = "#" + p.id, d = p.end - p.start;
+        tl.set(el, {{ zIndex: i + 1 }}, 0);
+        tl.fromTo(el, {{ opacity: 0 }}, {{ opacity: 1, duration: i ? 0.25 : 0.01, ease: "none" }}, p.start);
+        const m = {{
+          "zoom-in": [{{ scale: 1.0, x: 0 }}, {{ scale: 1.18, x: 0 }}],
+          "zoom-out": [{{ scale: 1.18, x: 0 }}, {{ scale: 1.0, x: 0 }}],
+          "pan-left": [{{ scale: 1.12, x: 30 }}, {{ scale: 1.12, x: -30 }}],
+          "pan-right": [{{ scale: 1.12, x: -30 }}, {{ scale: 1.12, x: 30 }}],
+        }}[p.motion] || [{{ scale: 1.0, x: 0 }}, {{ scale: 1.12, x: 0 }}];
+        tl.fromTo(el, m[0], {{ ...m[1], duration: d, ease: "none" }}, p.start);
+        if (i < D.pics.length - 1) tl.set(el, {{ opacity: 0 }}, p.end);
+      }});
+      // jump scare: quick punch-in and a red flash
+      D.scares.forEach((s) => {{
+        tl.fromTo("#flash", {{ opacity: 0.55 }}, {{ opacity: 0, duration: 0.45, ease: "power2.out", immediateRender: false }}, s.at);
+        tl.fromTo("#" + s.id, {{ scale: 1.35 }}, {{ scale: 1.1, duration: 0.5, ease: "power3.out", immediateRender: false }}, s.at);
+      }});
+      document.querySelectorAll(".tag, .label").forEach((el) => {{
+        const st = parseFloat(el.dataset.start), du = parseFloat(el.dataset.duration);
+        tl.fromTo(el, {{ opacity: 0, y: 10 }}, {{ opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }}, st);
+      }});
+      D.caps.forEach((c) => {{
+        tl.fromTo("#" + c.id, {{ opacity: 0, y: 12 }}, {{ opacity: 1, y: 0, duration: 0.15, ease: "power2.out" }}, c.start);
+        c.words.forEach(([id, t], k) => {{
+          tl.set("#" + id, {{ color: "#ffcf3a" }}, t);
+          const next = c.words[k + 1];
+          if (next) tl.set("#" + id, {{ color: "#ffffff" }}, next[1]);
+        }});
+      }});
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
+"""
 
 TEMPLATE = """<!doctype html>
 <html lang="hi" data-resolution="portrait">

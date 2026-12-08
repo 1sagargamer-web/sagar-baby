@@ -134,3 +134,20 @@ title, character, picture, voice or channel name. Re-run the research once a day
   log every video in `experiments.csv`, judge only after >= 3 videos and >= 72 h per category.
 - `krishna-kahani` stays in the rotation as one category (Sagar did not object); it is judged like every other category.
 - **Clone voice APPROVED as it is (Sagar, 2026-12-04: "jaisa ab tak banate ho vahi sahi hai")**: keep option A settings in `make_story.py` (`CLONE`) unchanged; do not retune. A real recording from Sagar still replaces it.
+
+## HORROR "NIYAM" REELS (Sagar's order, 2026-12-08: "ab tum is type horror reel banaoge, video ko ache se dekho: editing, hook, story, thumbnail, text")
+Sagar sent 5 reference reels ("Kathaa Rahasya" style horror/rules reels, 47-108 s, 720x1280 flat-vector art, plus a 3D explainer). This format
+REPLACES the old "max 1 horror per week" limit: Sagar wants this type because it runs better. Learn the FORMAT, never copy a story, line, picture or channel name.
+What I saw (frames; I did not hear the audio): 
+- **Whole screen is one dark flat-vector picture** (navy/purple, one red or yellow accent), slow zoom into a corridor/door, not a square picture in a black frame.
+- **Top: small letter-spaced series name** + **a pill that always says where we are**: `RAAT 2:00 · SEEDHI`, then `NIYAM 1/3 · LIGHT MAT JALAO`, `NIYAM 2/3 · KADAM GINNA` ...
+- **Bold ALL-CAPS colour line above the captions** (orange/red) that states the current idea in 2-4 words (`WO GHAR KA NAHI HAI`, `EK KADAM DOOR`).
+- **Captions at the bottom, word by word, white with the key word coloured** (yellow/red).
+- **Hook = second person + rules**: "Agar raat ke 2 baje seedhi par aahat ho, to ye 3 niyam yaad rakhna." Rules are numbered, short (one line each), each followed by the scary reason.
+- **Diagram cards** for rules (insaan vs "wo": 1-2 vs 3 knocks; a counter, a lock, a hand), a **jump-scare face** at the climax, a **teaser** before the last rule,
+  dark drone/heartbeat music, ending line + "follow karo, agli katha jald".
+- Length: 47-108 s (our target 50-65 s). Voice is calm, slow, close; no shouting.
+How WE build it (script option `"layout": "horror"` in `make_story.py`): per line `tag` (the pill), `label` (colour line), `label_color`, `scare: true` (red flash + punch-in),
+portrait SDXL pictures with the flat-vector style (`HORROR_STYLE`), `scripts/make_drone.py` music (volume 0.45), series name in `"series"`.
+Rules that stay: suspense only, no blood/gore, no real person/crime/religion/caste, nothing a child should not see, voice always Sagar's (clone option A unless he sends a recording).
+Thumbnail for horror: same centre layout, 3 lines <= 9 chars, a question ("KAUN THA?"), the scariest picture WITHOUT gore.

@@ -1,0 +1,122 @@
+{
+ "title": "ep28-lift-ka-button",
+ "layout": "horror",
+ "series": "UTH JA SAGAR · RAAT KI KATHA",
+ "music": {
+  "volume": 0.45,
+  "seed": 28
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "रात के बारह बजे... अगर तुम्हारी लिफ़्ट में एक एक्स्ट्रा बटन दिख जाए... तो ये तीन नियम याद रखना।",
+   "how": "dheere, daravna, rahasya",
+   "prompt": "inside a dark elevator, a control panel with one extra glowing red button, no people",
+   "seed": 28001,
+   "tag": "RAAT 12:00 · LIFT",
+   "label": "LIFT MEIN EXTRA BUTTON?",
+   "keep_audio": true
+  },
+  {
+   "hi": "पहला नियम... वो बटन कभी मत दबाना।",
+   "how": "dheema, sakht",
+   "prompt": "close-up of an elevator button panel, one red button glowing in the dark, no people",
+   "seed": 28002,
+   "tag": "NIYAM 1/3 · BUTTON MAT DABAO",
+   "label": "BUTTON MAT DABAO",
+   "motion": "zoom-in",
+   "keep_audio": true
+  },
+  {
+   "hi": "वो बटन तुम्हें ऐसी मंज़िल पर ले जाता है... जो इस इमारत में है ही नहीं।",
+   "how": "dheere, hairani",
+   "prompt": "an elevator door opening onto a foggy empty purple corridor, no people",
+   "seed": 28003,
+   "tag": "NIYAM 1/3 · BUTTON MAT DABAO",
+   "label": "WO MANZIL HAI HI NAHI",
+   "keep_audio": true
+  },
+  {
+   "hi": "दूसरा नियम... अगर शीशे में तुम्हारे पीछे कोई दिखे... तो पलटकर मत देखना।",
+   "how": "dheere, sakht",
+   "prompt": "a young person with short black hair and a white t-shirt standing in an elevator seen from behind, looking at the mirror, dark navy",
+   "seed": 28004,
+   "tag": "NIYAM 2/3 · SHEESHE MEIN KOI",
+   "label": "PALAT KE MAT DEKHNA",
+   "keep_audio": true
+  },
+  {
+   "hi": "क्योंकि वो सिर्फ़ शीशे में दिखता है... और उसे पता चल जाता है कि तुमने उसे देख लिया।",
+   "how": "dheema, darr",
+   "prompt": "a tall black shadow creature with two glowing white eyes standing inside a dark elevator, purple light, scary, no blood",
+   "seed": 28205,
+   "tag": "NIYAM 2/3 · SHEESHE MEIN KOI",
+   "label": "WO TUMHE DEKH RAHA HAI",
+   "scare": true,
+   "keep_audio": true
+  },
+  {
+   "hi": "लेकिन तीसरा नियम... सबसे ज़्यादा ज़रूरी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "close-up of wide scared eyes of a person lit by cold blue light, dark background",
+   "seed": 28006,
+   "tag": "TEESRA NIYAM",
+   "label": "SABSE ZAROORI NIYAM",
+   "motion": "zoom-in",
+   "pause_before": 0.3,
+   "sfx": "riser",
+   "keep_audio": true
+  },
+  {
+   "hi": "लिफ़्ट रुके और दरवाज़ा खुले... तो तब तक बाहर मत निकलना, जब तक अपनी मंज़िल का नंबर न दिख जाए।",
+   "how": "dheere, saaf",
+   "prompt": "an elevator door slowly opening onto a dark corridor with one faint lamp, no people",
+   "seed": 28007,
+   "tag": "NIYAM 3/3 · NUMBER DEKHO",
+   "label": "NUMBER DIKHE TAB NIKLO",
+   "keep_audio": true
+  },
+  {
+   "hi": "क्योंकि वहाँ अँधेरे में... कोई तुम्हारा इंतज़ार कर रहा होता है।",
+   "how": "dheema, darr",
+   "prompt": "a dark corridor with a tall silhouette figure far away with two glowing white eyes, no blood, no gore",
+   "seed": 28008,
+   "tag": "NIYAM 3/3 · NUMBER DEKHO",
+   "label": "ANDHERE MEIN KOI HAI",
+   "scare": true,
+   "keep_audio": true
+  },
+  {
+   "hi": "तीनों नियम याद रखे... तो तुम सुरक्षित हो।",
+   "how": "raahat, dheere",
+   "prompt": "a young person with short black hair and a white t-shirt standing in a warm lit elevator breathing out in relief, soft yellow light",
+   "seed": 28009,
+   "tag": "RAAT 12:00 · LIFT",
+   "label": "TUM SURAKSHIT HO",
+   "keep_audio": true
+  },
+  {
+   "hi": "डर तब जीतता है... जब हम बिना सोचे आगे बढ़ जाते हैं।",
+   "how": "seekh, dheere, dil se",
+   "prompt": "a single lit candle in a dark hallway, soft warm light",
+   "seed": 28010,
+   "tag": "SEEKH",
+   "label": "RUKO. SOCHO. PHIR CHALO.",
+   "seekh": true,
+   "label_color": "#ffcf3a",
+   "keep_audio": true
+  },
+  {
+   "hi": "तुम्हें कौन-सा नियम सबसे डरावना लगा? कमेंट में लिखो... और अगली कथा के लिए फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "an elevator door closing with a red button glow reflected, dark navy",
+   "seed": 28011,
+   "tag": "AGLI KATHA JALD",
+   "label": "COMMENT + FOLLOW",
+   "cta": true,
+   "label_color": "#ff4d5e",
+   "keep_audio": true
+  }
+ ]
+}

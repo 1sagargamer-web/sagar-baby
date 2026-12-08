@@ -164,3 +164,9 @@ Already made (do not repeat these topics):
 - Research (150 Shorts): same as before; interesting-facts median 3.3M, moral story 3.7M (n=2), relatable-family median 2K.
 - Today: Ep26 `facts-mystery` "Hawa Mahal 953 Khidki?" (3rd sample, 49 s) + Ep27 `relatable-family` "Papa Ki Raat Ki Light" (43 s, first try of this category). Hawa Mahal facts verified by WebSearch: built 1799 by Maharaja Sawai Pratap Singh, designed by Lal Chand Ustad, 953 jharokhas, purpose = royal women could watch street life under purdah (worded "kaha jaata hai"), airflow/cooling.
 - Ep27 pictures: 4 re-rolled for consistency; father/son look still varies a bit.
+
+## 2026-12-08 Run 2
+- Ep28 "Lift Mein Extra Button" (horror-niyam, NEW format, 50.7 s, -14.1 LUFS): 9Bx6kDlgfj0, public 18:00 IST today.
+- Ep26 "Hawa Mahal 953 Khidki" (facts-mystery, 48.8 s): ZeN5cDvdhfA, public 08:00 IST 9 Dec.
+- Ep27 "Papa Ki Raat Ki Light": built, NOT rendered/uploaded (spare for a later slot).
+- Quota est: 2 uploads+2 thumbs ~3,300 + research. Voice (clone) and drone music only measured, not heard.
