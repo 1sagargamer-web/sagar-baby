@@ -1,0 +1,47 @@
+{
+ "duration": 6.73,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "DON'T!",
+   "style": "neon",
+   "layer": "front",
+   "x": 1433,
+   "y": 300,
+   "size": 250,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "SLEEP STRAIGHT",
+   "style": "gold",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 124,
+   "in": 5.13,
+   "out": 6.38,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  }
+ ],
+ "emoji_pops": [],
+ "sfx": [
+  [
+   "r-pop",
+   0.25,
+   0.2
+  ],
+  [
+   "r-swish",
+   4.87,
+   0.14
+  ]
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "duration": 19.1,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "DOST!",
+   "style": "pink",
+   "layer": "front",
+   "x": 1491,
+   "y": 300,
+   "size": 250,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "BAGARA!",
+   "style": "cyan",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 210,
+   "in": 1.65,
+   "out": 2.9,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "w2",
+   "text": "BAKCHODI",
+   "style": "lime",
+   "layer": "front",
+   "x": 1361,
+   "y": 300,
+   "size": 185,
+   "in": 8.95,
+   "out": 10.2,
+   "enter": "zoom",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w3",
+   "text": "VIRAL!",
+   "style": "red",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 250,
+   "in": 17.5,
+   "out": 18.75,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 9.0,
+   "out": 10.1,
+   "items": [
+    [
+     "1f525",
+     1720,
+     640,
+     230
+    ]
+   ]
+  },
+  {
+   "t": 8.65,
+   "out": 10.25,
+   "items": [
+    [
+     "1f62c",
+     1560,
+     760,
+     340
+    ],
+    [
+     "1f926",
+     1790,
+     860,
+     210
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-pop",
+   0.25,
+   0.2
+  ],
+  [
+   "r-swish",
+   1.39,
+   0.14
+  ],
+  [
+   "r-drop",
+   8.95,
+   0.18
+  ],
+  [
+   "r-sparkle",
+   9.0,
+   0.1
+  ],
+  [
+   "r-pop",
+   17.5,
+   0.2
+  ],
+  [
+   "r-pop",
+   8.65,
+   0.18
+  ]
+ ]
+}

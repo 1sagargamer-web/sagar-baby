@@ -1,0 +1,45 @@
+{
+ "face": "Raw/ep01/face.mkv",
+ "memes": "Raw/ep01/memes.mkv",
+ "reel_crop": [
+  558,
+  992,
+  681,
+  40
+ ],
+ "face_center": [
+  490,
+  446
+ ],
+ "center_face": false,
+ "feather": "projects/ep01/work/feather.png",
+ "out": "projects/ep01/work/teaser.mp4",
+ "segments": [
+  {
+   "in": 350.3,
+   "out": 354.6,
+   "layout": "split",
+   "face": [
+    376,
+    461
+   ],
+   "overlay": {
+    "src": "projects/ep01/ov/oteaser.webm",
+    "t0": 0.0
+   }
+  },
+  {
+   "in": 601.2,
+   "out": 604.4,
+   "layout": "split",
+   "face": [
+    480,
+    450
+   ],
+   "overlay": {
+    "src": "projects/ep01/ov/oteaser.webm",
+    "t0": 4.3
+   }
+  }
+ ]
+}

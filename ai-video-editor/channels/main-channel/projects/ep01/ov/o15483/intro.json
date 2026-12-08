@@ -1,0 +1,26 @@
+{
+ "duration": 1.85,
+ "letter_blips": false,
+ "words": [],
+ "emoji_pops": [
+  {
+   "t": 0.25,
+   "out": 1.8,
+   "items": [
+    [
+     "1f60e",
+     1560,
+     760,
+     340
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-pop",
+   0.25,
+   0.18
+  ]
+ ]
+}

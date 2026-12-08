@@ -1,0 +1,83 @@
+{
+ "duration": 7.2,
+ "plate": "assets/plate.mp4",
+ "media_duration": 7.2,
+ "voice": "assets/voice.wav",
+ "letter_blips": false,
+ "cams": [
+  {
+   "t": 1.0,
+   "scale": 1.0,
+   "cut": true
+  },
+  {
+   "t": 2.6,
+   "scale": 1.12,
+   "dur": 0.12,
+   "shake": true
+  }
+ ],
+ "words": [
+  {
+   "id": "bonus",
+   "text": "BONUS",
+   "style": "gold",
+   "x": 960,
+   "y": 175,
+   "size": 230,
+   "in": 0.12,
+   "out": 1.0,
+   "enter": "zoom",
+   "exit": "up",
+   "rot": -3
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 2.6,
+   "out": 4.2,
+   "items": [
+    [
+     "1f923",
+     1500,
+     260,
+     280
+    ],
+    [
+     "1f602",
+     1700,
+     620,
+     240
+    ],
+    [
+     "1f606",
+     1250,
+     780,
+     200
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-whoosh",
+   0.0,
+   0.203
+  ],
+  [
+   "r-drop",
+   0.12,
+   0.27
+  ],
+  [
+   "r-boom",
+   0.1,
+   0.158
+  ],
+  [
+   "r-sparkle",
+   2.6,
+   0.18
+  ]
+ ]
+}

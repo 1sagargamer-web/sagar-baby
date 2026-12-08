@@ -1,0 +1,46 @@
+{
+ "face": "Raw/ep01/face.mkv",
+ "memes": "Raw/ep01/memes.mkv",
+ "reel_crop": [
+  558,
+  850,
+  681,
+  40
+ ],
+ "words": "projects/ep01/work/hinglish.jsonl",
+ "face_db": "projects/ep01/work/face_db.npy",
+ "channel": "THE REAL SAGAR",
+ "hook": "",
+ "style": "pop",
+ "bar": "Jab ladki dekh rahi ho \ud83d\ude02",
+ "name": "s5-ladki-dekh-rahi",
+ "segments": [
+  {
+   "in": 185.8,
+   "out": 204.8,
+   "layout": "reel",
+   "face": [
+    508,
+    456
+   ]
+  },
+  {
+   "in": 204.8,
+   "out": 208.19,
+   "layout": "talk",
+   "face": [
+    516,
+    504
+   ]
+  },
+  {
+   "in": 209.41,
+   "out": 220.73,
+   "layout": "talk",
+   "face": [
+    381,
+    438
+   ]
+  }
+ ]
+}

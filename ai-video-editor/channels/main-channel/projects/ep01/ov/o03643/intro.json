@@ -1,0 +1,63 @@
+{
+ "duration": 1.6,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "BANDAR!",
+   "style": "neon",
+   "layer": "front",
+   "x": 1384,
+   "y": 300,
+   "size": 210,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 0.3,
+   "out": 1.4,
+   "items": [
+    [
+     "1f602",
+     1720,
+     640,
+     230
+    ]
+   ]
+  },
+  {
+   "t": 0.25,
+   "out": 1.55,
+   "items": [
+    [
+     "1f412",
+     1560,
+     760,
+     340
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-pop",
+   0.25,
+   0.2
+  ],
+  [
+   "r-sparkle",
+   0.3,
+   0.1
+  ],
+  [
+   "r-pop",
+   0.25,
+   0.18
+  ]
+ ]
+}

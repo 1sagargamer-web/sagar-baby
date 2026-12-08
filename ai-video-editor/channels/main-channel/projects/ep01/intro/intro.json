@@ -1,0 +1,486 @@
+{
+ "duration": 8.75,
+ "plate": "assets/sagar.mp4",
+ "person": "assets/sagar-clean.webm",
+ "media_duration": 8.4,
+ "voice": "assets/voice.wav",
+ "music": {
+  "src": "assets/music.wav",
+  "volume": 0.13
+ },
+ "letter_blips": false,
+ "cams": [
+  {
+   "t": 0.89,
+   "scale": 1.12,
+   "dur": 0.12,
+   "shake": true
+  },
+  {
+   "t": 1.43,
+   "scale": 1.0,
+   "dur": 0.16,
+   "ease": "power2.inOut"
+  },
+  {
+   "t": 2.41,
+   "scale": 1.22,
+   "dur": 0.12,
+   "shake": true
+  },
+  {
+   "t": 3.33,
+   "scale": 1.06,
+   "cut": true
+  },
+  {
+   "t": 4.77,
+   "scale": 1.14,
+   "cut": true
+  },
+  {
+   "t": 5.83,
+   "scale": 1.0,
+   "cut": true
+  },
+  {
+   "t": 6.67,
+   "scale": 1.16,
+   "dur": 0.14,
+   "shake": true
+  },
+  {
+   "t": 7.59,
+   "scale": 1.0,
+   "cut": true,
+   "push": 1.12,
+   "pushDur": 0.8
+  }
+ ],
+ "words": [
+  {
+   "id": "so",
+   "text": "SO",
+   "style": "gold",
+   "layer": "behind",
+   "x": 270,
+   "y": 360,
+   "size": 360,
+   "in": 0.08,
+   "out": 0.5,
+   "enter": "zoom",
+   "exit": "left",
+   "rot": -4
+  },
+  {
+   "id": "whatsup",
+   "text": "WHAT'S UP",
+   "style": "pink",
+   "layer": "behind",
+   "x": 1400,
+   "y": 250,
+   "size": 190,
+   "in": 0.45,
+   "out": 0.9,
+   "enter": "fly-right",
+   "exit": "up",
+   "rot": 3
+  },
+  {
+   "id": "guys",
+   "text": "GUYS!",
+   "style": "cyan",
+   "layer": "behind",
+   "x": 1400,
+   "y": 480,
+   "size": 240,
+   "in": 0.7,
+   "out": 0.9,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "radhe",
+   "text": "RADHE RADHE",
+   "style": "gold",
+   "layer": "front",
+   "x": 960,
+   "y": 870,
+   "size": 270,
+   "in": 0.89,
+   "out": 1.42,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "paagal",
+   "text": "PAAGAL!",
+   "style": "red",
+   "layer": "behind",
+   "x": 1400,
+   "y": 360,
+   "size": 270,
+   "in": 2.41,
+   "out": 3.3,
+   "enter": "zoom",
+   "exit": "right",
+   "rot": 4
+  },
+  {
+   "id": "memes",
+   "text": "MEMES",
+   "style": "lime",
+   "layer": "behind",
+   "x": 1400,
+   "y": 380,
+   "size": 290,
+   "in": 4.43,
+   "out": 5.6,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 4
+  },
+  {
+   "id": "reaction",
+   "text": "REACTION",
+   "style": "purple",
+   "layer": "front",
+   "x": 1180,
+   "y": 880,
+   "size": 250,
+   "in": 4.77,
+   "out": 5.62,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": 2
+  },
+  {
+   "id": "hasi",
+   "text": "HASI",
+   "style": "cyan",
+   "layer": "behind",
+   "x": 1420,
+   "y": 360,
+   "size": 330,
+   "in": 6.45,
+   "out": 7.42,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 4
+  },
+  {
+   "id": "rukegi",
+   "text": "RUKEGI NAHI!",
+   "style": "gold",
+   "layer": "front",
+   "x": 960,
+   "y": 880,
+   "size": 230,
+   "in": 6.67,
+   "out": 7.42,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "letsgo",
+   "text": "LET'S GO!",
+   "style": "neon",
+   "layer": "behind",
+   "x": 1400,
+   "y": 380,
+   "size": 230,
+   "in": 7.59,
+   "out": 8.3,
+   "enter": "zoom",
+   "exit": "blur",
+   "rot": 3
+  }
+ ],
+ "captions": [
+  {
+   "text": "AAJ KI VIDEO",
+   "in": 1.42,
+   "out": 1.83
+  },
+  {
+   "text": "DEKH KE AAP LOG",
+   "in": 1.83,
+   "out": 2.41
+  },
+  {
+   "text": "HO JAANE WALE",
+   "in": 2.87,
+   "out": 3.33
+  },
+  {
+   "text": "KYUNKI AAJ HUM LOG",
+   "in": 3.33,
+   "out": 4.19
+  },
+  {
+   "text": "AISE AISE",
+   "in": 4.19,
+   "out": 4.43
+  },
+  {
+   "text": "KI AAPKI",
+   "in": 5.83,
+   "out": 6.45
+  }
+ ],
+ "bursts": [
+  {
+   "t": 0.89,
+   "x": 960,
+   "y": 820,
+   "layer": "behind",
+   "scale": 0.9
+  },
+  {
+   "t": 2.41,
+   "x": 1420,
+   "y": 360,
+   "layer": "behind",
+   "scale": 1.0
+  },
+  {
+   "t": 7.59,
+   "x": 1400,
+   "y": 380,
+   "layer": "behind",
+   "scale": 1.0
+  }
+ ],
+ "card": {
+  "in": 1.6,
+  "out": 2.85,
+  "click": 2.2,
+  "name": "The Real Sagar",
+  "meta": "@TheRealSagarr \u00b7 200K subscribers",
+  "photo": "assets/profile-photo.png",
+  "left": 1060
+ },
+ "emoji_pops": [
+  {
+   "t": 4.8,
+   "out": 5.5,
+   "items": [
+    [
+     "1f525",
+     230,
+     160,
+     230
+    ],
+    [
+     "1f602",
+     1700,
+     170,
+     250
+    ],
+    [
+     "1f4af",
+     1650,
+     600,
+     210
+    ]
+   ]
+  }
+ ],
+ "emoji_fields": [
+  {
+   "in": 6.5,
+   "out": 7.5,
+   "count": 22,
+   "layer": "behind",
+   "seed": 7,
+   "set": [
+    "1f602",
+    "1f923",
+    "1f606",
+    "1f61d",
+    "1f60d",
+    "1f970",
+    "1f929",
+    "1f601",
+    "1f61c",
+    "1f973"
+   ]
+  }
+ ],
+ "flash": 8.35,
+ "sfx": [
+  [
+   "r-swish",
+   -0.18,
+   0.16
+  ],
+  [
+   "r-drop",
+   0.08,
+   0.28
+  ],
+  [
+   "r-flyby",
+   0.4,
+   0.18
+  ],
+  [
+   "r-pop",
+   0.45,
+   0.18
+  ],
+  [
+   "r-swish",
+   0.44,
+   0.14
+  ],
+  [
+   "r-pop",
+   0.7,
+   0.18
+  ],
+  [
+   "r-suck",
+   0.18,
+   0.18
+  ],
+  [
+   "r-boom",
+   0.87,
+   0.2
+  ],
+  [
+   "r-impact",
+   0.89,
+   0.18
+  ],
+  [
+   "r-pop",
+   1.42,
+   0.12
+  ],
+  [
+   "r-card",
+   1.58,
+   0.18
+  ],
+  [
+   "r-pop",
+   1.83,
+   0.12
+  ],
+  [
+   "r-sub",
+   2.19,
+   0.2
+  ],
+  [
+   "r-suck",
+   1.7,
+   0.2
+  ],
+  [
+   "r-boom",
+   2.39,
+   0.2
+  ],
+  [
+   "r-drop",
+   2.41,
+   0.28
+  ],
+  [
+   "r-exit",
+   2.83,
+   0.12
+  ],
+  [
+   "r-pop",
+   2.87,
+   0.12
+  ],
+  [
+   "r-pop",
+   3.33,
+   0.12
+  ],
+  [
+   "r-pop",
+   4.19,
+   0.12
+  ],
+  [
+   "r-flyby",
+   4.37,
+   0.18
+  ],
+  [
+   "r-pop",
+   4.43,
+   0.18
+  ],
+  [
+   "r-pop",
+   4.77,
+   0.18
+  ],
+  [
+   "r-sparkle",
+   4.8,
+   0.12
+  ],
+  [
+   "r-pop",
+   5.83,
+   0.12
+  ],
+  [
+   "r-flyby",
+   6.39,
+   0.18
+  ],
+  [
+   "r-pop",
+   6.45,
+   0.18
+  ],
+  [
+   "r-pop",
+   6.67,
+   0.18
+  ],
+  [
+   "r-sparkle",
+   6.5,
+   0.16
+  ],
+  [
+   "r-magic",
+   6.52,
+   0.12
+  ],
+  [
+   "r-suck",
+   6.88,
+   0.18
+  ],
+  [
+   "r-boom",
+   7.57,
+   0.2
+  ],
+  [
+   "r-drop",
+   7.59,
+   0.28
+  ],
+  [
+   "r-riser",
+   7.75,
+   0.16
+  ]
+ ]
+}

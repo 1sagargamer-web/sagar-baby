@@ -1,0 +1,52 @@
+{
+ "duration": 2.93,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "DUKH!",
+   "style": "purple",
+   "layer": "front",
+   "x": 1468,
+   "y": 300,
+   "size": 250,
+   "in": 1.33,
+   "out": 2.58,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 0.25,
+   "out": 1.85,
+   "items": [
+    [
+     "1f62d",
+     1560,
+     760,
+     340
+    ],
+    [
+     "1f622",
+     1790,
+     860,
+     210
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-pop",
+   1.33,
+   0.2
+  ],
+  [
+   "r-sad",
+   0.25,
+   0.28
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "duration": 1.21,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "BHAAN!",
+   "style": "gold",
+   "layer": "front",
+   "x": 1372,
+   "y": 300,
+   "size": 250,
+   "in": 0.25,
+   "out": 1.19,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  }
+ ],
+ "emoji_pops": [],
+ "sfx": [
+  [
+   "r-pop",
+   0.25,
+   0.2
+  ]
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "face": "Raw/ep01/face.mkv",
+ "memes": "Raw/ep01/memes.mkv",
+ "reel_crop": [
+  558,
+  900,
+  681,
+  40
+ ],
+ "words": "projects/ep01/work/hinglish.jsonl",
+ "face_db": "projects/ep01/work/face_db.npy",
+ "channel": "THE REAL SAGAR",
+ "style": "stack",
+ "name": "short-A-padha-likha",
+ "hook": "PADHA LIKHA KAUN HAI?! \ud83e\udd23",
+ "segments": [
+  {
+   "in": 330.2,
+   "out": 364.3,
+   "layout": "reel",
+   "face": [
+    376,
+    461
+   ]
+  },
+  {
+   "in": 364.3,
+   "out": 368.6,
+   "layout": "talk",
+   "face": [
+    392,
+    457
+   ]
+  },
+  {
+   "in": 370.1,
+   "out": 377.45,
+   "layout": "talk",
+   "face": [
+    455,
+    469
+   ]
+  },
+  {
+   "in": 378.9,
+   "out": 382.4,
+   "layout": "talk",
+   "face": [
+    474,
+    444
+   ]
+  }
+ ]
+}

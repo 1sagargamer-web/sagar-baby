@@ -1,0 +1,46 @@
+{
+ "face": "Raw/ep01/face.mkv",
+ "memes": "Raw/ep01/memes.mkv",
+ "reel_crop": [
+  558,
+  850,
+  681,
+  40
+ ],
+ "words": "projects/ep01/work/hinglish.jsonl",
+ "face_db": "projects/ep01/work/face_db.npy",
+ "channel": "THE REAL SAGAR",
+ "hook": "",
+ "style": "stack",
+ "bar": "",
+ "name": "s6-katha",
+ "segments": [
+  {
+   "in": 402.8,
+   "out": 420.3,
+   "layout": "reel",
+   "face": [
+    392,
+    472
+   ]
+  },
+  {
+   "in": 422.03,
+   "out": 431.85,
+   "layout": "talk",
+   "face": [
+    556,
+    396
+   ]
+  },
+  {
+   "in": 432.69,
+   "out": 435.33,
+   "layout": "talk",
+   "face": [
+    480,
+    438
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "duration": 11.28,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "PAKKA!",
+   "style": "cyan",
+   "layer": "front",
+   "x": 1383,
+   "y": 300,
+   "size": 250,
+   "in": 0.25,
+   "out": 1.5,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  },
+  {
+   "id": "w1",
+   "text": "LAPERTA",
+   "style": "lime",
+   "layer": "front",
+   "x": 960,
+   "y": 900,
+   "size": 210,
+   "in": 1.87,
+   "out": 3.12,
+   "enter": "letters",
+   "exit": "sink",
+   "rot": -2
+  },
+  {
+   "id": "w2",
+   "text": "BHAGAT!",
+   "style": "red",
+   "layer": "front",
+   "x": 1394,
+   "y": 300,
+   "size": 210,
+   "in": 9.96,
+   "out": 11.21,
+   "enter": "zoom",
+   "exit": "right",
+   "rot": 3
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 10.010000000000002,
+   "out": 11.110000000000001,
+   "items": [
+    [
+     "1f525",
+     1720,
+     640,
+     230
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-pop",
+   0.25,
+   0.2
+  ],
+  [
+   "r-swish",
+   1.61,
+   0.14
+  ],
+  [
+   "r-drop",
+   9.96,
+   0.18
+  ],
+  [
+   "r-sparkle",
+   10.010000000000002,
+   0.1
+  ]
+ ]
+}

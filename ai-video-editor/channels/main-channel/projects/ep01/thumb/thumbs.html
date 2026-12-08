@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: "Anton"; src: url("assets/anton.woff2") format("woff2"); }
+  @font-face { font-family: "Lilita"; src: url("assets/lilita-one.woff2") format("woff2"); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #222; }
+  .t { position: relative; width: 1280px; height: 720px; overflow: hidden; margin-bottom: 20px; }
+  .bg { position: absolute; inset: 0; }
+  .rays { position: absolute; inset: -40%; opacity: .35;
+    background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,.55) 0 6deg, transparent 6deg 18deg); }
+  .card { position: absolute; border: 9px solid #fff; border-radius: 22px; overflow: hidden;
+    box-shadow: 0 14px 30px rgba(0,0,0,.55); }
+  .card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  /* host cut-out: thick white outline + soft shadow, like the references */
+  .host { position: absolute; z-index: 2;
+    filter: drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 5px 0 #fff) drop-shadow(0 -5px 0 #fff)
+            drop-shadow(0 18px 28px rgba(0,0,0,.6)); }
+  .txt { position: absolute; z-index: 3; font-family: "Anton", sans-serif; text-transform: uppercase; line-height: .92;
+    letter-spacing: .5px; transform: skewX(-8deg) rotate(-3deg); white-space: nowrap; }
+  .txt span { display: block; -webkit-text-stroke: 10px #000; paint-order: stroke fill;
+    text-shadow: 0 8px 0 #000, 0 14px 22px rgba(0,0,0,.7); }
+  .w { color: #fff; } .y { color: #ffe11a; } .g { color: #b8ff2e; } .r { color: #ff3b3b; }
+  .emo { position: absolute; z-index: 4; filter: drop-shadow(0 8px 12px rgba(0,0,0,.45)); }
+</style>
+</head>
+<body>
+
+<!-- A: big laugh, two meme cards, question hook -->
+<div class="t" id="A">
+  <div class="bg" style="background: radial-gradient(circle at 70% 45%, #ffe259 0%, #ff9a1f 40%, #e8261c 85%)"></div>
+  <div class="rays"></div>
+  <div class="card" style="left:40px; top:40px; width:270px; height:400px; transform: rotate(-7deg)"><img src="assets/reel-padha-352.png" style="object-position: 50% 30%"></div>
+  <div class="card" style="left:270px; top:70px; width:250px; height:370px; transform: rotate(6deg)"><img src="assets/reel-pressnot.png" style="object-position: 50% 45%"></div>
+  <img class="host" src="assets/3-big-laugh.png" style="right:-150px; top:60px; height:700px">
+  <div class="txt" style="left:34px; top:440px; font-size:118px"><span class="w">PADHA LIKHA</span><span class="y">KAUN HAI?!</span></div>
+  <img class="emo" src="assets/1f923.webp" style="left:520px; top:20px; width:120px; transform: rotate(14deg)">
+  <img class="emo" src="assets/1f602.webp" style="right:20px; top:560px; width:130px; transform: rotate(-12deg)">
+</div>
+
+<!-- B: shocked face left, one meme card right (Nischay style) -->
+<div class="t" id="B">
+  <div class="bg" style="background: linear-gradient(120deg, #1fb6ff 0%, #6a5cff 55%, #ff4fb3 100%)"></div>
+  <div class="rays" style="opacity:.2"></div>
+  <img class="host" src="assets/6-shocked.png" style="left:-250px; top:50px; height:720px">
+  <div class="card" style="right:60px; top:36px; width:400px; height:560px; transform: rotate(4deg)"><img src="assets/reel-ghar.png" style="object-position: 50% 30%"></div>
+  <div class="txt" style="right:40px; top:520px; font-size:150px"><span class="y">MAA KASAM!</span></div>
+  <img class="emo" src="assets/1f62d.webp" style="right:400px; top:20px; width:130px; transform: rotate(-10deg)">
+  <img class="emo" src="assets/1f631.webp" style="left:470px; top:30px; width:110px; transform: rotate(10deg)">
+</div>
+
+<!-- C: smile, fan of three memes, bold promise -->
+<div class="t" id="C">
+  <div class="bg" style="background: radial-gradient(circle at 30% 50%, #ffef5a 0%, #3ddc84 45%, #0b8f5a 100%)"></div>
+  <div class="rays"></div>
+  <div class="card" style="left:30px; top:60px; width:230px; height:350px; transform: rotate(-10deg)"><img src="assets/reel-girl.png"></div>
+  <div class="card" style="left:200px; top:30px; width:240px; height:370px; transform: rotate(0deg)"><img src="assets/reel-backup.png" style="object-position: 50% 20%"></div>
+  <div class="card" style="left:370px; top:80px; width:220px; height:330px; transform: rotate(10deg); z-index:1"><img src="assets/reel-padha-345.png" style="object-position: 50% 30%"></div>
+  <img class="host" src="assets/1-smile-wave.png" style="right:-170px; top:70px; height:690px">
+  <div class="txt" style="left:30px; top:430px; font-size:122px"><span class="w">HASI NAHI</span><span class="y">RUKEGI!</span></div>
+  <img class="emo" src="assets/1f602.webp" style="left:470px; top:520px; width:140px; transform: rotate(-8deg)">
+  <img class="emo" src="assets/1f525.webp" style="right:30px; top:30px; width:110px">
+</div>
+
+</body>
+</html>

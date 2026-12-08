@@ -1,0 +1,3 @@
+{"face": "Raw/ep01/face.mkv", "memes": "Raw/ep01/memes.mkv", "reel_crop": [558, 992, 681, 40],
+ "start": 51.3, "end": 1843.0, "min_reel": 3.5,
+ "out": "projects/ep01/edl-v2.json", "body_out": "projects/ep01/work/body.mp4"}

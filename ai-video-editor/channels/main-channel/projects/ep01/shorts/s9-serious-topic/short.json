@@ -1,0 +1,46 @@
+{
+ "face": "Raw/ep01/face.mkv",
+ "memes": "Raw/ep01/memes.mkv",
+ "reel_crop": [
+  558,
+  850,
+  681,
+  40
+ ],
+ "words": "projects/ep01/work/hinglish.jsonl",
+ "face_db": "projects/ep01/work/face_db.npy",
+ "channel": "THE REAL SAGAR",
+ "hook": "",
+ "style": "pop",
+ "bar": "Serious topic pe dost \ud83d\ude02\ud83d\ude2d",
+ "name": "s9-serious-topic",
+ "segments": [
+  {
+   "in": 1381.5,
+   "out": 1404.8,
+   "layout": "reel",
+   "face": [
+    455,
+    493
+   ]
+  },
+  {
+   "in": 1404.8,
+   "out": 1412.09,
+   "layout": "talk",
+   "face": [
+    384,
+    454
+   ]
+  },
+  {
+   "in": 1412.93,
+   "out": 1415.49,
+   "layout": "talk",
+   "face": [
+    399,
+    439
+   ]
+  }
+ ]
+}

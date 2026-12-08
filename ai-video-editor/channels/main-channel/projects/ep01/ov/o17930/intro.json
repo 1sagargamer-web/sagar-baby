@@ -1,0 +1,46 @@
+{
+ "duration": 5.99,
+ "letter_blips": false,
+ "words": [
+  {
+   "id": "w0",
+   "text": "MOTRI!",
+   "style": "purple",
+   "layer": "front",
+   "x": 1382,
+   "y": 300,
+   "size": 250,
+   "in": 4.39,
+   "out": 5.64,
+   "enter": "fly-right",
+   "exit": "right",
+   "rot": 3
+  }
+ ],
+ "emoji_pops": [
+  {
+   "t": 0.25,
+   "out": 1.85,
+   "items": [
+    [
+     "1f3eb",
+     1560,
+     760,
+     340
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "r-pop",
+   4.39,
+   0.2
+  ],
+  [
+   "r-pop",
+   0.25,
+   0.18
+  ]
+ ]
+}
