@@ -139,3 +139,4 @@ Already made (do not repeat these topics):
 ## 8 Dec
 Sagar sent q10-q15 and set the NEW WAY (daily/scene-rules.md): scenes/actions follow the reel, old videos not redone. Built duo9 (q10) with new `ghar` scene + fx; uploaded for 9 Dec 11:00 IST.
 - 8 Dec evening: q08 built NEW WAY (duo10, new `bazaar` scene) and uploaded for 9 Dec 18:00 IST. q07 (83 s) still being analysed.
+- 8 Dec evening: q07 built NEW WAY (duo11, 83 s, ghar) and uploaded for 10 Dec 11:00 IST. Remaining waiting: q09, q11-q15 (6). Next free slot: 10 Dec 18:00 IST.
