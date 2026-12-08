@@ -1,0 +1,188 @@
+{
+  "day": 2,
+  "hashtag": "#PapaKiAuto100Days",
+  "goal": 300000,
+  "collected": 561,
+  "today": 61,
+  "payments": [
+    15,
+    11,
+    11,
+    11,
+    9,
+    4
+  ],
+  "next_day": 3,
+  "music": "music-sad.wav",
+  "music_volume": 0.22,
+  "sfx_gain": 0.45,
+  "voice_volume": 1,
+  "qr_hold": false,
+  "lines": [
+    {
+      "id": 1,
+      "hi": "Sirf ₹61 रुपये... लेकिन इन 61 रुपये ने मुझे आगे बढ़ने की हिम्मत दी।",
+      "cap": [
+        "Sirf 61 rupaye,",
+        "himmat di!"
+      ],
+      "face": {
+        "eyes": "sad",
+        "mouth": "smile",
+        "brows": "sad",
+        "arms": "down"
+      },
+      "beat": "hook"
+    },
+    {
+      "id": 2,
+      "hi": "6 लोगों ने मेरे पापा के ऑटो के लिए पैसे भेजे।",
+      "cap": [
+        "6 logon ne bheje",
+        "papa ke auto ke liye"
+      ],
+      "face": {
+        "eyes": "open",
+        "mouth": "smile",
+        "brows": "up",
+        "arms": "heart"
+      },
+      "beat": "people"
+    },
+    {
+      "id": 3,
+      "hi": "आप सबका दिल से शुक्रिया।",
+      "cap": [
+        "Dil se",
+        "SHUKRIYA!"
+      ],
+      "face": {
+        "eyes": "happy",
+        "mouth": "smile",
+        "brows": "normal",
+        "arms": "heart"
+      },
+      "beat": "thanks"
+    },
+    {
+      "id": 4,
+      "hi": "आपके नाम कल की वीडियो में आएँगे।",
+      "cap": [
+        "Naam kal ki",
+        "video mein aayenge"
+      ],
+      "face": {
+        "eyes": "open",
+        "mouth": "smile",
+        "brows": "up",
+        "arms": "pointL"
+      },
+      "beat": "names_tmw"
+    },
+    {
+      "id": 5,
+      "hi": "जिसने भी पेमेंट किया है, प्लीज़ मुझे मैसेज कर दो, ताकि मैं आपका नाम दिखा सकूँ।",
+      "cap": [
+        "Payment kiya hai?",
+        "Message kar do"
+      ],
+      "face": {
+        "eyes": "open",
+        "mouth": "o",
+        "brows": "up",
+        "arms": "pointL"
+      },
+      "beat": "msg"
+    },
+    {
+      "id": 6,
+      "hi": "और एक बात... अगर आप अपने पापा से प्यार करते हो...",
+      "cap": [
+        "Ek baat...",
+        "papa se pyaar hai?"
+      ],
+      "face": {
+        "eyes": "sad",
+        "mouth": "wobble",
+        "brows": "sad",
+        "arms": "heart"
+      },
+      "beat": "papa_love"
+    },
+    {
+      "id": 7,
+      "hi": "तो एक रुपया, बस एक रुपया, मेरे पापा के ऑटो के लिए।",
+      "cap": [
+        "Bas ek rupaya,",
+        "papa ke auto ke liye"
+      ],
+      "face": {
+        "eyes": "cry",
+        "mouth": "wobble",
+        "brows": "sad",
+        "arms": "heart"
+      },
+      "beat": "one_rupee"
+    },
+    {
+      "id": 8,
+      "hi": "ये मेरा क्यू आर है। एक रुपया भी चलेगा।",
+      "cap": [
+        "Ye mera QR hai",
+        "₹1 bhi chalega"
+      ],
+      "face": {
+        "eyes": "happy",
+        "mouth": "grin",
+        "brows": "up",
+        "arms": "pointL"
+      },
+      "beat": "qr"
+    },
+    {
+      "id": 9,
+      "hi": "कल की चैलेंज: सिर्फ़ वही पे करना, जो अपने पापा से सबसे ज़्यादा प्यार करते हैं, मेरे जैसे।",
+      "cap": [
+        "Kal ki challenge:",
+        "papa se sabse pyaar"
+      ],
+      "face": {
+        "eyes": "open",
+        "mouth": "smile",
+        "brows": "up",
+        "arms": "pointL"
+      },
+      "beat": "challenge"
+    },
+    {
+      "id": 10,
+      "hi": "और पेमेंट करके मुझे मैसेज ज़रूर करना।",
+      "cap": [
+        "Payment karke",
+        "message zaroor karna"
+      ],
+      "face": {
+        "eyes": "open",
+        "mouth": "smile",
+        "brows": "up",
+        "arms": "pointL"
+      },
+      "beat": "msg2"
+    },
+    {
+      "id": 11,
+      "hi": "कल मिलते हैं, डे तीन में।",
+      "cap": [
+        "Kal milte hain,",
+        "Day 3 mein!"
+      ],
+      "face": {
+        "eyes": "happy",
+        "mouth": "grin",
+        "brows": "normal",
+        "arms": "wave"
+      },
+      "beat": "tomorrow"
+    }
+  ]
+}

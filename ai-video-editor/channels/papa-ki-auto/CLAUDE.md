@@ -23,7 +23,7 @@ tomorrow's mini challenge, anything emotional to say.
 ## ALL RULES (final, 4 Dec; older notes were deleted, only these count)
 1. VOICE = Sagar's OWN original recording, nothing added: no echo, no effects, no AI voice, no extra words. Raw file in `Raw/`
    (gitignored, private, never commit/upload/share).
-2. START: no greeting and no "Ye hai Day N". Video starts straight with "Kabhi mere papa ke paas apna auto tha..." (the top block already shows DAY N).
+2. START: no greeting (no hello/namaste/doston). Start with a HOOK (Day 2+: the money number, e.g. "Sirf 61 rupaye..."); Day 1 starts "Kabhi mere papa ke paas apna auto tha...". The top block already shows DAY N.
 3. SPEED: only a TINY speed-up, `rubberband tempo=1.04` (formant preserved), on the whole take at once (never line by line, else it sounds cut).
    If Sagar says it sounds bad, use tempo 1.0 (no speed change). Only level-normalise (loudnorm -14), nothing else on the voice.
 4. CUTS: cut lines in the middle of the natural pauses (fade 0.03/0.05, no silence trimming, GAP 0). Old line files go to `assets/audio/orig-vN/`.
@@ -40,4 +40,5 @@ tomorrow's mini challenge, anything emotional to say.
 
 Character: `characters/girl3.py` (girl v3, FINAL). GSAP vendored in `assets/gsap.min.js`.
 Day 1 exports: v1 AI voice, v2 own voice, v3 faster/louder, v4 smooth, v5 starts at "Kabhi", tiny speed-up.
-Day 2+ beats (podium, supporters, battle, totals) still to be added to make_challenge.py.
+Day 2 built (v1). Beats now in make_challenge.py: hook, people, thanks, names_tmw, msg, papa_love, one_rupee, qr (`qr_hold:false` = not end card), challenge, tomorrow.
+Still missing: podium with names (when Sagar gives names), battle result. data.json: `today`, `payments`, `collected` (total so far, assumed 500+61=561 on Day 2).

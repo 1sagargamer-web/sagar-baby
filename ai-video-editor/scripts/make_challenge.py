@@ -170,8 +170,9 @@ def build(proj: Path):
         s, nxt = ln["start"], (L[i + 1]["start"] if i + 1 < len(L) else total)
         dd = round(nxt - s, 3)
         bid, b = f"g{i + 1}", ln["beat"]
-        keep = b in ("qr",)  # qr card stays until the end
-        if b == "qr":
+        hold = b == "qr" and d.get("qr_hold", True)  # qr card stays until the end unless "qr_hold": false
+        keep = hold
+        if hold:
             dd = round(total - s, 3)
         inner = ""
         if b == "title":
@@ -220,6 +221,42 @@ def build(proj: Path):
             inner = ('<div id="tmw" style="position:absolute;left:0;top:478px;width:1080px;display:flex;justify-content:center;align-items:center;gap:22px">'
                      '<div class="big stroke" style="font-size:70px;color:#ffd23f;transform:rotate(-2deg)">KAL MILTE HAIN!</div>'
                      f'<span class="chip" style="background:#ff4d4d;color:#fff;font-size:44px">DAY {d["next_day"]}</span></div>')
+        elif b == "hook":
+            coins = "".join(coin(k, 8 + k * 76, 0) for k in range(6))
+            inner = ('<div class="card" style="left:70px;top:560px;width:470px;height:300px;padding:22px 10px">'
+                     '<div class="lab">AAPNE BHEJE</div><div id="amt1" class="big pulse" style="font-size:140px;color:#16a34a">₹0</div></div>'
+                     '<div style="position:absolute;left:70px;top:890px;width:470px;height:80px">' + coins + '</div>')
+        elif b == "people":
+            amts = d.get("payments", [])
+            chips = "".join(f'<span class="chip pulse" style="background:#fff3c4;font-size:44px;color:#1d2b3a;margin:7px">{INR(a)}</span>' for a in amts)
+            inner = ('<div class="card" style="left:70px;top:600px;width:470px;height:470px;padding:26px 10px">'
+                     f'<div class="big" style="font-size:78px;color:#e11d48">{len(amts)} LOG</div>'
+                     '<div class="lab" style="margin-top:6px">PAPA KE AUTO KE LIYE</div>'
+                     f'<div style="margin-top:24px;line-height:1.1">{chips}</div></div>')
+        elif b in ("thanks", "papa_love"):
+            label = "SHUKRIYA!" if b == "thanks" else "Papa se pyaar?"
+            inner = (f'<div class="pulse" style="position:absolute;left:110px;top:640px">' + SVG_HEART + '</div>'
+                     f'<div style="position:absolute;left:20px;top:910px;width:500px;text-align:center"><span class="chip" style="background:#fff;font-size:50px;color:#1d2b3a">{label}</span></div>')
+        elif b == "names_tmw":
+            inner = ('<div class="card" style="left:70px;top:620px;width:470px;height:430px;padding:30px 10px">'
+                     '<div class="big" style="font-size:60px">NAAM</div>'
+                     '<div class="big" style="font-size:52px;margin-top:6px;color:#16a34a">kal ki video mein</div>'
+                     '<div style="margin-top:30px"><span class="chip pulse" style="background:#fff3c4;font-size:44px;color:#7a5b00">Aapka naam!</span></div></div>')
+        elif b in ("msg", "msg2"):
+            inner = ('<div class="card" style="left:70px;top:620px;width:470px;height:430px;padding:30px 10px">'
+                     '<div class="lab">PAYMENT KIYA?</div>'
+                     '<div class="big pulse" style="font-size:78px;margin-top:14px;color:#e11d48">MESSAGE KARO</div>'
+                     '<div style="margin-top:26px"><span class="chip" style="background:#ffd23f;font-size:40px">naam dikhaunga</span></div></div>')
+        elif b == "one_rupee":
+            inner = ('<div class="card" style="left:70px;top:600px;width:470px;height:470px;padding:30px 10px">'
+                     '<div class="lab">BAS EK</div><div class="big pulse" style="font-size:190px;color:#16a34a">₹1</div>'
+                     '<div class="big" style="font-size:46px;margin-top:6px">papa ke auto ke liye</div></div>')
+        elif b == "challenge":
+            inner = ('<div class="card" style="left:70px;top:590px;width:470px;height:560px;padding:26px 14px">'
+                     '<div class="lab" style="color:#e11d48">KAL KI CHALLENGE</div>'
+                     '<div class="big" style="font-size:54px;margin-top:16px">Sirf wahi pay karo jo</div>'
+                     '<div class="big pulse" style="font-size:60px;margin-top:10px;color:#16a34a">papa se SABSE zyada pyaar</div>'
+                     '<div class="big" style="font-size:54px;margin-top:10px">karte hain</div></div>')
         else:
             raise SystemExit(f"unknown beat {b}")
         gfx.append(f'<div id="{bid}" class="clip gfx" data-start="{s}" data-duration="{dd}" data-track-index="2"><div class="in" id="{bid}in">{inner}</div></div>')
@@ -237,7 +274,7 @@ def build(proj: Path):
     au.append(f'<audio id="music" class="clip" src="assets/audio/{d.get("music", "music.wav")}" data-start="0" data-duration="{total}" data-track-index="6" data-volume="{d.get("music_volume", 0.3)}"></audio>')
     sfx_plan = {"title": [("whoosh-short", 0.0, 0.5), ("shimmer", 0.15, 0.4)], "auto_lost": [("pop", 0.0, 0.5)], "smile": [("pop", 0.0, 0.4)], "goal": [("pop", 0.0, 0.5)],
                 "jar": [("pop", 0.0, 0.4), ("ding", 0.9, 0.5)], "name_card": [("pop", 0.0, 0.5)], "crown": [("shimmer", 0.35, 0.5), ("pop", 0.0, 0.4)],
-                "qr": [("whoosh-short", 0.0, 0.5), ("ding", 0.3, 0.4)], "tomorrow": [("pop", 0.0, 0.5)]}
+                "qr": [("whoosh-short", 0.0, 0.5), ("ding", 0.3, 0.4)], "tomorrow": [("pop", 0.0, 0.5)], "hook": [("pop", 0.0, 0.5), ("ding", 0.9, 0.5)], "people": [("pop", 0.0, 0.5)], "thanks": [("pop", 0.0, 0.4)], "names_tmw": [("pop", 0.0, 0.5)], "msg": [("pop", 0.0, 0.5)], "msg2": [("pop", 0.0, 0.5)], "papa_love": [("pop", 0.0, 0.4)], "one_rupee": [("pop", 0.0, 0.5), ("ding", 0.3, 0.4)], "challenge": [("pop", 0.0, 0.5)]}
     k = 0
     for bt in js_beats:
         for name, off, vol in sfx_plan.get(bt["beat"], []):
@@ -249,7 +286,7 @@ def build(proj: Path):
     cf = "".join(f'<div class="cf" data-layout-allow-occlusion id="cf{i}" style="left:{(i * 67) % 1000 + 30}px;top:{480 + (i * 41) % 90}px;background:{cols[i % 5]}"></div>' for i in range(26))
 
     fill_px = max(10, round(868 * coll / goal, 1))
-    data = dict(total=total, ev=ev, beats=js_beats, fill=fill_px, coll=coll, nlines=len(L), starts=[l["start"] for l in L], durs=[l["dur"] for l in L])
+    data = dict(today=d.get("today", d["collected"]), total=total, ev=ev, beats=js_beats, fill=fill_px, coll=coll, nlines=len(L), starts=[l["start"] for l in L], durs=[l["dur"] for l in L])
     js = JS.replace("__DATA__", json.dumps(data))
     html = f'''<!doctype html>
 <html lang="hi" data-resolution="portrait">
@@ -319,6 +356,12 @@ for (const b of D.beats) {
     tl.fromTo("#qmark", { opacity: 0, scale: 0.3, rotation: -20 }, { opacity: 1, scale: 1, rotation: 8, duration: 0.5, ease: "back.out(2.4)" }, m + 0.2);
   }
   if (b.beat === "smile") { tl.to("#heart", { scale: 1.12, duration: 0.55, yoyo: true, repeat: 3, ease: "sine.inOut", transformOrigin: "50% 50%" }, s + 0.4); tl.to("#world", { scale: 1.05, duration: b.dur - 0.2, ease: "sine.inOut" }, s); tl.to("#world", { scale: 1, duration: 0.5, ease: "power2.inOut" }, s + b.dur - 0.15); }
+  tl.to("#" + b.id + " .pulse", { scale: 1.07, duration: 0.5, yoyo: true, repeat: Math.max(1, Math.floor(b.dur / 0.5) - 1), ease: "sine.inOut", transformOrigin: "50% 50%" }, s + 0.6);
+  if (b.beat === "hook") {
+    tl.fromTo("#" + b.id + " .coin", { y: -160, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, stagger: 0.1, ease: "bounce.out" }, s + 0.4);
+    const o = { v: 0 }; tl.to(o, { v: D.today, duration: 0.9, ease: "power2.out", onUpdate: () => { document.getElementById("amt1").textContent = "₹" + Math.round(o.v).toLocaleString("en-IN"); } }, s + 0.45);
+    tl.to("#fill", { backgroundColor: "#ffd23f", duration: 0.2, yoyo: true, repeat: 1 }, s + 0.5);
+  }
   if (b.beat === "goal") { tl.from("#" + b.id + " .card .big", { scale: 0.5, duration: 0.5, ease: "back.out(2.2)" }, s + 0.25); }
   if (b.beat === "jar") {
     tl.fromTo("#" + b.id + " .coin", { y: -160, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, stagger: 0.1, ease: "bounce.out" }, s + 0.4);
