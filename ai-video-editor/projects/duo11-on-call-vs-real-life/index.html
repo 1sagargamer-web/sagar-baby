@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #8fd6ff; }
+      #burst { position: absolute; width: 300px; height: 300px; margin: -150px 0 0 -150px; opacity: 0; z-index: 30; pointer-events: none; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Poppins", sans-serif; }
+      #world { position: absolute; inset: 0; }
+      .scene, .scenef { position: absolute; inset: 0; opacity: 0; }
+      .scenef { z-index: 5; pointer-events: none; }
+      .bg-svg { position: absolute; left: 0; width: 1080px; }
+      #char-radha, #char-krishna { position: absolute; z-index: 3; filter: drop-shadow(0 14px 14px rgba(0,0,0,0.30)); }
+      #char-radha svg, #char-krishna svg { width: 100%; height: 100%; overflow: visible; display: block; }
+      .cap { position: absolute; left: 0; top: 1585px; width: 1080px; padding: 0 90px; text-align: center; z-index: 30; }
+      .cap span { display: inline-block; background: #ffffff; color: #141414; font-weight: 700; font-size: 52px;
+        line-height: 1.25; padding: 16px 32px; border-radius: 26px; border: 5px solid #141414; box-shadow: 0 8px 0 rgba(0,0,0,0.18); }
+      .cap-krishna span { background: #dbe9ff; border-color: #2a4a8c; }
+      .cap-radha span { background: #ffe3ef; border-color: #a02f5c; }
+      .cap-none span, .cap-both span { background: #fff6c8; border-color: #8a6a1a; }
+      #topcap { position: absolute; left: 0; top: 262px; width: 1080px; padding: 0 56px; text-align: center; z-index: 30; }
+      #topcap span { display: inline-block; font-weight: 800; font-size: 56px; line-height: 1.22; letter-spacing: 0.01em; color: #ffffff;
+        padding: 22px 38px 24px; border-radius: 34px;
+        background: linear-gradient(135deg, rgba(20,16,40,0.82), rgba(60,24,70,0.78));
+        border: 3px solid rgba(255, 214, 102, 0.9); box-shadow: 0 10px 30px rgba(0,0,0,0.35), inset 0 0 0 2px rgba(255,255,255,0.08);
+        text-shadow: 0 3px 8px rgba(0,0,0,0.55); }
+      #topcap b { color: #ffd666; font-weight: 800; }
+      #watermark { position: absolute; left: 34px; top: 176px; z-index: 60; }
+      #watermark span { display: inline-block; font-weight: 700; font-size: 27px; letter-spacing: 0.06em; color: #ffffff;
+        background: linear-gradient(135deg, rgba(20,16,40,0.55), rgba(60,24,70,0.5)); border: 2px solid rgba(255,214,102,0.7);
+        padding: 7px 20px; border-radius: 40px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="83.2" data-width="1080" data-height="1920">
+      <div id="scene" class="clip" data-start="0" data-duration="83.2" data-track-index="0" data-layout-allow-overlap>
+        <div id="world">
+<div id="sc-ghar" class="scene" style="background:#d9b185"><svg class="bg-svg" style="top:0;height:1920px" viewBox="0 0 1080 1920"><defs>
+<radialGradient id="cg" cx="0.4" cy="0.35" r="0.75"><stop offset="0" stop-color="#7fd16a"/><stop offset="0.6" stop-color="#3f9a45"/><stop offset="1" stop-color="#26703a"/></radialGradient>
+<linearGradient id="tr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5a30"/><stop offset="0.5" stop-color="#6b3f1f"/><stop offset="1" stop-color="#4c2c14"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd26a"/><stop offset="0.5" stop-color="#4fb04a"/><stop offset="1" stop-color="#2e8a3c"/></linearGradient>
+<linearGradient id="gr2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fbf55"/><stop offset="1" stop-color="#2f8f3e"/></linearGradient>
+<linearGradient id="pathg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1c27d"/><stop offset="1" stop-color="#d79a54"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd6ee"/><stop offset="1" stop-color="#2f9bd6"/></linearGradient>
+<filter id="bl8"><feGaussianBlur stdDeviation="9"/></filter><filter id="bl4"><feGaussianBlur stdDeviation="4"/></filter><filter id="bl14"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<defs><linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d3a6"/><stop offset="1" stop-color="#dcae78"/></linearGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c58a52"/><stop offset="1" stop-color="#a86c3a"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe9a0" stop-opacity="0.95"/><stop offset="1" stop-color="#ffd060" stop-opacity="0"/></radialGradient>
+<linearGradient id="out" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6f8"/><stop offset="0.55" stop-color="#e7f7ff"/><stop offset="0.56" stop-color="#7fd26a"/><stop offset="1" stop-color="#3f9a45"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#wl)"/>
+<g stroke="#c89860" stroke-width="3" opacity="0.35"><path d="M60 300 Q140 330 220 296"/><path d="M700 220 Q780 250 860 214"/><path d="M300 640 Q400 668 480 636"/><path d="M880 760 Q960 790 1040 754"/><path d="M80 900 Q170 926 250 894"/></g>
+<rect x="0" y="0" width="1080" height="150" fill="#6b3f1f"/><g stroke="#4c2c14" stroke-width="6"><path d="M0 40 H1080"/><path d="M0 100 H1080"/></g>
+<rect x="0" y="150" width="1080" height="22" fill="#4c2c14"/>
+<path d="M700 1180 L700 600 Q700 470 820 470 Q940 470 940 600 L940 1180 Z" fill="#3a2414"/>
+<path d="M716 1170 L716 604 Q716 490 820 490 Q924 490 924 604 L924 1170 Z" fill="url(#out)"/>
+<ellipse cx="800" cy="860" rx="110" ry="40" fill="#5fbf55" opacity="0.8"/><circle cx="880" cy="760" r="60" fill="#3f9a45"/><rect x="866" y="760" width="22" height="200" fill="#6b3f1f"/>
+<path d="M700 1180 L700 600 Q700 470 820 470 Q940 470 940 600 L940 1180" fill="none" stroke="#8a5528" stroke-width="14"/>
+<rect x="110" y="420" width="190" height="260" rx="16" fill="#8a5528"/><path d="M126 668 L126 480 Q126 440 205 440 Q284 440 284 480 L284 668 Z" fill="#4a2a14"/>
+<circle cx="205" cy="560" r="130" fill="url(#glow)"/><path d="M178 640 Q205 600 232 640 Z" fill="#c9703a"/><path d="M205 636 Q192 612 205 584 Q218 612 205 636Z" fill="#ffb02a"/><path d="M205 630 Q198 614 205 600 Q212 614 205 630Z" fill="#fff0a0"/>
+<path d="M20 220 Q540.0 340 1060 220" stroke="#4a8a3a" stroke-width="4" fill="none"/><circle cx="20" cy="220" r="15" fill="#ff8a1f"/><circle cx="20" cy="220" r="6" fill="#ffe58a"/><circle cx="75" cy="232" r="15" fill="#ffb42a"/><circle cx="75" cy="232" r="6" fill="#ffe58a"/><circle cx="129" cy="243" r="15" fill="#ff8a1f"/><circle cx="129" cy="243" r="6" fill="#ffe58a"/><circle cx="184" cy="252" r="15" fill="#ffb42a"/><circle cx="184" cy="252" r="6" fill="#ffe58a"/><circle cx="239" cy="260" r="15" fill="#ff8a1f"/><circle cx="239" cy="260" r="6" fill="#ffe58a"/><circle cx="294" cy="267" r="15" fill="#ffb42a"/><circle cx="294" cy="267" r="6" fill="#ffe58a"/><circle cx="348" cy="272" r="15" fill="#ff8a1f"/><circle cx="348" cy="272" r="6" fill="#ffe58a"/><circle cx="403" cy="276" r="15" fill="#ffb42a"/><circle cx="403" cy="276" r="6" fill="#ffe58a"/><circle cx="458" cy="279" r="15" fill="#ff8a1f"/><circle cx="458" cy="279" r="6" fill="#ffe58a"/><circle cx="513" cy="280" r="15" fill="#ffb42a"/><circle cx="513" cy="280" r="6" fill="#ffe58a"/><circle cx="567" cy="280" r="15" fill="#ff8a1f"/><circle cx="567" cy="280" r="6" fill="#ffe58a"/><circle cx="622" cy="279" r="15" fill="#ffb42a"/><circle cx="622" cy="279" r="6" fill="#ffe58a"/><circle cx="677" cy="276" r="15" fill="#ff8a1f"/><circle cx="677" cy="276" r="6" fill="#ffe58a"/><circle cx="732" cy="272" r="15" fill="#ffb42a"/><circle cx="732" cy="272" r="6" fill="#ffe58a"/><circle cx="786" cy="267" r="15" fill="#ff8a1f"/><circle cx="786" cy="267" r="6" fill="#ffe58a"/><circle cx="841" cy="260" r="15" fill="#ffb42a"/><circle cx="841" cy="260" r="6" fill="#ffe58a"/><circle cx="896" cy="252" r="15" fill="#ff8a1f"/><circle cx="896" cy="252" r="6" fill="#ffe58a"/><circle cx="951" cy="243" r="15" fill="#ffb42a"/><circle cx="951" cy="243" r="6" fill="#ffe58a"/><circle cx="1005" cy="232" r="15" fill="#ff8a1f"/><circle cx="1005" cy="232" r="6" fill="#ffe58a"/><circle cx="1060" cy="220" r="15" fill="#ffb42a"/><circle cx="1060" cy="220" r="6" fill="#ffe58a"/>
+<rect x="20" y="1000" width="170" height="20" fill="#6b3f1f"/><g><g transform="translate(70 1000) scale(0.5)"><ellipse cx="0" cy="0" rx="62" ry="14" fill="#00000030"/><path d="M-46 -20 C-84 -70 -70 -150 -22 -168 L22 -168 C70 -150 84 -70 46 -20 Z" fill="#c9703a" stroke="#9a4a22" stroke-width="4"/><ellipse cx="0" cy="-168" rx="26" ry="8" fill="#9a4a22"/><path d="M-60 -92 Q0 -70 60 -92" stroke="#9a4a22" stroke-width="5" fill="none"/><path d="M-52 -120 Q0 -100 52 -120" stroke="#f0c890" stroke-width="4" fill="none"/></g><g transform="translate(142 1000) scale(0.42)"><ellipse cx="0" cy="0" rx="62" ry="14" fill="#00000030"/><path d="M-46 -20 C-84 -70 -70 -150 -22 -168 L22 -168 C70 -150 84 -70 46 -20 Z" fill="#d98a4a" stroke="#a85a28" stroke-width="4"/><ellipse cx="0" cy="-168" rx="26" ry="8" fill="#a85a28"/><path d="M-60 -92 Q0 -70 60 -92" stroke="#a85a28" stroke-width="5" fill="none"/><path d="M-52 -120 Q0 -100 52 -120" stroke="#f0c890" stroke-width="4" fill="none"/></g></g>
+<rect x="0" y="1180" width="1080" height="740" fill="url(#fl)"/>
+<rect x="0" y="1170" width="1080" height="24" fill="#8a5528"/>
+<path d="M120 1560 L960 1560 L1040 1800 L40 1800 Z" fill="#e8c27a" opacity="0.9"/><g stroke="#c9953f" stroke-width="5" opacity="0.7"><path d="M150 1600 H950"/><path d="M130 1650 H970"/><path d="M110 1700 H990"/><path d="M90 1750 H1010"/></g>
+</svg></div>
+          <div id="char-radha"><svg id="rf" viewBox="0 0 400 760" xmlns="http://www.w3.org/2000/svg">
+  <!-- Radha ji, full-body chibi (original art for this channel, generated by scripts/gen_chars.py) -->
+  <defs>
+    <radialGradient id="rf-face-g" cx="0.5" cy="0.38" r="0.7"><stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#1a1030" stop-opacity="0.26"/></radialGradient>
+    <linearGradient id="rf-body-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0.18"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <filter id="rf-soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <ellipse cx="200" cy="738" rx="115" ry="14" fill="#000" opacity="0.22"/>
+  <g id="rf-body">
+    <path d="M92 330 Q50 450 76 600 Q84 650 100 640 Q110 560 112 450 Z" fill="#14141c"/>
+    <path d="M70 520 L104 520 M66 560 L100 560 M70 600 L100 600" stroke="#c98a1c" stroke-width="5"/>
+    <ellipse cx="165" cy="724" rx="26" ry="12" fill="#f3c8a0"/><ellipse cx="235" cy="724" rx="26" ry="12" fill="#f3c8a0"/>
+    <path d="M140 505 Q70 620 62 715 L338 715 Q330 620 260 505 Z" fill="#2a68c4" stroke="#1b4a96" stroke-width="4"/>
+    <path d="M70 670 L330 670 M66 698 L334 698" stroke="#ffd94d" stroke-width="8"/>
+    <path d="M78 640 L110 622 L142 640 L174 622 L206 640 L238 622 L270 640 L302 622 L330 640" stroke="#ffd94d" stroke-width="4" fill="none"/>
+    <circle cx="150" cy="580" r="3" fill="#ffd94d"/><circle cx="250" cy="590" r="3" fill="#ffd94d"/><circle cx="200" cy="620" r="3" fill="#ffd94d"/>
+    <path d="M140 440 L260 440 L266 478 L134 478 Z" fill="#1fa7a0" stroke="#127a74" stroke-width="3"/>
+    <rect x="144" y="478" width="112" height="30" fill="#f3c8a0"/>
+    <path d="M150 442 Q200 520 250 442" stroke="#ffd94d" stroke-width="8" fill="none"/>
+    <path d="M160 442 Q200 500 240 442" stroke="#ffe9a0" stroke-width="5" fill="none"/>
+    
+    <g id="rf-arms-down">
+      <path d="M140 450 Q104 490 124 530" stroke="#f3c8a0" stroke-width="26" stroke-linecap="round" fill="none"/>
+      <path d="M260 450 Q296 490 276 530" stroke="#f3c8a0" stroke-width="26" stroke-linecap="round" fill="none"/>
+      <circle cx="126" cy="536" r="15" fill="#f3c8a0"/><circle cx="274" cy="536" r="15" fill="#f3c8a0"/>
+      <rect x="108" y="514" width="30" height="9" rx="4" fill="#ffd94d"/><rect x="262" y="514" width="30" height="9" rx="4" fill="#ffd94d"/>
+    </g>
+    <g id="rf-arms-pray" opacity="0">
+      <path d="M140 450 Q126 505 180 492" stroke="#f3c8a0" stroke-width="26" stroke-linecap="round" fill="none"/>
+      <path d="M260 450 Q274 505 220 492" stroke="#f3c8a0" stroke-width="26" stroke-linecap="round" fill="none"/>
+      <ellipse cx="200" cy="486" rx="28" ry="20" fill="#f3c8a0" stroke="#c99a70" stroke-width="3"/>
+      <rect x="150" y="480" width="22" height="8" rx="4" fill="#ffd94d"/><rect x="228" y="480" width="22" height="8" rx="4" fill="#ffd94d"/>
+    </g>
+    <g id="rf-arms-wave" opacity="0">
+      <path d="M140 450 Q104 490 124 530" stroke="#f3c8a0" stroke-width="26" stroke-linecap="round" fill="none"/>
+      <circle cx="126" cy="536" r="15" fill="#f3c8a0"/>
+      <g id="rf-wavearm"><path d="M260 450 Q316 430 322 358" stroke="#f3c8a0" stroke-width="26" stroke-linecap="round" fill="none"/>
+      <circle cx="322" cy="344" r="17" fill="#f3c8a0"/><rect x="304" y="380" width="26" height="8" rx="4" fill="#ffd94d" transform="rotate(-8 318 384)"/></g>
+    </g>
+  </g>
+  <g id="rf-head">
+    <circle cx="56" cy="290" r="24" fill="#ffdcbc"/><circle cx="344" cy="290" r="24" fill="#ffdcbc"/>
+    <path d="M50 312 L64 312 L57 352 Z M336 312 L350 312 L343 352 Z" fill="#ffd94d" stroke="#c98a1c" stroke-width="3"/>
+    <ellipse cx="200" cy="262" rx="152" ry="150" fill="#14141c"/>
+    <ellipse cx="200" cy="288" rx="136" ry="126" fill="#ffdcbc"/>
+    <path d="M64 270 Q70 140 200 138 Q330 140 336 270 Q300 190 200 186 Q100 190 64 270 Z" fill="#14141c"/>
+    <path d="M200 140 L200 188" stroke="#ffd94d" stroke-width="5"/>
+    <path d="M136 150 Q200 118 264 150" stroke="#ffd94d" stroke-width="9" fill="none"/>
+    <path d="M200 206 C186 214 190 232 200 240 C210 232 214 214 200 206 Z" fill="#ffd94d" stroke="#c98a1c" stroke-width="3"/>
+    <circle cx="200" cy="248" r="5" fill="#d8344c"/>
+    <ellipse cx="200" cy="275" rx="150" ry="140" fill="url(#rf-face-g)"/><path d="M110 160 Q200 128 290 160" stroke="#fff" stroke-opacity="0.35" stroke-width="12" fill="none" stroke-linecap="round" filter="url(#rf-soft)"/>
+    <ellipse cx="108" cy="326" rx="42" ry="29" fill="#ff7c8a" opacity="0.55"/><ellipse cx="292" cy="326" rx="42" ry="29" fill="#ff7c8a" opacity="0.55"/>
+    <g id="rf-eyes-open">
+      <ellipse cx="140" cy="282" rx="30" ry="38" fill="#14141c"/><ellipse cx="260" cy="282" rx="30" ry="38" fill="#14141c"/>
+      <circle cx="150" cy="269" r="11" fill="#fff"/><circle cx="270" cy="269" r="11" fill="#fff"/>
+      <circle cx="130" cy="297" r="5" fill="#fff"/><circle cx="250" cy="297" r="5" fill="#fff"/>
+      <path d="M104 246 Q140 224 174 246 M226 246 Q260 224 296 246" stroke="#14141c" stroke-width="7" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="rf-eyes-closed" opacity="0">
+      <path d="M108 288 Q140 314 172 288 M228 288 Q260 314 292 288" stroke="#14141c" stroke-width="9" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="rf-eyes-happy" opacity="0">
+      <path d="M106 296 Q140 250 174 296 M226 296 Q260 250 294 296" stroke="#14141c" stroke-width="10" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="rf-eyes-half" opacity="0">
+      <path d="M110 282 Q140 268 170 282 L170 292 Q140 318 110 292 Z M230 282 Q260 268 290 282 L290 292 Q260 318 230 292 Z" fill="#14141c"/>
+      <path d="M104 268 L176 268 M224 268 L296 268" stroke="#ffdcbc" stroke-width="14"/>
+      <path d="M104 268 L176 268 M224 268 L296 268" stroke="#14141c" stroke-width="5"/>
+    </g>
+    <g id="rf-eyes-sad" opacity="0">
+      <ellipse cx="140" cy="286" rx="30" ry="35" fill="#14141c"/><ellipse cx="260" cy="286" rx="30" ry="35" fill="#14141c"/>
+      <ellipse cx="148" cy="274" rx="13" ry="12" fill="#fff"/><ellipse cx="268" cy="274" rx="13" ry="12" fill="#fff"/>
+      <circle cx="132" cy="300" r="6" fill="#fff"/><circle cx="252" cy="300" r="6" fill="#fff"/>
+      <path d="M108 262 Q140 246 172 266 M228 266 Q260 246 292 262" stroke="#14141c" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="rf-eyes-wide" opacity="0">
+      <ellipse cx="140" cy="280" rx="35" ry="45" fill="#fff" stroke="#14141c" stroke-width="5"/><ellipse cx="260" cy="280" rx="35" ry="45" fill="#fff" stroke="#14141c" stroke-width="5"/>
+      <circle cx="142" cy="284" r="19" fill="#14141c"/><circle cx="258" cy="284" r="19" fill="#14141c"/>
+      <circle cx="148" cy="277" r="7" fill="#fff"/><circle cx="264" cy="277" r="7" fill="#fff"/>
+    </g>
+    <g id="rf-brows-neutral"><path d="M106 236 Q140 218 172 234 M228 234 Q260 218 294 236" stroke="#14141c" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.0"/></g>
+    <g id="rf-brows-up" opacity="0"><path d="M106 226 Q140 204 172 222 M228 222 Q260 204 294 226" stroke="#14141c" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g id="rf-brows-sad" opacity="0"><path d="M106 246 Q140 236 174 220 M226 220 Q260 236 294 246" stroke="#14141c" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g id="rf-brows-angry" opacity="0"><path d="M104 228 Q140 232 174 252 M226 252 Q260 232 296 228" stroke="#14141c" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+    <g id="rf-mouth-smile"><path d="M176 354 Q200 376 224 354" stroke="#c0334a" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g id="rf-mouth-flat" opacity="0"><path d="M180 362 L220 362" stroke="#c0334a" stroke-width="7" stroke-linecap="round"/></g>
+    <g id="rf-mouth-aa" opacity="0"><path d="M168 350 Q200 346 232 350 Q226 396 200 398 Q174 396 168 350 Z" fill="#7a1f2e"/><ellipse cx="200" cy="386" rx="17" ry="9" fill="#e8587a"/></g>
+    <g id="rf-mouth-o" opacity="0"><ellipse cx="200" cy="364" rx="15" ry="17" fill="#7a1f2e"/><ellipse cx="200" cy="371" rx="8" ry="6" fill="#e8587a"/></g>
+    <g id="rf-mouth-grin" opacity="0"><path d="M164 348 Q200 360 236 348 Q230 392 200 394 Q170 392 164 348 Z" fill="#7a1f2e"/><path d="M172 352 Q200 360 228 352 L226 362 Q200 368 174 362 Z" fill="#fff"/><ellipse cx="200" cy="384" rx="15" ry="7" fill="#e8587a"/></g>
+    <g id="rf-mouth-frown" opacity="0"><path d="M176 372 Q200 350 224 372" stroke="#c0334a" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g id="rf-tears" opacity="0"><path d="M126 322 Q116 346 126 356 Q136 346 126 322 Z" fill="#8fd0ff"/><path d="M274 322 Q264 346 274 356 Q284 346 274 322 Z" fill="#8fd0ff"/></g>
+    <g id="rf-sweat" opacity="0"><path d="M330 190 Q318 214 330 224 Q342 214 330 190 Z" fill="#8fd0ff" stroke="#4aa0e0" stroke-width="3"/></g>
+  </g>
+<g id="rf-prop-phone" opacity="0"><rect x="152" y="452" width="96" height="46" rx="12" fill="#1c1c24" stroke="#555" stroke-width="3"/><rect x="162" y="460" width="76" height="30" rx="6" fill="#3fa9ff"/><circle cx="164" cy="475" r="5" fill="#ff5a5a"/><circle cx="238" cy="470" r="4" fill="#ffd94d"/><circle cx="238" cy="482" r="4" fill="#6fe07a"/></g><g id="rf-prop-money" opacity="0"><rect x="160" y="430" width="80" height="40" rx="5" fill="#5fbf6a" stroke="#2d7a38" stroke-width="3" transform="rotate(-8 200 450)"/><circle cx="200" cy="450" r="11" fill="#c8f0c8" transform="rotate(-8 200 450)"/></g><g id="rf-prop-bag" opacity="0"><path d="M150 470 L250 470 L240 560 L160 560 Z" fill="#e0b070" stroke="#a87830" stroke-width="3"/><circle cx="180" cy="458" r="14" fill="#4aa84a"/><circle cx="212" cy="452" r="14" fill="#e8582a"/><circle cx="236" cy="462" r="12" fill="#6fcf6f"/></g></svg>
+</div>
+          <div id="char-krishna"><svg id="kf" viewBox="0 0 400 760" xmlns="http://www.w3.org/2000/svg">
+  <!-- Krishna ji, full-body chibi (original art for this channel, generated by scripts/gen_chars.py) -->
+  <defs>
+    <radialGradient id="kf-face-g" cx="0.5" cy="0.38" r="0.7"><stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#1a1030" stop-opacity="0.26"/></radialGradient>
+    <linearGradient id="kf-body-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0.18"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <filter id="kf-soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <ellipse cx="200" cy="738" rx="105" ry="14" fill="#000" opacity="0.22"/>
+  <g id="kf-body">
+    <ellipse cx="160" cy="722" rx="30" ry="15" fill="#4f7fd0"/><ellipse cx="240" cy="722" rx="30" ry="15" fill="#4f7fd0"/>
+    <path d="M120 520 Q110 640 128 712 L195 712 L200 600 L205 712 L272 712 Q290 640 280 520 Z" fill="#ffc83d" stroke="#d99a1c" stroke-width="4"/>
+    <path d="M170 540 Q165 620 168 700 M230 540 Q235 620 232 700 M200 560 L200 705" stroke="#e7a928" stroke-width="4" fill="none"/>
+    <path d="M132 430 Q128 500 128 525 L272 525 Q272 500 268 430 Z" fill="#5a8fdc"/>
+    <path d="M150 432 Q200 505 250 432" stroke="#f2b632" stroke-width="9" fill="none"/>
+    <circle cx="200" cy="488" r="9" fill="#ffd94d" stroke="#c98a1c" stroke-width="3"/>
+    <rect x="118" y="506" width="164" height="26" rx="10" fill="#ff8a3a" stroke="#d6601c" stroke-width="3"/>
+    
+    <g id="kf-arms-down">
+      <path d="M132 440 Q96 480 100 520" stroke="#5a8fdc" stroke-width="30" stroke-linecap="round" fill="none"/>
+      <path d="M268 440 Q304 480 300 520" stroke="#5a8fdc" stroke-width="30" stroke-linecap="round" fill="none"/>
+      <circle cx="100" cy="526" r="17" fill="#5a8fdc"/><circle cx="300" cy="526" r="17" fill="#5a8fdc"/>
+      <rect x="86" y="505" width="28" height="9" rx="4" fill="#ffd94d"/><rect x="286" y="505" width="28" height="9" rx="4" fill="#ffd94d"/>
+    </g>
+    <g id="kf-arms-pray" opacity="0">
+      <path d="M132 440 Q120 500 178 486" stroke="#5a8fdc" stroke-width="30" stroke-linecap="round" fill="none"/>
+      <path d="M268 440 Q280 500 222 486" stroke="#5a8fdc" stroke-width="30" stroke-linecap="round" fill="none"/>
+      <ellipse cx="200" cy="480" rx="30" ry="22" fill="#5a8fdc" stroke="#3f6fb5" stroke-width="3"/>
+      <path d="M200 462 L200 498" stroke="#3f6fb5" stroke-width="3"/>
+    </g>
+    <g id="kf-arms-wave" opacity="0">
+      <path d="M132 440 Q96 480 100 520" stroke="#5a8fdc" stroke-width="30" stroke-linecap="round" fill="none"/>
+      <circle cx="100" cy="526" r="17" fill="#5a8fdc"/>
+      <g id="kf-wavearm"><path d="M268 440 Q320 420 326 350" stroke="#5a8fdc" stroke-width="30" stroke-linecap="round" fill="none"/>
+      <circle cx="326" cy="338" r="19" fill="#5a8fdc"/><rect x="306" y="372" width="28" height="9" rx="4" fill="#ffd94d" transform="rotate(-8 320 376)"/></g>
+    </g>
+  </g>
+  <g id="kf-head">
+    <circle cx="52" cy="285" r="26" fill="#5a8fdc"/><circle cx="348" cy="285" r="26" fill="#5a8fdc"/>
+    <circle cx="50" cy="322" r="11" fill="#ffd94d" stroke="#c98a1c" stroke-width="3"/><circle cx="350" cy="322" r="11" fill="#ffd94d" stroke="#c98a1c" stroke-width="3"/>
+    <circle cx="200" cy="95" r="52" fill="#16161c"/>
+    <path d="M150 112 Q200 70 250 112" stroke="#ffd94d" stroke-width="10" fill="none"/>
+    <path d="M214 60 C240 10 280 0 300 14 C292 50 258 78 214 66 Z" fill="#1d9a64" stroke="#0f6a42" stroke-width="3"/>
+    <ellipse cx="270" cy="38" rx="14" ry="19" fill="#2a63c9" transform="rotate(30 270 38)"/><ellipse cx="270" cy="38" rx="6" ry="9" fill="#ffd94d" transform="rotate(30 270 38)"/>
+    <ellipse cx="200" cy="275" rx="150" ry="140" fill="#5a8fdc"/>
+    <path d="M52 250 Q60 120 200 118 Q340 120 348 250 Q320 170 200 168 Q80 170 52 250 Z" fill="#16161c"/>
+    <path d="M52 250 Q40 330 70 380 Q64 320 80 270 Z M348 250 Q360 330 330 380 Q336 320 320 270 Z" fill="#16161c"/>
+    <path d="M200 150 L200 192" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="200" cy="200" r="5" fill="#ffd0d0"/>
+    <ellipse cx="200" cy="275" rx="150" ry="140" fill="url(#kf-face-g)"/><path d="M110 160 Q200 128 290 160" stroke="#fff" stroke-opacity="0.35" stroke-width="12" fill="none" stroke-linecap="round" filter="url(#kf-soft)"/>
+    <ellipse cx="108" cy="326" rx="42" ry="29" fill="#e8587a" opacity="0.65"/><ellipse cx="292" cy="326" rx="42" ry="29" fill="#e8587a" opacity="0.65"/>
+    <g id="kf-eyes-open">
+      <ellipse cx="140" cy="282" rx="30" ry="38" fill="#14141c"/><ellipse cx="260" cy="282" rx="30" ry="38" fill="#14141c"/>
+      <circle cx="150" cy="269" r="11" fill="#fff"/><circle cx="270" cy="269" r="11" fill="#fff"/>
+      <circle cx="130" cy="297" r="5" fill="#fff"/><circle cx="250" cy="297" r="5" fill="#fff"/>
+      <path d="M104 246 Q140 224 174 246 M226 246 Q260 224 296 246" stroke="#14141c" stroke-width="7" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="kf-eyes-closed" opacity="0">
+      <path d="M108 288 Q140 314 172 288 M228 288 Q260 314 292 288" stroke="#14141c" stroke-width="9" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="kf-eyes-happy" opacity="0">
+      <path d="M106 296 Q140 250 174 296 M226 296 Q260 250 294 296" stroke="#14141c" stroke-width="10" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="kf-eyes-half" opacity="0">
+      <path d="M110 282 Q140 268 170 282 L170 292 Q140 318 110 292 Z M230 282 Q260 268 290 282 L290 292 Q260 318 230 292 Z" fill="#14141c"/>
+      <path d="M104 268 L176 268 M224 268 L296 268" stroke="#5a8fdc" stroke-width="14"/>
+      <path d="M104 268 L176 268 M224 268 L296 268" stroke="#14141c" stroke-width="5"/>
+    </g>
+    <g id="kf-eyes-sad" opacity="0">
+      <ellipse cx="140" cy="286" rx="30" ry="35" fill="#14141c"/><ellipse cx="260" cy="286" rx="30" ry="35" fill="#14141c"/>
+      <ellipse cx="148" cy="274" rx="13" ry="12" fill="#fff"/><ellipse cx="268" cy="274" rx="13" ry="12" fill="#fff"/>
+      <circle cx="132" cy="300" r="6" fill="#fff"/><circle cx="252" cy="300" r="6" fill="#fff"/>
+      <path d="M108 262 Q140 246 172 266 M228 266 Q260 246 292 262" stroke="#14141c" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="kf-eyes-wide" opacity="0">
+      <ellipse cx="140" cy="280" rx="35" ry="45" fill="#fff" stroke="#14141c" stroke-width="5"/><ellipse cx="260" cy="280" rx="35" ry="45" fill="#fff" stroke="#14141c" stroke-width="5"/>
+      <circle cx="142" cy="284" r="19" fill="#14141c"/><circle cx="258" cy="284" r="19" fill="#14141c"/>
+      <circle cx="148" cy="277" r="7" fill="#fff"/><circle cx="264" cy="277" r="7" fill="#fff"/>
+    </g>
+    <g id="kf-brows-neutral"><path d="M106 236 Q140 218 172 234 M228 234 Q260 218 294 236" stroke="#14141c" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.0"/></g>
+    <g id="kf-brows-up" opacity="0"><path d="M106 226 Q140 204 172 222 M228 222 Q260 204 294 226" stroke="#14141c" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g id="kf-brows-sad" opacity="0"><path d="M106 246 Q140 236 174 220 M226 220 Q260 236 294 246" stroke="#14141c" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g id="kf-brows-angry" opacity="0"><path d="M104 228 Q140 232 174 252 M226 252 Q260 232 296 228" stroke="#14141c" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+    <g id="kf-mouth-smile"><path d="M176 354 Q200 376 224 354" stroke="#8a2a3a" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g id="kf-mouth-flat" opacity="0"><path d="M180 362 L220 362" stroke="#8a2a3a" stroke-width="7" stroke-linecap="round"/></g>
+    <g id="kf-mouth-aa" opacity="0"><path d="M168 350 Q200 346 232 350 Q226 396 200 398 Q174 396 168 350 Z" fill="#7a1f2e"/><ellipse cx="200" cy="386" rx="17" ry="9" fill="#e8587a"/></g>
+    <g id="kf-mouth-o" opacity="0"><ellipse cx="200" cy="364" rx="15" ry="17" fill="#7a1f2e"/><ellipse cx="200" cy="371" rx="8" ry="6" fill="#e8587a"/></g>
+    <g id="kf-mouth-grin" opacity="0"><path d="M164 348 Q200 360 236 348 Q230 392 200 394 Q170 392 164 348 Z" fill="#7a1f2e"/><path d="M172 352 Q200 360 228 352 L226 362 Q200 368 174 362 Z" fill="#fff"/><ellipse cx="200" cy="384" rx="15" ry="7" fill="#e8587a"/></g>
+    <g id="kf-mouth-frown" opacity="0"><path d="M176 372 Q200 350 224 372" stroke="#8a2a3a" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g id="kf-tears" opacity="0"><path d="M126 322 Q116 346 126 356 Q136 346 126 322 Z" fill="#8fd0ff"/><path d="M274 322 Q264 346 274 356 Q284 346 274 322 Z" fill="#8fd0ff"/></g>
+    <g id="kf-sweat" opacity="0"><path d="M330 190 Q318 214 330 224 Q342 214 330 190 Z" fill="#8fd0ff" stroke="#4aa0e0" stroke-width="3"/></g>
+  </g>
+<g id="kf-prop-phone" opacity="0"><rect x="152" y="452" width="96" height="46" rx="12" fill="#1c1c24" stroke="#555" stroke-width="3"/><rect x="162" y="460" width="76" height="30" rx="6" fill="#3fa9ff"/><circle cx="164" cy="475" r="5" fill="#ff5a5a"/><circle cx="238" cy="470" r="4" fill="#ffd94d"/><circle cx="238" cy="482" r="4" fill="#6fe07a"/></g><g id="kf-prop-money" opacity="0"><rect x="160" y="430" width="80" height="40" rx="5" fill="#5fbf6a" stroke="#2d7a38" stroke-width="3" transform="rotate(-8 200 450)"/><circle cx="200" cy="450" r="11" fill="#c8f0c8" transform="rotate(-8 200 450)"/></g><g id="kf-prop-bag" opacity="0"><path d="M150 470 L250 470 L240 560 L160 560 Z" fill="#e0b070" stroke="#a87830" stroke-width="3"/><circle cx="180" cy="458" r="14" fill="#4aa84a"/><circle cx="212" cy="452" r="14" fill="#e8582a"/><circle cx="236" cy="462" r="12" fill="#6fcf6f"/></g></svg>
+</div>
+<div id="scf-ghar" class="scenef"><svg class="bg-svg" style="top:1500px;height:420px" viewBox="0 0 1080 420"><defs>
+<radialGradient id="cg" cx="0.4" cy="0.35" r="0.75"><stop offset="0" stop-color="#7fd16a"/><stop offset="0.6" stop-color="#3f9a45"/><stop offset="1" stop-color="#26703a"/></radialGradient>
+<linearGradient id="tr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5a30"/><stop offset="0.5" stop-color="#6b3f1f"/><stop offset="1" stop-color="#4c2c14"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd26a"/><stop offset="0.5" stop-color="#4fb04a"/><stop offset="1" stop-color="#2e8a3c"/></linearGradient>
+<linearGradient id="gr2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fbf55"/><stop offset="1" stop-color="#2f8f3e"/></linearGradient>
+<linearGradient id="pathg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1c27d"/><stop offset="1" stop-color="#d79a54"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd6ee"/><stop offset="1" stop-color="#2f9bd6"/></linearGradient>
+<filter id="bl8"><feGaussianBlur stdDeviation="9"/></filter><filter id="bl4"><feGaussianBlur stdDeviation="4"/></filter><filter id="bl14"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<g transform="translate(70 400) scale(0.9)"><ellipse cx="0" cy="0" rx="62" ry="14" fill="#00000030"/><path d="M-46 -20 C-84 -70 -70 -150 -22 -168 L22 -168 C70 -150 84 -70 46 -20 Z" fill="#c9703a" stroke="#9a4a22" stroke-width="4"/><ellipse cx="0" cy="-168" rx="26" ry="8" fill="#9a4a22"/><path d="M-60 -92 Q0 -70 60 -92" stroke="#9a4a22" stroke-width="5" fill="none"/><path d="M-52 -120 Q0 -100 52 -120" stroke="#f0c890" stroke-width="4" fill="none"/></g><g transform="translate(1010 410) scale(1.05)"><ellipse cx="0" cy="0" rx="62" ry="14" fill="#00000030"/><path d="M-46 -20 C-84 -70 -70 -150 -22 -168 L22 -168 C70 -150 84 -70 46 -20 Z" fill="#d98a4a" stroke="#a85a28" stroke-width="4"/><ellipse cx="0" cy="-168" rx="26" ry="8" fill="#a85a28"/><path d="M-60 -92 Q0 -70 60 -92" stroke="#a85a28" stroke-width="5" fill="none"/><path d="M-52 -120 Q0 -100 52 -120" stroke="#f0c890" stroke-width="4" fill="none"/></g>
+<ellipse cx="540" cy="460" rx="700" ry="80" fill="#8a5528" opacity="0.5"/></svg></div>
+        </div>
+      </div>
+      <div id="captions" class="clip" data-start="0" data-duration="83.2" data-track-index="2" data-layout-allow-overlap>
+      <div id="cap-2" class="clip cap cap-radha" data-start="0.17" data-duration="6.58" data-track-index="5"><span>Call pe koi keh raha tha: milte hi zor se hug karunga!</span></div>
+      <div id="cap-3" class="clip cap cap-krishna" data-start="6.57" data-duration="2.48" data-track-index="5"><span>Wo wo wo, saare AI messages the, main nahi kar raha tha!</span></div>
+      <div id="cap-4" class="clip cap cap-radha" data-start="8.87" data-duration="0.88" data-track-index="5"><span>AI the?</span></div>
+      <div id="cap-5" class="clip cap cap-krishna" data-start="9.57" data-duration="0.68" data-track-index="5"><span>Haan hai!</span></div>
+      <div id="cap-6" class="clip cap cap-radha" data-start="10.07" data-duration="2.38" data-track-index="5"><span>Chal koi baat nahi, ab toh live ho, live hi kar le!</span></div>
+      <div id="cap-7" class="clip cap cap-krishna" data-start="12.27" data-duration="1.38" data-track-index="5"><span>Main zara... main zara...</span></div>
+      <div id="cap-8" class="clip cap cap-radha" data-start="13.47" data-duration="4.98" data-track-index="5"><span>Zara se yaad aaya, koi mujhe ye bhi keh raha tha ki din me taare dikha dega!</span></div>
+      <div id="cap-9" class="clip cap cap-krishna" data-start="18.27" data-duration="5.18" data-track-index="5"><span>Taara? Mere bachpan ke dost Taara se milwane wala tha tumse!</span></div>
+      <div id="cap-13" class="clip cap cap-radha" data-start="32.37" data-duration="1.58" data-track-index="5"><span>Chhote maa-baap?</span></div>
+      <div id="cap-15" class="clip cap cap-radha" data-start="34.77" data-duration="1.78" data-track-index="5"><span>Tu na mera mood kharab kar raha hai!</span></div>
+      <div id="cap-17" class="clip cap cap-radha" data-start="38.17" data-duration="3.58" data-track-index="5"><span>Kitne dino baad hum akele mil rahe hain na!</span></div>
+      </div>
+      <svg id="burst" viewBox="-150 -150 300 300"><polygon fill="#ffd93d" stroke="#ff7a1a" stroke-width="9" points="0,-140 30,-80 90,-105 70,-45 135,-30 80,10 120,70 55,55 40,125 0,75 -40,125 -55,55 -120,70 -80,10 -135,-30 -70,-45 -90,-105 -30,-80"/><text x="0" y="14" text-anchor="middle" font-size="64" font-weight="900" fill="#d11a1a" stroke="#fff" stroke-width="3" font-family="Poppins,sans-serif">DHAPP!</text></svg>
+      <div id="watermark" class="clip" data-start="0" data-duration="83.2" data-track-index="8"><span>Made By Sagar Mishra</span></div>
+      <div id="topcap" class="clip" data-start="0" data-duration="83.2" data-track-index="9"><span><b>On call</b> vs <b>real life</b>: sab jhooth nikla!</span></div>
+
+      <audio id="vo" class="clip" src="assets/audio/clip.wav" data-start="0" data-duration="83.2" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      const D = {"fx": [{"type": "jump", "who": "krishna", "at": 6.7, "dur": 0.3}, {"type": "shake", "who": "krishna", "at": 12.4, "dur": 1.0}, {"type": "lunge", "who": "radha", "at": 14.0, "dur": 0.5, "dx": 40}, {"type": "jump", "who": "radha", "at": 38.4, "dur": 0.4}, {"type": "jump", "who": "krishna", "at": 45.0, "dur": 0.4}, {"type": "jump", "who": "radha", "at": 55.0, "dur": 0.4}, {"type": "recoil", "who": "krishna", "at": 79.6, "dx": -60, "dur": 1.0}, {"type": "burst", "at": 79.7, "x": 600, "y": 1000, "dur": 0.5}], "moves": [], "total": 83.2, "keys": {"radha": [[0.0, "half", "angry", "flat", "down", false, ""], [0.2, "half", "angry", "flat", "wave", false, ""], [0.233, "half", "angry", "o", "wave", false, ""], [0.267, "half", "angry", "aa", "wave", false, ""], [0.367, "half", "angry", "flat", "wave", false, ""], [0.433, "half", "angry", "aa", "wave", false, ""], [0.567, "half", "angry", "o", "wave", false, ""], [0.6, "half", "angry", "aa", "wave", false, ""], [0.667, "half", "angry", "o", "wave", false, ""], [0.7, "half", "angry", "flat", "wave", false, ""], [0.733, "half", "angry", "o", "wave", false, ""], [0.767, "half", "angry", "aa", "wave", false, ""], [0.9, "half", "angry", "o", "wave", false, ""], [0.933, "half", "angry", "flat", "wave", false, ""], [1.0, "half", "angry", "o", "wave", false, ""], [1.067, "half", "angry", "flat", "wave", false, ""], [1.133, "half", "angry", "aa", "wave", false, ""], [1.233, "half", "angry", "o", "wave", false, ""], [1.267, "half", "angry", "flat", "wave", false, ""], [1.3, "half", "angry", "aa", "wave", false, ""], [1.333, "half", "angry", "o", "wave", false, ""], [1.367, "half", "angry", "flat", "wave", false, ""], [1.4, "half", "angry", "o", "wave", false, ""], [1.467, "half", "angry", "flat", "wave", false, ""], [1.533, "half", "angry", "aa", "wave", false, ""], [1.567, "half", "angry", "o", "wave", false, ""], [1.6, "half", "angry", "flat", "wave", false, ""], [1.7, "half", "angry", "o", "wave", false, ""], [1.8, "half", "angry", "flat", "wave", false, ""], [1.9, "half", "angry", "o", "wave", false, ""], [1.933, "half", "angry", "aa", "wave", false, ""], [2.0, "half", "angry", "o", "wave", false, ""], [2.067, "half", "angry", "flat", "wave", false, ""], [2.167, "half", "angry", "o", "wave", false, ""], [2.3, "half", "angry", "flat", "wave", false, ""], [2.367, "half", "angry", "aa", "wave", false, ""], [2.433, "half", "angry", "o", "wave", false, ""], [2.467, "half", "angry", "flat", "wave", false, ""], [2.533, "half", "angry", "aa", "wave", false, ""], [2.6, "half", "angry", "o", "wave", false, ""], [2.633, "half", "angry", "flat", "wave", false, ""], [2.8, "half", "angry", "o", "wave", false, ""], [2.833, "half", "angry", "aa", "wave", false, ""], [3.2, "half", "angry", "o", "wave", false, ""], [3.233, "half", "angry", "aa", "wave", false, ""], [3.333, "half", "angry", "o", "wave", false, ""], [3.367, "half", "angry", "flat", "wave", false, ""], [3.967, "half", "angry", "aa", "wave", false, ""], [4.067, "half", "angry", "o", "wave", false, ""], [4.133, "half", "angry", "flat", "wave", false, ""], [4.267, "half", "angry", "aa", "wave", false, ""], [4.433, "half", "angry", "o", "wave", false, ""], [4.467, "half", "angry", "aa", "wave", false, ""], [4.567, "half", "angry", "o", "wave", false, ""], [4.633, "half", "angry", "aa", "wave", false, ""], [4.767, "half", "angry", "o", "wave", false, ""], [4.8, "half", "angry", "flat", "wave", false, ""], [5.133, "half", "angry", "aa", "wave", false, ""], [5.167, "half", "angry", "o", "wave", false, ""], [5.233, "half", "angry", "aa", "wave", false, ""], [5.267, "half", "angry", "o", "wave", false, ""], [5.3, "half", "angry", "flat", "wave", false, ""], [5.367, "half", "angry", "o", "wave", false, ""], [5.467, "half", "angry", "aa", "wave", false, ""], [5.5, "half", "angry", "flat", "wave", false, ""], [5.633, "half", "angry", "o", "wave", false, ""], [5.667, "half", "angry", "aa", "wave", false, ""], [5.7, "half", "angry", "flat", "wave", false, ""], [5.767, "half", "angry", "o", "wave", false, ""], [5.8, "half", "angry", "aa", "wave", false, ""], [5.833, "half", "angry", "o", "wave", false, ""], [5.867, "half", "angry", "flat", "wave", false, ""], [5.967, "half", "angry", "o", "wave", false, ""], [6.067, "half", "angry", "flat", "wave", false, ""], [6.233, "half", "angry", "o", "wave", false, ""], [6.267, "half", "angry", "aa", "wave", false, ""], [6.4, "half", "angry", "flat", "wave", false, ""], [6.467, "half", "angry", "o", "wave", false, ""], [6.5, "half", "angry", "flat", "wave", false, ""], [6.6, "half", "angry", "flat", "down", false, ""], [8.9, "wide", "up", "o", "down", false, ""], [9.3, "wide", "up", "aa", "down", false, ""], [9.4, "wide", "up", "o", "down", false, ""], [9.433, "wide", "up", "aa", "down", false, ""], [9.467, "wide", "up", "o", "down", false, ""], [10.1, "half", "neutral", "smile", "down", false, ""], [10.4, "half", "neutral", "o", "down", false, ""], [10.467, "half", "neutral", "smile", "down", false, ""], [10.567, "half", "neutral", "aa", "down", false, ""], [10.633, "half", "neutral", "o", "down", false, ""], [10.667, "half", "neutral", "smile", "down", false, ""], [10.733, "half", "neutral", "o", "down", false, ""], [10.833, "half", "neutral", "smile", "down", false, ""], [10.9, "half", "neutral", "o", "down", false, ""], [10.933, "half", "neutral", "aa", "down", false, ""], [11.0, "half", "neutral", "smile", "down", false, ""], [11.1, "half", "neutral", "aa", "down", false, ""], [11.167, "half", "neutral", "o", "down", false, ""], [11.267, "half", "neutral", "aa", "down", false, ""], [11.3, "half", "neutral", "o", "down", false, ""], [11.4, "half", "neutral", "smile", "down", false, ""], [11.5, "half", "neutral", "o", "down", false, ""], [11.533, "half", "neutral", "smile", "down", false, ""], [11.667, "half", "neutral", "o", "down", false, ""], [11.7, "half", "neutral", "aa", "down", false, ""], [11.767, "half", "neutral", "o", "down", false, ""], [11.833, "half", "neutral", "smile", "down", false, ""], [11.9, "half", "neutral", "aa", "down", false, ""], [11.967, "half", "neutral", "smile", "down", false, ""], [12.033, "half", "neutral", "o", "down", false, ""], [12.067, "half", "neutral", "aa", "down", false, ""], [12.133, "half", "neutral", "o", "down", false, ""], [12.3, "half", "neutral", "smile", "down", false, ""], [13.5, "half", "angry", "o", "wave", false, ""], [13.533, "half", "angry", "flat", "wave", false, ""], [13.6, "half", "angry", "o", "wave", false, ""], [13.7, "half", "angry", "flat", "wave", false, ""], [13.8, "half", "angry", "o", "wave", false, ""], [13.833, "half", "angry", "aa", "wave", false, ""], [13.933, "half", "angry", "flat", "wave", false, ""], [14.0, "half", "angry", "o", "wave", false, ""], [14.067, "half", "angry", "flat", "wave", false, ""], [14.233, "half", "angry", "o", "wave", false, ""], [14.267, "half", "angry", "aa", "wave", false, ""], [14.367, "half", "angry", "o", "wave", false, ""], [14.4, "half", "angry", "aa", "wave", false, ""], [14.567, "half", "angry", "flat", "wave", false, ""], [14.667, "half", "angry", "o", "wave", false, ""], [14.733, "half", "angry", "flat", "wave", false, ""], [14.9, "half", "angry", "o", "wave", false, ""], [15.0, "half", "angry", "flat", "wave", false, ""], [15.567, "half", "angry", "aa", "wave", false, ""], [15.6, "half", "angry", "o", "wave", false, ""], [15.633, "half", "angry", "flat", "wave", false, ""], [15.9, "half", "angry", "aa", "wave", false, ""], [15.933, "half", "angry", "o", "wave", false, ""], [15.967, "half", "angry", "flat", "wave", false, ""], [16.233, "half", "angry", "o", "wave", false, ""], [16.267, "half", "angry", "aa", "wave", false, ""], [16.333, "half", "angry", "o", "wave", false, ""], [16.367, "half", "angry", "aa", "wave", false, ""], [16.433, "half", "angry", "flat", "wave", false, ""], [16.767, "half", "angry", "o", "wave", false, ""], [16.9, "half", "angry", "flat", "wave", false, ""], [17.233, "half", "angry", "o", "wave", false, ""], [17.267, "half", "angry", "aa", "wave", false, ""], [17.333, "half", "angry", "o", "wave", false, ""], [17.633, "half", "angry", "flat", "wave", false, ""], [17.8, "half", "angry", "o", "wave", false, ""], [17.867, "half", "angry", "aa", "wave", false, ""], [17.9, "half", "angry", "flat", "wave", false, ""], [17.967, "half", "angry", "o", "wave", false, ""], [18.033, "half", "angry", "flat", "wave", false, ""], [18.133, "half", "angry", "o", "wave", false, ""], [18.3, "half", "angry", "flat", "down", false, ""], [25.167, "half", "angry", "o", "down", false, ""], [25.2, "half", "angry", "flat", "down", false, ""], [25.3, "half", "angry", "o", "down", false, ""], [25.367, "half", "angry", "aa", "down", false, ""], [25.4, "half", "angry", "o", "down", false, ""], [25.467, "half", "angry", "aa", "down", false, ""], [25.5, "half", "angry", "o", "down", false, ""], [25.533, "half", "angry", "flat", "down", false, ""], [25.633, "half", "angry", "o", "down", false, ""], [25.667, "half", "angry", "aa", "down", false, ""], [25.7, "half", "angry", "flat", "down", false, ""], [25.733, "half", "angry", "o", "down", false, ""], [25.767, "half", "angry", "aa", "down", false, ""], [25.933, "half", "angry", "o", "down", false, ""], [25.967, "half", "angry", "aa", "down", false, ""], [26.0, "half", "angry", "o", "down", false, ""], [26.067, "half", "angry", "aa", "down", false, ""], [26.167, "half", "angry", "o", "down", false, ""], [26.267, "half", "angry", "flat", "down", false, ""], [26.333, "half", "angry", "o", "down", false, ""], [26.367, "half", "angry", "aa", "down", false, ""], [26.4, "half", "angry", "flat", "down", false, ""], [27.567, "half", "angry", "o", "down", false, ""], [27.7, "half", "angry", "flat", "down", false, ""], [27.833, "half", "angry", "o", "down", false, ""], [27.9, "half", "angry", "flat", "down", false, ""], [28.233, "half", "angry", "o", "down", false, ""], [28.267, "half", "angry", "aa", "down", false, ""], [28.333, "half", "angry", "o", "down", false, ""], [28.367, "half", "angry", "flat", "down", false, ""], [28.933, "half", "angry", "o", "down", false, ""], [28.967, "half", "angry", "aa", "down", false, ""], [29.0, "half", "angry", "flat", "down", false, ""], [29.3, "half", "angry", "o", "down", false, ""], [29.333, "half", "angry", "aa", "down", false, ""], [29.6, "half", "angry", "o", "down", false, ""], [29.633, "half", "angry", "flat", "down", false, ""], [29.7, "half", "angry", "o", "down", false, ""], [29.733, "half", "angry", "aa", "down", false, ""], [30.0, "half", "angry", "flat", "down", false, ""], [30.033, "half", "angry", "aa", "down", false, ""], [30.133, "half", "angry", "flat", "down", false, ""], [30.2, "half", "angry", "aa", "down", false, ""], [30.467, "half", "angry", "o", "down", false, ""], [30.5, "half", "angry", "aa", "down", false, ""], [30.567, "half", "angry", "o", "down", false, ""], [30.6, "half", "angry", "flat", "down", false, ""], [30.667, "half", "angry", "aa", "down", false, ""], [30.8, "half", "angry", "flat", "down", false, ""], [32.4, "wide", "up", "o", "down", false, ""], [33.267, "wide", "up", "aa", "down", false, ""], [33.3, "wide", "up", "o", "down", false, ""], [33.667, "wide", "up", "aa", "down", false, ""], [33.7, "wide", "up", "o", "down", false, ""], [33.8, "half", "angry", "flat", "down", false, ""], [34.867, "half", "angry", "o", "down", false, ""], [34.9, "half", "angry", "flat", "down", false, ""], [35.2, "half", "angry", "aa", "down", false, ""], [35.233, "half", "angry", "o", "down", false, ""], [35.267, "half", "angry", "aa", "down", false, ""], [35.367, "half", "angry", "o", "down", false, ""], [35.467, "half", "angry", "aa", "down", false, ""], [35.533, "half", "angry", "flat", "down", false, ""], [35.567, "half", "angry", "aa", "down", false, ""], [35.6, "half", "angry", "o", "down", false, ""], [35.667, "half", "angry", "aa", "down", false, ""], [35.767, "half", "angry", "flat", "down", false, ""], [35.8, "half", "angry", "o", "down", false, ""], [35.867, "half", "angry", "aa", "down", false, ""], [35.933, "half", "angry", "o", "down", false, ""], [35.967, "half", "angry", "flat", "down", false, ""], [36.033, "half", "angry", "aa", "down", false, ""], [36.1, "half", "angry", "o", "down", false, ""], [36.133, "half", "angry", "aa", "down", false, ""], [36.233, "half", "angry", "o", "down", false, ""], [36.3, "half", "angry", "flat", "down", false, ""], [38.2, "happy", "up", "smile", "down", false, ""], [38.333, "happy", "up", "o", "down", false, ""], [38.367, "happy", "up", "smile", "down", false, ""], [38.467, "happy", "up", "aa", "down", false, ""], [38.5, "happy", "up", "o", "down", false, ""], [38.533, "happy", "up", "smile", "down", false, ""], [38.633, "happy", "up", "o", "down", false, ""], [38.7, "happy", "up", "smile", "down", false, ""], [38.867, "happy", "up", "o", "down", false, ""], [38.9, "happy", "up", "smile", "down", false, ""], [38.933, "happy", "up", "o", "down", false, ""], [38.967, "happy", "up", "grin", "down", false, ""], [39.0, "happy", "up", "smile", "down", false, ""], [39.1, "happy", "up", "grin", "down", false, ""], [39.3, "happy", "up", "aa", "down", false, ""], [39.367, "happy", "up", "smile", "down", false, ""], [39.4, "happy", "up", "grin", "down", false, ""], [39.467, "happy", "up", "smile", "down", false, ""], [39.6, "happy", "up", "o", "down", false, ""], [39.667, "happy", "up", "aa", "down", false, ""], [39.7, "happy", "up", "smile", "down", false, ""], [39.767, "happy", "up", "o", "down", false, ""], [39.833, "happy", "up", "grin", "down", false, ""], [40.0, "happy", "up", "o", "down", false, ""], [40.1, "happy", "up", "smile", "down", false, ""], [40.333, "happy", "up", "o", "down", false, ""], [40.367, "happy", "up", "smile", "down", false, ""], [40.433, "happy", "up", "o", "down", false, ""], [40.533, "happy", "up", "aa", "down", false, ""], [40.567, "happy", "up", "o", "down", false, ""], [40.667, "happy", "up", "smile", "down", false, ""], [40.733, "happy", "up", "aa", "down", false, ""], [40.767, "happy", "up", "grin", "down", false, ""], [40.8, "happy", "up", "smile", "down", false, ""], [40.867, "happy", "up", "o", "down", false, ""], [40.9, "happy", "up", "aa", "down", false, ""], [40.933, "happy", "up", "o", "down", false, ""], [40.967, "happy", "up", "smile", "down", false, ""], [41.033, "happy", "up", "o", "down", false, ""], [41.067, "happy", "up", "aa", "down", false, ""], [41.1, "happy", "up", "grin", "down", false, ""], [41.133, "happy", "up", "aa", "down", false, ""], [41.167, "happy", "up", "smile", "down", false, ""], [41.267, "happy", "up", "o", "down", false, ""], [41.3, "happy", "up", "smile", "down", false, ""], [62.533, "happy", "up", "grin", "down", false, ""], [62.833, "happy", "up", "o", "down", false, ""], [62.867, "happy", "up", "grin", "down", false, ""], [63.167, "happy", "up", "o", "down", false, ""], [63.2, "happy", "up", "smile", "down", false, ""], [63.6, "happy", "up", "o", "down", false, ""], [63.633, "happy", "up", "smile", "down", false, ""], [63.7, "happy", "up", "aa", "down", false, ""], [63.733, "happy", "up", "grin", "down", false, ""], [63.767, "happy", "up", "aa", "down", false, ""], [63.8, "happy", "up", "o", "down", false, ""], [63.867, "happy", "up", "smile", "down", false, ""], [63.9, "happy", "up", "o", "down", false, ""], [64.0, "happy", "up", "smile", "down", false, ""], [64.2, "happy", "up", "o", "down", false, ""], [64.233, "happy", "up", "smile", "down", false, ""], [66.967, "happy", "up", "o", "down", false, ""], [67.0, "happy", "up", "grin", "down", false, ""], [67.033, "happy", "up", "smile", "down", false, ""], [67.233, "happy", "up", "o", "down", false, ""], [67.267, "happy", "up", "smile", "down", false, ""], [67.3, "happy", "up", "o", "down", false, ""], [67.367, "happy", "up", "smile", "down", false, ""], [67.533, "happy", "up", "aa", "down", false, ""], [67.567, "happy", "up", "grin", "down", false, ""], [67.6, "happy", "up", "o", "down", false, ""], [67.633, "happy", "up", "smile", "down", false, ""], [68.3, "happy", "up", "grin", "down", false, ""], [68.367, "happy", "up", "aa", "down", false, ""], [68.4, "happy", "up", "grin", "down", false, ""], [68.467, "happy", "up", "smile", "down", false, ""], [68.5, "happy", "up", "grin", "down", false, ""], [68.7, "happy", "up", "aa", "down", false, ""], [68.733, "happy", "up", "grin", "down", false, ""], [68.867, "happy", "up", "aa", "down", false, ""], [68.9, "happy", "up", "o", "down", false, ""], [68.933, "happy", "up", "smile", "down", false, ""], [69.833, "happy", "up", "grin", "down", false, ""], [69.9, "happy", "up", "o", "down", false, ""], [69.933, "happy", "up", "grin", "down", false, ""], [70.0, "happy", "up", "o", "down", false, ""], [70.033, "happy", "up", "smile", "down", false, ""], [70.067, "happy", "up", "o", "down", false, ""], [70.167, "happy", "up", "grin", "down", false, ""], [70.333, "happy", "up", "aa", "down", false, ""], [70.367, "happy", "up", "smile", "down", false, ""], [70.967, "happy", "up", "o", "down", false, ""], [71.067, "happy", "up", "smile", "down", false, ""], [71.3, "happy", "up", "aa", "down", false, ""], [71.333, "happy", "up", "grin", "down", false, ""], [71.433, "happy", "up", "smile", "down", false, ""], [71.533, "happy", "up", "grin", "down", false, ""], [71.667, "happy", "up", "o", "down", false, ""], [71.7, "happy", "up", "smile", "down", false, ""], [71.733, "happy", "up", "o", "down", false, ""], [71.767, "happy", "up", "grin", "down", false, ""], [71.933, "happy", "up", "o", "down", false, ""], [71.967, "happy", "up", "grin", "down", false, ""], [72.033, "happy", "up", "smile", "down", false, ""], [72.067, "happy", "up", "aa", "down", false, ""], [72.1, "happy", "up", "grin", "down", false, ""], [72.167, "happy", "up", "aa", "down", false, ""], [72.2, "happy", "up", "smile", "down", false, ""], [72.233, "happy", "up", "grin", "down", false, ""], [72.4, "happy", "up", "smile", "down", false, ""], [74.7, "wide", "up", "o", "down", false, ""], [74.767, "wide", "up", "aa", "down", false, ""], [75.0, "wide", "up", "o", "down", false, ""], [75.467, "wide", "up", "aa", "down", false, ""], [75.6, "wide", "up", "o", "down", false, ""], [75.667, "wide", "up", "aa", "down", false, ""], [75.8, "wide", "up", "o", "down", false, ""], [76.1, "wide", "up", "aa", "down", false, ""], [76.633, "wide", "up", "o", "down", false, ""], [76.667, "wide", "up", "aa", "down", false, ""], [76.933, "wide", "up", "o", "down", false, ""], [77.0, "wide", "up", "aa", "down", false, ""], [77.067, "wide", "up", "o", "down", false, ""], [77.433, "wide", "up", "aa", "down", false, ""], [77.533, "wide", "up", "o", "down", false, ""], [77.567, "wide", "up", "aa", "down", false, ""], [77.6, "wide", "up", "o", "down", false, ""], [77.7, "wide", "up", "aa", "down", false, ""], [77.767, "wide", "up", "o", "down", false, ""], [77.9, "wide", "up", "aa", "down", false, ""], [78.0, "wide", "up", "o", "down", false, ""], [78.067, "wide", "up", "aa", "down", false, ""], [78.8, "wide", "up", "o", "down", false, ""], [78.867, "wide", "up", "aa", "down", false, ""], [78.9, "wide", "up", "o", "down", false, ""], [79.067, "wide", "up", "aa", "down", false, ""], [79.167, "wide", "up", "o", "down", false, ""], [79.333, "wide", "up", "aa", "down", false, ""], [79.433, "wide", "up", "o", "down", false, ""]], "krishna": [[0.0, "wide", "up", "o", "down", false, ""], [6.667, "wide", "up", "aa", "down", false, ""], [6.8, "wide", "up", "o", "down", false, ""], [6.867, "wide", "up", "aa", "down", false, ""], [7.133, "wide", "up", "o", "down", false, ""], [7.167, "wide", "up", "aa", "down", false, ""], [7.233, "wide", "up", "o", "down", false, ""], [7.333, "wide", "up", "aa", "down", false, ""], [7.4, "wide", "up", "o", "down", false, ""], [7.433, "wide", "up", "aa", "down", false, ""], [7.533, "wide", "up", "o", "down", false, ""], [7.667, "wide", "up", "aa", "down", false, ""], [7.8, "wide", "up", "o", "down", false, ""], [8.167, "wide", "up", "aa", "down", false, ""], [8.2, "wide", "up", "o", "down", false, ""], [8.267, "wide", "up", "aa", "down", false, ""], [8.3, "wide", "up", "o", "down", false, ""], [8.9, "sad", "sad", "frown", "down", false, ""], [9.6, "half", "neutral", "o", "down", false, ""], [9.667, "half", "neutral", "smile", "down", false, ""], [9.833, "half", "neutral", "o", "down", false, ""], [9.9, "half", "neutral", "smile", "down", false, ""], [10.1, "wide", "up", "o", "down", false, ""], [12.3, "wide", "up", "aa", "down", false, ""], [12.633, "wide", "up", "o", "down", false, ""], [12.733, "wide", "up", "aa", "down", false, ""], [12.8, "wide", "up", "o", "down", false, ""], [12.9, "wide", "up", "aa", "down", false, ""], [12.933, "wide", "up", "o", "down", false, ""], [13.5, "sad", "sad", "frown", "down", false, ""], [18.3, "wide", "up", "aa", "down", false, ""], [18.433, "wide", "up", "o", "down", false, ""], [18.467, "wide", "up", "aa", "down", false, ""], [18.533, "wide", "up", "o", "down", false, ""], [18.667, "wide", "up", "aa", "down", false, ""], [18.933, "wide", "up", "o", "down", false, ""], [18.967, "wide", "up", "aa", "down", false, ""], [19.0, "wide", "up", "o", "down", false, ""], [19.067, "wide", "up", "aa", "down", false, ""], [19.133, "wide", "up", "o", "down", false, ""], [19.4, "wide", "up", "aa", "down", false, ""], [19.433, "wide", "up", "o", "down", false, ""], [19.5, "wide", "up", "aa", "down", false, ""], [19.533, "wide", "up", "o", "down", false, ""], [19.7, "wide", "up", "aa", "down", false, ""], [19.733, "wide", "up", "o", "down", false, ""], [19.833, "wide", "up", "aa", "down", false, ""], [19.9, "wide", "up", "o", "down", false, ""], [19.933, "wide", "up", "aa", "down", false, ""], [20.033, "wide", "up", "o", "down", false, ""], [20.133, "wide", "up", "aa", "down", false, ""], [20.4, "wide", "up", "o", "down", false, ""], [20.467, "wide", "up", "aa", "down", false, ""], [20.7, "wide", "up", "o", "down", false, ""], [21.167, "wide", "up", "aa", "down", false, ""], [21.2, "wide", "up", "o", "down", false, ""], [21.333, "wide", "up", "aa", "down", false, ""], [21.367, "wide", "up", "o", "down", false, ""], [21.567, "wide", "up", "aa", "down", false, ""], [21.633, "wide", "up", "o", "down", false, ""], [21.667, "wide", "up", "aa", "down", false, ""], [21.767, "wide", "up", "o", "down", false, ""], [22.067, "wide", "up", "aa", "down", false, ""], [22.1, "wide", "up", "o", "down", false, ""], [22.667, "wide", "up", "aa", "down", false, ""], [22.733, "wide", "up", "o", "down", false, ""], [22.767, "wide", "up", "aa", "down", false, ""], [22.8, "wide", "up", "o", "down", false, ""], [22.867, "wide", "up", "aa", "down", false, ""], [22.9, "wide", "up", "o", "down", false, ""], [30.8, "half", "neutral", "o", "down", false, ""], [30.833, "half", "neutral", "aa", "down", false, ""], [30.967, "half", "neutral", "o", "down", false, ""], [31.033, "half", "neutral", "aa", "down", false, ""], [31.233, "half", "neutral", "o", "down", false, ""], [31.3, "half", "neutral", "aa", "down", false, ""], [31.4, "half", "neutral", "o", "down", false, ""], [31.533, "half", "neutral", "aa", "down", false, ""], [31.6, "half", "neutral", "o", "down", false, ""], [31.667, "half", "neutral", "aa", "down", false, ""], [31.833, "half", "neutral", "o", "down", false, ""], [31.867, "half", "neutral", "aa", "down", false, ""], [31.933, "half", "neutral", "smile", "down", false, ""], [32.067, "half", "neutral", "aa", "down", false, ""], [32.133, "half", "neutral", "smile", "down", false, ""], [32.167, "half", "neutral", "o", "down", false, ""], [32.233, "half", "neutral", "smile", "down", false, ""], [34.8, "wide", "up", "o", "down", false, ""], [36.4, "sad", "sad", "frown", "down", false, ""], [38.2, "wide", "up", "o", "down", false, ""], [41.6, "happy", "up", "smile", "down", false, ""], [64.3, "half", "neutral", "smile", "down", false, ""], [64.6, "half", "neutral", "aa", "down", false, ""], [64.767, "half", "neutral", "smile", "down", false, ""], [64.967, "half", "neutral", "aa", "down", false, ""], [65.0, "half", "neutral", "o", "down", false, ""], [65.067, "half", "neutral", "aa", "down", false, ""], [65.233, "half", "neutral", "o", "down", false, ""], [65.267, "half", "neutral", "aa", "down", false, ""], [65.4, "half", "neutral", "smile", "down", false, ""], [65.433, "half", "neutral", "o", "down", false, ""], [65.467, "half", "neutral", "aa", "down", false, ""], [65.8, "half", "neutral", "smile", "down", false, ""], [65.833, "half", "neutral", "aa", "down", false, ""], [66.0, "half", "neutral", "o", "down", false, ""], [66.033, "half", "neutral", "aa", "down", false, ""], [66.1, "half", "neutral", "o", "down", false, ""], [66.133, "half", "neutral", "smile", "down", false, ""], [66.467, "half", "neutral", "o", "down", false, ""], [66.5, "half", "neutral", "smile", "down", false, ""], [66.567, "half", "neutral", "o", "down", false, ""], [66.6, "half", "neutral", "smile", "down", false, ""], [66.833, "half", "neutral", "aa", "down", false, ""], [66.9, "wide", "up", "o", "down", false, ""], [79.8, "sad", "sad", "frown", "down", false, ""]]}, "placed": {"radha": [[0.0, 50, 628, 480, 912, true]], "krishna": [[0.0, 550, 628, 480, 912, true]]}, "nods": [[0.2, 6.4, "radha"], [6.6, 2.3, "krishna"], [8.9, 0.7, "radha"], [9.6, 0.5, "krishna"], [10.1, 2.2, "radha"], [12.3, 1.2, "krishna"], [13.5, 4.8, "radha"], [18.3, 5.0, "krishna"], [24.8, 6.0, "radha"], [30.8, 1.6, "krishna"], [32.4, 1.4, "radha"], [34.8, 1.6, "radha"], [38.2, 3.4, "radha"], [62.4, 1.9, "radha"], [64.3, 2.6, "krishna"], [66.9, 5.5, "radha"], [74.7, 5.1, "radha"]], "scenes": [{"start": 0.0, "scene": "ghar"}, {"start": 0.2, "scene": "ghar"}, {"start": 6.6, "scene": "ghar"}, {"start": 8.9, "scene": "ghar"}, {"start": 9.6, "scene": "ghar"}, {"start": 10.1, "scene": "ghar"}, {"start": 12.3, "scene": "ghar"}, {"start": 13.5, "scene": "ghar"}, {"start": 18.3, "scene": "ghar"}, {"start": 23.3, "scene": "ghar"}, {"start": 24.8, "scene": "ghar"}, {"start": 30.8, "scene": "ghar"}, {"start": 32.4, "scene": "ghar"}, {"start": 33.8, "scene": "ghar"}, {"start": 34.8, "scene": "ghar"}, {"start": 36.4, "scene": "ghar"}, {"start": 38.2, "scene": "ghar"}, {"start": 41.6, "scene": "ghar"}, {"start": 62.4, "scene": "ghar"}, {"start": 64.3, "scene": "ghar"}, {"start": 66.9, "scene": "ghar"}, {"start": 72.4, "scene": "ghar"}, {"start": 74.7, "scene": "ghar"}, {"start": 79.8, "scene": "ghar"}], "snames": ["ghar"], "shots": ["both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both", "both"], "segs": [[0.0, 0.2, "none"], [0.2, 6.6, "radha"], [6.6, 8.9, "krishna"], [8.9, 9.6, "radha"], [9.6, 10.1, "krishna"], [10.1, 12.3, "radha"], [12.3, 13.5, "krishna"], [13.5, 18.3, "radha"], [18.3, 23.3, "krishna"], [23.3, 24.8, "none"], [24.8, 30.8, "radha"], [30.8, 32.4, "krishna"], [32.4, 33.8, "radha"], [33.8, 34.8, "none"], [34.8, 36.4, "radha"], [36.4, 38.2, "none"], [38.2, 41.6, "radha"], [41.6, 62.4, "none"], [62.4, 64.3, "radha"], [64.3, 66.9, "krishna"], [66.9, 72.4, "radha"], [72.4, 74.7, "none"], [74.7, 79.8, "radha"], [79.8, 83.2, "none"]]};
+      const tl = gsap.timeline({ paused: true });
+      const P = { radha: "rf", krishna: "kf" };
+      const SEL = { radha: "#char-radha", krishna: "#char-krishna" };
+      const EYES = ["open", "closed", "happy", "half", "sad", "wide"], BROWS = ["neutral", "up", "sad", "angry"],
+        MOUTH = ["smile", "flat", "aa", "o", "grin", "frown"], ARMS = ["down", "pray", "wave"];
+      for (const who of ["radha", "krishna"]) {
+        const p = P[who];
+        for (const [t, eyes, brows, mouth, arms, tears, prop] of D.keys[who]) {
+          for (const e of EYES) tl.set(`#${p}-eyes-${e}`, { opacity: e === eyes ? 1 : 0 }, t);
+          for (const b of BROWS) if (b !== "neutral") tl.set(`#${p}-brows-${b}`, { opacity: b === brows ? 1 : 0 }, t);
+          for (const m of MOUTH) tl.set(`#${p}-mouth-${m}`, { opacity: m === mouth ? 1 : 0 }, t);
+          for (const a of ARMS) tl.set(`#${p}-arms-${a}`, { opacity: a === arms ? 1 : 0 }, t);
+          tl.set(`#${p}-tears`, { opacity: tears ? 1 : 0 }, t);
+          for (const pr of ["phone", "money", "bag"]) tl.set(`#${p}-prop-${pr}`, { opacity: pr === prop ? 1 : 0 }, t);
+        }
+        // placement: cut between shots (no camera zoom), small pop when a character appears
+        let wasShown = false;
+        for (const [t, l, tp, w, h, show] of D.placed[who]) {
+          tl.set(SEL[who], { left: l, top: tp, width: w, height: h, opacity: show ? 1 : 0 }, t);
+          if (show) tl.fromTo(SEL[who], { scale: 0.93, transformOrigin: "50% 100%" }, { scale: 1, duration: 0.22, ease: "back.out(2)" }, t);
+          wasShown = show;
+        }
+        // idle breathing
+        const per = who === "radha" ? 2.6 : 3.1;
+        tl.fromTo(`#${p}-body`, { scaleY: 1 }, { scaleY: 1.012, duration: per / 2, ease: "sine.inOut", yoyo: true, repeat: Math.floor(D.total / per) * 2, transformOrigin: "50% 100%" }, 0);
+      }
+      // head nods / small sway while a character speaks
+      for (const [s, d, who] of D.nods) {
+        for (const w of who === "both" ? ["radha", "krishna"] : [who]) {
+          const head = `#${P[w]}-head`;
+          let t = s, dir = w === "radha" ? 1 : -1, i = 0;
+          while (t + 0.36 < s + d) {
+            tl.to(head, { rotation: dir * (i % 2 ? 1.6 : 3.2), y: i % 2 ? 0 : -5, duration: 0.36, ease: "sine.inOut", svgOrigin: "200 380" }, t);
+            t += 0.36; dir *= -1; i++;
+          }
+          tl.to(head, { rotation: 0, y: 0, duration: 0.25, ease: "sine.out", svgOrigin: "200 380" }, s + d);
+        }
+      }
+      // walk-outs: slide out of frame with a little walking bob
+      for (const m of D.moves) {
+        tl.to(SEL[m.who], { x: m.dx, duration: m.dur, ease: "power1.in" }, m.at);
+        tl.to(SEL[m.who], { y: -18, duration: 0.22, ease: "sine.inOut", yoyo: true, repeat: Math.floor(m.dur / 0.22) - 1 }, m.at);
+        if (!m.hold) tl.set(SEL[m.who], { x: 0, y: 0 }, m.at + m.dur + 0.01);
+        if (m.hold) { tl.set(SEL[m.who], { y: 0 }, m.at + m.dur + 0.01); if (m.back) tl.to(SEL[m.who], { x: 0, duration: 0.4, ease: "power2.out" }, m.back); }
+      }
+      // action fx (Sagar 8 Dec): lunge/recoil/shake/jump/spin + impact burst
+      for (const f of D.fx) {
+        const el = f.who ? SEL[f.who] : null, d = f.dur || 0.4, dx = f.dx || 0;
+        if (f.type === "lunge") {
+          tl.to(el, { x: dx, rotation: dx > 0 ? 7 : -7, duration: d * 0.45, ease: "power3.in", transformOrigin: "50% 100%" }, f.at);
+          tl.to(el, { x: 0, rotation: 0, duration: d * 0.55, ease: "power2.out" }, f.at + d * 0.45);
+        } else if (f.type === "recoil") {
+          tl.to(el, { x: dx, rotation: dx > 0 ? 12 : -12, duration: 0.14, ease: "power4.out", transformOrigin: "50% 100%" }, f.at);
+          tl.to(el, { x: 0, rotation: 0, duration: d, ease: "elastic.out(1,0.5)" }, f.at + 0.14);
+        } else if (f.type === "shake") {
+          tl.to(el, { x: 14, duration: 0.05, yoyo: true, repeat: Math.floor(d / 0.05), ease: "none" }, f.at);
+          tl.set(el, { x: 0 }, f.at + d + 0.06);
+        } else if (f.type === "jump") {
+          tl.to(el, { y: -70, duration: d / 2, ease: "power2.out", yoyo: true, repeat: 1 }, f.at);
+        } else if (f.type === "burst") {
+          const b = document.getElementById("burst");
+          tl.set(b, { left: f.x, top: f.y, opacity: 1, scale: 0.3, rotation: -8 }, f.at);
+          tl.to(b, { scale: 1.15, rotation: 6, duration: 0.18, ease: "back.out(3)" }, f.at);
+          tl.to(b, { opacity: 0, duration: 0.2 }, f.at + d);
+        }
+      }
+      // waving arm
+      for (const who of ["radha", "krishna"]) {
+        const p = P[who];
+        tl.to(`#${p}-wavearm`, { rotation: 14, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: Math.floor(D.total / 0.3), svgOrigin: who === "radha" ? "260 450" : "268 440" }, 0);
+      }
+      // scenes (cut with the shot, slow drift)
+      D.scenes.forEach((s, i) => {
+        const end = i + 1 < D.scenes.length ? D.scenes[i + 1].start : D.total;
+        for (const n of D.snames) {
+          tl.set(`#sc-${n}`, { opacity: n === s.scene ? 1 : 0 }, s.start);
+          tl.set(`#scf-${n}`, { opacity: n === s.scene ? 1 : 0 }, s.start);
+        }
+        tl.fromTo(`#sc-${s.scene}`, { scale: 1.0, transformOrigin: "50% 60%" }, { scale: 1.05, duration: end - s.start, ease: "none" }, s.start);
+      });
+      tl.fromTo("#clouds", { x: 0 }, { x: 50, duration: D.total, ease: "none" }, 0);
+      document.querySelectorAll(".cap").forEach((el) => {
+        const s = parseFloat(el.dataset.start);
+        tl.fromTo(el.querySelector("span"), { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.2)" }, s);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
