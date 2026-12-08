@@ -37,6 +37,13 @@ demo Sagar approves, this file is updated with "Approved: ..." and his likes / d
   (Earlier he said yes to soft music / effects; the newer instruction wins. If he wants them back he will say so.)
 - **A line said 3-4 times: keep only the single best take**, cut the rest. Never keep the same thing twice
   (same line, same point). Tell Sagar which take was chosen and the scores.
+- **ORIGINAL light and colour only: NO colour fix / brightness fix / grading** (Sagar, 2026-12-08, after the demo).
+- Gaali word in a caption is written censored ("c****ya"), audio stays (Sagar said yes).
+- **LAYOUT (Sagar's 3 reference screenshots, 2026-12-08, replaces the purple-glow face card of demo v2):** pure BLACK
+  background, his face video as a flat frame edge to edge (full 1080 width, 1080x1280, centred about y 330-1610, no
+  rounded corners / border), Hinglish title above the frame (bold, yellow + white words, emoji at the end, like
+  "Maturity Ki Nishani 🧠"), captions inside the lower part of the frame. Graphic scenes also on black; only the cards
+  themselves glow purple.
 - Everything else stays: motion graphics, cuts / zooms, Hinglish captions, ending.
 
 ## Sagar LIKES (so far)

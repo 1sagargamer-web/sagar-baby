@@ -20,6 +20,7 @@ Shared scripts in `ai-video-editor/scripts/`: only add new options, never break 
 5. Sagar speaks Hindi (= Hinglish). **Captions and keyword text in Hinglish (Roman letters).**
 6. Voice: Sagar's own recording only (clean + level). **LATEST: NO background music and NO sound effects** (Sagar,
    2026-12-08). Repeated takes of a line: keep only the best one, never the same thing twice.
+   **Original light / colour only, no colour fix** (Sagar, after the demo).
 7. Ending (about 3 s, no name / logo): 🔔 SUBSCRIBE (pressed) with ❤️ LIKE · 💬 COMMENT · ➕ FOLLOW below it. One file
    for YouTube + Instagram + Facebook.
 8. Length: 30-60 s, follows the video. Best take of repeated lines, remove "umm", stumbles and set-up talk.

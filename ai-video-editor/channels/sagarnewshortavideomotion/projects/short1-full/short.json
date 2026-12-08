@@ -1,0 +1,1090 @@
+{
+ "duration": 47.8,
+ "speech": 44.167,
+ "cut": "assets/cut",
+ "title": "Mature *Vs Immature 🧠",
+ "lines": [
+  {
+   "id": "L1",
+   "tokens": [
+    "ek",
+    "mature",
+    "banda",
+    "aur",
+    "ek",
+    "immature",
+    "bande",
+    "mein",
+    "kya",
+    "difference",
+    "hoti",
+    "hai?"
+   ],
+   "take_words": [
+    {
+     "start": 16.05,
+     "end": 16.27
+    },
+    {
+     "start": 16.27,
+     "end": 16.47
+    },
+    {
+     "start": 16.47,
+     "end": 16.91
+    },
+    {
+     "start": 16.91,
+     "end": 17.15
+    },
+    {
+     "start": 17.15,
+     "end": 17.27
+    },
+    {
+     "start": 17.27,
+     "end": 17.45
+    },
+    {
+     "start": 17.45,
+     "end": 17.93
+    },
+    {
+     "start": 17.93,
+     "end": 18.13
+    },
+    {
+     "start": 18.13,
+     "end": 18.27
+    },
+    {
+     "start": 18.27,
+     "end": 18.49
+    },
+    {
+     "start": 18.49,
+     "end": 18.87
+    },
+    {
+     "start": 18.87,
+     "end": 19.09
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "tokens": [
+    "mature",
+    "banda",
+    "kabhi",
+    "nahi",
+    "dikhata",
+    "ki",
+    "wo",
+    "mature",
+    "hai"
+   ],
+   "take_words": [
+    {
+     "start": 38.83,
+     "end": 39.27
+    },
+    {
+     "start": 39.27,
+     "end": 39.47
+    },
+    {
+     "start": 39.47,
+     "end": 39.73
+    },
+    {
+     "start": 39.73,
+     "end": 39.91
+    },
+    {
+     "start": 39.91,
+     "end": 40.25
+    },
+    {
+     "start": 40.25,
+     "end": 40.35
+    },
+    {
+     "start": 40.35,
+     "end": 40.47
+    },
+    {
+     "start": 40.47,
+     "end": 40.87
+    },
+    {
+     "start": 40.87,
+     "end": 41.01
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "tokens": [
+    "wo",
+    "bachchon",
+    "jaisi",
+    "harkatein",
+    "karta",
+    "hai"
+   ],
+   "take_words": [
+    {
+     "start": 53.57,
+     "end": 53.77
+    },
+    {
+     "start": 53.77,
+     "end": 54.09
+    },
+    {
+     "start": 54.09,
+     "end": 54.29
+    },
+    {
+     "start": 54.29,
+     "end": 54.61
+    },
+    {
+     "start": 54.61,
+     "end": 54.97
+    },
+    {
+     "start": 54.97,
+     "end": 55.05
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "tokens": [
+    "wo",
+    "tumhe",
+    "ye",
+    "feel",
+    "karayega",
+    "ki",
+    "wo",
+    "kitna",
+    "bewakoof",
+    "hai"
+   ],
+   "take_words": [
+    {
+     "start": 66.63,
+     "end": 66.85
+    },
+    {
+     "start": 66.85,
+     "end": 67.07
+    },
+    {
+     "start": 67.07,
+     "end": 67.19
+    },
+    {
+     "start": 67.19,
+     "end": 67.37
+    },
+    {
+     "start": 67.37,
+     "end": 67.77
+    },
+    {
+     "start": 67.77,
+     "end": 67.89
+    },
+    {
+     "start": 67.89,
+     "end": 68.01
+    },
+    {
+     "start": 68.01,
+     "end": 68.29
+    },
+    {
+     "start": 68.29,
+     "end": 68.77
+    },
+    {
+     "start": 68.77,
+     "end": 68.87
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "tokens": [
+    "lekin",
+    "wo",
+    "bewakoof",
+    "ban",
+    "ke",
+    "tumhe",
+    "observe",
+    "kar",
+    "raha",
+    "hota",
+    "hai",
+    "ki",
+    "tum",
+    "kis",
+    "had",
+    "tak",
+    "ja",
+    "sakte",
+    "ho"
+   ],
+   "take_words": [
+    {
+     "start": 97.65,
+     "end": 98.03
+    },
+    {
+     "start": 98.03,
+     "end": 98.13
+    },
+    {
+     "start": 98.13,
+     "end": 98.47
+    },
+    {
+     "start": 98.47,
+     "end": 98.61
+    },
+    {
+     "start": 98.61,
+     "end": 98.73
+    },
+    {
+     "start": 98.73,
+     "end": 98.93
+    },
+    {
+     "start": 98.93,
+     "end": 99.29
+    },
+    {
+     "start": 99.29,
+     "end": 99.45
+    },
+    {
+     "start": 99.45,
+     "end": 99.55
+    },
+    {
+     "start": 99.55,
+     "end": 99.75
+    },
+    {
+     "start": 99.75,
+     "end": 99.83
+    },
+    {
+     "start": 99.83,
+     "end": 99.93
+    },
+    {
+     "start": 99.93,
+     "end": 100.03
+    },
+    {
+     "start": 100.03,
+     "end": 100.25
+    },
+    {
+     "start": 100.25,
+     "end": 100.43
+    },
+    {
+     "start": 100.43,
+     "end": 100.61
+    },
+    {
+     "start": 100.61,
+     "end": 100.71
+    },
+    {
+     "start": 100.71,
+     "end": 101.05
+    },
+    {
+     "start": 101.05,
+     "end": 101.21
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "tokens": [
+    "aur",
+    "wahi",
+    "jo",
+    "immature",
+    "hoga",
+    "wo",
+    "over",
+    "acting",
+    "karta",
+    "hai",
+    "dikhata",
+    "hai",
+    "ki",
+    "main",
+    "kitna",
+    "mature",
+    "hoon"
+   ],
+   "take_words": [
+    {
+     "start": 147.35,
+     "end": 147.61
+    },
+    {
+     "start": 147.61,
+     "end": 147.85
+    },
+    {
+     "start": 147.85,
+     "end": 147.99
+    },
+    {
+     "start": 147.99,
+     "end": 148.45
+    },
+    {
+     "start": 148.45,
+     "end": 148.67
+    },
+    {
+     "start": 148.67,
+     "end": 148.81
+    },
+    {
+     "start": 148.81,
+     "end": 149.01
+    },
+    {
+     "start": 149.01,
+     "end": 149.39
+    },
+    {
+     "start": 149.39,
+     "end": 149.59
+    },
+    {
+     "start": 149.59,
+     "end": 149.67
+    },
+    {
+     "start": 149.67,
+     "end": 150.03
+    },
+    {
+     "start": 150.03,
+     "end": 150.13
+    },
+    {
+     "start": 150.13,
+     "end": 150.23
+    },
+    {
+     "start": 150.23,
+     "end": 150.35
+    },
+    {
+     "start": 150.35,
+     "end": 150.55
+    },
+    {
+     "start": 150.55,
+     "end": 150.99
+    },
+    {
+     "start": 150.99,
+     "end": 151.17
+    }
+   ]
+  },
+  {
+   "id": "L7",
+   "tokens": [
+    "aur",
+    "isi",
+    "mein",
+    "log",
+    "galti",
+    "kar",
+    "dete",
+    "hain"
+   ],
+   "take_words": [
+    {
+     "start": 178.73,
+     "end": 178.97
+    },
+    {
+     "start": 178.97,
+     "end": 179.17
+    },
+    {
+     "start": 179.17,
+     "end": 179.33
+    },
+    {
+     "start": 179.33,
+     "end": 180.41
+    },
+    {
+     "start": 180.41,
+     "end": 180.67
+    },
+    {
+     "start": 180.67,
+     "end": 180.85
+    },
+    {
+     "start": 180.85,
+     "end": 181.11
+    },
+    {
+     "start": 181.11,
+     "end": 181.21
+    }
+   ]
+  },
+  {
+   "id": "L8",
+   "tokens": [
+    "jo",
+    "mature",
+    "hota",
+    "hai",
+    "use",
+    "log",
+    "c****ya",
+    "samajh",
+    "lete",
+    "hain",
+    "aur",
+    "jo",
+    "immature",
+    "hota",
+    "hai",
+    "use",
+    "log",
+    "buddhimaan",
+    "samajh",
+    "lete",
+    "hain"
+   ],
+   "take_words": [
+    {
+     "start": 194.11,
+     "end": 194.29
+    },
+    {
+     "start": 194.29,
+     "end": 194.49
+    },
+    {
+     "start": 194.49,
+     "end": 194.93
+    },
+    {
+     "start": 194.93,
+     "end": 195.05
+    },
+    {
+     "start": 195.05,
+     "end": 195.23
+    },
+    {
+     "start": 195.23,
+     "end": 195.47
+    },
+    {
+     "start": 195.47,
+     "end": 195.79
+    },
+    {
+     "start": 195.79,
+     "end": 196.03
+    },
+    {
+     "start": 196.03,
+     "end": 196.25
+    },
+    {
+     "start": 196.25,
+     "end": 196.35
+    },
+    {
+     "start": 196.35,
+     "end": 196.49
+    },
+    {
+     "start": 196.49,
+     "end": 196.65
+    },
+    {
+     "start": 196.65,
+     "end": 196.77
+    },
+    {
+     "start": 196.77,
+     "end": 197.29
+    },
+    {
+     "start": 197.29,
+     "end": 197.41
+    },
+    {
+     "start": 197.41,
+     "end": 197.55
+    },
+    {
+     "start": 197.55,
+     "end": 197.73
+    },
+    {
+     "start": 197.73,
+     "end": 198.11
+    },
+    {
+     "start": 198.11,
+     "end": 198.39
+    },
+    {
+     "start": 198.39,
+     "end": 198.63
+    },
+    {
+     "start": 198.63,
+     "end": 198.75
+    }
+   ]
+  },
+  {
+   "id": "L9a",
+   "tokens": [
+    "immature",
+    "bande",
+    "ki",
+    "ek",
+    "baat",
+    "aur",
+    "bataata",
+    "hoon"
+   ],
+   "take_words": [
+    {
+     "start": 220.03,
+     "end": 220.37
+    },
+    {
+     "start": 220.37,
+     "end": 220.43
+    },
+    {
+     "start": 220.43,
+     "end": 220.61
+    },
+    {
+     "start": 220.61,
+     "end": 220.85
+    },
+    {
+     "start": 220.85,
+     "end": 221.05
+    },
+    {
+     "start": 221.05,
+     "end": 221.17
+    },
+    {
+     "start": 221.17,
+     "end": 221.33
+    },
+    {
+     "start": 221.33,
+     "end": 221.47
+    },
+    {
+     "start": 221.47,
+     "end": 221.83
+    },
+    {
+     "start": 221.83,
+     "end": 221.99
+    }
+   ],
+   "map": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "L9b",
+   "tokens": [
+    "wo",
+    "bewakoofi",
+    "wali",
+    "baat",
+    "zyada",
+    "karta",
+    "hai"
+   ],
+   "take_words": [
+    {
+     "start": 223.63,
+     "end": 223.87
+    },
+    {
+     "start": 223.87,
+     "end": 224.29
+    },
+    {
+     "start": 224.29,
+     "end": 224.47
+    },
+    {
+     "start": 224.47,
+     "end": 224.69
+    },
+    {
+     "start": 224.69,
+     "end": 224.99
+    },
+    {
+     "start": 224.99,
+     "end": 225.29
+    },
+    {
+     "start": 225.29,
+     "end": 225.45
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "tokens": [
+    "kyunki",
+    "usko",
+    "tumhare",
+    "raaz",
+    "jaanne",
+    "hain"
+   ],
+   "take_words": [
+    {
+     "start": 237.25,
+     "end": 237.55
+    },
+    {
+     "start": 237.55,
+     "end": 237.81
+    },
+    {
+     "start": 237.81,
+     "end": 238.05
+    },
+    {
+     "start": 238.05,
+     "end": 238.35
+    },
+    {
+     "start": 238.35,
+     "end": 238.71
+    },
+    {
+     "start": 238.71,
+     "end": 238.77
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "tokens": [
+    "aur",
+    "agar",
+    "wo",
+    "smart",
+    "ban",
+    "ke",
+    "baat",
+    "karega",
+    "to",
+    "tum",
+    "usko",
+    "apne",
+    "raaz",
+    "batane",
+    "se",
+    "rahe"
+   ],
+   "take_words": [
+    {
+     "start": 276.29,
+     "end": 276.49
+    },
+    {
+     "start": 276.49,
+     "end": 276.71
+    },
+    {
+     "start": 276.71,
+     "end": 276.79
+    },
+    {
+     "start": 276.79,
+     "end": 277.15
+    },
+    {
+     "start": 277.15,
+     "end": 277.21
+    },
+    {
+     "start": 277.21,
+     "end": 277.37
+    },
+    {
+     "start": 277.37,
+     "end": 278.93
+    },
+    {
+     "start": 278.93,
+     "end": 279.25
+    },
+    {
+     "start": 279.25,
+     "end": 279.41
+    },
+    {
+     "start": 279.41,
+     "end": 279.53
+    },
+    {
+     "start": 279.53,
+     "end": 279.73
+    },
+    {
+     "start": 279.73,
+     "end": 279.91
+    },
+    {
+     "start": 279.91,
+     "end": 280.11
+    },
+    {
+     "start": 280.11,
+     "end": 280.47
+    },
+    {
+     "start": 280.47,
+     "end": 280.65
+    },
+    {
+     "start": 280.65,
+     "end": 280.81
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "tokens": [
+    "ab",
+    "tumhe",
+    "isse",
+    "kaise",
+    "bachna",
+    "hai",
+    "aur",
+    "tum",
+    "ye",
+    "khud",
+    "kaise",
+    "ban",
+    "sakte",
+    "ho",
+    "wo",
+    "part",
+    "2",
+    "mein",
+    "bataunga",
+    "to",
+    "bas",
+    "follow",
+    "kar",
+    "lena"
+   ],
+   "take_words": [
+    {
+     "start": 293.29,
+     "end": 293.53
+    },
+    {
+     "start": 293.53,
+     "end": 293.75
+    },
+    {
+     "start": 293.75,
+     "end": 293.97
+    },
+    {
+     "start": 293.97,
+     "end": 294.21
+    },
+    {
+     "start": 294.21,
+     "end": 294.51
+    },
+    {
+     "start": 294.51,
+     "end": 294.63
+    },
+    {
+     "start": 294.63,
+     "end": 294.77
+    },
+    {
+     "start": 294.77,
+     "end": 294.97
+    },
+    {
+     "start": 294.97,
+     "end": 295.11
+    },
+    {
+     "start": 295.11,
+     "end": 295.29
+    },
+    {
+     "start": 295.29,
+     "end": 295.55
+    },
+    {
+     "start": 295.55,
+     "end": 295.71
+    },
+    {
+     "start": 295.71,
+     "end": 296.03
+    },
+    {
+     "start": 296.03,
+     "end": 296.13
+    },
+    {
+     "start": 296.13,
+     "end": 296.23
+    },
+    {
+     "start": 296.23,
+     "end": 296.45
+    },
+    {
+     "start": 296.45,
+     "end": 296.51
+    },
+    {
+     "start": 296.51,
+     "end": 296.71
+    },
+    {
+     "start": 296.71,
+     "end": 297.07
+    },
+    {
+     "start": 297.07,
+     "end": 297.17
+    },
+    {
+     "start": 297.17,
+     "end": 297.33
+    },
+    {
+     "start": 297.33,
+     "end": 297.59
+    },
+    {
+     "start": 297.59,
+     "end": 297.75
+    },
+    {
+     "start": 297.75,
+     "end": 297.99
+    }
+   ]
+  }
+ ],
+ "zoom": {
+  "L1": [
+   1.0,
+   0.05
+  ],
+  "L2": [
+   1.08,
+   0.05
+  ],
+  "L3": [
+   1.0,
+   0.05
+  ],
+  "L4": [
+   1.1,
+   0.05
+  ],
+  "L5": [
+   1.0,
+   0.04
+  ],
+  "L6": [
+   1.1,
+   0.05
+  ],
+  "L7": [
+   1.16,
+   0.04
+  ],
+  "L8": [
+   1.0,
+   0.04
+  ],
+  "L9a": [
+   1.0,
+   0.05
+  ],
+  "L9b": [
+   1.1,
+   0.05
+  ],
+  "L10": [
+   1.0,
+   0.04
+  ],
+  "L11": [
+   1.08,
+   0.05
+  ],
+  "L12": [
+   1.0,
+   0.06
+  ]
+ },
+ "scenes": [
+  {
+   "type": "versus",
+   "start": 1.3,
+   "end": 3.43,
+   "top": "MATURE",
+   "bottom": "IMMATURE"
+  },
+  {
+   "type": "list3",
+   "line": "L5",
+   "pad_in": 0.2,
+   "pad_out": 0.1,
+   "items": [
+    "BEWAKOOF BAN KE",
+    "TUMHE OBSERVE KARTA",
+    "KIS HAD TAK JAOGE?"
+   ]
+  },
+  {
+   "type": "versus2",
+   "line": "L8",
+   "pad_in": 0.15,
+   "pad_out": 0.1,
+   "top_label": "MATURE KO LOG",
+   "top": "BEWAKOOF SAMJHTE",
+   "bottom_label": "IMMATURE KO LOG",
+   "bottom": "BUDDHIMAAN SAMJHTE"
+  },
+  {
+   "type": "lock",
+   "line": "L10",
+   "pad_in": 0.1,
+   "pad_out": 0.1,
+   "text": "RAAZ"
+  },
+  {
+   "type": "ending",
+   "start": 44.167,
+   "end": 47.8
+  }
+ ],
+ "keywords": [
+  {
+   "text": "ACTING",
+   "line": "L4",
+   "word": 8,
+   "dur": 1.4
+  },
+  {
+   "text": "FAKE MATURE",
+   "line": "L6",
+   "word": 13,
+   "dur": 1.6
+  },
+  {
+   "text": "YAHI GALTI",
+   "line": "L7",
+   "word": 1,
+   "dur": 1.4
+  },
+  {
+   "text": "TRAP",
+   "line": "L9b",
+   "word": 1,
+   "dur": 1.3
+  },
+  {
+   "text": "RAAZ MAT BATAO",
+   "line": "L11",
+   "word": 12,
+   "dur": 1.8
+  },
+  {
+   "text": "PART 2",
+   "line": "L12",
+   "word": 15,
+   "dur": 1.8
+  }
+ ]
+}
