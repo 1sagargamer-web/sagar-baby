@@ -323,3 +323,54 @@ THEMES["pond"] = dict(
 
 KRISHNA_ORDER = ["meadow", "forest", "pond"] + KRISHNA_ORDER
 ORDER = KRISHNA_ORDER
+
+
+# ---- ghar: old Vrindavan mud-hut room (indoor scenes: ghar ka scene) ---------------------------------
+def _marigold(y, x0=0, x1=1080, n=18, sag=46):
+    pts = []
+    for i in range(n):
+        t = i / (n - 1)
+        x = x0 + (x1 - x0) * t
+        yy = y + sag * 4 * t * (1 - t)
+        c = "#ffb42a" if i % 2 else "#ff8a1f"
+        pts.append(f'<circle cx="{x:.0f}" cy="{yy:.0f}" r="15" fill="{c}"/><circle cx="{x:.0f}" cy="{yy:.0f}" r="6" fill="#ffe58a"/>')
+    return f'<path d="M{x0} {y} Q{(x0 + x1) / 2} {y + sag * 2} {x1} {y}" stroke="#4a8a3a" stroke-width="4" fill="none"/>' + "".join(pts)
+
+
+def _pot(x, y, s=1.0, c1="#c9703a", c2="#9a4a22"):
+    return (f'<g transform="translate({x} {y}) scale({s})"><ellipse cx="0" cy="0" rx="62" ry="14" fill="#00000030"/>'
+            f'<path d="M-46 -20 C-84 -70 -70 -150 -22 -168 L22 -168 C70 -150 84 -70 46 -20 Z" fill="{c1}" stroke="{c2}" stroke-width="4"/>'
+            f'<ellipse cx="0" cy="-168" rx="26" ry="8" fill="{c2}"/><path d="M-60 -92 Q0 -70 60 -92" stroke="{c2}" stroke-width="5" fill="none"/>'
+            f'<path d="M-52 -120 Q0 -100 52 -120" stroke="#f0c890" stroke-width="4" fill="none"/></g>')
+
+
+THEMES["ghar"] = dict(
+    sky="#d9b185",
+    back=f"""<svg class="bg-svg" style="top:0;height:1920px" viewBox="0 0 1080 1920">{_DEFS}
+<defs><linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d3a6"/><stop offset="1" stop-color="#dcae78"/></linearGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c58a52"/><stop offset="1" stop-color="#a86c3a"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe9a0" stop-opacity="0.95"/><stop offset="1" stop-color="#ffd060" stop-opacity="0"/></radialGradient>
+<linearGradient id="out" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6f8"/><stop offset="0.55" stop-color="#e7f7ff"/><stop offset="0.56" stop-color="#7fd26a"/><stop offset="1" stop-color="#3f9a45"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#wl)"/>
+<g stroke="#c89860" stroke-width="3" opacity="0.35"><path d="M60 300 Q140 330 220 296"/><path d="M700 220 Q780 250 860 214"/><path d="M300 640 Q400 668 480 636"/><path d="M880 760 Q960 790 1040 754"/><path d="M80 900 Q170 926 250 894"/></g>
+<rect x="0" y="0" width="1080" height="150" fill="#6b3f1f"/><g stroke="#4c2c14" stroke-width="6"><path d="M0 40 H1080"/><path d="M0 100 H1080"/></g>
+<rect x="0" y="150" width="1080" height="22" fill="#4c2c14"/>
+<path d="M700 1180 L700 600 Q700 470 820 470 Q940 470 940 600 L940 1180 Z" fill="#3a2414"/>
+<path d="M716 1170 L716 604 Q716 490 820 490 Q924 490 924 604 L924 1170 Z" fill="url(#out)"/>
+<ellipse cx="800" cy="860" rx="110" ry="40" fill="#5fbf55" opacity="0.8"/><circle cx="880" cy="760" r="60" fill="#3f9a45"/><rect x="866" y="760" width="22" height="200" fill="#6b3f1f"/>
+<path d="M700 1180 L700 600 Q700 470 820 470 Q940 470 940 600 L940 1180" fill="none" stroke="#8a5528" stroke-width="14"/>
+<rect x="110" y="420" width="190" height="260" rx="16" fill="#8a5528"/><path d="M126 668 L126 480 Q126 440 205 440 Q284 440 284 480 L284 668 Z" fill="#4a2a14"/>
+<circle cx="205" cy="560" r="130" fill="url(#glow)"/><path d="M178 640 Q205 600 232 640 Z" fill="#c9703a"/><path d="M205 636 Q192 612 205 584 Q218 612 205 636Z" fill="#ffb02a"/><path d="M205 630 Q198 614 205 600 Q212 614 205 630Z" fill="#fff0a0"/>
+{_marigold(220, 20, 1060, 20, 60)}
+<rect x="20" y="1000" width="170" height="20" fill="#6b3f1f"/><g>{_pot(70, 1000, 0.5)}{_pot(142, 1000, 0.42, "#d98a4a", "#a85a28")}</g>
+<rect x="0" y="1180" width="1080" height="740" fill="url(#fl)"/>
+<rect x="0" y="1170" width="1080" height="24" fill="#8a5528"/>
+<path d="M120 1560 L960 1560 L1040 1800 L40 1800 Z" fill="#e8c27a" opacity="0.9"/><g stroke="#c9953f" stroke-width="5" opacity="0.7"><path d="M150 1600 H950"/><path d="M130 1650 H970"/><path d="M110 1700 H990"/><path d="M90 1750 H1010"/></g>
+</svg>""",
+    mid="",
+    front=f"""<svg class="bg-svg" style="top:1500px;height:420px" viewBox="0 0 1080 420">{_DEFS}
+{_pot(70, 400, 0.9)}{_pot(1010, 410, 1.05, "#d98a4a", "#a85a28")}
+<ellipse cx="540" cy="460" rx="700" ry="80" fill="#8a5528" opacity="0.5"/></svg>""",
+)
+KRISHNA_ORDER = ["ghar"] + KRISHNA_ORDER
+ORDER = KRISHNA_ORDER

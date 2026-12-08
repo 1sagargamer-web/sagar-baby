@@ -177,9 +177,9 @@ def build(spec_path: Path) -> None:
     krishna = (HERE / "characters" / "krishna_full.svg").read_text().replace("</svg>", props("kf") + "</svg>")
     radha = (HERE / "characters" / "radha_full.svg").read_text().replace("</svg>", props("rf") + "</svg>")
     moves = spec.get("moves", [])
-    data = {"moves": moves, "total": total, "keys": keys, "placed": placed, "nods": nods, "scenes": seg_scenes, "snames": scene_names,
+    data = {"fx": spec.get("fx", []), "moves": moves, "total": total, "keys": keys, "placed": placed, "nods": nods, "scenes": seg_scenes, "snames": scene_names,
             "shots": shots, "segs": [[s["start"], s["end"], s["who"]] for s in segs]}
-    html = TEMPLATE.format(total=total, watermark=spec.get("watermark", "Made By Sagar Mishra"),
+    html = TEMPLATE.format(total=total, watermark=spec.get("watermark", "Made By Sagar Mishra"), burst_text=spec.get("burst_text", "THAAP!"),
                            scenes="\n".join(h for h in scene_html if 'class="scene"' in h),
                            fronts="\n".join(h for h in scene_html if 'class="scenef"' in h),
                            krishna=krishna, radha=radha, captions="\n".join(caps), extra=extra,
@@ -197,6 +197,7 @@ TEMPLATE = """<!doctype html>
     <style>
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
       html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #8fd6ff; }}
+      #burst {{ position: absolute; width: 300px; height: 300px; margin: -150px 0 0 -150px; opacity: 0; z-index: 30; pointer-events: none; }}
       #root {{ position: relative; width: 100%; height: 100%; font-family: "Poppins", sans-serif; }}
       #world {{ position: absolute; inset: 0; }}
       .scene, .scenef {{ position: absolute; inset: 0; opacity: 0; }}
@@ -236,6 +237,7 @@ TEMPLATE = """<!doctype html>
       <div id="captions" class="clip" data-start="0" data-duration="{total}" data-track-index="2" data-layout-allow-overlap>
 {captions}
       </div>
+      <svg id="burst" viewBox="-150 -150 300 300"><polygon fill="#ffd93d" stroke="#ff7a1a" stroke-width="9" points="0,-140 30,-80 90,-105 70,-45 135,-30 80,10 120,70 55,55 40,125 0,75 -40,125 -55,55 -120,70 -80,10 -135,-30 -70,-45 -90,-105 -30,-80"/><text x="0" y="14" text-anchor="middle" font-size="64" font-weight="900" fill="#d11a1a" stroke="#fff" stroke-width="3" font-family="Poppins,sans-serif">{burst_text}</text></svg>
       <div id="watermark" class="clip" data-start="0" data-duration="{total}" data-track-index="8"><span>{watermark}</span></div>
 {extra}
       <audio id="vo" class="clip" src="assets/audio/clip.wav" data-start="0" data-duration="{total}" data-track-index="3" data-volume="1"></audio>
@@ -286,6 +288,27 @@ TEMPLATE = """<!doctype html>
         tl.to(SEL[m.who], {{ y: -18, duration: 0.22, ease: "sine.inOut", yoyo: true, repeat: Math.floor(m.dur / 0.22) - 1 }}, m.at);
         if (!m.hold) tl.set(SEL[m.who], {{ x: 0, y: 0 }}, m.at + m.dur + 0.01);
         if (m.hold) {{ tl.set(SEL[m.who], {{ y: 0 }}, m.at + m.dur + 0.01); if (m.back) tl.to(SEL[m.who], {{ x: 0, duration: 0.4, ease: "power2.out" }}, m.back); }}
+      }}
+      // action fx (Sagar 8 Dec): lunge/recoil/shake/jump/spin + impact burst
+      for (const f of D.fx) {{
+        const el = f.who ? SEL[f.who] : null, d = f.dur || 0.4, dx = f.dx || 0;
+        if (f.type === "lunge") {{
+          tl.to(el, {{ x: dx, rotation: dx > 0 ? 7 : -7, duration: d * 0.45, ease: "power3.in", transformOrigin: "50% 100%" }}, f.at);
+          tl.to(el, {{ x: 0, rotation: 0, duration: d * 0.55, ease: "power2.out" }}, f.at + d * 0.45);
+        }} else if (f.type === "recoil") {{
+          tl.to(el, {{ x: dx, rotation: dx > 0 ? 12 : -12, duration: 0.14, ease: "power4.out", transformOrigin: "50% 100%" }}, f.at);
+          tl.to(el, {{ x: 0, rotation: 0, duration: d, ease: "elastic.out(1,0.5)" }}, f.at + 0.14);
+        }} else if (f.type === "shake") {{
+          tl.to(el, {{ x: 14, duration: 0.05, yoyo: true, repeat: Math.floor(d / 0.05), ease: "none" }}, f.at);
+          tl.set(el, {{ x: 0 }}, f.at + d + 0.06);
+        }} else if (f.type === "jump") {{
+          tl.to(el, {{ y: -70, duration: d / 2, ease: "power2.out", yoyo: true, repeat: 1 }}, f.at);
+        }} else if (f.type === "burst") {{
+          const b = document.getElementById("burst");
+          tl.set(b, {{ left: f.x, top: f.y, opacity: 1, scale: 0.3, rotation: -8 }}, f.at);
+          tl.to(b, {{ scale: 1.15, rotation: 6, duration: 0.18, ease: "back.out(3)" }}, f.at);
+          tl.to(b, {{ opacity: 0, duration: 0.2 }}, f.at + d);
+        }}
       }}
       // waving arm
       for (const who of ["radha", "krishna"]) {{
