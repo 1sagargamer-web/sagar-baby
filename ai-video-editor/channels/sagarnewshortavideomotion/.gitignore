@@ -7,3 +7,4 @@ projects/*/.hyperframes/
 projects/*/snapshots/
 projects/*/assets/*.mp4
 projects/*/assets/*.wav
+projects/*/data/*.wav
