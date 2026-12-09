@@ -62,3 +62,11 @@ demo Sagar approves, this file is updated with "Approved: ..." and his likes / d
 ## Upload caption template
 "<hook line> 🔥 <1 line value> #youtubetips #motivation #shorts" + YouTube / Instagram / Facebook versions with
 hashtags in a copy-paste box.
+
+## Sagar feedback on Short 3 (2026-12-09)
+- v1 (only lower-third text, no boxes) was REJECTED: "motion graphics kya kiye ho, bas text". Sagar meant: keep the glass
+  cards / boxes of the earlier style but make them more premium and smoother (PC-edited look), NOT remove them.
+- Do like the reference videos: full-screen motion-graphic scenes (black + soft purple glow from the bottom edge, dark-glass
+  icon nodes with self-drawing arrows, numbered / icon list rows with typed text, chart cards with a drawing line, glowing
+  key text, lock, title card) alternating with the face frame. Script: `scripts/make_motion_scenes.py` (Short 3 v2).
+- Short 3: no music, no sound effects (Sagar said "song aur sound effects mat daalna"). Recording stays whole (no cuts).
