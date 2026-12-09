@@ -170,3 +170,11 @@ Already made (do not repeat these topics):
 - Ep26 "Hawa Mahal 953 Khidki" (facts-mystery, 48.8 s): ZeN5cDvdhfA, public 08:00 IST 9 Dec.
 - Ep27 "Papa Ki Raat Ki Light": built, NOT rendered/uploaded (spare for a later slot).
 - Quota est: 2 uploads+2 thumbs ~3,300 + research. Voice (clone) and drone music only measured, not heard.
+
+## 2026-12-09 Run 1 + Run 2 (done together in the morning, horror-only rule)
+- Numbers: Ep28 horror-niyam 423 views in a few hours (~700/day), far above every other category (best other 8.7/day). Ep26 Hawa Mahal public 08:00 today.
+- Research: no new pattern; same.
+- Ep29 "Hostel Mein 3 Baje Khatkhata" (52.5 s, -14.1 LUFS): 0pONCdaduhk, public 9 Dec 18:00 IST. Ep30 "Train Mein Koi Hai?" (47.8 s, -14.0 LUFS): 7MbEmEAUyKQ, public 10 Dec 08:00 IST. Thumbnails ok, clone voice, synthetic label.
+- Run 2 (12:10 IST) found work already done; only recordings, if any arrive, could replace the clone.
+- Quota est: research ~1,250 + 2 x 1,650 = ~4,550.
+- Not heard: clone voice and drone music only measured.

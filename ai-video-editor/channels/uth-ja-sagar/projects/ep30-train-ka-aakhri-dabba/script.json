@@ -1,0 +1,111 @@
+{
+ "title": "ep30-train-ka-aakhri-dabba",
+ "layout": "horror",
+ "series": "UTH JA SAGAR · RAAT KI KATHA",
+ "music": {
+  "volume": 0.45,
+  "seed": 30
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "रात के एक बजे... अगर तुम्हारी ट्रेन किसी सुनसान स्टेशन पर रुक जाए... तो ये तीन नियम याद रखना।",
+   "how": "dheere, daravna, rahasya",
+   "prompt": "a dark empty railway station platform at night with fog and one lamp, a stopped train, no people",
+   "seed": 30001,
+   "tag": "TRAIN · RAAT 1:00",
+   "label": "SUNSAAN STATION PAR TRAIN"
+  },
+  {
+   "hi": "पहला नियम... प्लेटफ़ॉर्म पर कभी मत उतरना।",
+   "how": "dheema, sakht",
+   "prompt": "a train door open to a foggy dark platform seen from inside, purple light, no people",
+   "seed": 30002,
+   "tag": "NIYAM 1/3 · MAT UTARNA",
+   "label": "PLATFORM PAR MAT UTARNA",
+   "motion": "zoom-in"
+  },
+  {
+   "hi": "क्योंकि उस स्टेशन का नाम... किसी नक़्शे में नहीं है।",
+   "how": "dheere, hairani",
+   "prompt": "a faded railway station name board with blank unreadable letters in fog, dark, no people",
+   "seed": 30003,
+   "tag": "NIYAM 1/3 · MAT UTARNA",
+   "label": "NAAM KISI NAKSHE MEIN NAHI"
+  },
+  {
+   "hi": "दूसरा नियम... अगर खिड़की के बाहर कोई हाथ हिलाए... तो पलटकर हाथ मत हिलाना।",
+   "how": "dheere, sakht",
+   "prompt": "a young person with short black hair in a white t-shirt sitting by a train window seen from behind, dark night outside",
+   "seed": 30004,
+   "tag": "NIYAM 2/3 · HAATH HILAYE",
+   "label": "HAATH MAT HILANA"
+  },
+  {
+   "hi": "क्योंकि वो हाथ हिलाने वाला... तुम्हारे जवाब का ही इंतज़ार कर रहा है।",
+   "how": "dheema, darr",
+   "prompt": "a tall black shadow creature with two glowing white eyes outside a train window on a dark platform, purple light, scary, no blood",
+   "seed": 30005,
+   "tag": "NIYAM 2/3 · HAATH HILAYE",
+   "label": "WO JAWAB KA INTEZAR HAI",
+   "scare": true
+  },
+  {
+   "hi": "लेकिन तीसरा नियम... सबसे ज़्यादा ज़रूरी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "close-up of wide scared eyes of a person lit by cold blue light, dark background",
+   "seed": 30006,
+   "tag": "TEESRA NIYAM",
+   "label": "SABSE ZAROORI NIYAM",
+   "motion": "zoom-in",
+   "pause_before": 0.3,
+   "sfx": "riser"
+  },
+  {
+   "hi": "ट्रेन चल पड़े... तो अपने डिब्बे में गिनती कर लेना, कि कितने लोग हैं।",
+   "how": "dheere, saaf",
+   "prompt": "an empty dim train coach interior with rows of seats and flickering light, no people",
+   "seed": 30007,
+   "tag": "NIYAM 3/3 · GINTI KARO",
+   "label": "LOG GIN LENA"
+  },
+  {
+   "hi": "क्योंकि जब ट्रेन रुकी थी... एक मुसाफ़िर चुपचाप चढ़ गया था।",
+   "how": "dheema, darr",
+   "prompt": "a dim train coach with a dark silhouette sitting alone on a far seat with two glowing white eyes, no blood, no gore",
+   "seed": 30008,
+   "tag": "NIYAM 3/3 · GINTI KARO",
+   "label": "EK MUSAFIR EXTRA THA",
+   "scare": true
+  },
+  {
+   "hi": "तीनों नियम याद रखे... तो तुम सुरक्षित हो।",
+   "how": "raahat, dheere",
+   "prompt": "a young person with short black hair in a white t-shirt in a warm lit train seat breathing out in relief, soft yellow light",
+   "seed": 30009,
+   "tag": "TRAIN · RAAT 1:00",
+   "label": "TUM SURAKSHIT HO"
+  },
+  {
+   "hi": "डर तब जीतता है... जब हम बिना देखे-समझे हर चीज़ का जवाब दे देते हैं।",
+   "how": "seekh, dheere, dil se",
+   "prompt": "a single lit candle in a dark hallway, soft warm light",
+   "seed": 30010,
+   "tag": "SEEKH",
+   "label": "RUKO. SOCHO. PHIR CHALO.",
+   "seekh": true,
+   "label_color": "#ffcf3a"
+  },
+  {
+   "hi": "तुम्हें कौन-सा नियम सबसे डरावना लगा? कमेंट में लिखो... और अगली कथा के लिए फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "a train window with a red glow reflected, dark navy",
+   "seed": 30011,
+   "tag": "AGLI KATHA JALD",
+   "label": "COMMENT + FOLLOW",
+   "cta": true,
+   "label_color": "#ff4d5e"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "title": "ep29-hostel-raat-3-baje",
+ "layout": "horror",
+ "series": "UTH JA SAGAR · RAAT KI KATHA",
+ "music": {
+  "volume": 0.45,
+  "seed": 29
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "रात के तीन बजे... अगर तुम्हारे हॉस्टल के कमरे का दरवाज़ा तीन बार खटखटाए... तो ये तीन नियम याद रखना।",
+   "how": "dheere, daravna, rahasya",
+   "prompt": "a dark hostel corridor at night with rows of closed doors, one door slightly glowing, no people",
+   "seed": 29001,
+   "tag": "HOSTEL · RAAT 3:00",
+   "label": "3 BAJE, 3 KHATKHATE?"
+  },
+  {
+   "hi": "पहला नियम... दरवाज़ा कभी मत खोलना।",
+   "how": "dheema, sakht",
+   "prompt": "close-up of a hostel room door with a faint light under it, dark navy purple, no people",
+   "seed": 29002,
+   "tag": "NIYAM 1/3 · DARWAZA MAT KHOLO",
+   "label": "DARWAZA MAT KHOLO",
+   "motion": "zoom-in"
+  },
+  {
+   "hi": "क्योंकि जिसने खटखटाया है... वो तुम्हारे रूममेट की आवाज़ में बोलेगा।",
+   "how": "dheere, hairani",
+   "prompt": "a dark hostel room with two beds, one bed empty with a blanket pulled back, moonlight, no people",
+   "seed": 29003,
+   "tag": "NIYAM 1/3 · DARWAZA MAT KHOLO",
+   "label": "WO ROOMMATE NAHI HAI"
+  },
+  {
+   "hi": "दूसरा नियम... अगर कमरे की बत्ती अपने आप जल जाए... तो खिड़की की तरफ़ मत देखना।",
+   "how": "dheere, sakht",
+   "prompt": "a young person with short black hair in a white t-shirt sitting up in a hostel bed seen from behind, dark room, light flickering",
+   "seed": 29004,
+   "tag": "NIYAM 2/3 · BATTI JAL JAYE",
+   "label": "KHIDKI MAT DEKHNA"
+  },
+  {
+   "hi": "क्योंकि खिड़की के बाहर... कोई तीसरी मंज़िल पर खड़ा होता है। और वो तुम्हें ही देख रहा है।",
+   "how": "dheema, darr",
+   "prompt": "a tall black shadow figure with two glowing white eyes outside a hostel window at night, purple light, scary, no blood",
+   "seed": 29005,
+   "tag": "NIYAM 2/3 · BATTI JAL JAYE",
+   "label": "WO TUMHE DEKH RAHA HAI",
+   "scare": true
+  },
+  {
+   "hi": "लेकिन तीसरा नियम... सबसे ज़्यादा ज़रूरी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "close-up of wide scared eyes of a person lit by cold blue light, dark background",
+   "seed": 29006,
+   "tag": "TEESRA NIYAM",
+   "label": "SABSE ZAROORI NIYAM",
+   "motion": "zoom-in",
+   "pause_before": 0.3,
+   "sfx": "riser"
+  },
+  {
+   "hi": "अगर कोई तुम्हारा नाम लेकर पुकारे... तो जवाब तब तक मत देना, जब तक वो दो बार न बुला ले।",
+   "how": "dheere, saaf",
+   "prompt": "a long dark hostel corridor with one faint lamp and a figure far away, no blood",
+   "seed": 29007,
+   "tag": "NIYAM 3/3 · NAAM PUKARE",
+   "label": "DO BAAR BULAYE TAB BOLO"
+  },
+  {
+   "hi": "क्योंकि पहली आवाज़... हमेशा उसकी होती है, जो वहाँ है ही नहीं।",
+   "how": "dheema, darr",
+   "prompt": "a dark hostel corridor with a tall silhouette with two glowing white eyes standing at the end, no blood, no gore",
+   "seed": 29008,
+   "tag": "NIYAM 3/3 · NAAM PUKARE",
+   "label": "PEHLI AAWAZ JHOOTHI HAI",
+   "scare": true
+  },
+  {
+   "hi": "तीनों नियम याद रखे... तो तुम सुरक्षित हो।",
+   "how": "raahat, dheere",
+   "prompt": "a young person with short black hair in a white t-shirt in a warm lit hostel room breathing out in relief, soft yellow light",
+   "seed": 29009,
+   "tag": "HOSTEL · RAAT 3:00",
+   "label": "TUM SURAKSHIT HO"
+  },
+  {
+   "hi": "डर तब जीतता है... जब हम हर आवाज़ पर बिना सोचे जवाब दे देते हैं।",
+   "how": "seekh, dheere, dil se",
+   "prompt": "a single lit candle in a dark hallway, soft warm light",
+   "seed": 29010,
+   "tag": "SEEKH",
+   "label": "RUKO. SOCHO. PHIR BOLO.",
+   "seekh": true,
+   "label_color": "#ffcf3a"
+  },
+  {
+   "hi": "तुम्हें कौन-सा नियम सबसे डरावना लगा? कमेंट में लिखो... और अगली कथा के लिए फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "a hostel room door closing with a red glow under it, dark navy",
+   "seed": 29011,
+   "tag": "AGLI KATHA JALD",
+   "label": "COMMENT + FOLLOW",
+   "cta": true,
+   "label_color": "#ff4d5e"
+  }
+ ]
+}
