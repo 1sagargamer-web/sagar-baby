@@ -1,0 +1,299 @@
+{
+ "duration": 105.4,
+ "video": "assets/video.mp4",
+ "audio": "assets/mix.wav",
+ "title": "Ek Din Ki *Kamai 💸",
+ "cuts": [
+  28.954,
+  77.984,
+  94.36
+ ],
+ "crops": [
+  [
+   0,
+   0
+  ],
+  [
+   28.954,
+   240
+  ],
+  [
+   77.984,
+   0
+  ],
+  [
+   94.36,
+   240
+  ]
+ ],
+ "captions": [
+  "to@0 aap@1 log@2 yahan@3 pe@4 meri@5 earning@6 dekho@7",
+  "do@8 hazaar@9 adtees@10 rupaye@11",
+  "Two@12 thousand@13 thirty@14 eight@15 rupees@16",
+  "sirf@17 single@18 day@19 ka@20 earning@21 ke@22 4@23 December@7.7-8.1",
+  "aap@8.1-8.24 log@25 yahan@26 par@27 dekh@28 lo@29",
+  "UPI@30 se@31 mera@32 aaya@33 hai@34 1690@35 rupaye@36",
+  "wallet@37 se@38 347@39 rupaye@40",
+  "aur@41 itne@42 logon@43 ne@44 recharge@45 kiya@46",
+  "itne@48 ka@49 refund@50 hua@51",
+  "itne@52 new@53 customer@54 hain@55",
+  "aur@56 itne@57 logon@58 ko@59 gift@60 mila@61",
+  "aur@62 referral@63",
+  "matlab@64 yahan@65 pe@66 poori@67 ek@68 series@69 hai@70",
+  "aap@72 bhi@73 aise@74 roz@75 ka@76 do@77 hazaar@78 rupaye@79",
+  "ek@80 hazaar@81 rupaye@82 poora@83 nikal@84 sakte@85 ho@86",
+  "kuch@87 aapko@88 nahi@89 karna@90 hai@91 dekho@92",
+  "bahut@93 easy@95 hai@96",
+  "jab@97 main@98 itni@99 chhoti@100 si@101 age@102 mein@103 kar@104 le@105 raha@106 hoon@107",
+  "abhi@108 main@109 18-19@33.36-33.88 saal@112 ka@113 hoon@114",
+  "main@115 kar@116 le@117 raha@118 hoon@119",
+  "to@120 bhai@121 aap@122 bhi@123 kar@124 sakte@125 ho@126",
+  "paise@37.08-37.38 kamana@37.38-37.9 bas@37.9-38.12 dimaag@129 ka@130 khel@131 hai@132",
+  "mehnat@133 bhi@134 lagta@135 hai@136",
+  "lekin@137 mehnat@138 wo@139 karta@140 hai@141",
+  "jinke@142 paas@143 dimaag@144 thoda@145 kam@146 hota@147 hai@148",
+  "aur@149 jinke@150 paas@151 dimaag@152 hota@153 hai@45.08-45.2",
+  "padega@158 phone@159 mein@160 computer@161 mein@162",
+  "agar@163 computer@164 nahi@165 hai@166 to@167 phone@168 se@169 bhi@170 easily@171 ho@172 jayega@52.56-52.95",
+  "kuch@52.95-53.26 nahi@174 karna@175",
+  "to@176 bas@178 mujhe@179 comment@180 mein@181 likh@182 do@183 MONEY@184",
+  "main@185 aapke@186 comment@187 mein@188 iska@189 poora@190 ek@191 proper@192 guide@193 bhej@194 dunga@195",
+  "sirf@196 prompt@197 rehta@198 hai@199",
+  "ChatGPT@60.1-60.6 mein@60.62-60.74 daalo@60.74-61.0",
+  "wo@61.04-61.2 aapko@61.22-61.5 proper@61.54-62.1 bata@62.14-62.3 dega@62.3-62.7",
+  "aur@62.72-63.0 wo@63.64-64.0 aapko@64.2-64.34 bana@64.34-64.7 ke@64.7-64.92 dega@64.92-65.2",
+  "jab@203 mujhe@204 MONEY@205 likhoge@206 to@207 main@208 proper@209 guide@210 de@211 dunga@212",
+  "kaise@213 follow@214 karna@215 hai@216 wo@217 dekh@218 lena@219",
+  "easily@220 aapko@221 aa@222 jayega@223",
+  "1@73.6-73.74 se@73.74-73.94 1.5@73.94-74.02 ghante@231 ke@232 andar@233 proper@234 setup@235 ho@236 jayega@237",
+  "sote@238 raho@239 jagte@240 raho@241",
+  "abhi@242 dekho@243 main@244 yahan@246 par@247 ja@249 raha@250 hoon@251",
+  "35@267 rupaye@268 30@269 rupaye@270 matlab@271 ye@272 sab@273 aapka@274 na@275 aise@277 100@278 rupaye@279",
+  "ye@280 dekho@281",
+  "yahan@289 par@290 dekho@291 360@292",
+  "ye@293 dikh@294 raha@295 matlab@296 aise@297 aise@298 aapki@299 earnings@300 jo@301 hai@303 wo@304 hoti@305 rehti@306 hai@307",
+  "to@308 bas@309 aapko@310 mujhe@311 comment@312 kar@313 dena@314 hai@315",
+  "and@317 I@318 will@319 show@320 you@321",
+  "I@322 will@323 guide-you@324 ki@325 ye@326 kaise@327 hota@328 hai@329",
+  "bas@331 mera@332 ye@333 nahi@334",
+  "aap@335 log@336 comment@337 karo@338 tabhi@339 batao@340"
+ ],
+ "cards": [
+  {
+   "type": "stat",
+   "a": 2.0,
+   "b": 8.3,
+   "label": "KUL BIKRI · 4 DEC",
+   "value": 2038,
+   "count": [
+    2.3,
+    3.6
+   ]
+  },
+  {
+   "type": "duo",
+   "a": 9.8,
+   "b": 14.3,
+   "l": {
+    "label": "UPI SE",
+    "value": 1690,
+    "count": [
+     10.64,
+     11.5
+    ]
+   },
+   "r": {
+    "label": "WALLET SE",
+    "value": 347,
+    "count": [
+     12.3,
+     13.0
+    ],
+    "at": 11.8
+   }
+  },
+  {
+   "type": "chips",
+   "a": 14.35,
+   "b": 20.4,
+   "items": [
+    [
+     "RECHARGE",
+     "up",
+     14.38
+    ],
+    [
+     "REFUND",
+     "back",
+     15.74
+    ],
+    [
+     "NEW CUSTOMER",
+     "user",
+     17.0
+    ],
+    [
+     "GIFT",
+     "gift",
+     18.7
+    ],
+    [
+     "REFERRAL",
+     "share",
+     19.38
+    ]
+   ]
+  },
+  {
+   "type": "range",
+   "a": 23.0,
+   "b": 28.7,
+   "label": "AISE ROZ KA",
+   "v1": [
+    "₹2,000",
+    24.08
+   ],
+   "v2": [
+    "₹1,000",
+    25.2
+   ]
+  },
+  {
+   "type": "pill",
+   "a": 29.6,
+   "b": 31.5,
+   "icon": "bolt",
+   "text": "BAHUT EASY"
+  },
+  {
+   "type": "pill",
+   "a": 33.3,
+   "b": 35.4,
+   "icon": "user",
+   "text": "18-19 SAAL KI AGE"
+  },
+  {
+   "type": "pill",
+   "a": 35.64,
+   "b": 37.3,
+   "icon": "check",
+   "text": "AAP BHI KAR SAKTE HO"
+  },
+  {
+   "type": "pill",
+   "a": 38.1,
+   "b": 40.1,
+   "icon": "bulb",
+   "text": "DIMAAG KA KHEL"
+  },
+  {
+   "type": "vs",
+   "a": 41.0,
+   "b": 45.4,
+   "l": [
+    "MEHNAT",
+    "kam dimaag wale",
+    41.12
+   ],
+   "r": [
+    "DIMAAG",
+    "smart kaam",
+    42.24
+   ]
+  },
+  {
+   "type": "devices",
+   "a": 49.1,
+   "b": 52.7,
+   "items": [
+    [
+     "PHONE",
+     "phone",
+     49.14
+    ],
+    [
+     "COMPUTER",
+     "pc",
+     49.78
+    ]
+   ]
+  },
+  {
+   "type": "comment",
+   "a": 54.3,
+   "b": 59.2,
+   "type_at": 55.0,
+   "word": "MONEY",
+   "tag": [
+    "PROPER GUIDE",
+    57.6
+   ]
+  },
+  {
+   "type": "flow",
+   "a": 59.3,
+   "b": 65.4,
+   "items": [
+    [
+     "PROMPT",
+     59.3
+    ],
+    [
+     "CHATGPT",
+     60.1
+    ],
+    [
+     "PROPER SETUP",
+     61.54
+    ]
+   ]
+  },
+  {
+   "type": "clock",
+   "a": 73.5,
+   "b": 76.0,
+   "text": "1–1.5 GHANTE",
+   "sub": "PROPER SETUP"
+  },
+  {
+   "type": "pill",
+   "a": 76.1,
+   "b": 77.9,
+   "icon": "moon",
+   "text": "SOTE RAHO, JAGTE RAHO"
+  },
+  {
+   "type": "toast",
+   "a": 82.9,
+   "b": 84.6,
+   "amount": "+ ₹35",
+   "label": "NEW KEY SALE"
+  },
+  {
+   "type": "toast",
+   "a": 90.9,
+   "b": 93.3,
+   "amount": "+ ₹360",
+   "label": "15 DAY PLAN SALE"
+  },
+  {
+   "type": "pill",
+   "a": 94.5,
+   "b": 96.2,
+   "icon": "up",
+   "text": "EARNING HOTI REHTI HAI"
+  },
+  {
+   "type": "pill",
+   "a": 96.78,
+   "b": 101.7,
+   "icon": "chat",
+   "text": "COMMENT KARO, GUIDE LO"
+  },
+  {
+   "type": "ending",
+   "a": 101.9,
+   "b": 105.4
+  }
+ ]
+}
