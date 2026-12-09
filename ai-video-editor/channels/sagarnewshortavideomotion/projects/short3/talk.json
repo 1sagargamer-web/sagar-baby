@@ -1,0 +1,165 @@
+{
+ "duration": 29.7,
+ "video": "assets/video.mp4",
+ "audio": "assets/voice.wav",
+ "title": "Rule *No.1",
+ "zooms": [
+  [
+   0.5,
+   1.06,
+   3.2
+  ],
+  [
+   3.8,
+   1.12,
+   0.7
+  ],
+  [
+   6.6,
+   1.04,
+   0.8
+  ],
+  [
+   8.2,
+   1.12,
+   0.6
+  ],
+  [
+   9.9,
+   1.03,
+   0.8
+  ],
+  [
+   10.9,
+   1.14,
+   0.6
+  ],
+  [
+   12.4,
+   1.05,
+   0.7
+  ],
+  [
+   13.4,
+   1.15,
+   0.6
+  ],
+  [
+   15.0,
+   1.06,
+   0.7
+  ],
+  [
+   17.1,
+   1.14,
+   0.6
+  ],
+  [
+   19.8,
+   1.04,
+   0.55
+  ],
+  [
+   20.4,
+   1.12,
+   0.6
+  ],
+  [
+   22.3,
+   1.05,
+   0.7
+  ],
+  [
+   25.1,
+   1.15,
+   0.8
+  ],
+  [
+   26.7,
+   1.0,
+   0.9
+  ]
+ ],
+ "captions": [
+  "rule@0 number@1 one@2 ye@3 kehta@4 hai@5 ki@6",
+  "kabhi@7 bhi@8 apne@9 sir@10 aur@11 boss@12 se@13 aage@14 jaane@15 ki@16 koshish@17 mat@18 karo@19",
+  "un@20 logon@22 ko@23 ye@24 mehsoos@25 hone@26 do@27 ki@28 tum@29 unse@30 aage@31 kabhi@32 bhi@33 nahi@34 nikal@35 sakte@36",
+  "unko@37 yogyata@38 dikhane@39 ke@40 liye@41 apni@42 talent@43 ka@44 pradarshan@45 na@46 karein@47",
+  "agar@48 aap@49 aisa@50 karenge@10.28-10.62 to@53 result@54 uska@55 bilkul@56 ulta@57 hoga@58",
+  "wo@60 log@61 dar@62 jaate@63 hain@64 aur@65 uncomfortable@66 feel@67 karne@68 lagte@69 hain@70",
+  "ki@71 kahin@72 wo@73 mujhse@74 aage@75 to@76 nahi@77 nikal@79 jayega@80",
+  "aur@81 agar@82 aap@83 unki@84 nazar@85 mein@86 aa@87 gaye@88 to@89 wo@90 aapko@91 girane@92 mein@93 pichhe@94 lag@95 jayenge@96",
+  "iske@97 badle@99 aap@100 unhe@101 kam@102 dikha@103 ke@104 aage@105 nikal@106 sakte@107 hain@108",
+  "kyunki@109 jab@110 koi@111 aapke@112 baare@113 mein@114 jaanta@115 hi@116 nahi@117 to@118 wo@120 aapko@121 rokega@24.36-24.76",
+  "aur@125 agar@126 tumhe@127 aise@128 dark@129 secret@130 jaanna@131 hai@132",
+  "to@133 mujhe@134 follow@135 karo@136",
+  "varna@137 fir@138 mujhe@140 kya@141 main@143 dhoondhne@144 se@145 nahi@146 milunga@147"
+ ],
+ "callouts": [
+  {
+   "a": 2.2,
+   "b": 3.75,
+   "icon": "ban",
+   "text": "BOSS SE *AAGE MAT JAO"
+  },
+  {
+   "a": 4.45,
+   "b": 6.8,
+   "icon": "eye",
+   "text": "UNHE *MEHSOOS HONE DO"
+  },
+  {
+   "a": 8.2,
+   "b": 9.9,
+   "icon": "star",
+   "text": "TALENT KA *SHOW NAHI"
+  },
+  {
+   "a": 10.7,
+   "b": 12.4,
+   "icon": "swap",
+   "text": "RESULT *BILKUL ULTA"
+  },
+  {
+   "a": 12.55,
+   "b": 14.95,
+   "icon": "alert",
+   "text": "*DAR + *UNCOMFORTABLE"
+  },
+  {
+   "a": 15.0,
+   "b": 16.65,
+   "icon": "q",
+   "text": "KAHIN *AAGE NIKAL GAYA?"
+  },
+  {
+   "a": 17.2,
+   "b": 19.85,
+   "icon": "down",
+   "text": "NAZAR MEIN AAYE = | *GIRANE LAGENGE",
+   "fs": 50
+  },
+  {
+   "a": 20.35,
+   "b": 22.1,
+   "icon": "up",
+   "text": "KAM DIKHAO, *AAGE NIKLO"
+  },
+  {
+   "a": 22.5,
+   "b": 24.8,
+   "icon": "shield",
+   "text": "KOI NAHI JAANTA = | *KOI NAHI ROKTA",
+   "fs": 50
+  },
+  {
+   "a": 25.2,
+   "b": 26.65,
+   "icon": "lock",
+   "text": "DARK *SECRET"
+  }
+ ],
+ "cta": {
+  "a": 26.75
+ }
+}
