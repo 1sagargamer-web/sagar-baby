@@ -1,0 +1,276 @@
+{
+ "duration": 29.7,
+ "video": "assets/video.mp4",
+ "audio": "assets/voice.wav",
+ "title": "Rule *No.1",
+ "zooms": [
+  [
+   1.5,
+   1.06,
+   0.6
+  ],
+  [
+   6.9,
+   1.1,
+   0.9
+  ],
+  [
+   14.95,
+   1.08,
+   0.8
+  ],
+  [
+   24.8,
+   1.12,
+   0.7
+  ],
+  [
+   26.7,
+   1.0,
+   0.9
+  ]
+ ],
+ "captions": [
+  "rule@0 number@1 one@2 ye@3 kehta@4 hai@5 ki@6",
+  "kabhi@7 bhi@8 apne@9 sir@10 aur@11 boss@12 se@13 aage@14 jaane@15 ki@16 koshish@17 mat@18 karo@19",
+  "un@20 logon@22 ko@23 ye@24 mehsoos@25 hone@26 do@27 ki@28 tum@29 unse@30 aage@31 kabhi@32 bhi@33 nahi@34 nikal@35 sakte@36",
+  "unko@37 yogyata@38 dikhane@39 ke@40 liye@41 apni@42 talent@43 ka@44 pradarshan@45 na@46 karein@47",
+  "agar@48 aap@49 aisa@50 karenge@10.28-10.62 to@53 result@54 uska@55 bilkul@56 ulta@57 hoga@58",
+  "wo@60 log@61 dar@62 jaate@63 hain@64 aur@65 uncomfortable@66 feel@67 karne@68 lagte@69 hain@70",
+  "ki@71 kahin@72 wo@73 mujhse@74 aage@75 to@76 nahi@77 nikal@79 jayega@80",
+  "aur@81 agar@82 aap@83 unki@84 nazar@85 mein@86 aa@87 gaye@88 to@89 wo@90 aapko@91 girane@92 mein@93 pichhe@94 lag@95 jayenge@96",
+  "iske@97 badle@99 aap@100 unhe@101 kam@102 dikha@103 ke@104 aage@105 nikal@106 sakte@107 hain@108",
+  "kyunki@109 jab@110 koi@111 aapke@112 baare@113 mein@114 jaanta@115 hi@116 nahi@117 to@118 wo@120 aapko@121 rokega@24.36-24.76",
+  "aur@125 agar@126 tumhe@127 aise@128 dark@129 secret@130 jaanna@131 hai@132",
+  "to@133 mujhe@134 follow@135 karo@136",
+  "varna@137 fir@138 mujhe@140 kya@141 main@143 dhoondhne@144 se@145 nahi@146 milunga@147"
+ ],
+ "callouts": [
+  {
+   "a": 15.0,
+   "b": 16.75,
+   "icon": "q",
+   "text": "KAHIN *AAGE NIKAL GAYA?"
+  }
+ ],
+ "cta": {
+  "a": 26.75
+ },
+ "title_at": 1.3,
+ "scenes": [
+  {
+   "type": "title",
+   "a": 0.0,
+   "b": 1.5,
+   "l1": "Rule",
+   "l2": "No.1"
+  },
+  {
+   "type": "flow",
+   "a": 2.1,
+   "b": 4.1,
+   "nodes": [
+    {
+     "icon": "user",
+     "label": "TUM",
+     "at": 2.2
+    },
+    {
+     "icon": "crown",
+     "label": "BOSS",
+     "at": 2.35
+    }
+   ],
+   "arrows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": 2.7,
+     "block": 3.15
+    }
+   ],
+   "big": [
+    "AAGE MAT *JAO",
+    3.0
+   ],
+   "by": 930
+  },
+  {
+   "type": "list",
+   "a": 4.3,
+   "b": 6.9,
+   "y": 420,
+   "rows": [
+    [
+     "1",
+     "UNHE *MEHSOOS HONE DO",
+     4.45
+    ],
+    [
+     "2",
+     "TUM AAGE NAHI NIKAL SAKTE",
+     5.45
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "a": 8.15,
+   "b": 12.45,
+   "nodes": [
+    {
+     "icon": "star",
+     "label": "TALENT DIKHAO",
+     "at": 8.3
+    },
+    {
+     "icon": "alert",
+     "label": "ULTA RESULT",
+     "at": 10.8
+    }
+   ],
+   "arrows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": 10.45
+    }
+   ],
+   "big": [
+    "RESULT *BILKUL ULTA",
+    11.0
+   ],
+   "by": 930
+  },
+  {
+   "type": "list",
+   "a": 12.5,
+   "b": 14.95,
+   "y": 420,
+   "rows": [
+    [
+     "alert",
+     "*DAR JAATE HAIN",
+     12.6
+    ],
+    [
+     "wave",
+     "UNCOMFORTABLE FEEL",
+     13.45
+    ]
+   ]
+  },
+  {
+   "type": "chart",
+   "a": 17.2,
+   "b": 19.85,
+   "dir": "down",
+   "title": "AAPKI GROWTH",
+   "dur": 1.5,
+   "big": [
+    "NAZAR MEIN AAYE = | *GIRANE LAGENGE",
+    17.6
+   ],
+   "by": 1030
+  },
+  {
+   "type": "chart",
+   "a": 20.35,
+   "b": 22.35,
+   "dir": "up",
+   "title": "AAPKI GROWTH",
+   "dur": 1.3,
+   "big": [
+    "KAM DIKHAO, | *AAGE NIKLO",
+    20.8
+   ],
+   "by": 1030
+  },
+  {
+   "type": "flow",
+   "a": 22.45,
+   "b": 24.85,
+   "nodes": [
+    {
+     "icon": "eye",
+     "label": "KOI NAHI JAANTA",
+     "at": 22.6
+    },
+    {
+     "icon": "shield",
+     "label": "KOI NAHI ROKTA",
+     "at": 24.0
+    }
+   ],
+   "arrows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": 23.55
+    }
+   ]
+  },
+  {
+   "type": "lock",
+   "a": 25.2,
+   "b": 26.65,
+   "big": [
+    "DARK *SECRET",
+    25.4
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "a": 6.95,
+   "b": 8.1,
+   "x": 560,
+   "y": 440,
+   "icon": "star",
+   "text": "TALENT SHOW"
+  },
+  {
+   "a": 9.4,
+   "b": 10.5,
+   "x": 385,
+   "y": 445,
+   "icon": "ban",
+   "color": "#ff4d6d",
+   "ping": true
+  },
+  {
+   "a": 15.0,
+   "b": 16.8,
+   "x": 880,
+   "y": 470,
+   "icon": "q",
+   "ping": true
+  },
+  {
+   "a": 16.2,
+   "b": 17.15,
+   "x": 50,
+   "y": 470,
+   "icon": "crown",
+   "text": "BOSS KI NAZAR"
+  },
+  {
+   "a": 18.9,
+   "b": 19.85,
+   "x": 60,
+   "y": 350,
+   "icon": "down",
+   "text": "GIRAWAT",
+   "color": "#ff6b6b"
+  },
+  {
+   "a": 21.55,
+   "b": 22.4,
+   "x": 600,
+   "y": 350,
+   "icon": "up",
+   "text": "TARAQQI",
+   "color": "#7dffb0"
+  }
+ ]
+}

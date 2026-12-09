@@ -89,7 +89,8 @@ for n, sc in enumerate(S["scenes"]):
     def node(idx, x, y, icon, label, at, size=320):
         global inner
         inner += (f'<div class="node" id="{sid}n{idx}" style="left:{x - size // 2}px;top:{y - size // 2}px;width:{size}px;height:{size}px;opacity:0">'
-                  f'<div class="nic">{svg(icon, 132, sw=1.5)}</div><div class="nlb">{label}</div></div>')
+                  f'<div class="nic">{svg(icon, 132, sw=1.5)}</div><div class="nlb">{label}</div><b class="shine" id="{sid}sh{idx}"></b></div>')
+        T(f'tl.fromTo("#{sid}sh{idx}", {{xPercent:-160}}, {{xPercent:260, duration:1.1, ease:"power2.inOut"}}, {at + 0.7:.3f});')
         pop(f"#{sid}n{idx}", at, 0.9, 60, 0.8); T(f'tl.fromTo("#{sid}n{idx} path, #{sid}n{idx} circle, #{sid}n{idx} rect", {{strokeDashoffset:1}}, {{strokeDashoffset:0, duration:0.9, ease:"power2.out", stagger:0.08}}, {at + 0.15:.3f});')
         float_(f"#{sid}n{idx}", at + 0.9)
     if t == "title":
@@ -141,6 +142,7 @@ for n, sc in enumerate(S["scenes"]):
         bigtext(0, sc["big"][0], sc["big"][1], 900, 84)
     sc_html += f'<div class="scene" id="{sid}" style="opacity:0">{bg}{inner}</div>'
     # scene in / out: dissolve with a small push (blur on graphics only)
+    (T(f'tl.set("#sweep", {{opacity:1, x:-700}}, {max(0, a - 0.15):.3f}); tl.to("#sweep", {{x:1700, duration:0.6, ease:"power2.inOut"}}, {max(0, a - 0.15):.3f}); tl.set("#sweep", {{opacity:0}}, {a + 0.5:.3f});') if sc.get("sweep", True) and a > 0.3 else None)
     T(f'tl.fromTo("#{sid}", {{opacity:0, scale:1.05}}, {{opacity:1, scale:1, duration:0.4, ease:"power2.out"}}, {a:.3f});')
     T(f'tl.fromTo("#{sid}rim", {{opacity:0.5, scaleY:0.92}}, {{opacity:1, scaleY:1.06, duration:{b - a:.2f}, ease:"sine.inOut"}}, {a:.3f});')
     T(f'tl.to("#{sid}", {{opacity:0, scale:0.98, duration:0.35, ease:"power2.in"}}, {b - 0.35:.3f}); tl.set("#{sid}", {{visibility:"hidden"}}, {b:.3f});')
@@ -157,6 +159,22 @@ for n, c in enumerate(S.get("callouts", [])):
     T(f'tl.fromTo("#co{n}u", {{scaleX:0}}, {{scaleX:1, duration:0.8, ease:"expo.out"}}, {a + 0.2:.3f});')
     T(f'tl.to("#co{n} .mw i", {{yPercent:-115, opacity:0, duration:0.4, ease:"power3.in", stagger:0.03}}, {b - 0.4:.3f});')
     T(f'tl.to("#co{n} .cico, #co{n}u", {{opacity:0, duration:0.3, ease:"power2.in"}}, {b - 0.35:.3f}); tl.set("#co{n}", {{opacity:0, visibility:"hidden"}}, {b:.3f});')
+
+# ------------------------------------------------------------------ overlay chips (face windows + inside scenes)
+ov_html = ""
+for n, o in enumerate(S.get("overlays", [])):
+    a, b = o["a"], o["b"]; col = o.get("color", "#d9a8ff"); rnd = not o.get("text")
+    ov_html += (f'<div class="chip{" rnd" if rnd else ""}" id="ov{n}" style="left:{o["x"]}px;top:{o["y"]}px;opacity:0">'
+                f'<div class="cbub" style="border-color:{col}">{svg(o["icon"], 44, col, 2)}</div>' + (f'<b>{o["text"]}</b>' if o.get("text") else "") + '<i class="shine"></i></div>')
+    if o.get("ping"):
+        for k in range(3):
+            ov_html += f'<div class="ping" id="ov{n}p{k}" style="left:{o["x"] + (36 if rnd else 38)}px;top:{o["y"] + 16}px;border-color:{col};opacity:0"></div>'
+            T(f'tl.set("#ov{n}p{k}", {{opacity:0.85, scale:0.5}}, {a + 0.3 + k * 0.38:.3f}); tl.to("#ov{n}p{k}", {{opacity:0, scale:2.4, duration:1.1, ease:"power2.out"}}, {a + 0.3 + k * 0.38:.3f});')
+    T(f'tl.fromTo("#ov{n}", {{opacity:0, y:34, scale:0.8, filter:"blur(12px)"}}, {{opacity:1, y:0, scale:1, filter:"blur(0px)", duration:0.75, ease:"expo.out"}}, {a:.3f});')
+    T(f'tl.fromTo("#ov{n} path, #ov{n} circle", {{strokeDashoffset:1}}, {{strokeDashoffset:0, duration:0.7, ease:"power2.out"}}, {a + 0.1:.3f});')
+    T(f'tl.fromTo("#ov{n} .shine", {{xPercent:-160}}, {{xPercent:260, duration:1.0, ease:"power2.inOut"}}, {a + 0.5:.3f});')
+    T(f'tl.fromTo("#ov{n}", {{yPercent:0}}, {{yPercent:-4, duration:1.6, ease:"sine.inOut", yoyo:true, repeat:{max(1, int((b - a) / 1.6))}}}, {a + 0.8:.3f});') if False else None
+    T(f'tl.to("#ov{n}", {{opacity:0, y:-24, scale:0.94, filter:"blur(8px)", duration:0.4, ease:"power3.in"}}, {b - 0.4:.3f}); tl.set("#ov{n}", {{visibility:"hidden"}}, {b:.3f});')
 ca = S["cta"]["a"]
 cta_html = (f'<div class="cta" id="cta"><div class="sbtn" id="cta1" style="opacity:0">{svg("bell", 44, "#fff", 2.2)}<b>SUBSCRIBE</b></div>'
             f'<div class="sbtn done" id="cta2" style="opacity:0">{svg("check", 44, "#fff", 2.6)}<b>SUBSCRIBED</b></div>'
@@ -188,6 +206,18 @@ BR = '<svg class="br {c}" width="70" height="70" viewBox="0 0 70 70" fill="none"
 brackets = "".join(BR.replace("{c}", c) for c in ("tl", "tr", "bl", "br"))
 
 CSS = f'''
+
+#sweep {{ position:absolute; left:0; top:-120px; width:380px; height:2200px; transform:rotate(14deg); opacity:0; z-index:6; pointer-events:none; mix-blend-mode:screen;
+  background:linear-gradient(90deg, rgba(190,120,255,0), rgba(205,160,255,0.42), rgba(190,120,255,0)); }}
+.shine {{ position:absolute; top:0; bottom:0; left:0; width:55%; background:linear-gradient(100deg, rgba(255,255,255,0), rgba(255,255,255,0.16), rgba(255,255,255,0)); border-radius:inherit; pointer-events:none; }}
+.node {{ overflow:hidden; }} .chip {{ overflow:hidden; }}
+.chip {{ position:absolute; z-index:7; height:104px; padding:0 40px 0 20px; border-radius:52px; display:flex; align-items:center; gap:16px;
+  background:linear-gradient(150deg, rgba(44,28,82,0.94), rgba(12,8,28,0.96)); border:2px solid rgba(200,150,255,0.7); box-shadow:0 0 44px rgba(140,70,255,0.55); }}
+.chip.rnd {{ width:104px; padding:0; justify-content:center; }}
+.chip b {{ font-weight:800; font-size:38px; color:#fff; letter-spacing:0.06em; white-space:nowrap; text-shadow:0 0 20px rgba(190,120,255,0.6); }}
+.cbub {{ width:64px; height:64px; border-radius:50%; border:2px solid #d9a8ff; display:flex; align-items:center; justify-content:center; background:radial-gradient(circle, rgba(139,60,255,0.3), rgba(139,60,255,0)); }}
+.chip.rnd .cbub {{ width:78px; height:78px; }}
+.ping {{ position:absolute; z-index:7; width:72px; height:72px; border-radius:50%; border:3px solid #d9a8ff; pointer-events:none; }}
 * {{ margin:0; padding:0; box-sizing:border-box; }}
 html, body {{ width:1080px; height:1920px; overflow:hidden; background:#000; }}
 #root {{ position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Montserrat", sans-serif; background:#000; }}
@@ -225,7 +255,7 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:#000; }}
 .rnum {{ flex:none; width:140px; height:140px; border-radius:30px; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:76px; color:#fff;
   background:linear-gradient(145deg, rgba(110,50,230,0.55), rgba(40,20,90,0.7)); border:2px solid rgba(217,168,255,0.9); box-shadow:0 0 30px rgba(150,80,255,0.7); }}
 .rtx {{ font-weight:800; font-size:44px; color:#fff; letter-spacing:0.01em; line-height:1.1; text-shadow:0 0 24px rgba(190,120,255,0.55); }}
-.ccard {{ position:absolute; left:110px; top:380px; width:860px; height:580px; border-radius:44px; padding:30px 0 0;
+.ccard {{ position:absolute; left:110px; top:470px; width:860px; height:540px; border-radius:44px; padding:30px 0 0;
   background:linear-gradient(150deg, rgba(36,22,70,0.93), rgba(10,6,24,0.97)); border:2px solid rgba(200,150,255,0.65); box-shadow:0 0 60px rgba(140,70,255,0.5), inset 0 0 40px rgba(150,80,255,0.14); }}
 .clab {{ padding:0 44px; font-weight:700; font-size:34px; letter-spacing:0.12em; color:#bfa0f0; }}
 .co {{ position:absolute; left:50px; width:980px; top:{FT + FH + 52}px; height:122px; display:flex; align-items:center; justify-content:center; gap:26px; opacity:0; z-index:7; }}
@@ -253,7 +283,9 @@ html = f'''<!doctype html>
   <div id="progt"></div><div id="prog"></div>
   {title_html}
   {sc_html}
+  <div id="sweep"></div>
   {co_html}
+  {ov_html}
   {cta_html}
   {cap_html}
   <audio id="voice" class="clip" src="{S["audio"]}" data-start="0" data-duration="{D}" data-track-index="1" data-volume="1"></audio>
