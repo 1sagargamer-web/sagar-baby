@@ -32,3 +32,4 @@ Next videos: try category 24 for one, 1 (Film & Animation) for another, titles i
 | duo10 | y-x6GXlaT3s | 9 Dec 18:00 IST | 22 | Roman title + emoji, short | SHORT description | 5 tags | T10 navy bottom bar 'Tu meri mummy hai kya?' | NEW WAY, scene bazaar (mall) |
 | duo11 | C177t56h8ko | 10 Dec 11:00 IST | 24 | Roman title + emoji | long description | 7 tags | T11 green banner top 'ON CALL vs REAL LIFE' | NEW WAY, ghar, long 83 s video (retention test) |
 | duo12 | IClweSDScX8 | 10 Dec 18:00 IST | 1 (Film & Animation) | Devanagari+Roman title | medium description | 7 tags | T12 red bottom bar 'MAIN NAHI DARTA!' | NEW WAY, ghar (bedroom), 15 s short |
+| duo13 | jC0n5cU0eT4 | 11 Dec 11:00 IST | 22 | Devanagari-first title + emoji | long description | 9 tags | T13 purple banner top 'BACCHA BUDHI PARTNER!' | NEW WAY, forest+meadow, 63 s |
