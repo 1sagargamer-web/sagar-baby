@@ -30,3 +30,45 @@ Long-video rules are in `rules-long-video.md`; never mix them.
 
 ## Upload caption template
 "<funny line> 😂 Full video channel pe 👉 THE REAL SAGAR #memes #reaction #funny #shorts"
+
+
+## STYLE 3 "tight stack + neon caption" (Sagar's NEW favourite: use this MOST from now on)
+References studied (Dec 2026): "Free Fire or BGMI song" (1080x1920, 48 s, reaction to a music video) and
+"₹40 = 1000 SUPERCHAT scammer" (CarryMinati short, 13 s). Only the editing is copied, never their music/logos/words.
+Sagar wants more Shorts in this style, with the **premium 3D text of the long video** for key words.
+
+**Layout (9:16, 1080x1920)**
+- Face cam on TOP, **tight and big** (face fills the panel, head near the top edge, shoulders cut). Panel height
+  about 36-44% of the frame. Reel/clip on the BOTTOM, full width, about 56-64%. Hard straight seam, no border,
+  no rounded card, no empty bars, no hook title.
+- Face stays on screen the whole time; only the reel half changes (new clip / new angle every 2-6 s, hard cuts).
+- Face half punches in a little (zoom 1.0 -> 1.15, quick, on a reaction / laugh / shout), then eases back.
+
+**Captions (not word-by-word karaoke)**
+- 2-3 words per phrase, ALL CAPS, heavy condensed bold font, pops in on the spoken phrase and is gone with it.
+- Placed at the SEAM, just below the face panel (top edge of the reel), centred, one line.
+- Colour: neon yellow (#FFE600) with a soft yellow-green glow + dark drop shadow. Emphasis words white, sometimes
+  cyan / purple. Small black outline. Our version: Lilita One / Poppins Black, key words as 3D (long-video look).
+- Hinglish in Latin letters, spelled the way he says it.
+
+**Explainer overlays on the reel (the joke made clear)**
+- Chat / superchat / comment cards shown as a pill at the top of the reel (yellow or cyan, name + amount + text).
+- Red hand-drawn ARROW pointing to the funny detail (the amount, the word), green highlight box on it.
+- A pause icon / cursor appears when the clip is paused (screen-recording feel).
+- Never invent real viewer comments (rule stays); cards only from the real clip.
+
+**Cuts / rhythm (measured)**
+- Reel half: cut every 2-6 s (about 27 cuts in 48 s). Face half: almost no cuts (6 in 48 s), it only zooms.
+- Hook in the first 2 s: face reacts to the first clip immediately, no intro.
+
+**Sound (measured only, NOT heard: reference audio is voice + clip mixed)**
+- Loud moments land exactly on cuts and laughs (spikes of 8-10 dB within 0.1 s), roughly one every 1-3 s.
+- Sagar's voice always on top; clip audio ducked under him; SFX (pop / whoosh / thud from `sfx-library/r-*.wav`)
+  only on cuts, caption pops and the arrow, quiet (0.4x), never the same sound twice in a row.
+- Loudness of the reference could not be measured cleanly; keep our standard -14 LUFS.
+
+**Build plan (when Sagar gives the reference clip + his recording)**
+1. Whisper (`--language en`) for Hinglish word timings -> 2-3 word phrases.
+2. Cut the reel into 2-6 s pieces at the funny moments, face cam stays continuous; punch-in on reactions.
+3. Caption overlay with HyperFrames (transparent webm, like `make_short2.py` pop style), 3D for 1-2 key words.
+4. One file for YouTube + Instagram + Facebook; end card as in Styles 1/2 (SUBSCRIBE + LIKE / COMMENT / FOLLOW).
