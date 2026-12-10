@@ -1,0 +1,111 @@
+{
+ "title": "ep31-hospital-raat-2-baje",
+ "layout": "horror",
+ "series": "UTH JA SAGAR · RAAT KI KATHA",
+ "music": {
+  "volume": 0.45,
+  "seed": 31
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "रात के दो बजे... अगर तुम्हें हॉस्पिटल के कॉरिडोर में एक खाली व्हीलचेयर अपने आप चलती दिखे... तो ये तीन नियम याद रखना।",
+   "how": "dheere, daravna, rahasya",
+   "prompt": "a dark empty hospital corridor at night with an empty wheelchair in the middle, purple light, no people",
+   "seed": 31001,
+   "tag": "HOSPITAL · RAAT 2:00",
+   "label": "KHALI WHEELCHAIR CHALE TOH?"
+  },
+  {
+   "hi": "पहला नियम... उसके पीछे-पीछे मत जाना।",
+   "how": "dheema, sakht",
+   "prompt": "close-up of an empty hospital wheelchair in a dark corridor, purple glow, no people",
+   "seed": 31002,
+   "tag": "NIYAM 1/3 · PEECHE MAT JAO",
+   "label": "PEECHE MAT JANA",
+   "motion": "zoom-in"
+  },
+  {
+   "hi": "क्योंकि वो तुम्हें उस वार्ड तक ले जाती है... जो सालों पहले बंद हो चुका है।",
+   "how": "dheere, hairani",
+   "prompt": "a dark closed hospital ward door with a faded sign in fog, no people",
+   "seed": 31003,
+   "tag": "NIYAM 1/3 · PEECHE MAT JAO",
+   "label": "WO WARD BAND HAI"
+  },
+  {
+   "hi": "दूसरा नियम... अगर नर्स बुलाए और उसके कदमों की आहट न हो... तो मुड़कर मत देखना।",
+   "how": "dheere, sakht",
+   "prompt": "a young person with short black hair in a white t-shirt sitting on a hospital waiting bench seen from behind, dark corridor",
+   "seed": 31004,
+   "tag": "NIYAM 2/3 · NURSE BULAYE",
+   "label": "MUDKE MAT DEKHNA"
+  },
+  {
+   "hi": "क्योंकि जो पुकार रहा है... उसके पास तुम्हारे पीछे खड़े होने के लिए पैर ही नहीं हैं।",
+   "how": "dheema, darr",
+   "prompt": "a tall black shadow figure with two glowing white eyes standing in a dark hospital corridor, purple light, scary, no blood",
+   "seed": 31005,
+   "tag": "NIYAM 2/3 · NURSE BULAYE",
+   "label": "WO TUMHARE PEECHE HAI",
+   "scare": true
+  },
+  {
+   "hi": "लेकिन तीसरा नियम... सबसे ज़्यादा ज़रूरी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "close-up of wide scared eyes of a person lit by cold blue light, dark background",
+   "seed": 31006,
+   "tag": "TEESRA NIYAM",
+   "label": "SABSE ZAROORI NIYAM",
+   "motion": "zoom-in",
+   "pause_before": 0.3,
+   "sfx": "riser"
+  },
+  {
+   "hi": "अगर लिफ़्ट में रुकी हुई बत्तियाँ अचानक बुझ जाएँ... तो आँखें बंद करके दस तक गिनना।",
+   "how": "dheere, saaf",
+   "prompt": "a dim hospital elevator interior with flickering light, no people",
+   "seed": 31007,
+   "tag": "NIYAM 3/3 · BATTI BUJHE",
+   "label": "AANKHEN BAND, DAS TAK GINO"
+  },
+  {
+   "hi": "क्योंकि अँधेरे में... तुम्हारे साथ एक और मरीज़ खड़ा होता है।",
+   "how": "dheema, darr",
+   "prompt": "a dark hospital elevator with a tall silhouette with two glowing white eyes standing in the corner, no blood, no gore",
+   "seed": 31008,
+   "tag": "NIYAM 3/3 · BATTI BUJHE",
+   "label": "EK AUR MAREEZ HAI",
+   "scare": true
+  },
+  {
+   "hi": "तीनों नियम याद रखे... तो तुम सुरक्षित हो।",
+   "how": "raahat, dheere",
+   "prompt": "a young person with short black hair in a white t-shirt in a warm lit hospital room breathing out in relief, soft yellow light",
+   "seed": 31009,
+   "tag": "HOSPITAL · RAAT 2:00",
+   "label": "TUM SURAKSHIT HO"
+  },
+  {
+   "hi": "डर तब जीतता है... जब हम बिना सोचे हर पुकार के पीछे चल पड़ते हैं।",
+   "how": "seekh, dheere, dil se",
+   "prompt": "a single lit candle in a dark hallway, soft warm light",
+   "seed": 31010,
+   "tag": "SEEKH",
+   "label": "RUKO. SOCHO. PHIR CHALO.",
+   "seekh": true,
+   "label_color": "#ffcf3a"
+  },
+  {
+   "hi": "तुम्हें कौन-सा नियम सबसे डरावना लगा? कमेंट में लिखो... और अगली कथा के लिए फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "a hospital corridor door closing with a red glow, dark navy",
+   "seed": 31011,
+   "tag": "AGLI KATHA JALD",
+   "label": "COMMENT + FOLLOW",
+   "cta": true,
+   "label_color": "#ff4d5e"
+  }
+ ]
+}

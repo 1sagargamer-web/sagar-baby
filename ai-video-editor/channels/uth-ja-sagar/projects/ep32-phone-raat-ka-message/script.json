@@ -1,0 +1,111 @@
+{
+ "title": "ep32-phone-raat-ka-message",
+ "layout": "horror",
+ "series": "UTH JA SAGAR · RAAT KI KATHA",
+ "music": {
+  "volume": 0.45,
+  "seed": 32
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "रात के दो बजे... अगर तुम्हारे फ़ोन पर एक अनजान नंबर से मैसेज आए... 'दरवाज़ा खोलो'... तो ये तीन नियम याद रखना।",
+   "how": "dheere, daravna, rahasya",
+   "prompt": "a smartphone glowing on a dark bedside table with a message on screen, purple light, no people",
+   "seed": 32001,
+   "tag": "PHONE · RAAT 2:00",
+   "label": "ANJAAN NUMBER SE MESSAGE?"
+  },
+  {
+   "hi": "पहला नियम... उस मैसेज का जवाब कभी मत देना।",
+   "how": "dheema, sakht",
+   "prompt": "close-up of a phone screen glowing in a dark room, a thumb hovering over reply, purple light",
+   "seed": 32002,
+   "tag": "NIYAM 1/3 · REPLY MAT KARO",
+   "label": "JAWAB MAT DENA",
+   "motion": "zoom-in"
+  },
+  {
+   "hi": "क्योंकि जैसे ही तुम जवाब दोगे... उसे पता चल जाएगा कि तुम जाग रहे हो।",
+   "how": "dheere, hairani",
+   "prompt": "a dark bedroom with a glowing phone and a dark window, purple moonlight, no people",
+   "seed": 32003,
+   "tag": "NIYAM 1/3 · REPLY MAT KARO",
+   "label": "WO JAAN JAYEGA"
+  },
+  {
+   "hi": "दूसरा नियम... अगर फ़ोन की स्क्रीन में तुम्हारे पीछे कोई दिखे... तो फ़ोन तुरंत उल्टा रख देना।",
+   "how": "dheere, sakht",
+   "prompt": "a young person with short black hair in a white t-shirt sitting in bed holding a phone seen from behind, dark room",
+   "seed": 32004,
+   "tag": "NIYAM 2/3 · SCREEN MEIN KOI",
+   "label": "PHONE ULTA RAKH DO"
+  },
+  {
+   "hi": "क्योंकि वो स्क्रीन में तभी दिखता है... जब वो तुम्हारे बिल्कुल पीछे खड़ा हो।",
+   "how": "dheema, darr",
+   "prompt": "a tall black shadow figure with two glowing white eyes standing behind a bed in a dark room, purple light, scary, no blood",
+   "seed": 32005,
+   "tag": "NIYAM 2/3 · SCREEN MEIN KOI",
+   "label": "WO BILKUL PEECHE HAI",
+   "scare": true
+  },
+  {
+   "hi": "लेकिन तीसरा नियम... सबसे ज़्यादा ज़रूरी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "close-up of wide scared eyes of a person lit by cold blue light, dark background",
+   "seed": 32006,
+   "tag": "TEESRA NIYAM",
+   "label": "SABSE ZAROORI NIYAM",
+   "motion": "zoom-in",
+   "pause_before": 0.3,
+   "sfx": "riser"
+  },
+  {
+   "hi": "अगर दरवाज़े पर दस्तक हो... तो खोलने से पहले, उसी नंबर पर कॉल करके देखना।",
+   "how": "dheere, saaf",
+   "prompt": "a dark apartment door with a faint light under it at night, no people",
+   "seed": 32007,
+   "tag": "NIYAM 3/3 · DASTAK HO",
+   "label": "PEHLE CALL KARO"
+  },
+  {
+   "hi": "क्योंकि फ़ोन की घंटी... तुम्हारे ही कमरे के अंदर से बजेगी।",
+   "how": "dheema, darr",
+   "prompt": "a dark bedroom with a ringing phone glowing on the floor and a tall silhouette with two glowing white eyes in the corner, no blood, no gore",
+   "seed": 32008,
+   "tag": "NIYAM 3/3 · DASTAK HO",
+   "label": "GHANTI ANDAR SE BAJI",
+   "scare": true
+  },
+  {
+   "hi": "तीनों नियम याद रखे... तो तुम सुरक्षित हो।",
+   "how": "raahat, dheere",
+   "prompt": "a young person with short black hair in a white t-shirt in a warm lit bedroom breathing out in relief, soft yellow light",
+   "seed": 32009,
+   "tag": "PHONE · RAAT 2:00",
+   "label": "TUM SURAKSHIT HO"
+  },
+  {
+   "hi": "डर तब जीतता है... जब हम बिना सोचे हर संदेश का जवाब दे देते हैं।",
+   "how": "seekh, dheere, dil se",
+   "prompt": "a single lit candle in a dark hallway, soft warm light",
+   "seed": 32010,
+   "tag": "SEEKH",
+   "label": "RUKO. SOCHO. PHIR REPLY.",
+   "seekh": true,
+   "label_color": "#ffcf3a"
+  },
+  {
+   "hi": "तुम्हें कौन-सा नियम सबसे डरावना लगा? कमेंट में लिखो... और अगली कथा के लिए फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "a phone screen going dark with a red glow, dark navy",
+   "seed": 32011,
+   "tag": "AGLI KATHA JALD",
+   "label": "COMMENT + FOLLOW",
+   "cta": true,
+   "label_color": "#ff4d5e"
+  }
+ ]
+}

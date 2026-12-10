@@ -178,3 +178,10 @@ Already made (do not repeat these topics):
 - Run 2 (12:10 IST) found work already done; only recordings, if any arrive, could replace the clone.
 - Quota est: research ~1,250 + 2 x 1,650 = ~4,550.
 - Not heard: clone voice and drone music only measured.
+
+## 2026-12-10 Run 1 + Run 2 (done together in the morning)
+- Numbers: Ep29 hostel 980 views (~1,600/day), Ep28 lift 508; Ep30 train goes public 08:00 today. Facts-mystery best 11.7/day. Horror niyam is by far the winner (still n=2-3, but 100x the rest).
+- Research: horror cartoon Shorts from small channels reach 1-5M views; same pattern.
+- Ep31 "Hospital Mein Raat 2 Baje" (53.9 s, -14.0 LUFS): CY4M7j_E29U, public 10 Dec 18:00 IST. Ep32 "Raat 2 Baje Anjaan Message" (51.5 s, -14.0 LUFS): jvjovMfNarU, public 11 Dec 08:00 IST. Thumbnails ok, clone voice, synthetic.
+- Quota est: research ~1,250 + 2 x 1,650 = ~4,550.
+- Not heard: clone voice and drone music only measured.

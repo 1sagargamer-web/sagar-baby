@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05060d; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Baloo2", "Noto Color Emoji", sans-serif; }
+      #frame { position: absolute; inset: 0; overflow: hidden; background: #05060d; z-index: 0; }
+      .pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+      #shade { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+        background: linear-gradient(180deg, rgba(3,4,10,0.75) 0%, rgba(3,4,10,0) 18%, rgba(3,4,10,0) 58%, rgba(3,4,10,0.88) 82%, rgba(3,4,10,0.95) 100%); }
+      #flash { position: absolute; inset: 0; z-index: 3; background: #b3001b; opacity: 0; pointer-events: none; }
+      #series { position: absolute; top: 96px; left: 0; width: 1080px; text-align: center; z-index: 5; color: rgba(255,255,255,0.7);
+        font-weight: 700; font-size: 30px; letter-spacing: 8px; }
+      .tag { position: absolute; top: 150px; left: 0; width: 1080px; text-align: center; z-index: 5; font-weight: 800; font-size: 32px;
+        letter-spacing: 3px; }
+      .tag::before { content: ""; }
+      .label { position: absolute; top: 1470px; left: 0; width: 1080px; padding: 0 60px; text-align: center; z-index: 5; font-weight: 800;
+        font-size: 56px; letter-spacing: 3px; line-height: 1.15; text-transform: uppercase; text-shadow: 0 3px 14px #000; }
+      @font-face { font-family: "Noto Color Emoji"; src: local("Noto Color Emoji"), local("NotoColorEmoji"); }
+      #watermark { position: absolute; top: 1790px; left: 0; width: 1080px; text-align: center; z-index: 6; }
+      #watermark span { display: inline-block; font-weight: 600; font-size: 28px; color: rgba(255,255,255,0.8);
+        background: rgba(0,0,0,0.42); padding: 2px 20px; border-radius: 30px; }
+      .cap { position: absolute; top: 1600px; left: 0; width: 1080px; padding: 0 70px; text-align: center; z-index: 5;
+        font-weight: 800; font-size: 64px; line-height: 1.25; text-shadow: 0 3px 14px #000; }
+      .cap span { color: rgba(255,255,255,0.3); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="53.81" data-width="1080" data-height="1920">
+      <div id="frame" class="clip" data-start="0" data-duration="53.81" data-track-index="0" data-layout-allow-overlap>
+          <img id="pic-1" class="pic" src="assets/images/scene-01-s31001.png" alt="">
+          <img id="pic-2" class="pic" src="assets/images/scene-02-s31002.png" alt="">
+          <img id="pic-3" class="pic" src="assets/images/scene-03-s31003.png" alt="">
+          <img id="pic-4" class="pic" src="assets/images/scene-04-s31004.png" alt="">
+          <img id="pic-5" class="pic" src="assets/images/scene-05-s31005.png" alt="">
+          <img id="pic-6" class="pic" src="assets/images/scene-06-s31006.png" alt="">
+          <img id="pic-7" class="pic" src="assets/images/scene-07-s31007.png" alt="">
+          <img id="pic-8" class="pic" src="assets/images/scene-08-s31008.png" alt="">
+          <img id="pic-9" class="pic" src="assets/images/scene-09-s31009.png" alt="">
+          <img id="pic-10" class="pic" src="assets/images/scene-10-s31010.png" alt="">
+          <img id="pic-11" class="pic" src="assets/images/scene-11-s31011.png" alt="">
+      </div>
+      <div id="shade" class="clip" data-start="0" data-duration="53.81" data-track-index="11" data-layout-allow-overlap></div>
+      <div id="flash" class="clip" data-start="0" data-duration="53.81" data-track-index="12" data-layout-allow-overlap></div>
+      <div id="series" class="clip" data-start="0" data-duration="53.81" data-track-index="1">UTH JA SAGAR · RAAT KI KATHA</div>
+      <div id="tag-1" class="clip tag" data-start="0.0" data-duration="7.58" data-track-index="9" style="color:#ffcf3a">HOSPITAL · RAAT 2:00</div>
+      <div id="label-1" class="clip label" data-start="0.0" data-duration="7.58" data-track-index="10" style="color:#ff9a2e">KHALI WHEELCHAIR CHALE TOH?</div>
+      <div id="tag-2" class="clip tag" data-start="7.58" data-duration="3.104" data-track-index="9" style="color:#ffcf3a">NIYAM 1/3 · PEECHE MAT JAO</div>
+      <div id="label-2" class="clip label" data-start="7.58" data-duration="3.104" data-track-index="10" style="color:#ff9a2e">PEECHE MAT JANA</div>
+      <div id="tag-3" class="clip tag" data-start="10.684" data-duration="5.41" data-track-index="9" style="color:#ffcf3a">NIYAM 1/3 · PEECHE MAT JAO</div>
+      <div id="label-3" class="clip label" data-start="10.684" data-duration="5.41" data-track-index="10" style="color:#ff9a2e">WO WARD BAND HAI</div>
+      <div id="tag-4" class="clip tag" data-start="16.094" data-duration="5.47" data-track-index="9" style="color:#ffcf3a">NIYAM 2/3 · NURSE BULAYE</div>
+      <div id="label-4" class="clip label" data-start="16.094" data-duration="5.47" data-track-index="10" style="color:#ff9a2e">MUDKE MAT DEKHNA</div>
+      <div id="tag-5" class="clip tag" data-start="21.564" data-duration="5.81" data-track-index="9" style="color:#ffcf3a">NIYAM 2/3 · NURSE BULAYE</div>
+      <div id="label-5" class="clip label" data-start="21.564" data-duration="5.81" data-track-index="10" style="color:#ff9a2e">WO TUMHARE PEECHE HAI</div>
+      <div id="tag-6" class="clip tag" data-start="27.374" data-duration="3.31" data-track-index="9" style="color:#ffcf3a">TEESRA NIYAM</div>
+      <div id="label-6" class="clip label" data-start="27.374" data-duration="3.31" data-track-index="10" style="color:#ff9a2e">SABSE ZAROORI NIYAM</div>
+      <div id="tag-7" class="clip tag" data-start="30.684" data-duration="5.274" data-track-index="9" style="color:#ffcf3a">NIYAM 3/3 · BATTI BUJHE</div>
+      <div id="label-7" class="clip label" data-start="30.684" data-duration="5.274" data-track-index="10" style="color:#ff9a2e">AANKHEN BAND, DAS TAK GINO</div>
+      <div id="tag-8" class="clip tag" data-start="35.958" data-duration="3.92" data-track-index="9" style="color:#ffcf3a">NIYAM 3/3 · BATTI BUJHE</div>
+      <div id="label-8" class="clip label" data-start="35.958" data-duration="3.92" data-track-index="10" style="color:#ff9a2e">EK AUR MAREEZ HAI</div>
+      <div id="tag-9" class="clip tag" data-start="39.878" data-duration="3.072" data-track-index="9" style="color:#ffcf3a">HOSPITAL · RAAT 2:00</div>
+      <div id="label-9" class="clip label" data-start="39.878" data-duration="3.072" data-track-index="10" style="color:#ff9a2e">TUM SURAKSHIT HO</div>
+      <div id="tag-10" class="clip tag" data-start="42.95" data-duration="4.968" data-track-index="9" style="color:#ffcf3a">SEEKH</div>
+      <div id="label-10" class="clip label" data-start="42.95" data-duration="4.968" data-track-index="10" style="color:#ffcf3a">RUKO. SOCHO. PHIR CHALO.</div>
+      <div id="tag-11" class="clip tag" data-start="47.918" data-duration="5.892" data-track-index="9" style="color:#ffcf3a">AGLI KATHA JALD</div>
+      <div id="label-11" class="clip label" data-start="47.918" data-duration="5.892" data-track-index="10" style="color:#ff4d5e">COMMENT + FOLLOW</div>
+      <div id="watermark" class="clip" data-start="0" data-duration="53.81" data-track-index="8"><span>Made By Sagar Mishra</span></div>
+      <div id="captions" class="clip" data-start="0" data-duration="53.81" data-track-index="2" data-layout-allow-overlap>
+        <div id="cap-1-1" class="clip cap" data-start="0.0" data-duration="1.848" data-track-index="5"><span id="cap-1-1-w0">रात</span> <span id="cap-1-1-w1">के</span> <span id="cap-1-1-w2">दो</span> <span id="cap-1-1-w3">बजे...</span> <span id="cap-1-1-w4">अगर</span> <span id="cap-1-1-w5">तुम्हें</span></div>
+        <div id="cap-1-2" class="clip cap" data-start="1.848" data-duration="1.775" data-track-index="5"><span id="cap-1-2-w6">हॉस्पिटल</span> <span id="cap-1-2-w7">के</span> <span id="cap-1-2-w8">कॉरिडोर</span> <span id="cap-1-2-w9">में</span> <span id="cap-1-2-w10">एक</span> <span id="cap-1-2-w11">खाली</span></div>
+        <div id="cap-1-3" class="clip cap" data-start="3.623" data-duration="1.864" data-track-index="5"><span id="cap-1-3-w12">व्हीलचेयर</span> <span id="cap-1-3-w13">अपने</span> <span id="cap-1-3-w14">आप</span> <span id="cap-1-3-w15">चलती</span> <span id="cap-1-3-w16">दिखे...</span></div>
+        <div id="cap-1-4" class="clip cap" data-start="5.487" data-duration="2.093" data-track-index="5"><span id="cap-1-4-w17">तो</span> <span id="cap-1-4-w18">ये</span> <span id="cap-1-4-w19">तीन</span> <span id="cap-1-4-w20">नियम</span> <span id="cap-1-4-w21">याद</span> <span id="cap-1-4-w22">रखना।</span></div>
+        <div id="cap-2-1" class="clip cap" data-start="7.58" data-duration="2.33" data-track-index="5"><span id="cap-2-1-w0">पहला</span> <span id="cap-2-1-w1">नियम...</span> <span id="cap-2-1-w2">उसके</span> <span id="cap-2-1-w3">पीछे-पीछे</span> <span id="cap-2-1-w4">मत</span></div>
+        <div id="cap-2-2" class="clip cap" data-start="9.91" data-duration="0.774" data-track-index="5"><span id="cap-2-2-w5">जाना।</span></div>
+        <div id="cap-3-1" class="clip cap" data-start="10.684" data-duration="1.69" data-track-index="5"><span id="cap-3-1-w0">क्योंकि</span> <span id="cap-3-1-w1">वो</span> <span id="cap-3-1-w2">तुम्हें</span> <span id="cap-3-1-w3">उस</span> <span id="cap-3-1-w4">वार्ड</span> <span id="cap-3-1-w5">तक</span></div>
+        <div id="cap-3-2" class="clip cap" data-start="12.374" data-duration="2.02" data-track-index="5"><span id="cap-3-2-w6">ले</span> <span id="cap-3-2-w7">जाती</span> <span id="cap-3-2-w8">है...</span> <span id="cap-3-2-w9">जो</span> <span id="cap-3-2-w10">सालों</span> <span id="cap-3-2-w11">पहले</span></div>
+        <div id="cap-3-3" class="clip cap" data-start="14.394" data-duration="1.7" data-track-index="5"><span id="cap-3-3-w12">बंद</span> <span id="cap-3-3-w13">हो</span> <span id="cap-3-3-w14">चुका</span> <span id="cap-3-3-w15">है।</span></div>
+        <div id="cap-4-1" class="clip cap" data-start="16.094" data-duration="2.41" data-track-index="5"><span id="cap-4-1-w0">दूसरा</span> <span id="cap-4-1-w1">नियम...</span> <span id="cap-4-1-w2">अगर</span> <span id="cap-4-1-w3">नर्स</span> <span id="cap-4-1-w4">बुलाए</span> <span id="cap-4-1-w5">और</span></div>
+        <div id="cap-4-2" class="clip cap" data-start="18.504" data-duration="1.26" data-track-index="5"><span id="cap-4-2-w6">उसके</span> <span id="cap-4-2-w7">कदमों</span> <span id="cap-4-2-w8">की</span> <span id="cap-4-2-w9">आहट</span> <span id="cap-4-2-w10">न</span> <span id="cap-4-2-w11">हो...</span></div>
+        <div id="cap-4-3" class="clip cap" data-start="19.764" data-duration="1.8" data-track-index="5"><span id="cap-4-3-w12">तो</span> <span id="cap-4-3-w13">मुड़कर</span> <span id="cap-4-3-w14">मत</span> <span id="cap-4-3-w15">देखना।</span></div>
+        <div id="cap-5-1" class="clip cap" data-start="21.564" data-duration="1.904" data-track-index="5"><span id="cap-5-1-w0">क्योंकि</span> <span id="cap-5-1-w1">जो</span> <span id="cap-5-1-w2">पुकार</span> <span id="cap-5-1-w3">रहा</span> <span id="cap-5-1-w4">है...</span> <span id="cap-5-1-w5">उसके</span></div>
+        <div id="cap-5-2" class="clip cap" data-start="23.468" data-duration="1.454" data-track-index="5"><span id="cap-5-2-w6">पास</span> <span id="cap-5-2-w7">तुम्हारे</span> <span id="cap-5-2-w8">पीछे</span> <span id="cap-5-2-w9">खड़े</span> <span id="cap-5-2-w10">होने</span> <span id="cap-5-2-w11">के</span></div>
+        <div id="cap-5-3" class="clip cap" data-start="24.922" data-duration="2.452" data-track-index="5"><span id="cap-5-3-w12">लिए</span> <span id="cap-5-3-w13">पैर</span> <span id="cap-5-3-w14">ही</span> <span id="cap-5-3-w15">नहीं</span> <span id="cap-5-3-w16">हैं।</span></div>
+        <div id="cap-6-1" class="clip cap" data-start="27.374" data-duration="2.221" data-track-index="5"><span id="cap-6-1-w0">लेकिन</span> <span id="cap-6-1-w1">तीसरा</span> <span id="cap-6-1-w2">नियम...</span> <span id="cap-6-1-w3">सबसे</span> <span id="cap-6-1-w4">ज़्यादा</span></div>
+        <div id="cap-6-2" class="clip cap" data-start="29.595" data-duration="1.089" data-track-index="5"><span id="cap-6-2-w5">ज़रूरी</span> <span id="cap-6-2-w6">है।</span></div>
+        <div id="cap-7-1" class="clip cap" data-start="30.684" data-duration="1.655" data-track-index="5"><span id="cap-7-1-w0">अगर</span> <span id="cap-7-1-w1">लिफ़्ट</span> <span id="cap-7-1-w2">में</span> <span id="cap-7-1-w3">रुकी</span> <span id="cap-7-1-w4">हुई</span> <span id="cap-7-1-w5">बत्तियाँ</span></div>
+        <div id="cap-7-2" class="clip cap" data-start="32.339" data-duration="2.065" data-track-index="5"><span id="cap-7-2-w6">अचानक</span> <span id="cap-7-2-w7">बुझ</span> <span id="cap-7-2-w8">जाएँ...</span> <span id="cap-7-2-w9">तो</span> <span id="cap-7-2-w10">आँखें</span> <span id="cap-7-2-w11">बंद</span></div>
+        <div id="cap-7-3" class="clip cap" data-start="34.404" data-duration="1.554" data-track-index="5"><span id="cap-7-3-w12">करके</span> <span id="cap-7-3-w13">दस</span> <span id="cap-7-3-w14">तक</span> <span id="cap-7-3-w15">गिनना।</span></div>
+        <div id="cap-8-1" class="clip cap" data-start="35.958" data-duration="1.77" data-track-index="5"><span id="cap-8-1-w0">क्योंकि</span> <span id="cap-8-1-w1">अँधेरे</span> <span id="cap-8-1-w2">में...</span> <span id="cap-8-1-w3">तुम्हारे</span></div>
+        <div id="cap-8-2" class="clip cap" data-start="37.728" data-duration="1.52" data-track-index="5"><span id="cap-8-2-w4">साथ</span> <span id="cap-8-2-w5">एक</span> <span id="cap-8-2-w6">और</span> <span id="cap-8-2-w7">मरीज़</span> <span id="cap-8-2-w8">खड़ा</span> <span id="cap-8-2-w9">होता</span></div>
+        <div id="cap-8-3" class="clip cap" data-start="39.248" data-duration="0.63" data-track-index="5"><span id="cap-8-3-w10">है।</span></div>
+        <div id="cap-9-1" class="clip cap" data-start="39.878" data-duration="1.93" data-track-index="5"><span id="cap-9-1-w0">तीनों</span> <span id="cap-9-1-w1">नियम</span> <span id="cap-9-1-w2">याद</span> <span id="cap-9-1-w3">रखे...</span> <span id="cap-9-1-w4">तो</span> <span id="cap-9-1-w5">तुम</span></div>
+        <div id="cap-9-2" class="clip cap" data-start="41.808" data-duration="1.142" data-track-index="5"><span id="cap-9-2-w6">सुरक्षित</span> <span id="cap-9-2-w7">हो।</span></div>
+        <div id="cap-10-1" class="clip cap" data-start="42.95" data-duration="1.87" data-track-index="5"><span id="cap-10-1-w0">डर</span> <span id="cap-10-1-w1">तब</span> <span id="cap-10-1-w2">जीतता</span> <span id="cap-10-1-w3">है...</span> <span id="cap-10-1-w4">जब</span> <span id="cap-10-1-w5">हम</span></div>
+        <div id="cap-10-2" class="clip cap" data-start="44.82" data-duration="1.92" data-track-index="5"><span id="cap-10-2-w6">बिना</span> <span id="cap-10-2-w7">सोचे</span> <span id="cap-10-2-w8">हर</span> <span id="cap-10-2-w9">पुकार</span> <span id="cap-10-2-w10">के</span> <span id="cap-10-2-w11">पीछे</span></div>
+        <div id="cap-10-3" class="clip cap" data-start="46.74" data-duration="1.178" data-track-index="5"><span id="cap-10-3-w12">चल</span> <span id="cap-10-3-w13">पड़ते</span> <span id="cap-10-3-w14">हैं।</span></div>
+        <div id="cap-11-1" class="clip cap" data-start="47.918" data-duration="1.73" data-track-index="5"><span id="cap-11-1-w0">तुम्हें</span> <span id="cap-11-1-w1">कौन-सा</span> <span id="cap-11-1-w2">नियम</span> <span id="cap-11-1-w3">सबसे</span> <span id="cap-11-1-w4">डरावना</span></div>
+        <div id="cap-11-2" class="clip cap" data-start="49.648" data-duration="2.1" data-track-index="5"><span id="cap-11-2-w5">लगा?</span> <span id="cap-11-2-w6">कमेंट</span> <span id="cap-11-2-w7">में</span> <span id="cap-11-2-w8">लिखो...</span> <span id="cap-11-2-w9">और</span> <span id="cap-11-2-w10">अगली</span></div>
+        <div id="cap-11-3" class="clip cap" data-start="51.748" data-duration="2.062" data-track-index="5"><span id="cap-11-3-w11">कथा</span> <span id="cap-11-3-w12">के</span> <span id="cap-11-3-w13">लिए</span> <span id="cap-11-3-w14">फॉलो</span> <span id="cap-11-3-w15">कर</span> <span id="cap-11-3-w16">लो।</span></div>
+      </div>
+      <audio id="vo-1" class="clip" src="assets/audio/line-01.wav" data-start="0.2" data-duration="7.18" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-2" class="clip" src="assets/audio/line-02.wav" data-start="7.73" data-duration="2.754" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-3" class="clip" src="assets/audio/line-03.wav" data-start="10.834" data-duration="5.06" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-4" class="clip" src="assets/audio/line-04.wav" data-start="16.244" data-duration="5.12" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-5" class="clip" src="assets/audio/line-05.wav" data-start="21.714" data-duration="5.16" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-6" class="clip" src="assets/audio/line-06.wav" data-start="27.524" data-duration="2.96" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-7" class="clip" src="assets/audio/line-07.wav" data-start="30.834" data-duration="4.924" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-8" class="clip" src="assets/audio/line-08.wav" data-start="36.108" data-duration="3.57" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-9" class="clip" src="assets/audio/line-09.wav" data-start="40.028" data-duration="2.722" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-10" class="clip" src="assets/audio/line-10.wav" data-start="43.1" data-duration="4.618" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-11" class="clip" src="assets/audio/line-11.wav" data-start="48.068" data-duration="5.144" data-track-index="3" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/audio/music.wav" data-start="0" data-duration="53.81" data-track-index="6" data-volume="0.45"></audio>
+      <audio id="sfx-1" class="clip" src="assets/audio/sfx-soft-whoosh.wav" data-start="7.23" data-duration="0.9" data-track-index="7" data-volume="0.5"></audio>
+      <audio id="sfx-2" class="clip" src="assets/audio/sfx-riser.wav" data-start="27.524" data-duration="2.2" data-track-index="7" data-volume="0.45"></audio>
+      <audio id="sfx-3" class="clip" src="assets/audio/sfx-riser.wav" data-start="40.9" data-duration="2.2" data-track-index="7" data-volume="0.45"></audio>
+      <audio id="sfx-4" class="clip" src="assets/audio/sfx-soft-bell.wav" data-start="43.15" data-duration="2.54" data-track-index="7" data-volume="0.45"></audio>
+    </div>
+    <script>
+      const D = {"total": 53.81, "pics": [{"id": "pic-1", "start": 0.0, "end": 7.88, "motion": "zoom-in"}, {"id": "pic-2", "start": 7.58, "end": 10.984, "motion": "zoom-in"}, {"id": "pic-3", "start": 10.684, "end": 16.394, "motion": "zoom-out"}, {"id": "pic-4", "start": 16.094, "end": 21.864, "motion": "pan-right"}, {"id": "pic-5", "start": 21.564, "end": 27.674, "motion": "zoom-in"}, {"id": "pic-6", "start": 27.374, "end": 30.984, "motion": "zoom-in"}, {"id": "pic-7", "start": 30.684, "end": 36.258, "motion": "zoom-out"}, {"id": "pic-8", "start": 35.958, "end": 40.178, "motion": "pan-right"}, {"id": "pic-9", "start": 39.878, "end": 43.25, "motion": "zoom-in"}, {"id": "pic-10", "start": 42.95, "end": 48.218, "motion": "pan-left"}, {"id": "pic-11", "start": 47.918, "end": 53.81, "motion": "zoom-out"}], "caps": [{"id": "cap-1-1", "words": [["cap-1-1-w0", 0.2], ["cap-1-1-w1", 0.508], ["cap-1-1-w2", 0.716], ["cap-1-1-w3", 0.911], ["cap-1-1-w4", 1.225], ["cap-1-1-w5", 1.581]], "start": 0.0}, {"id": "cap-1-2", "words": [["cap-1-2-w6", 1.928], ["cap-1-2-w7", 2.418], ["cap-1-2-w8", 2.549], ["cap-1-2-w9", 3.032], ["cap-1-2-w10", 3.156], ["cap-1-2-w11", 3.449]], "start": 1.848}, {"id": "cap-1-3", "words": [["cap-1-3-w12", 3.703], ["cap-1-3-w13", 4.404], ["cap-1-3-w14", 4.649], ["cap-1-3-w15", 4.842], ["cap-1-3-w16", 5.146]], "start": 3.623}, {"id": "cap-1-4", "words": [["cap-1-4-w17", 5.567], ["cap-1-4-w18", 5.9], ["cap-1-4-w19", 6.0], ["cap-1-4-w20", 6.211], ["cap-1-4-w21", 6.524], ["cap-1-4-w22", 6.771]], "start": 5.487}, {"id": "cap-2-1", "words": [["cap-2-1-w0", 7.73], ["cap-2-1-w1", 8.13], ["cap-2-1-w2", 8.39], ["cap-2-1-w3", 9.11], ["cap-2-1-w4", 9.75]], "start": 7.58}, {"id": "cap-2-2", "words": [["cap-2-2-w5", 9.99]], "start": 9.91}, {"id": "cap-3-1", "words": [["cap-3-1-w0", 10.834], ["cap-3-1-w1", 11.174], ["cap-3-1-w2", 11.334], ["cap-3-1-w3", 11.714], ["cap-3-1-w4", 11.954], ["cap-3-1-w5", 12.274]], "start": 10.684}, {"id": "cap-3-2", "words": [["cap-3-2-w6", 12.454], ["cap-3-2-w7", 12.614], ["cap-3-2-w8", 12.894], ["cap-3-2-w9", 13.174], ["cap-3-2-w10", 13.714], ["cap-3-2-w11", 14.094]], "start": 12.374}, {"id": "cap-3-3", "words": [["cap-3-3-w12", 14.474], ["cap-3-3-w13", 14.814], ["cap-3-3-w14", 14.914], ["cap-3-3-w15", 15.174]], "start": 14.394}, {"id": "cap-4-1", "words": [["cap-4-1-w0", 16.244], ["cap-4-1-w1", 16.644], ["cap-4-1-w2", 16.924], ["cap-4-1-w3", 17.384], ["cap-4-1-w4", 17.664], ["cap-4-1-w5", 18.044]], "start": 16.094}, {"id": "cap-4-2", "words": [["cap-4-2-w6", 18.584], ["cap-4-2-w7", 18.764], ["cap-4-2-w8", 19.204], ["cap-4-2-w9", 19.284], ["cap-4-2-w10", 19.544], ["cap-4-2-w11", 19.604]], "start": 18.504}, {"id": "cap-4-3", "words": [["cap-4-3-w12", 19.844], ["cap-4-3-w13", 20.184], ["cap-4-3-w14", 20.544], ["cap-4-3-w15", 20.724]], "start": 19.764}, {"id": "cap-5-1", "words": [["cap-5-1-w0", 21.714], ["cap-5-1-w1", 21.95], ["cap-5-1-w2", 22.13], ["cap-5-1-w3", 22.533], ["cap-5-1-w4", 22.768], ["cap-5-1-w5", 23.027]], "start": 21.564}, {"id": "cap-5-2", "words": [["cap-5-2-w6", 23.548], ["cap-5-2-w7", 23.732], ["cap-5-2-w8", 24.157], ["cap-5-2-w9", 24.44], ["cap-5-2-w10", 24.645], ["cap-5-2-w11", 24.951]], "start": 23.468}, {"id": "cap-5-3", "words": [["cap-5-3-w12", 25.002], ["cap-5-3-w13", 25.196], ["cap-5-3-w14", 25.482], ["cap-5-3-w15", 25.585], ["cap-5-3-w16", 26.152]], "start": 24.922}, {"id": "cap-6-1", "words": [["cap-6-1-w0", 27.524], ["cap-6-1-w1", 27.865], ["cap-6-1-w2", 28.367], ["cap-6-1-w3", 28.727], ["cap-6-1-w4", 29.179]], "start": 27.374}, {"id": "cap-6-2", "words": [["cap-6-2-w5", 29.675], ["cap-6-2-w6", 30.089]], "start": 29.595}, {"id": "cap-7-1", "words": [["cap-7-1-w0", 30.834], ["cap-7-1-w1", 31.126], ["cap-7-1-w2", 31.38], ["cap-7-1-w3", 31.492], ["cap-7-1-w4", 31.708], ["cap-7-1-w5", 31.973]], "start": 30.684}, {"id": "cap-7-2", "words": [["cap-7-2-w6", 32.419], ["cap-7-2-w7", 32.959], ["cap-7-2-w8", 33.194], ["cap-7-2-w9", 33.547], ["cap-7-2-w10", 33.922], ["cap-7-2-w11", 34.185]], "start": 32.339}, {"id": "cap-7-3", "words": [["cap-7-3-w12", 34.484], ["cap-7-3-w13", 34.809], ["cap-7-3-w14", 34.972], ["cap-7-3-w15", 35.245]], "start": 34.404}, {"id": "cap-8-1", "words": [["cap-8-1-w0", 36.108], ["cap-8-1-w1", 36.468], ["cap-8-1-w2", 36.888], ["cap-8-1-w3", 37.168]], "start": 35.958}, {"id": "cap-8-2", "words": [["cap-8-2-w4", 37.808], ["cap-8-2-w5", 38.148], ["cap-8-2-w6", 38.388], ["cap-8-2-w7", 38.548], ["cap-8-2-w8", 38.828], ["cap-8-2-w9", 39.128]], "start": 37.728}, {"id": "cap-8-3", "words": [["cap-8-3-w10", 39.328]], "start": 39.248}, {"id": "cap-9-1", "words": [["cap-9-1-w0", 40.028], ["cap-9-1-w1", 40.368], ["cap-9-1-w2", 40.588], ["cap-9-1-w3", 40.808], ["cap-9-1-w4", 41.188], ["cap-9-1-w5", 41.748]], "start": 39.878}, {"id": "cap-9-2", "words": [["cap-9-2-w6", 41.888], ["cap-9-2-w7", 42.448]], "start": 41.808}, {"id": "cap-10-1", "words": [["cap-10-1-w0", 43.1], ["cap-10-1-w1", 43.34], ["cap-10-1-w2", 43.62], ["cap-10-1-w3", 44.04], ["cap-10-1-w4", 44.16], ["cap-10-1-w5", 44.76]], "start": 42.95}, {"id": "cap-10-2", "words": [["cap-10-2-w6", 44.9], ["cap-10-2-w7", 45.14], ["cap-10-2-w8", 45.5], ["cap-10-2-w9", 46.1], ["cap-10-2-w10", 46.38], ["cap-10-2-w11", 46.62]], "start": 44.82}, {"id": "cap-10-3", "words": [["cap-10-3-w12", 46.82], ["cap-10-3-w13", 47.02], ["cap-10-3-w14", 47.34]], "start": 46.74}, {"id": "cap-11-1", "words": [["cap-11-1-w0", 48.068], ["cap-11-1-w1", 48.348], ["cap-11-1-w2", 48.728], ["cap-11-1-w3", 48.988], ["cap-11-1-w4", 49.288]], "start": 47.918}, {"id": "cap-11-2", "words": [["cap-11-2-w5", 49.728], ["cap-11-2-w6", 50.388], ["cap-11-2-w7", 50.868], ["cap-11-2-w8", 50.988], ["cap-11-2-w9", 51.228], ["cap-11-2-w10", 51.608]], "start": 49.648}, {"id": "cap-11-3", "words": [["cap-11-3-w11", 51.828], ["cap-11-3-w12", 52.068], ["cap-11-3-w13", 52.268], ["cap-11-3-w14", 52.388], ["cap-11-3-w15", 52.648], ["cap-11-3-w16", 52.828]], "start": 51.748}], "scares": [{"id": "pic-5", "at": 21.714}, {"id": "pic-8", "at": 36.108}]};
+      const tl = gsap.timeline({ paused: true });
+      D.pics.forEach((p, i) => {
+        const el = "#" + p.id, d = p.end - p.start;
+        tl.set(el, { zIndex: i + 1 }, 0);
+        tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: i ? 0.25 : 0.01, ease: "none" }, p.start);
+        const m = {
+          "zoom-in": [{ scale: 1.0, x: 0 }, { scale: 1.18, x: 0 }],
+          "zoom-out": [{ scale: 1.18, x: 0 }, { scale: 1.0, x: 0 }],
+          "pan-left": [{ scale: 1.12, x: 30 }, { scale: 1.12, x: -30 }],
+          "pan-right": [{ scale: 1.12, x: -30 }, { scale: 1.12, x: 30 }],
+        }[p.motion] || [{ scale: 1.0, x: 0 }, { scale: 1.12, x: 0 }];
+        tl.fromTo(el, m[0], { ...m[1], duration: d, ease: "none" }, p.start);
+        if (i < D.pics.length - 1) tl.set(el, { opacity: 0 }, p.end);
+      });
+      // jump scare: quick punch-in and a red flash
+      D.scares.forEach((s) => {
+        tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, s.at);
+        tl.fromTo("#" + s.id, { scale: 1.35 }, { scale: 1.1, duration: 0.5, ease: "power3.out", immediateRender: false }, s.at);
+      });
+      document.querySelectorAll(".tag, .label").forEach((el) => {
+        const st = parseFloat(el.dataset.start), du = parseFloat(el.dataset.duration);
+        tl.fromTo(el, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, st);
+      });
+      D.caps.forEach((c) => {
+        tl.fromTo("#" + c.id, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power2.out" }, c.start);
+        c.words.forEach(([id, t], k) => {
+          tl.set("#" + id, { color: "#ffcf3a" }, t);
+          const next = c.words[k + 1];
+          if (next) tl.set("#" + id, { color: "#ffffff" }, next[1]);
+        });
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
