@@ -1,0 +1,326 @@
+{
+ "title": "Wife ke 50 miss calls",
+ "source": "/home/user/sagar-private/reels/duo-q13-abhi_doings.mp4",
+ "start": 0,
+ "end": 53.7,
+ "scene": "ghar",
+ "left": "radha",
+ "watermark": "Made By Sagar Mishra",
+ "burst_text": "THAAP!",
+ "top_caption": "Wife ke <b>50 miss calls</b>!",
+ "moves": [],
+ "fx": [
+  {
+   "type": "shake",
+   "who": "radha",
+   "at": 2.1,
+   "dur": 0.7
+  },
+  {
+   "type": "shake",
+   "who": "radha",
+   "at": 18.3,
+   "dur": 0.7
+  },
+  {
+   "type": "shake",
+   "who": "radha",
+   "at": 23.75,
+   "dur": 0.7
+  },
+  {
+   "type": "shake",
+   "who": "radha",
+   "at": 30.0,
+   "dur": 0.7
+  },
+  {
+   "type": "shake",
+   "who": "radha",
+   "at": 41.1,
+   "dur": 0.7
+  },
+  {
+   "type": "shake",
+   "who": "radha",
+   "at": 47.6,
+   "dur": 0.7
+  },
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 8.3,
+   "dur": 0.3
+  },
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 20.5,
+   "dur": 0.3
+  },
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 36.3,
+   "dur": 0.3
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "neutral"
+   },
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 2.1,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Kya hua? Andar aao",
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 3.9,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   },
+   "caption": "Yaar woh gaadi kharab ho gayi thi",
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 5.9,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "sad"
+   },
+   "caption": "Koi baat nahi, 12 baj gaye, andar aao"
+  },
+  {
+   "start": 8.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "sad"
+   },
+   "caption": "Arre sorry baby"
+  },
+  {
+   "start": 11.9,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "happy"
+   },
+   "caption": "Maine dinner banaya hai, saath me khayenge, andar aao"
+  },
+  {
+   "start": 15.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 18.3,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Arre tum andar aao"
+  },
+  {
+   "start": 20.5,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   },
+   "caption": "Phir dost log aaye, gaadi theek karne me help ki"
+  },
+  {
+   "start": 23.75,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   },
+   "caption": "Andar aao na"
+  },
+  {
+   "start": 25.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "happy"
+   },
+   "caption": "Phir gaadi theek hui, hum chai peene chale gaye"
+  },
+  {
+   "start": 30.0,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   },
+   "caption": "Andar to aao..."
+  },
+  {
+   "start": 31.75,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "happy"
+   },
+   "caption": "Chai ke saath biscuit bhi the..."
+  },
+  {
+   "start": 35.0,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   },
+   "caption": "Andar aao"
+  },
+  {
+   "start": 36.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "happy"
+   },
+   "caption": "Phir wahan se college ki baatein shuru ho gayi"
+  },
+  {
+   "start": 41.1,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   },
+   "caption": "Andar aao"
+  },
+  {
+   "start": 42.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 44.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "happy"
+   },
+   "caption": "Chai peene me thoda time lag gaya, phir udhar..."
+  },
+  {
+   "start": 47.6,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   },
+   "caption": "Andar aa jao"
+  },
+  {
+   "start": 49.5,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 52.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   }
+  }
+ ]
+}
