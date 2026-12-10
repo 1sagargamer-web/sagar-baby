@@ -61,3 +61,10 @@ projects/*/shorts/*/*.webm
 projects/*/shorts/*.log
 projects/*/thumbtext/*.png
 projects/*/thumbtext/*.jpg
+projects/s11/work/
+projects/s11/shorts/*/base.mkv
+projects/s11/shorts/*/ov/
+projects/s11/shorts/*/overlay.webm
+projects/s11/shorts/*/*.png
+projects/s11/shorts/*/*.jpg
+projects/s11/shorts/*/run.log

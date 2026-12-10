@@ -1,0 +1,23 @@
+{ "name": "s11a-horror-hospital-chaabi-v1",
+  "face": "Raw/s11/facecam-2026-12-10 19-58-31.mkv", "game": "Raw/s11/display2026-12-10 19-58-31.mkv",
+  "t0": 160.0, "dur": 48.0,
+  "face_crop": [0, 0, 1458, 1080], "face_h": 800,
+  "game_crop": [478, 30, 964, 1000], "game_eq": "gamma=1.7:contrast=1.1",
+  "voice_gain_db": 28, "game_db": -9,
+  "punch": [161.5, 168.0, 170.8, 181.0, 184.3, 191.7, 202.0],
+  "bursts": [[168.0, "1f602"], [186.8, "1f631"], [192.0, "1f923"]],
+  "caps": [
+    [162.2, 163.5, "WHAT ARE YOU DOING?"],
+    [164.7, 166.8, "LET ME SEE THE *KEYS*"],
+    [166.9, 168.7, "THIS ONE IN THE *CLOSET*"],
+    [170.2, 171.6, "THIS ONE IN THE BACK"],
+    [172.2, 173.0, "WHICH ONE?"],
+    [173.1, 173.9, "THIS ONE!"],
+    [175.4, 176.8, "WHERE IS IT?"],
+    [177.3, 179.2, "WHERE IS MY *BROTHER*?"],
+    [184.2, 186.0, "HE IS STANDING IN FRONT"],
+    [186.0, 188.1, "STANDING *BEHIND* ME!"],
+    [192.2, 193.9, "I'M *KIDDING*"],
+    [199.0, 200.9, "ON ME. ON ME."]
+  ],
+  "tag": "WAIT FOR END 😱", "channel": "THE REAL SAGAR" }
