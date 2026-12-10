@@ -81,9 +81,10 @@ is `horror-niyam`; vary only the theme (lift, hostel, school, train, hospital, m
 Suspense only, no gore, 47-65 s, 3 niyam + teaser + scare + seekh + follow ending. Voice = Sagar's (recording, else clone). Thumbnail mandatory.
 Ep27 (Papa Ki Light) stays unused. The 1/week horror limit and the category rotation in Run 1 are cancelled.
 
-## HORROR THUMBNAILS (Sagar, 10 Dec 2026: "sab horror pe same thumbnail kyu, alag alag banao")
-Horror videos use `python3 scripts/make_thumb_horror.py <style> <picture> <out.jpg> "L1" "L2" ["L3"] [--y 0.3] [--big 2AM]`
-(NOT make_thumb_story.py). Styles: `red`, `teal` (glitch), `yellow` (hazard stripes), `zoom` (green, creature close-up), `number`
-(blue, ghost giant word). Every video must use a DIFFERENT style from the last 4 (see the log); also pick a different picture
-(the creature scene works best) and different words. Look at the thumbnail and its centre crop (437..842 px) before uploading.
-Used so far: ep28 red, ep29 teal, ep30 yellow, ep31 zoom, ep32 number -> next: red/teal/yellow again with new words, or invent a new style.
+## HORROR THUMBNAILS (Sagar, 10 Dec 2026: "horror video ka thumbnail normal nahi, HORROR banao, har ek alag")
+Horror thumbnails must LOOK like horror: dark, grainy, glowing white eyes, blood-red text, no bright/cartoon colours.
+`python3 scripts/make_thumb_horror.py <style> <picture> <out.jpg> "L1" "L2" ["L3"] [--zoom 1.5] [--eye x,y] [--fake-eyes]`
+(NOT make_thumb_story.py). Styles: `blood` (red, dripping text), `eyes` (extreme eye close-up), `cctv` (REC 03:00 AM),
+`night` (night-vision green), `glitch` (dark red/cyan split text). Use a picture with the creature (scene with the glowing eyes).
+Every video uses a DIFFERENT style from the last 4 and different words; keep text in the centre 405 px. LOOK at the thumbnail and
+the crop `crop=405:720:437:0` before uploading. Used: ep28 blood, ep29 eyes, ep30 cctv, ep31 night, ep32 glitch -> next: any, not the same as the previous.
