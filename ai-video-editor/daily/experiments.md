@@ -33,3 +33,5 @@ Next videos: try category 24 for one, 1 (Film & Animation) for another, titles i
 | duo11 | C177t56h8ko | 10 Dec 11:00 IST | 24 | Roman title + emoji | long description | 7 tags | T11 green banner top 'ON CALL vs REAL LIFE' | NEW WAY, ghar, long 83 s video (retention test) |
 | duo12 | IClweSDScX8 | 10 Dec 18:00 IST | 1 (Film & Animation) | Devanagari+Roman title | medium description | 7 tags | T12 red bottom bar 'MAIN NAHI DARTA!' | NEW WAY, ghar (bedroom), 15 s short |
 | duo13 | jC0n5cU0eT4 | 11 Dec 11:00 IST | 22 | Devanagari-first title + emoji | long description | 9 tags | T13 purple banner top 'BACCHA BUDHI PARTNER!' | NEW WAY, forest+meadow, 63 s |
+| duo14 | ExBecLKH5TE | 11 Dec 18:00 IST | 22 | Roman title with question + emoji | medium description | 8 tags | T14 yellow banner top 'KITNE PAISE CHAHIYE? 500 RUPAY!' | NEW WAY, meadow (park), 17 s |
+| duo15 | OOkiypkmWkk | 12 Dec 11:00 IST | 24 (Entertainment) | Roman title + emoji | long description with hashtags | 9 tags | T15 red bottom bar 'WIFE KE 50 MISS CALLS!' | NEW WAY, ghar, 54 s |

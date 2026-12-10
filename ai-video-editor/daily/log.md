@@ -142,3 +142,7 @@ Sagar sent q10-q15 and set the NEW WAY (daily/scene-rules.md): scenes/actions fo
 - 8 Dec evening: q07 built NEW WAY (duo11, 83 s, ghar) and uploaded for 10 Dec 11:00 IST. Remaining waiting: q09, q11-q15 (6). Next free slot: 10 Dec 18:00 IST.
 - 9 Dec evening: q11 built NEW WAY (duo12) and uploaded for 10 Dec 18:00 IST (category 1 test). q09 (62 s) in progress for 11 Dec 11:00 IST.
 - 9 Dec evening: q09 built NEW WAY (duo13) and uploaded for 11 Dec 11:00 IST. Waiting: q12, q13, q14, q15 (4). Next free slot: 11 Dec 18:00 IST.
+
+## 10 Dec (late build, daily trigger did not fire)
+- q12 -> duo14 (ExBecLKH5TE, 11 Dec 18:00 IST), q13 -> duo15 (OOkiypkmWkk, 12 Dec 11:00 IST). Waiting: q14, q15.
+- q13 whisper garbled in 15-18 s, 42-44 s (left uncaptioned); 'andar aao' interjections by gender flips.
