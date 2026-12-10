@@ -82,3 +82,13 @@ Sagar wants more Shorts in this style, with the **premium 3D text of the long vi
   "FULL VIDEO YOUTUBE PE DEKHO"). Set `"end_l1"`, `"end_l2"` in short.json. Same for the Facebook/Instagram captions:
   write "channel pe jake dekho", never a full-video link, unless Sagar says the long video is out.
 - No "WAIT FOR END" tag and no hook title in Style 3.
+
+### Style 3: hook + speed (Sagar, Dec 2026)
+- Every Style 3 Short starts with a **hook text** (first ~2.5 s, big yellow Poppins Black with emoji, over the seam) that
+  makes people stop: a question tied to something really said/shown in the clip (never a false promise). `"hook"` in short.json.
+  (This replaces the old "no hook title" dislike for Style 3; Short A stays as is.) No caption may start before 2.8 s.
+- If Sagar talks a lot, speed the Short up a little: `"speed": 1.1` (atempo keeps the pitch). Output stays 40-55 s.
+- Picking "viral" parts: no tool can promise virality; rank by measured signals (voice/laugh peaks, jump-scare sound
+  spikes, a clear joke line) and say so. `projects/s11/shorts/gen.py` + `run_all.sh` build a batch from a transcript
+  (`scripts/transcribe_boosted.py` for very quiet mics).
+- Final loudness is levelled to -14 LUFS with peak below -1 dB (`level_to` in make_short3.py).

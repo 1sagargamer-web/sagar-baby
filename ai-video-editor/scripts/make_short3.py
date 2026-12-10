@@ -37,6 +37,24 @@ def run(cmd):
     subprocess.run(cmd, check=True)
 
 
+def level_to(path, target=-14.0):
+    """loudnorm single pass often ends 1-3 LU too quiet: measure, then add the missing gain (+ limiter), video copied."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(path), "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    lines = [l for l in r.splitlines() if l.strip().startswith("I:")]
+    if not lines:
+        return
+    cur = float(lines[-1].split()[1])
+    gain = target - cur
+    if abs(gain) < 0.5:
+        return
+    tmp = Path(str(path) + ".lvl.mp4")
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(path), "-c:v", "copy", "-af", f"volume={gain:.2f}dB,alimiter=limit=0.8:level=disabled",
+         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(tmp)])
+    tmp.replace(path)
+    print(f"levelled {cur:.1f} -> ~{target} LUFS", flush=True)
+
+
 def zoom_expr(punches, t0):
     """zoompan zoom: quick punch-in at each reaction, eased back over 0.9 s (time = on/30)."""
     terms = []
@@ -156,6 +174,7 @@ def main():
          "[ba][oa]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-2:LRA=9[a]",
          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)])
+    level_to(out)
     print("saved", out, dur, "s", flush=True)
 
 

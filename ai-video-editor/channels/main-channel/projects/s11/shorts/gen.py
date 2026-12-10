@@ -24,7 +24,7 @@ Y, W, C, P = "yellow", "white", "cyan", "purple"
 R = {
  "top02-bhoot-kisne-dekha": dict(t0=82.0, dur=48.0, speed=1.12, hook="KISNE DEKHA BHOOT?! 😱",
     bursts=[[86.0, "1f602"], [119.8, "1f631"]],
-    caps=[[83.1, 84.2, "You're not scared?", W], [89.9, 91.9, "Then who was it?", Y], [92.4, 94.2, "It was a ghost..", P],
+    caps=[[89.9, 91.9, "Then who was it?", Y], [92.4, 94.2, "It was a ghost..", P],
           [101.9, 102.9, "Are you scared?", C], [103.5, 104.3, "No..", W]]),
  "top04-kya-kha-raha-hai": dict(t0=538.0, dur=48.0, speed=1.1, hook="BHAI TU KYA KHA RAHA HAI?! 😳",
     bursts=[[552.8, "1f633"]],
@@ -36,7 +36,7 @@ R = {
           [348.9, 350.3, "Nothing is happening!", P]]),
  "top06-itni-shanti-kyun": dict(t0=208.0, dur=48.0, speed=1.1, hook="ITNI SHAANTI KYUN HAI? 😨",
     bursts=[[249.2, "1f631"]],
-    caps=[[209.1, 210.2, "Can I open the gate?", W], [225.8, 228.2, "What do you want?", Y], [241.7, 243.0, "That's why it's so peaceful", C]]),
+    caps=[[225.8, 228.2, "What do you want?", Y], [241.7, 243.0, "That's why it's so peaceful", C]]),
  "top07-chaabi-kahan-mili": dict(t0=36.0, dur=48.0, speed=1.1, hook="CHAABI KAHAN MILI?! 🔑😱",
     bursts=[],
     caps=[[38.9, 39.8, "Where is the key?", Y], [42.5, 43.5, "Who is it?", W], [60.8, 62.5, "In the closet..", C],
