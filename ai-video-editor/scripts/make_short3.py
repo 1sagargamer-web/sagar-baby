@@ -48,6 +48,8 @@ def zoom_expr(punches, t0):
 
 def build_base(S, folder):
     t0, dur = S["t0"], S["dur"]
+    speed = S.get("speed", 1.0)
+    out_dur = dur / speed
     fx, fy, fw, fh = S["face_crop"]
     gx, gy, gw, gh = S["game_crop"]
     FH = S.get("face_h", 800)
@@ -59,12 +61,12 @@ def build_base(S, folder):
         f"[0:v]crop={fw}:{fh}:{fx}:{fy},scale={fw * 2}:{fh * 2}:flags=bicubic,"
         f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{FH}:fps=30,setsar=1[f];"
         f"[1:v]{gfilter},fps=30,setsar=1[g];"
-        f"[f][g]vstack=inputs=2,format=yuv420p[v];"
+        f"[f][g]vstack=inputs=2,setpts=PTS/{speed},fps=30,format=yuv420p[v];"
         f"[0:a]highpass=f=90,afftdn=nf=-28,volume={S.get('voice_gain_db', 28)}dB,"
         f"acompressor=threshold=-20dB:ratio=3:attack=5:release=150,alimiter=limit=0.9,aresample=48000,asplit=2[vo][vo2];"
         f"[1:a]volume={S.get('game_db', -9)}dB,aresample=48000[gm];"
         f"[gm][vo2]sidechaincompress=threshold=0.02:ratio=6:attack=10:release=250[gd];"
-        f"[vo][gd]amix=inputs=2:normalize=0,afade=t=out:st={dur - 0.3}:d=0.3[a]"
+        f"[vo][gd]amix=inputs=2:normalize=0,atempo={speed},afade=t=out:st={out_dur - 0.3}:d=0.3[a]"
     )
     out = folder / "base.mkv"
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(t0), "-t", str(dur), "-i", str(CH / S["face"]),
@@ -73,7 +75,7 @@ def build_base(S, folder):
     return out
 
 
-def caption_html(caps, t0):
+def caption_html(caps, t0, speed=1.0):
     items, data = [], []
     for i, c in enumerate(caps):
         a, b, text = c[0], c[1], c[2]
@@ -88,7 +90,7 @@ def caption_html(caps, t0):
             else:
                 html += p
         items.append(f'<div id="c{i}" class="cap {color}">{html}</div>')
-        data.append([round(a - t0, 2), round(b - t0, 2)])
+        data.append([round((a - t0) / speed, 2), round((b - t0) / speed, 2)])
     return "\n".join(items), data
 
 
@@ -97,12 +99,15 @@ def main():
     S = json.loads(spec.read_text())
     folder = spec.parent
     folder.mkdir(parents=True, exist_ok=True)
-    dur, t0 = S["dur"], S["t0"]
+    t0 = S["t0"]
+    speed = S.get("speed", 1.0)
+    dur = round(S["dur"] / speed, 2)  # output length
     base = build_base(S, folder)
 
-    caps_html, caps = caption_html(S["caps"], t0)
-    bursts = [[round(t - t0, 2), e] for t, e in S.get("bursts", [])]
-    sfx = []
+    caps_html, caps = caption_html(S["caps"], t0, speed)
+    bursts = [[round((t - t0) / speed, 2), e] for t, e in S.get("bursts", [])]
+    hook = S.get("hook", "")
+    sfx = [["r-pop-big", 0.1, 0.3], ["r-whoosh", 0.05, 0.2]] if hook else []
     for i, (a, b) in enumerate(caps):
         if S.get("cap_style", "carry") == "carry" and i % 2:
             continue
@@ -133,7 +138,7 @@ def main():
     html = (TEMPLATE.replace("{{T}}", str(dur)).replace("{{CAPS}}", caps_html).replace("{{AUDIO}}", audio)
             .replace("{{EMO}}", emo_html).replace("{{DATA}}", json.dumps(data)).replace("{{TAG}}", escape(S.get("tag", ""))).replace("{{TAGDISPLAY}}", "block" if S.get("tag") else "none")
             .replace("{{CH}}", escape(S.get("channel", "THE REAL SAGAR")))
-            .replace("{{CAPSTYLE}}", S.get("cap_style", "carry"))
+            .replace("{{CAPSTYLE}}", S.get("cap_style", "carry")).replace("{{HOOK}}", escape(hook))
             .replace("{{END1}}", escape(S.get("end_l1", "FULL VIDEO 👇"))).replace("{{END2}}", escape(S.get("end_l2", "YOUTUBE PE DEKHO"))).replace("{{SEAM}}", str(S.get("face_h", 800))))
     (ov / "index.html").write_text(html)
     env = {**os.environ, "HYPERFRAMES_NO_TELEMETRY": "1", "DO_NOT_TRACK": "1"}
@@ -176,6 +181,9 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: transp
   letter-spacing: 0; -webkit-text-stroke: 11px #000; text-shadow: 0 5px 0 #000, 0 8px 14px rgba(0,0,0,.55); color: #fff; }
 .carry .cap.white { color: #fff; } .carry .cap.yellow { color: #ffe600; } .carry .cap.cyan { color: #19e6ff; }
 .carry .cap.purple { color: #b84dff; }
+#hook { position: absolute; left: 40px; width: 1000px; top: calc({{SEAM}}px - 150px); text-align: center; opacity: 0;
+  font-family: "PB", sans-serif; font-weight: 900; font-size: 92px; line-height: 1.08; color: #ffe600;
+  -webkit-text-stroke: 16px #000; paint-order: stroke fill; text-shadow: 0 9px 0 #000, 0 14px 30px rgba(0,0,0,.7); }
 #tag { position: absolute; right: 30px; top: 30px; padding: 10px 22px; border-radius: 30px; background: #ff0033;
   color: #fff; font-size: 32px; opacity: 0; box-shadow: 0 6px 16px rgba(0,0,0,.4); }
 .emo { position: absolute; width: 210px; height: 210px; opacity: 0; filter: drop-shadow(0 10px 16px rgba(0,0,0,.4)); }
@@ -200,6 +208,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: transp
 <div id="root" class="{{CAPSTYLE}}" data-composition-id="main" data-start="0" data-duration="{{T}}" data-width="1080" data-height="1920">
  <div id="layer" class="clip" data-start="0" data-duration="{{T}}" data-track-index="1" data-layout-allow-overlap data-layout-allow-overflow>
   <div id="tag" style="display:{{TAGDISPLAY}}">{{TAG}}</div>
+  <div id="hook">{{HOOK}}</div>
   {{CAPS}}
   {{EMO}}
   <div id="endc">
@@ -225,6 +234,11 @@ D.caps.forEach(([a, b], i) => {
   tl.fromTo(el, { opacity: 0, scale: 0.6, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.1, ease: "back.out(3)", ...IR }, a);
   tl.to(el, { opacity: 0, duration: 0.06 }, Math.max(a + 0.2, Math.min(b, E0) - 0.04));
 });
+if (document.querySelector("#hook").textContent.trim()) {
+  tl.fromTo("#hook", { opacity: 0, scale: 0.3, rotation: -6 }, { opacity: 1, scale: 1, rotation: -2, duration: 0.3, ease: "back.out(2.4)", ...IR }, 0.1);
+  tl.to("#hook", { scale: 1.06, duration: 0.5, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0.5);
+  tl.to("#hook", { opacity: 0, scale: 1.2, filter: "blur(10px)", duration: 0.2 }, 2.55);
+}
 const spots = [[150, 120], [820, 140], [140, 1300], [830, 1250]];
 D.bursts.forEach((t, i) => {
   const [x, y] = spots[i % 4];

@@ -1,0 +1,86 @@
+{
+ "name": "s11a-horror-hospital-chaabi-v3",
+ "face": "Raw/s11/facecam-2026-12-10 19-58-31.mkv",
+ "game": "Raw/s11/display2026-12-10 19-58-31.mkv",
+ "t0": 160.0,
+ "dur": 48.0,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  1080
+ ],
+ "face_h": 800,
+ "game_crop": [
+  478,
+  30,
+  964,
+  1000
+ ],
+ "game_eq": "gamma=1.7:contrast=1.1",
+ "voice_gain_db": 28,
+ "game_db": -9,
+ "punch": [
+  161.5,
+  168.0,
+  170.8,
+  181.0,
+  184.3,
+  191.7,
+  202.0
+ ],
+ "bursts": [
+  [
+   187.4,
+   "1f631"
+  ],
+  [
+   192.0,
+   "1f923"
+  ]
+ ],
+ "cap_style": "carry",
+ "caps": [
+  [
+   166.0,
+   166.9,
+   "Keys..?",
+   "yellow"
+  ],
+  [
+   172.2,
+   172.95,
+   "Which one?",
+   "white"
+  ],
+  [
+   173.1,
+   173.95,
+   "This one!",
+   "cyan"
+  ],
+  [
+   177.3,
+   179.2,
+   "Where is my brother?",
+   "white"
+  ],
+  [
+   186.2,
+   188.1,
+   "Behind me..!",
+   "purple"
+  ],
+  [
+   192.2,
+   193.9,
+   "I'm kidding",
+   "yellow"
+  ]
+ ],
+ "end_l1": "AUR VIDEOS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.1,
+ "hook": "MERA BHAI KAHAN HAI?! 😱"
+}
