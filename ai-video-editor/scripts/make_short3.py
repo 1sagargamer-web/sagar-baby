@@ -75,7 +75,9 @@ def build_base(S, folder):
 
 def caption_html(caps, t0):
     items, data = [], []
-    for i, (a, b, text) in enumerate(caps):
+    for i, c in enumerate(caps):
+        a, b, text = c[0], c[1], c[2]
+        color = c[3] if len(c) > 3 else "white"
         parts = re.split(r"(\*[^*]+\*)", text)
         html = ""
         for p in parts:
@@ -85,7 +87,7 @@ def caption_html(caps, t0):
                 html += escape(p)
             else:
                 html += p
-        items.append(f'<div id="c{i}" class="cap">{html}</div>')
+        items.append(f'<div id="c{i}" class="cap {color}">{html}</div>')
         data.append([round(a - t0, 2), round(b - t0, 2)])
     return "\n".join(items), data
 
@@ -102,6 +104,8 @@ def main():
     bursts = [[round(t - t0, 2), e] for t, e in S.get("bursts", [])]
     sfx = []
     for i, (a, b) in enumerate(caps):
+        if S.get("cap_style", "carry") == "carry" and i % 2:
+            continue
         sfx.append(["r-pop" if i % 2 else "r-pop-big", round(a, 2), 0.16])
     for t, e in bursts:
         sfx += [["r-boom", t, 0.2], ["r-sparkle", round(t + 0.05, 2), 0.16]]
@@ -127,8 +131,10 @@ def main():
     emo_html = "".join(f'<img id="e{i}" class="emo" src="assets/{e}.webp" alt="">' for i, (_, e) in enumerate(bursts))
     data = {"T": dur, "E": END, "caps": caps, "bursts": [t for t, _ in bursts], "seam": S.get("face_h", 800)}
     html = (TEMPLATE.replace("{{T}}", str(dur)).replace("{{CAPS}}", caps_html).replace("{{AUDIO}}", audio)
-            .replace("{{EMO}}", emo_html).replace("{{DATA}}", json.dumps(data)).replace("{{TAG}}", escape(S.get("tag", "")))
-            .replace("{{CH}}", escape(S.get("channel", "THE REAL SAGAR"))).replace("{{SEAM}}", str(S.get("face_h", 800))))
+            .replace("{{EMO}}", emo_html).replace("{{DATA}}", json.dumps(data)).replace("{{TAG}}", escape(S.get("tag", ""))).replace("{{TAGDISPLAY}}", "block" if S.get("tag") else "none")
+            .replace("{{CH}}", escape(S.get("channel", "THE REAL SAGAR")))
+            .replace("{{CAPSTYLE}}", S.get("cap_style", "carry"))
+            .replace("{{END1}}", escape(S.get("end_l1", "FULL VIDEO 👇"))).replace("{{END2}}", escape(S.get("end_l2", "YOUTUBE PE DEKHO"))).replace("{{SEAM}}", str(S.get("face_h", 800))))
     (ov / "index.html").write_text(html)
     env = {**os.environ, "HYPERFRAMES_NO_TELEMETRY": "1", "DO_NOT_TRACK": "1"}
     if os.environ.get("S3_CHECK_ONLY"):
@@ -158,7 +164,7 @@ TEMPLATE = r"""<!doctype html>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
 #root { position: relative; width: 1080px; height: 1920px; font-family: "PB", sans-serif; }
-.cap { position: absolute; left: 30px; width: 1020px; top: calc({{SEAM}}px + 26px); text-align: center; opacity: 0;
+.neon .cap, .cap { position: absolute; left: 30px; width: 1020px; top: calc({{SEAM}}px + 26px); text-align: center; opacity: 0;
   font-family: "Anton", sans-serif; font-size: 104px; line-height: 1.05; letter-spacing: .01em; color: #ffe600;
   -webkit-text-stroke: 9px #000; paint-order: stroke fill;
   text-shadow: 0 6px 0 #000, 0 0 30px rgba(230,255,0,.55), 0 12px 26px rgba(0,0,0,.65); }
@@ -166,6 +172,10 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: transp
   -webkit-text-stroke: 10px #3a1500; paint-order: stroke fill;
   text-shadow: 0 2px 0 #c76a00, 0 4px 0 #c76a00, 0 6px 0 #b45a00, 0 8px 0 #b45a00, 0 10px 0 #8a4200, 0 12px 0 #8a4200,
     0 14px 0 #5a2a00, 0 26px 30px rgba(0,0,0,.7), 0 0 36px rgba(255,200,0,.6); }
+.carry .cap { top: calc({{SEAM}}px - 44px); font-family: "PB", sans-serif; font-weight: 900; font-size: 62px; line-height: 1.05;
+  letter-spacing: 0; -webkit-text-stroke: 11px #000; text-shadow: 0 5px 0 #000, 0 8px 14px rgba(0,0,0,.55); color: #fff; }
+.carry .cap.white { color: #fff; } .carry .cap.yellow { color: #ffe600; } .carry .cap.cyan { color: #19e6ff; }
+.carry .cap.purple { color: #b84dff; }
 #tag { position: absolute; right: 30px; top: 30px; padding: 10px 22px; border-radius: 30px; background: #ff0033;
   color: #fff; font-size: 32px; opacity: 0; box-shadow: 0 6px 16px rgba(0,0,0,.4); }
 .emo { position: absolute; width: 210px; height: 210px; opacity: 0; filter: drop-shadow(0 10px 16px rgba(0,0,0,.4)); }
@@ -187,14 +197,14 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: transp
 #endc .ig b { display: block; font-size: 84px; line-height: 1.1; }
 </style></head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="{{T}}" data-width="1080" data-height="1920">
+<div id="root" class="{{CAPSTYLE}}" data-composition-id="main" data-start="0" data-duration="{{T}}" data-width="1080" data-height="1920">
  <div id="layer" class="clip" data-start="0" data-duration="{{T}}" data-track-index="1" data-layout-allow-overlap data-layout-allow-overflow>
-  <div id="tag">{{TAG}}</div>
+  <div id="tag" style="display:{{TAGDISPLAY}}">{{TAG}}</div>
   {{CAPS}}
   {{EMO}}
   <div id="endc">
-   <div class="l1">FULL VIDEO 👇</div>
-   <div class="l2">YOUTUBE PE DEKHO</div>
+   <div class="l1">{{END1}}</div>
+   <div class="l2">{{END2}}</div>
    <div class="yt">{{CH}}</div>
    <img class="pp" src="assets/profile.png" alt="">
    <div class="btn" id="ytb">🔔 SUBSCRIBE</div><div class="btn" id="ytd" style="background:#555;opacity:0">✅ SUBSCRIBED</div>

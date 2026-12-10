@@ -72,3 +72,13 @@ Sagar wants more Shorts in this style, with the **premium 3D text of the long vi
 2. Cut the reel into 2-6 s pieces at the funny moments, face cam stays continuous; punch-in on reactions.
 3. Caption overlay with HyperFrames (transparent webm, like `make_short2.py` pop style), 3D for 1-2 key words.
 4. One file for YouTube + Instagram + Facebook; end card as in Styles 1/2 (SUBSCRIBE + LIKE / COMMENT / FOLLOW).
+
+### Style 3 update (Sagar's feedback on s11a v1, Dec 2026)
+- **Much LESS text**: only 5-6 short phrases in a 48 s Short (punchlines only, 1-3 words). v1 had 12 captions = too many.
+- **No neon-yellow Anton / no 3D words** for Style 3. Use the CarryMinati-short look: small, bold (Poppins Black ~62 px),
+  mixed case as spoken, thick black outline, colour per phrase (white / yellow / cyan / purple), placed exactly on the
+  seam under the face panel. `make_short3.py` default `"cap_style": "carry"`; caps = [a, b, text, colour].
+- **Ending text when the full video is NOT uploaded** (Shorts only): "AUR VIDEOS 👇 / CHANNEL PE JAKE DEKHO" (not
+  "FULL VIDEO YOUTUBE PE DEKHO"). Set `"end_l1"`, `"end_l2"` in short.json. Same for the Facebook/Instagram captions:
+  write "channel pe jake dekho", never a full-video link, unless Sagar says the long video is out.
+- No "WAIT FOR END" tag and no hook title in Style 3.
