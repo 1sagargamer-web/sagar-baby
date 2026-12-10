@@ -1,0 +1,81 @@
+{
+ "face": "Raw/s11/facecam-2026-12-10 19-58-31.mkv",
+ "game": "Raw/s11/display2026-12-10 19-58-31.mkv",
+ "face_crop": [
+  0,
+  0,
+  1458,
+  1080
+ ],
+ "face_h": 800,
+ "game_crop": [
+  478,
+  30,
+  964,
+  1000
+ ],
+ "game_eq": "gamma=1.7:contrast=1.1",
+ "voice_gain_db": 28,
+ "game_db": -9,
+ "cap_style": "carry",
+ "end_l1": "AUR VIDEOS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "name": "s11-top02-bhoot-kisne-dekha-v1",
+ "t0": 82.0,
+ "dur": 48.0,
+ "speed": 1.12,
+ "hook": "KISNE DEKHA BHOOT?! 😱",
+ "bursts": [
+  [
+   86.0,
+   "1f602"
+  ],
+  [
+   119.8,
+   "1f631"
+  ]
+ ],
+ "caps": [
+  [
+   83.1,
+   84.2,
+   "You're not scared?",
+   "white"
+  ],
+  [
+   89.9,
+   91.9,
+   "Then who was it?",
+   "yellow"
+  ],
+  [
+   92.4,
+   94.2,
+   "It was a ghost..",
+   "purple"
+  ],
+  [
+   101.9,
+   102.9,
+   "Are you scared?",
+   "cyan"
+  ],
+  [
+   103.5,
+   104.3,
+   "No..",
+   "white"
+  ]
+ ],
+ "punch": [
+  86.0,
+  89.9,
+  92.4,
+  96.5,
+  101.9,
+  115.0,
+  119.8,
+  124.0
+ ]
+}

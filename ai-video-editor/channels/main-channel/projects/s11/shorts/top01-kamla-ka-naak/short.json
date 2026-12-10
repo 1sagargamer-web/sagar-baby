@@ -1,0 +1,67 @@
+{
+ "face": "Raw/s11/facecam-2026-12-10 19-58-31.mkv",
+ "game": "Raw/s11/display2026-12-10 19-58-31.mkv",
+ "face_crop": [
+  0,
+  0,
+  1458,
+  1080
+ ],
+ "face_h": 800,
+ "game_crop": [
+  478,
+  30,
+  964,
+  1000
+ ],
+ "game_eq": "gamma=1.7:contrast=1.1",
+ "voice_gain_db": 28,
+ "game_db": -9,
+ "cap_style": "carry",
+ "end_l1": "AUR VIDEOS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "name": "s11-top01-kamla-ka-naak-v1",
+ "t0": 636.0,
+ "dur": 44.0,
+ "speed": 1.05,
+ "hook": "BHOOT KA NAAM KAMLA?! 😂",
+ "bursts": [
+  [
+   662.0,
+   "1f923"
+  ]
+ ],
+ "caps": [
+  [
+   649.3,
+   650.8,
+   "Who is that?",
+   "white"
+  ],
+  [
+   658.4,
+   659.6,
+   "That is Kamla..",
+   "yellow"
+  ],
+  [
+   661.2,
+   663.3,
+   "Kamla has such a big nose?",
+   "cyan"
+  ],
+  [
+   664.2,
+   665.3,
+   "That is Kamla!",
+   "purple"
+  ]
+ ],
+ "punch": [
+  649.3,
+  658.4,
+  661.2,
+  664.2
+ ]
+}

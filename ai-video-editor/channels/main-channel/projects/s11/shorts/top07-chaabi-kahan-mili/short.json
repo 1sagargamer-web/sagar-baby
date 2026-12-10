@@ -1,0 +1,68 @@
+{
+ "face": "Raw/s11/facecam-2026-12-10 19-58-31.mkv",
+ "game": "Raw/s11/display2026-12-10 19-58-31.mkv",
+ "face_crop": [
+  0,
+  0,
+  1458,
+  1080
+ ],
+ "face_h": 800,
+ "game_crop": [
+  478,
+  30,
+  964,
+  1000
+ ],
+ "game_eq": "gamma=1.7:contrast=1.1",
+ "voice_gain_db": 28,
+ "game_db": -9,
+ "cap_style": "carry",
+ "end_l1": "AUR VIDEOS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "name": "s11-top07-chaabi-kahan-mili-v1",
+ "t0": 36.0,
+ "dur": 48.0,
+ "speed": 1.1,
+ "hook": "CHAABI KAHAN MILI?! 🔑😱",
+ "bursts": [],
+ "caps": [
+  [
+   38.9,
+   39.8,
+   "Where is the key?",
+   "yellow"
+  ],
+  [
+   42.5,
+   43.5,
+   "Who is it?",
+   "white"
+  ],
+  [
+   60.8,
+   62.5,
+   "In the closet..",
+   "cyan"
+  ],
+  [
+   65.8,
+   67.0,
+   "Are you tired?",
+   "purple"
+  ],
+  [
+   72.8,
+   75.0,
+   "I can't go further",
+   "white"
+  ]
+ ],
+ "punch": [
+  42.5,
+  60.8,
+  65.8,
+  72.8
+ ]
+}

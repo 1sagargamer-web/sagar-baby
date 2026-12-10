@@ -1,0 +1,60 @@
+{
+ "face": "Raw/s11/facecam-2026-12-10 19-58-31.mkv",
+ "game": "Raw/s11/display2026-12-10 19-58-31.mkv",
+ "face_crop": [
+  0,
+  0,
+  1458,
+  1080
+ ],
+ "face_h": 800,
+ "game_crop": [
+  478,
+  30,
+  964,
+  1000
+ ],
+ "game_eq": "gamma=1.7:contrast=1.1",
+ "voice_gain_db": 28,
+ "game_db": -9,
+ "cap_style": "carry",
+ "end_l1": "AUR VIDEOS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "name": "s11-top06-itni-shanti-kyun-v1",
+ "t0": 208.0,
+ "dur": 48.0,
+ "speed": 1.1,
+ "hook": "ITNI SHAANTI KYUN HAI? 😨",
+ "bursts": [
+  [
+   249.2,
+   "1f631"
+  ]
+ ],
+ "caps": [
+  [
+   209.1,
+   210.2,
+   "Can I open the gate?",
+   "white"
+  ],
+  [
+   225.8,
+   228.2,
+   "What do you want?",
+   "yellow"
+  ],
+  [
+   241.7,
+   243.0,
+   "That's why it's so peaceful",
+   "cyan"
+  ]
+ ],
+ "punch": [
+  225.8,
+  241.7,
+  249.2
+ ]
+}

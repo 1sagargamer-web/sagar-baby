@@ -1,0 +1,62 @@
+{
+ "face": "Raw/s11/facecam-2026-12-10 19-58-31.mkv",
+ "game": "Raw/s11/display2026-12-10 19-58-31.mkv",
+ "face_crop": [
+  0,
+  0,
+  1458,
+  1080
+ ],
+ "face_h": 800,
+ "game_crop": [
+  478,
+  30,
+  964,
+  1000
+ ],
+ "game_eq": "gamma=1.7:contrast=1.1",
+ "voice_gain_db": 28,
+ "game_db": -9,
+ "cap_style": "carry",
+ "end_l1": "AUR VIDEOS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "name": "s11-top08-kahan-chhupna-v1",
+ "t0": 352.0,
+ "dur": 48.0,
+ "speed": 1.1,
+ "hook": "KAHAN CHHUPNA HAI? 😰",
+ "bursts": [],
+ "caps": [
+  [
+   364.2,
+   365.6,
+   "Where is the key?",
+   "white"
+  ],
+  [
+   384.0,
+   385.4,
+   "Can you hide?",
+   "yellow"
+  ],
+  [
+   385.8,
+   387.5,
+   "Yes, anywhere!",
+   "cyan"
+  ],
+  [
+   387.0,
+   389.5,
+   "I can't hide inside",
+   "purple"
+  ]
+ ],
+ "punch": [
+  358.0,
+  364.2,
+  384.0,
+  387.0
+ ]
+}

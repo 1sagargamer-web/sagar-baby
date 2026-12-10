@@ -1,0 +1,61 @@
+{
+ "face": "Raw/s11/facecam-2026-12-10 19-58-31.mkv",
+ "game": "Raw/s11/display2026-12-10 19-58-31.mkv",
+ "face_crop": [
+  0,
+  0,
+  1458,
+  1080
+ ],
+ "face_h": 800,
+ "game_crop": [
+  478,
+  30,
+  964,
+  1000
+ ],
+ "game_eq": "gamma=1.7:contrast=1.1",
+ "voice_gain_db": 28,
+ "game_db": -9,
+ "cap_style": "carry",
+ "end_l1": "AUR VIDEOS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "name": "s11-top10-nikalne-ka-rasta-v1",
+ "t0": 400.0,
+ "dur": 48.0,
+ "speed": 1.1,
+ "hook": "NIKALNE KA RASTA KAHAN HAI? 😨",
+ "bursts": [],
+ "caps": [
+  [
+   409.8,
+   411.0,
+   "There is a gate lock",
+   "white"
+  ],
+  [
+   424.9,
+   427.2,
+   "Get the keys, get out",
+   "yellow"
+  ],
+  [
+   440.7,
+   442.2,
+   "There is no ghost",
+   "cyan"
+  ],
+  [
+   442.8,
+   444.3,
+   "Where do we go?",
+   "purple"
+  ]
+ ],
+ "punch": [
+  409.8,
+  424.9,
+  440.7
+ ]
+}

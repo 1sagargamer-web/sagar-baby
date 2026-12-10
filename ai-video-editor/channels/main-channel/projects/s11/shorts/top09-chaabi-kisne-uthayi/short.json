@@ -1,0 +1,63 @@
+{
+ "face": "Raw/s11/facecam-2026-12-10 19-58-31.mkv",
+ "game": "Raw/s11/display2026-12-10 19-58-31.mkv",
+ "face_crop": [
+  0,
+  0,
+  1458,
+  1080
+ ],
+ "face_h": 800,
+ "game_crop": [
+  478,
+  30,
+  964,
+  1000
+ ],
+ "game_eq": "gamma=1.7:contrast=1.1",
+ "voice_gain_db": 28,
+ "game_db": -9,
+ "cap_style": "carry",
+ "end_l1": "AUR VIDEOS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "name": "s11-top09-chaabi-kisne-uthayi-v1",
+ "t0": 256.0,
+ "dur": 48.0,
+ "speed": 1.1,
+ "hook": "CHAABI KISNE UTHAYI?! 😡🔑",
+ "bursts": [],
+ "caps": [
+  [
+   275.9,
+   277.6,
+   "You also saw it",
+   "yellow"
+  ],
+  [
+   283.0,
+   285.0,
+   "You didn't pick it?",
+   "white"
+  ],
+  [
+   286.9,
+   288.5,
+   "I didn't pick it!",
+   "cyan"
+  ],
+  [
+   289.5,
+   290.8,
+   "When will I go out?",
+   "purple"
+  ]
+ ],
+ "punch": [
+  273.0,
+  275.9,
+  283.0,
+  286.9,
+  289.5
+ ]
+}
