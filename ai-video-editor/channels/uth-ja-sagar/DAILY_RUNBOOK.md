@@ -94,3 +94,6 @@ Sagar chose thumbnail style 9: near-black background, one glowing ball in a ring
 ("1 BOUNCE" top, "= +1 BALL" bottom, white + gold), outside the ring. Same look for every satisfying video.
 No voice. 40-55 s. A new concept every time (never a copy). Tool: `scripts/make_satisfying_bounce.py`.
 Ep35 = sim01 (LHJmb8GE-Qw), public 12 Dec 18:00 IST. Whether horror stays the only category: waiting for Sagar.
+11 Dec 2026 (Sagar): EP33 (5BVmcOUjVlQ) and EP34 (tyuic5_fjC4) were made PRIVATE and unscheduled (`scripts/yt_unschedule.py`),
+replaced by satisfying sims: EP36 sim02 "Ball Grows" (H7uF7PQo7rc, 11 Dec 18:00 IST) and EP37 sim03 "Ring Shrinks"
+(41HhaJHXBUk, 12 Dec 08:00 IST); EP35 sim01 (LHJmb8GE-Qw) stays 12 Dec 18:00 IST. Tool: `scripts/make_satisfying_modes.py`.
