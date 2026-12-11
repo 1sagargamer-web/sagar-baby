@@ -104,3 +104,23 @@ New videos go AFTER the existing ones. Slots now: EP35 sim01 12 Dec 18:00, EP36 
 EP37 sim03 (41HhaJHXBUk) 13 Dec 18:00 IST. Next free slot: 14 Dec 08:00 IST. Always check the taken slots first.
 RULE (Sagar): NEVER repeat the same pattern/mechanic in satisfying sims. Used so far: bounce=+1 ball (sim01), ball grows (sim02),
 ring shrinks (sim03). Every new one needs a NEW rule, shape, palette, sound and thumbnail look inside the same premium style.
+
+## NEW RULE (Sagar, 11 Dec 2026): FROM NOW ON DAILY = SATISFYING SIMULATIONS ONLY (no voice). Horror stops (already scheduled EP33/EP34 stay).
+Sagar: "har baar circle wala hi bana rhe, maine 7 video diye the, har baar alag alag TYPE banana". The 7 references
+(`/root/.claude/uploads/.../Video_by_*.mp4`, frame strips seen earlier): battle-royale arena, saw blade getting more teeth, maze filling with
+water, cup shuffle game, egg being cut with a cuts counter, balls escaping a ring, plus a counter-style physics clip.
+RULES: 2 per day, 40-55 s, 1080x1920, no voice, sound design only, hook = on-screen text first 5 s, counter, a payoff at the end,
+thumbnail = ONLY the hook text, premium dark style 9 look (adapt colours/shape to the video, never the same layout twice).
+**A CIRCLE/RING IS ALLOWED AT MOST ONCE IN EVERY 5 VIDEOS.** Every video = a different MECHANIC, SHAPE (grid, bars, blade, cups, blocks,
+lines, tiles, pegs ...), PALETTE, SOUND and THUMBNAIL. Done so far: sim01 ring +1 ball, sim02 ball grows, sim03 ring shrinks (3 circles = enough).
+Concept pool (pick one not used yet, invent more): maze/pipe filling with water; cutting a block/fruit into halves with a cut counter;
+saw blade that gains teeth each rotation; cup shuffle (guess where the ball is, reveal at the end); plinko/pegs with marbles into slots;
+domino/falling blocks chain; tower stacking until it falls; sand/pixels pouring into a shape that fills; bars sorting themselves;
+grid of tiles flipping/colouring in a wave; battle of colour squares taking over a board (territory); clock/hand sweeping and popping blocks;
+elevator of balls through a funnel; magnet pulling shavings; rope/chain cut; bouncing DVD-logo square hitting the corner.
+HOW: for each new concept write a new file `scripts/sim_<name>.py` (numpy+cv2 frames piped to ffmpeg; audio synthesised in numpy; reuse
+`make_satisfying_bounce.py` helpers `blit`, `background`, `note_bank`, `hsv_bgr` by `import`), render, `--finish` to -14 LUFS, LOOK at a
+frame strip (no white-out, readable counter, payoff works), thumbnail by PIL, upload with `--require-thumb`, register category `satisfying-sim`.
+Slots: next free after the last scheduled one in `experiments.csv` (08:00 and 18:00 IST); the horror videos EP33/EP34 and sim01-03 are already
+scheduled until 13 Dec 18:00 IST, so the next free slot is 14 Dec 08:00 IST. Never in the past, never on a taken slot, max 6 uploads/day.
+Never copy a reference video's exact visuals; only the genre idea.
