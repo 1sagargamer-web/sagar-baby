@@ -124,3 +124,8 @@ frame strip (no white-out, readable counter, payoff works), thumbnail by PIL, up
 Slots: next free after the last scheduled one in `experiments.csv` (08:00 and 18:00 IST); the horror videos EP33/EP34 and sim01-03 are already
 scheduled until 13 Dec 18:00 IST, so the next free slot is 14 Dec 08:00 IST. Never in the past, never on a taken slot, max 6 uploads/day.
 Never copy a reference video's exact visuals; only the genre idea.
+
+## SLOT TIMES CHANGED (Sagar, 11 Dec 2026): morning slot = 11:00 IST (05:30Z), evening slot = 18:00 IST (12:30Z, unchanged)
+Everywhere above "08:00 IST (02:30Z)" now means 11:00 IST (05:30Z). Already moved: EP34 = 12 Dec 11:00 IST, EP36 = 13 Dec 11:00 IST.
+Schedule now: EP33 11 Dec 18:00, EP34 12 Dec 11:00, EP35 12 Dec 18:00, EP36 13 Dec 11:00, EP37 13 Dec 18:00 (all IST).
+Next free slot: 14 Dec 11:00 IST (05:30Z). Option A = tomorrow 11:00 IST, option B = today 18:00 IST.
