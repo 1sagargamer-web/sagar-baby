@@ -97,3 +97,10 @@ Ep35 = sim01 (LHJmb8GE-Qw), public 12 Dec 18:00 IST. Whether horror stays the on
 11 Dec 2026 (Sagar): EP33 (5BVmcOUjVlQ) and EP34 (tyuic5_fjC4) were made PRIVATE and unscheduled (`scripts/yt_unschedule.py`),
 replaced by satisfying sims: EP36 sim02 "Ball Grows" (H7uF7PQo7rc, 11 Dec 18:00 IST) and EP37 sim03 "Ring Shrinks"
 (41HhaJHXBUk, 12 Dec 08:00 IST); EP35 sim01 (LHJmb8GE-Qw) stays 12 Dec 18:00 IST. Tool: `scripts/make_satisfying_modes.py`.
+
+## CORRECTION (Sagar, 11 Dec 2026, later): original schedule is RESTORED
+EP33 (5BVmcOUjVlQ) = 11 Dec 18:00 IST and EP34 (tyuic5_fjC4) = 12 Dec 08:00 IST are scheduled again (`scripts/yt_reschedule.py`).
+New videos go AFTER the existing ones. Slots now: EP35 sim01 12 Dec 18:00, EP36 sim02 (H7uF7PQo7rc) 13 Dec 08:00,
+EP37 sim03 (41HhaJHXBUk) 13 Dec 18:00 IST. Next free slot: 14 Dec 08:00 IST. Always check the taken slots first.
+RULE (Sagar): NEVER repeat the same pattern/mechanic in satisfying sims. Used so far: bounce=+1 ball (sim01), ball grows (sim02),
+ring shrinks (sim03). Every new one needs a NEW rule, shape, palette, sound and thumbnail look inside the same premium style.
