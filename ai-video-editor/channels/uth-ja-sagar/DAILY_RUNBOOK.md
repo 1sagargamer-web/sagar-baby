@@ -88,3 +88,9 @@ Horror thumbnails must LOOK like horror: dark, grainy, glowing white eyes, blood
 `night` (night-vision green), `glitch` (dark red/cyan split text). Use a picture with the creature (scene with the glowing eyes).
 Every video uses a DIFFERENT style from the last 4 and different words; keep text in the centre 405 px. LOOK at the thumbnail and
 the crop `crop=405:720:437:0` before uploading. Used: ep28 blood, ep29 eyes, ep30 cctv, ep31 night, ep32 glitch, ep33 blood, ep34 eyes -> next: any, not the same as the previous.
+
+## SATISFYING SIM (Sagar, 11 Dec 2026)
+Sagar chose thumbnail style 9: near-black background, one glowing ball in a ring (frame at ~2 s), hook text only
+("1 BOUNCE" top, "= +1 BALL" bottom, white + gold), outside the ring. Same look for every satisfying video.
+No voice. 40-55 s. A new concept every time (never a copy). Tool: `scripts/make_satisfying_bounce.py`.
+Ep35 = sim01 (LHJmb8GE-Qw), public 12 Dec 18:00 IST. Whether horror stays the only category: waiting for Sagar.
