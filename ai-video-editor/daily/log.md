@@ -146,3 +146,7 @@ Sagar sent q10-q15 and set the NEW WAY (daily/scene-rules.md): scenes/actions fo
 ## 10 Dec (late build, daily trigger did not fire)
 - q12 -> duo14 (ExBecLKH5TE, 11 Dec 18:00 IST), q13 -> duo15 (OOkiypkmWkk, 12 Dec 11:00 IST). Waiting: q14, q15.
 - q13 whisper garbled in 15-18 s, 42-44 s (left uncaptioned); 'andar aao' interjections by gender flips.
+
+## 11 Dec evening build
+- q14 -> duo16 (NFHbpSOGO-U, 12 Dec 18:00 IST), q15 -> duo17 (np4yleB6LLY, 13 Dec 11:00 IST). Queue now EMPTY (0 waiting).
+- q14 speaker uncertainty: 1.0-1.7 'Haan', 6.6-9.6 lines uncaptioned; 'mummy' lines assigned to boy by pitch (~200-290 Hz). q15: 'Kinder Joy' line by boy, 'Chal!' by girl.

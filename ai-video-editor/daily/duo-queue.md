@@ -18,5 +18,5 @@ next day's slots 11:00 IST (05:30Z) and 18:00 IST (12:30Z). Tell Sagar when the 
 | duo-q11 | duo-q11-latiyannn.mp4 | 15 s | done 9 Dec (duo12, IClweSDScX8, 10 Dec 18:00 IST, NEW WAY ghar) |
 | duo-q12 | duo-q12-kavyasharma_365.mp4 | 17 s | done 10 Dec (duo14, ExBecLKH5TE, 11 Dec 18:00 IST, NEW WAY meadow) |
 | duo-q13 | duo-q13-abhi_doings.mp4 | 54 s | done 10 Dec (duo15, OOkiypkmWkk, 12 Dec 11:00 IST, NEW WAY ghar) |
-| duo-q14 | duo-q14-iamshrutidubeyy.mp4 | 30 s | waiting |
-| duo-q15 | duo-q15-nav_yoshita.mp4 | 11 s | waiting |
+| duo-q14 | duo-q14-iamshrutidubeyy.mp4 | 30 s | done 11 Dec (duo16, NFHbpSOGO-U, 12 Dec 18:00 IST, NEW WAY bazaar) |
+| duo-q15 | duo-q15-nav_yoshita.mp4 | 11 s | done 11 Dec (duo17, np4yleB6LLY, 13 Dec 11:00 IST, NEW WAY meadow) |

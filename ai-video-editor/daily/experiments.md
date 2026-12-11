@@ -35,3 +35,5 @@ Next videos: try category 24 for one, 1 (Film & Animation) for another, titles i
 | duo13 | jC0n5cU0eT4 | 11 Dec 11:00 IST | 22 | Devanagari-first title + emoji | long description | 9 tags | T13 purple banner top 'BACCHA BUDHI PARTNER!' | NEW WAY, forest+meadow, 63 s |
 | duo14 | ExBecLKH5TE | 11 Dec 18:00 IST | 22 | Roman title with question + emoji | medium description | 8 tags | T14 yellow banner top 'KITNE PAISE CHAHIYE? 500 RUPAY!' | NEW WAY, meadow (park), 17 s |
 | duo15 | OOkiypkmWkk | 12 Dec 11:00 IST | 24 (Entertainment) | Roman title + emoji | long description with hashtags | 9 tags | T15 red bottom bar 'WIFE KE 50 MISS CALLS!' | NEW WAY, ghar, 54 s |
+| duo16 | NFHbpSOGO-U | 12 Dec 18:00 IST | 22 | Devanagari title + emoji | medium description | 8 tags | T16 pink bottom bar 'MUMMY BOLNE KA MANN!' | NEW WAY, bazaar, 30 s |
+| duo17 | np4yleB6LLY | 13 Dec 11:00 IST | 23 (Comedy) | Roman short title + emoji | SHORT description | only 4 tags | T17 black top bar, yellow text | NEW WAY, meadow, 11 s |
