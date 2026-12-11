@@ -26,3 +26,6 @@ __pycache__/
 
 # Private voice recordings, never commit
 voices/sagar*
+
+# satisfying sim renders (large)
+channels/uth-ja-sagar/projects/sim*/
