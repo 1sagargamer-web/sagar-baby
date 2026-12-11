@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05060d; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Baloo2", "Noto Color Emoji", sans-serif; }
+      #frame { position: absolute; inset: 0; overflow: hidden; background: #05060d; z-index: 0; }
+      .pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+      #shade { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+        background: linear-gradient(180deg, rgba(3,4,10,0.75) 0%, rgba(3,4,10,0) 18%, rgba(3,4,10,0) 58%, rgba(3,4,10,0.88) 82%, rgba(3,4,10,0.95) 100%); }
+      #flash { position: absolute; inset: 0; z-index: 3; background: #b3001b; opacity: 0; pointer-events: none; }
+      #series { position: absolute; top: 96px; left: 0; width: 1080px; text-align: center; z-index: 5; color: rgba(255,255,255,0.7);
+        font-weight: 700; font-size: 30px; letter-spacing: 8px; }
+      .tag { position: absolute; top: 150px; left: 0; width: 1080px; text-align: center; z-index: 5; font-weight: 800; font-size: 32px;
+        letter-spacing: 3px; }
+      .tag::before { content: ""; }
+      .label { position: absolute; top: 1470px; left: 0; width: 1080px; padding: 0 60px; text-align: center; z-index: 5; font-weight: 800;
+        font-size: 56px; letter-spacing: 3px; line-height: 1.15; text-transform: uppercase; text-shadow: 0 3px 14px #000; }
+      @font-face { font-family: "Noto Color Emoji"; src: local("Noto Color Emoji"), local("NotoColorEmoji"); }
+      #watermark { position: absolute; top: 1790px; left: 0; width: 1080px; text-align: center; z-index: 6; }
+      #watermark span { display: inline-block; font-weight: 600; font-size: 28px; color: rgba(255,255,255,0.8);
+        background: rgba(0,0,0,0.42); padding: 2px 20px; border-radius: 30px; }
+      .cap { position: absolute; top: 1600px; left: 0; width: 1080px; padding: 0 70px; text-align: center; z-index: 5;
+        font-weight: 800; font-size: 64px; line-height: 1.25; text-shadow: 0 3px 14px #000; }
+      .cap span { color: rgba(255,255,255,0.3); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="49.95" data-width="1080" data-height="1920">
+      <div id="frame" class="clip" data-start="0" data-duration="49.95" data-track-index="0" data-layout-allow-overlap>
+          <img id="pic-1" class="pic" src="assets/images/scene-01-s34001.png" alt="">
+          <img id="pic-2" class="pic" src="assets/images/scene-02-s34002.png" alt="">
+          <img id="pic-3" class="pic" src="assets/images/scene-03-s34003.png" alt="">
+          <img id="pic-4" class="pic" src="assets/images/scene-04-s34004.png" alt="">
+          <img id="pic-5" class="pic" src="assets/images/scene-05-s34005.png" alt="">
+          <img id="pic-6" class="pic" src="assets/images/scene-06-s34006.png" alt="">
+          <img id="pic-7" class="pic" src="assets/images/scene-07-s34007.png" alt="">
+          <img id="pic-8" class="pic" src="assets/images/scene-08-s34008.png" alt="">
+          <img id="pic-9" class="pic" src="assets/images/scene-09-s34009.png" alt="">
+          <img id="pic-10" class="pic" src="assets/images/scene-10-s34010.png" alt="">
+          <img id="pic-11" class="pic" src="assets/images/scene-11-s34011.png" alt="">
+      </div>
+      <div id="shade" class="clip" data-start="0" data-duration="49.95" data-track-index="11" data-layout-allow-overlap></div>
+      <div id="flash" class="clip" data-start="0" data-duration="49.95" data-track-index="12" data-layout-allow-overlap></div>
+      <div id="series" class="clip" data-start="0" data-duration="49.95" data-track-index="1">UTH JA SAGAR · RAAT KI KATHA</div>
+      <div id="tag-1" class="clip tag" data-start="0.0" data-duration="7.8" data-track-index="9" style="color:#ffcf3a">SHEESHA · RAAT 12:00</div>
+      <div id="label-1" class="clip label" data-start="0.0" data-duration="7.8" data-track-index="10" style="color:#ff9a2e">SHEESHA DER SE HILE TOH?</div>
+      <div id="tag-2" class="clip tag" data-start="7.8" data-duration="3.425" data-track-index="9" style="color:#ffcf3a">NIYAM 1/3 · AANKHEN MAT DEKHO</div>
+      <div id="label-2" class="clip label" data-start="7.8" data-duration="3.425" data-track-index="10" style="color:#ff9a2e">AANKHON MEIN MAT DEKHNA</div>
+      <div id="tag-3" class="clip tag" data-start="11.225" data-duration="3.612" data-track-index="9" style="color:#ffcf3a">NIYAM 1/3 · AANKHEN MAT DEKHO</div>
+      <div id="label-3" class="clip label" data-start="11.225" data-duration="3.612" data-track-index="10" style="color:#ff9a2e">WO PALAK NAHI JHAPKEGA</div>
+      <div id="tag-4" class="clip tag" data-start="14.837" data-duration="5.15" data-track-index="9" style="color:#ffcf3a">NIYAM 2/3 · TEESRA DIKHE</div>
+      <div id="label-4" class="clip label" data-start="14.837" data-duration="5.15" data-track-index="10" style="color:#ff9a2e">NAL CHALA DO</div>
+      <div id="tag-5" class="clip tag" data-start="19.987" data-duration="4.632" data-track-index="9" style="color:#ffcf3a">NIYAM 2/3 · TEESRA DIKHE</div>
+      <div id="label-5" class="clip label" data-start="19.987" data-duration="4.632" data-track-index="10" style="color:#ff9a2e">WO SAANSEN SUN RAHA HAI</div>
+      <div id="tag-6" class="clip tag" data-start="24.619" data-duration="3.31" data-track-index="9" style="color:#ffcf3a">TEESRA NIYAM</div>
+      <div id="label-6" class="clip label" data-start="24.619" data-duration="3.31" data-track-index="10" style="color:#ff9a2e">SABSE ZAROORI NIYAM</div>
+      <div id="tag-7" class="clip tag" data-start="27.929" data-duration="4.07" data-track-index="9" style="color:#ffcf3a">NIYAM 3/3 · SHEESHA DHAKO</div>
+      <div id="label-7" class="clip label" data-start="27.929" data-duration="4.07" data-track-index="10" style="color:#ff9a2e">SHEESHA DHAK DO</div>
+      <div id="tag-8" class="clip tag" data-start="31.999" data-duration="3.699" data-track-index="9" style="color:#ffcf3a">NIYAM 3/3 · SHEESHA DHAKO</div>
+      <div id="label-8" class="clip label" data-start="31.999" data-duration="3.699" data-track-index="10" style="color:#ff9a2e">SHEESHA EK DARWAZA HAI</div>
+      <div id="tag-9" class="clip tag" data-start="35.698" data-duration="3.072" data-track-index="9" style="color:#ffcf3a">SHEESHA · RAAT 12:00</div>
+      <div id="label-9" class="clip label" data-start="35.698" data-duration="3.072" data-track-index="10" style="color:#ff9a2e">TUM SURAKSHIT HO</div>
+      <div id="tag-10" class="clip tag" data-start="38.77" data-duration="5.29" data-track-index="9" style="color:#ffcf3a">SEEKH</div>
+      <div id="label-10" class="clip label" data-start="38.77" data-duration="5.29" data-track-index="10" style="color:#ffcf3a">RUKO. SOCHO. PHIR DEKHO.</div>
+      <div id="tag-11" class="clip tag" data-start="44.06" data-duration="5.89" data-track-index="9" style="color:#ffcf3a">AGLI KATHA JALD</div>
+      <div id="label-11" class="clip label" data-start="44.06" data-duration="5.89" data-track-index="10" style="color:#ff4d5e">COMMENT + FOLLOW</div>
+      <div id="watermark" class="clip" data-start="0" data-duration="49.95" data-track-index="8"><span>Made By Sagar Mishra</span></div>
+      <div id="captions" class="clip" data-start="0" data-duration="49.95" data-track-index="2" data-layout-allow-overlap>
+        <div id="cap-1-1" class="clip cap" data-start="0.0" data-duration="2.104" data-track-index="5"><span id="cap-1-1-w0">रात</span> <span id="cap-1-1-w1">के</span> <span id="cap-1-1-w2">बारह</span> <span id="cap-1-1-w3">बजे...</span> <span id="cap-1-1-w4">अगर</span> <span id="cap-1-1-w5">बाथरूम</span></div>
+        <div id="cap-1-2" class="clip cap" data-start="2.104" data-duration="1.408" data-track-index="5"><span id="cap-1-2-w6">के</span> <span id="cap-1-2-w7">शीशे</span> <span id="cap-1-2-w8">में</span> <span id="cap-1-2-w9">तुम्हारा</span> <span id="cap-1-2-w10">रिफ़्लेक्शन</span></div>
+        <div id="cap-1-3" class="clip cap" data-start="3.512" data-duration="1.517" data-track-index="5"><span id="cap-1-3-w11">तुमसे</span> <span id="cap-1-3-w12">एक</span> <span id="cap-1-3-w13">सेकंड</span> <span id="cap-1-3-w14">देर</span> <span id="cap-1-3-w15">से</span> <span id="cap-1-3-w16">हिले...</span></div>
+        <div id="cap-1-4" class="clip cap" data-start="5.029" data-duration="2.771" data-track-index="5"><span id="cap-1-4-w17">तो</span> <span id="cap-1-4-w18">ये</span> <span id="cap-1-4-w19">तीन</span> <span id="cap-1-4-w20">नियम</span> <span id="cap-1-4-w21">याद</span> <span id="cap-1-4-w22">रखना।</span></div>
+        <div id="cap-2-1" class="clip cap" data-start="7.8" data-duration="2.29" data-track-index="5"><span id="cap-2-1-w0">पहला</span> <span id="cap-2-1-w1">नियम...</span> <span id="cap-2-1-w2">शीशे</span> <span id="cap-2-1-w3">में</span> <span id="cap-2-1-w4">अपनी</span> <span id="cap-2-1-w5">आँखों</span></div>
+        <div id="cap-2-2" class="clip cap" data-start="10.09" data-duration="1.135" data-track-index="5"><span id="cap-2-2-w6">में</span> <span id="cap-2-2-w7">मत</span> <span id="cap-2-2-w8">देखना।</span></div>
+        <div id="cap-3-1" class="clip cap" data-start="11.225" data-duration="2.03" data-track-index="5"><span id="cap-3-1-w0">क्योंकि</span> <span id="cap-3-1-w1">जब</span> <span id="cap-3-1-w2">तुम</span> <span id="cap-3-1-w3">पलक</span> <span id="cap-3-1-w4">झपकोगे...</span> <span id="cap-3-1-w5">तो</span></div>
+        <div id="cap-3-2" class="clip cap" data-start="13.255" data-duration="1.582" data-track-index="5"><span id="cap-3-2-w6">रिफ़्लेक्शन</span> <span id="cap-3-2-w7">नहीं</span> <span id="cap-3-2-w8">झपकेगा।</span></div>
+        <div id="cap-4-1" class="clip cap" data-start="14.837" data-duration="1.83" data-track-index="5"><span id="cap-4-1-w0">दूसरा</span> <span id="cap-4-1-w1">नियम...</span> <span id="cap-4-1-w2">अगर</span> <span id="cap-4-1-w3">शीशे</span> <span id="cap-4-1-w4">में</span> <span id="cap-4-1-w5">कोई</span></div>
+        <div id="cap-4-2" class="clip cap" data-start="16.667" data-duration="1.72" data-track-index="5"><span id="cap-4-2-w6">तीसरा</span> <span id="cap-4-2-w7">दिखे...</span> <span id="cap-4-2-w8">तो</span> <span id="cap-4-2-w9">नल</span> <span id="cap-4-2-w10">चला</span> <span id="cap-4-2-w11">देना</span></div>
+        <div id="cap-4-3" class="clip cap" data-start="18.387" data-duration="1.6" data-track-index="5"><span id="cap-4-3-w12">और</span> <span id="cap-4-3-w13">पीछे</span> <span id="cap-4-3-w14">मत</span> <span id="cap-4-3-w15">पलटना।</span></div>
+        <div id="cap-5-1" class="clip cap" data-start="19.987" data-duration="1.613" data-track-index="5"><span id="cap-5-1-w0">क्योंकि</span> <span id="cap-5-1-w1">बहते</span> <span id="cap-5-1-w2">पानी</span> <span id="cap-5-1-w3">की</span> <span id="cap-5-1-w4">आवाज़</span></div>
+        <div id="cap-5-2" class="clip cap" data-start="21.6" data-duration="1.784" data-track-index="5"><span id="cap-5-2-w5">में...</span> <span id="cap-5-2-w6">उसे</span> <span id="cap-5-2-w7">तुम्हारी</span> <span id="cap-5-2-w8">साँसें</span> <span id="cap-5-2-w9">सुनाई</span></div>
+        <div id="cap-5-3" class="clip cap" data-start="23.384" data-duration="1.235" data-track-index="5"><span id="cap-5-3-w10">नहीं</span> <span id="cap-5-3-w11">देतीं।</span></div>
+        <div id="cap-6-1" class="clip cap" data-start="24.619" data-duration="2.221" data-track-index="5"><span id="cap-6-1-w0">लेकिन</span> <span id="cap-6-1-w1">तीसरा</span> <span id="cap-6-1-w2">नियम...</span> <span id="cap-6-1-w3">सबसे</span> <span id="cap-6-1-w4">ज़्यादा</span></div>
+        <div id="cap-6-2" class="clip cap" data-start="26.84" data-duration="1.089" data-track-index="5"><span id="cap-6-2-w5">ज़रूरी</span> <span id="cap-6-2-w6">है।</span></div>
+        <div id="cap-7-1" class="clip cap" data-start="27.929" data-duration="2.17" data-track-index="5"><span id="cap-7-1-w0">बाहर</span> <span id="cap-7-1-w1">निकलने</span> <span id="cap-7-1-w2">से</span> <span id="cap-7-1-w3">पहले...</span> <span id="cap-7-1-w4">शीशे</span> <span id="cap-7-1-w5">को</span></div>
+        <div id="cap-7-2" class="clip cap" data-start="30.099" data-duration="1.9" data-track-index="5"><span id="cap-7-2-w6">एक</span> <span id="cap-7-2-w7">बार</span> <span id="cap-7-2-w8">हाथ</span> <span id="cap-7-2-w9">से</span> <span id="cap-7-2-w10">ढक</span> <span id="cap-7-2-w11">देना।</span></div>
+        <div id="cap-8-1" class="clip cap" data-start="31.999" data-duration="2.07" data-track-index="5"><span id="cap-8-1-w0">क्योंकि</span> <span id="cap-8-1-w1">खुला</span> <span id="cap-8-1-w2">शीशा...</span> <span id="cap-8-1-w3">रात</span> <span id="cap-8-1-w4">भर</span> <span id="cap-8-1-w5">एक</span></div>
+        <div id="cap-8-2" class="clip cap" data-start="34.069" data-duration="1.629" data-track-index="5"><span id="cap-8-2-w6">दरवाज़ा</span> <span id="cap-8-2-w7">बना</span> <span id="cap-8-2-w8">रहता</span> <span id="cap-8-2-w9">है।</span></div>
+        <div id="cap-9-1" class="clip cap" data-start="35.698" data-duration="1.93" data-track-index="5"><span id="cap-9-1-w0">तीनों</span> <span id="cap-9-1-w1">नियम</span> <span id="cap-9-1-w2">याद</span> <span id="cap-9-1-w3">रखे...</span> <span id="cap-9-1-w4">तो</span> <span id="cap-9-1-w5">तुम</span></div>
+        <div id="cap-9-2" class="clip cap" data-start="37.628" data-duration="1.142" data-track-index="5"><span id="cap-9-2-w6">सुरक्षित</span> <span id="cap-9-2-w7">हो।</span></div>
+        <div id="cap-10-1" class="clip cap" data-start="38.77" data-duration="1.99" data-track-index="5"><span id="cap-10-1-w0">डर</span> <span id="cap-10-1-w1">तब</span> <span id="cap-10-1-w2">जीतता</span> <span id="cap-10-1-w3">है...</span> <span id="cap-10-1-w4">जब</span> <span id="cap-10-1-w5">हम</span></div>
+        <div id="cap-10-2" class="clip cap" data-start="40.76" data-duration="1.84" data-track-index="5"><span id="cap-10-2-w6">बिना</span> <span id="cap-10-2-w7">सोचे</span> <span id="cap-10-2-w8">हर</span> <span id="cap-10-2-w9">चीज़</span> <span id="cap-10-2-w10">में</span> <span id="cap-10-2-w11">घूरकर</span></div>
+        <div id="cap-10-3" class="clip cap" data-start="42.6" data-duration="1.46" data-track-index="5"><span id="cap-10-3-w12">देखने</span> <span id="cap-10-3-w13">लगते</span> <span id="cap-10-3-w14">हैं।</span></div>
+        <div id="cap-11-1" class="clip cap" data-start="44.06" data-duration="1.73" data-track-index="5"><span id="cap-11-1-w0">तुम्हें</span> <span id="cap-11-1-w1">कौन-सा</span> <span id="cap-11-1-w2">नियम</span> <span id="cap-11-1-w3">सबसे</span> <span id="cap-11-1-w4">डरावना</span></div>
+        <div id="cap-11-2" class="clip cap" data-start="45.79" data-duration="2.1" data-track-index="5"><span id="cap-11-2-w5">लगा?</span> <span id="cap-11-2-w6">कमेंट</span> <span id="cap-11-2-w7">में</span> <span id="cap-11-2-w8">लिखो...</span> <span id="cap-11-2-w9">और</span> <span id="cap-11-2-w10">अगली</span></div>
+        <div id="cap-11-3" class="clip cap" data-start="47.89" data-duration="2.06" data-track-index="5"><span id="cap-11-3-w11">कथा</span> <span id="cap-11-3-w12">के</span> <span id="cap-11-3-w13">लिए</span> <span id="cap-11-3-w14">फॉलो</span> <span id="cap-11-3-w15">कर</span> <span id="cap-11-3-w16">लो।</span></div>
+      </div>
+      <audio id="vo-1" class="clip" src="assets/audio/line-01.wav" data-start="0.2" data-duration="7.4" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-2" class="clip" src="assets/audio/line-02.wav" data-start="7.95" data-duration="3.075" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-3" class="clip" src="assets/audio/line-03.wav" data-start="11.375" data-duration="3.262" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-4" class="clip" src="assets/audio/line-04.wav" data-start="14.987" data-duration="4.8" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-5" class="clip" src="assets/audio/line-05.wav" data-start="20.137" data-duration="3.982" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-6" class="clip" src="assets/audio/line-06.wav" data-start="24.769" data-duration="2.96" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-7" class="clip" src="assets/audio/line-07.wav" data-start="28.079" data-duration="3.72" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-8" class="clip" src="assets/audio/line-08.wav" data-start="32.149" data-duration="3.349" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-9" class="clip" src="assets/audio/line-09.wav" data-start="35.848" data-duration="2.722" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-10" class="clip" src="assets/audio/line-10.wav" data-start="38.92" data-duration="4.94" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-11" class="clip" src="assets/audio/line-11.wav" data-start="44.21" data-duration="5.144" data-track-index="3" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/audio/music.wav" data-start="0" data-duration="49.95" data-track-index="6" data-volume="0.45"></audio>
+      <audio id="sfx-1" class="clip" src="assets/audio/sfx-soft-whoosh.wav" data-start="7.45" data-duration="0.9" data-track-index="7" data-volume="0.5"></audio>
+      <audio id="sfx-2" class="clip" src="assets/audio/sfx-riser.wav" data-start="24.769" data-duration="2.2" data-track-index="7" data-volume="0.45"></audio>
+      <audio id="sfx-3" class="clip" src="assets/audio/sfx-riser.wav" data-start="36.72" data-duration="2.2" data-track-index="7" data-volume="0.45"></audio>
+      <audio id="sfx-4" class="clip" src="assets/audio/sfx-soft-bell.wav" data-start="38.97" data-duration="2.54" data-track-index="7" data-volume="0.45"></audio>
+    </div>
+    <script>
+      const D = {"total": 49.95, "pics": [{"id": "pic-1", "start": 0.0, "end": 8.1, "motion": "zoom-in"}, {"id": "pic-2", "start": 7.8, "end": 11.525, "motion": "zoom-in"}, {"id": "pic-3", "start": 11.225, "end": 15.137, "motion": "zoom-out"}, {"id": "pic-4", "start": 14.837, "end": 20.287, "motion": "pan-right"}, {"id": "pic-5", "start": 19.987, "end": 24.919, "motion": "zoom-in"}, {"id": "pic-6", "start": 24.619, "end": 28.229, "motion": "zoom-in"}, {"id": "pic-7", "start": 27.929, "end": 32.299, "motion": "zoom-out"}, {"id": "pic-8", "start": 31.999, "end": 35.998, "motion": "pan-right"}, {"id": "pic-9", "start": 35.698, "end": 39.07, "motion": "zoom-in"}, {"id": "pic-10", "start": 38.77, "end": 44.36, "motion": "pan-left"}, {"id": "pic-11", "start": 44.06, "end": 49.95, "motion": "zoom-out"}], "caps": [{"id": "cap-1-1", "words": [["cap-1-1-w0", 0.2], ["cap-1-1-w1", 0.475], ["cap-1-1-w2", 0.631], ["cap-1-1-w3", 1.044], ["cap-1-1-w4", 1.319], ["cap-1-1-w5", 1.704]], "start": 0.0}, {"id": "cap-1-2", "words": [["cap-1-2-w6", 2.184], ["cap-1-2-w7", 2.331], ["cap-1-2-w8", 2.647], ["cap-1-2-w9", 2.772], ["cap-1-2-w10", 3.088]], "start": 2.104}, {"id": "cap-1-3", "words": [["cap-1-3-w11", 3.592], ["cap-1-3-w12", 3.929], ["cap-1-3-w13", 4.172], ["cap-1-3-w14", 4.556], ["cap-1-3-w15", 4.696], ["cap-1-3-w16", 4.858]], "start": 3.512}, {"id": "cap-1-4", "words": [["cap-1-4-w17", 5.109], ["cap-1-4-w18", 5.584], ["cap-1-4-w19", 5.708], ["cap-1-4-w20", 5.992], ["cap-1-4-w21", 6.23], ["cap-1-4-w22", 6.453]], "start": 5.029}, {"id": "cap-2-1", "words": [["cap-2-1-w0", 7.95], ["cap-2-1-w1", 8.35], ["cap-2-1-w2", 8.63], ["cap-2-1-w3", 9.43], ["cap-2-1-w4", 9.59], ["cap-2-1-w5", 9.83]], "start": 7.8}, {"id": "cap-2-2", "words": [["cap-2-2-w6", 10.17], ["cap-2-2-w7", 10.31], ["cap-2-2-w8", 10.49]], "start": 10.09}, {"id": "cap-3-1", "words": [["cap-3-1-w0", 11.375], ["cap-3-1-w1", 11.779], ["cap-3-1-w2", 11.979], ["cap-3-1-w3", 12.159], ["cap-3-1-w4", 12.555], ["cap-3-1-w5", 13.314]], "start": 11.225}, {"id": "cap-3-2", "words": [["cap-3-2-w6", 13.335], ["cap-3-2-w7", 13.459], ["cap-3-2-w8", 13.827]], "start": 13.255}, {"id": "cap-4-1", "words": [["cap-4-1-w0", 14.987], ["cap-4-1-w1", 15.387], ["cap-4-1-w2", 15.687], ["cap-4-1-w3", 16.067], ["cap-4-1-w4", 16.387], ["cap-4-1-w5", 16.567]], "start": 14.837}, {"id": "cap-4-2", "words": [["cap-4-2-w6", 16.747], ["cap-4-2-w7", 17.087], ["cap-4-2-w8", 17.307], ["cap-4-2-w9", 17.827], ["cap-4-2-w10", 18.047], ["cap-4-2-w11", 18.287]], "start": 16.667}, {"id": "cap-4-3", "words": [["cap-4-3-w12", 18.467], ["cap-4-3-w13", 18.647], ["cap-4-3-w14", 18.887], ["cap-4-3-w15", 19.107]], "start": 18.387}, {"id": "cap-5-1", "words": [["cap-5-1-w0", 20.137], ["cap-5-1-w1", 20.449], ["cap-5-1-w2", 20.809], ["cap-5-1-w3", 21.128], ["cap-5-1-w4", 21.291]], "start": 19.987}, {"id": "cap-5-2", "words": [["cap-5-2-w5", 21.68], ["cap-5-2-w6", 21.961], ["cap-5-2-w7", 22.48], ["cap-5-2-w8", 22.859], ["cap-5-2-w9", 23.162]], "start": 21.6}, {"id": "cap-5-3", "words": [["cap-5-3-w10", 23.464], ["cap-5-3-w11", 23.67]], "start": 23.384}, {"id": "cap-6-1", "words": [["cap-6-1-w0", 24.769], ["cap-6-1-w1", 25.11], ["cap-6-1-w2", 25.612], ["cap-6-1-w3", 25.972], ["cap-6-1-w4", 26.424]], "start": 24.619}, {"id": "cap-6-2", "words": [["cap-6-2-w5", 26.92], ["cap-6-2-w6", 27.334]], "start": 26.84}, {"id": "cap-7-1", "words": [["cap-7-1-w0", 28.079], ["cap-7-1-w1", 28.459], ["cap-7-1-w2", 28.839], ["cap-7-1-w3", 28.999], ["cap-7-1-w4", 29.339], ["cap-7-1-w5", 29.999]], "start": 27.929}, {"id": "cap-7-2", "words": [["cap-7-2-w6", 30.179], ["cap-7-2-w7", 30.399], ["cap-7-2-w8", 30.519], ["cap-7-2-w9", 30.779], ["cap-7-2-w10", 30.899], ["cap-7-2-w11", 31.099]], "start": 30.099}, {"id": "cap-8-1", "words": [["cap-8-1-w0", 32.149], ["cap-8-1-w1", 32.429], ["cap-8-1-w2", 32.729], ["cap-8-1-w3", 33.189], ["cap-8-1-w4", 33.869], ["cap-8-1-w5", 34.029]], "start": 31.999}, {"id": "cap-8-2", "words": [["cap-8-2-w6", 34.149], ["cap-8-2-w7", 34.569], ["cap-8-2-w8", 34.809], ["cap-8-2-w9", 35.089]], "start": 34.069}, {"id": "cap-9-1", "words": [["cap-9-1-w0", 35.848], ["cap-9-1-w1", 36.188], ["cap-9-1-w2", 36.408], ["cap-9-1-w3", 36.628], ["cap-9-1-w4", 37.008], ["cap-9-1-w5", 37.568]], "start": 35.698}, {"id": "cap-9-2", "words": [["cap-9-2-w6", 37.708], ["cap-9-2-w7", 38.268]], "start": 37.628}, {"id": "cap-10-1", "words": [["cap-10-1-w0", 38.92], ["cap-10-1-w1", 39.18], ["cap-10-1-w2", 39.4], ["cap-10-1-w3", 39.88], ["cap-10-1-w4", 40.06], ["cap-10-1-w5", 40.7]], "start": 38.77}, {"id": "cap-10-2", "words": [["cap-10-2-w6", 40.84], ["cap-10-2-w7", 41.1], ["cap-10-2-w8", 41.46], ["cap-10-2-w9", 41.76], ["cap-10-2-w10", 42.0], ["cap-10-2-w11", 42.18]], "start": 40.76}, {"id": "cap-10-3", "words": [["cap-10-3-w12", 42.68], ["cap-10-3-w13", 43.02], ["cap-10-3-w14", 43.32]], "start": 42.6}, {"id": "cap-11-1", "words": [["cap-11-1-w0", 44.21], ["cap-11-1-w1", 44.49], ["cap-11-1-w2", 44.87], ["cap-11-1-w3", 45.13], ["cap-11-1-w4", 45.43]], "start": 44.06}, {"id": "cap-11-2", "words": [["cap-11-2-w5", 45.87], ["cap-11-2-w6", 46.53], ["cap-11-2-w7", 47.01], ["cap-11-2-w8", 47.13], ["cap-11-2-w9", 47.37], ["cap-11-2-w10", 47.75]], "start": 45.79}, {"id": "cap-11-3", "words": [["cap-11-3-w11", 47.97], ["cap-11-3-w12", 48.21], ["cap-11-3-w13", 48.41], ["cap-11-3-w14", 48.53], ["cap-11-3-w15", 48.79], ["cap-11-3-w16", 48.97]], "start": 47.89}], "scares": [{"id": "pic-5", "at": 20.137}, {"id": "pic-8", "at": 32.149}]};
+      const tl = gsap.timeline({ paused: true });
+      D.pics.forEach((p, i) => {
+        const el = "#" + p.id, d = p.end - p.start;
+        tl.set(el, { zIndex: i + 1 }, 0);
+        tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: i ? 0.25 : 0.01, ease: "none" }, p.start);
+        const m = {
+          "zoom-in": [{ scale: 1.0, x: 0 }, { scale: 1.18, x: 0 }],
+          "zoom-out": [{ scale: 1.18, x: 0 }, { scale: 1.0, x: 0 }],
+          "pan-left": [{ scale: 1.12, x: 30 }, { scale: 1.12, x: -30 }],
+          "pan-right": [{ scale: 1.12, x: -30 }, { scale: 1.12, x: 30 }],
+        }[p.motion] || [{ scale: 1.0, x: 0 }, { scale: 1.12, x: 0 }];
+        tl.fromTo(el, m[0], { ...m[1], duration: d, ease: "none" }, p.start);
+        if (i < D.pics.length - 1) tl.set(el, { opacity: 0 }, p.end);
+      });
+      // jump scare: quick punch-in and a red flash
+      D.scares.forEach((s) => {
+        tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, s.at);
+        tl.fromTo("#" + s.id, { scale: 1.35 }, { scale: 1.1, duration: 0.5, ease: "power3.out", immediateRender: false }, s.at);
+      });
+      document.querySelectorAll(".tag, .label").forEach((el) => {
+        const st = parseFloat(el.dataset.start), du = parseFloat(el.dataset.duration);
+        tl.fromTo(el, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, st);
+      });
+      D.caps.forEach((c) => {
+        tl.fromTo("#" + c.id, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power2.out" }, c.start);
+        c.words.forEach(([id, t], k) => {
+          tl.set("#" + id, { color: "#ffcf3a" }, t);
+          const next = c.words[k + 1];
+          if (next) tl.set("#" + id, { color: "#ffffff" }, next[1]);
+        });
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

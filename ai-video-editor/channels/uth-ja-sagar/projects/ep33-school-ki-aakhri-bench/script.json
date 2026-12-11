@@ -1,0 +1,111 @@
+{
+ "title": "ep33-school-ki-aakhri-bench",
+ "layout": "horror",
+ "series": "UTH JA SAGAR · RAAT KI KATHA",
+ "music": {
+  "volume": 0.45,
+  "seed": 33
+ },
+ "watermark": "Made By Sagar Mishra",
+ "allow_clone": true,
+ "lines": [
+  {
+   "hi": "शाम के सात बजे... अगर तुम्हें अपने स्कूल की क्लास में अकेले एक बच्चा बैठा दिखे... तो ये तीन नियम याद रखना।",
+   "how": "dheere, daravna, rahasya",
+   "prompt": "an empty dark school classroom at dusk with rows of desks and one child silhouette on the last bench, purple light",
+   "seed": 33001,
+   "tag": "SCHOOL · SHAAM 7:00",
+   "label": "KLASS MEIN AKELA BACHCHA?"
+  },
+  {
+   "hi": "पहला नियम... उससे उसका नाम मत पूछना।",
+   "how": "dheema, sakht",
+   "prompt": "close-up of an old wooden school desk with carved scratches in a dark classroom, purple glow, no people",
+   "seed": 33002,
+   "tag": "NIYAM 1/3 · NAAM MAT PUCHO",
+   "label": "NAAM MAT PUCHNA",
+   "motion": "zoom-in"
+  },
+  {
+   "hi": "क्योंकि जो नाम वो बताएगा... वो सालों पहले रजिस्टर से मिटा दिया गया था।",
+   "how": "dheere, hairani",
+   "prompt": "an old school attendance register open on a dark desk with a name scratched out, purple light, no people",
+   "seed": 33003,
+   "tag": "NIYAM 1/3 · NAAM MAT PUCHO",
+   "label": "NAAM MITA DIYA GAYA"
+  },
+  {
+   "hi": "दूसरा नियम... अगर घंटी बजे और छुट्टी न हुई हो... तो अपनी जगह से उठना मत।",
+   "how": "dheere, sakht",
+   "prompt": "a young person with short black hair in a white t-shirt sitting at a school desk seen from behind in a dark classroom",
+   "seed": 33004,
+   "tag": "NIYAM 2/3 · GHANTI BAJE",
+   "label": "JAGAH SE MAT UTHNA"
+  },
+  {
+   "hi": "क्योंकि वो घंटी... उसे बुलाने के लिए बजती है, जो अभी तक घर नहीं गया।",
+   "how": "dheema, darr",
+   "prompt": "a tall black shadow figure with two glowing white eyes standing at the blackboard of a dark classroom, purple light, scary, no blood",
+   "seed": 33005,
+   "tag": "NIYAM 2/3 · GHANTI BAJE",
+   "label": "WO BLACKBOARD PAR HAI",
+   "scare": true
+  },
+  {
+   "hi": "लेकिन तीसरा नियम... सबसे ज़्यादा ज़रूरी है।",
+   "how": "teaser, thoda ruk ke",
+   "prompt": "close-up of wide scared eyes of a person lit by cold blue light, dark background",
+   "seed": 33006,
+   "tag": "TEESRA NIYAM",
+   "label": "SABSE ZAROORI NIYAM",
+   "motion": "zoom-in",
+   "pause_before": 0.3,
+   "sfx": "riser"
+  },
+  {
+   "hi": "अगर कोई तुम्हें आख़िरी बेंच पर बुलाए... तो वहाँ जाकर उसके बगल में मत बैठना।",
+   "how": "dheere, saaf",
+   "prompt": "the last bench of a dark school classroom with a faint light, no people",
+   "seed": 33007,
+   "tag": "NIYAM 3/3 · AAKHRI BENCH",
+   "label": "BAGAL MEIN MAT BAITHNA"
+  },
+  {
+   "hi": "क्योंकि वहाँ बैठने वाला... फिर कभी अपनी पुरानी जगह नहीं लौटता।",
+   "how": "dheema, darr",
+   "prompt": "a dark classroom last bench with a tall silhouette with two glowing white eyes sitting alone, no blood, no gore",
+   "seed": 33008,
+   "tag": "NIYAM 3/3 · AAKHRI BENCH",
+   "label": "BENCH PAR KOI HAI",
+   "scare": true
+  },
+  {
+   "hi": "तीनों नियम याद रखे... तो तुम सुरक्षित हो।",
+   "how": "raahat, dheere",
+   "prompt": "a young person with short black hair in a white t-shirt walking out of a warm lit school gate in the evening breathing out in relief, soft yellow light",
+   "seed": 33009,
+   "tag": "SCHOOL · SHAAM 7:00",
+   "label": "TUM SURAKSHIT HO"
+  },
+  {
+   "hi": "डर तब जीतता है... जब हम हर बुलावे पर बिना सोचे हाँ कह देते हैं।",
+   "how": "seekh, dheere, dil se",
+   "prompt": "a single lit candle in a dark hallway, soft warm light",
+   "seed": 33010,
+   "tag": "SEEKH",
+   "label": "RUKO. SOCHO. PHIR HAAN.",
+   "seekh": true,
+   "label_color": "#ffcf3a"
+  },
+  {
+   "hi": "तुम्हें कौन-सा नियम सबसे डरावना लगा? कमेंट में लिखो... और अगली कथा के लिए फॉलो कर लो।",
+   "how": "emotional, dheere",
+   "prompt": "a school classroom door closing with a red glow, dark navy",
+   "seed": 33011,
+   "tag": "AGLI KATHA JALD",
+   "label": "COMMENT + FOLLOW",
+   "cta": true,
+   "label_color": "#ff4d5e"
+  }
+ ]
+}

@@ -87,4 +87,4 @@ Horror thumbnails must LOOK like horror: dark, grainy, glowing white eyes, blood
 (NOT make_thumb_story.py). Styles: `blood` (red, dripping text), `eyes` (extreme eye close-up), `cctv` (REC 03:00 AM),
 `night` (night-vision green), `glitch` (dark red/cyan split text). Use a picture with the creature (scene with the glowing eyes).
 Every video uses a DIFFERENT style from the last 4 and different words; keep text in the centre 405 px. LOOK at the thumbnail and
-the crop `crop=405:720:437:0` before uploading. Used: ep28 blood, ep29 eyes, ep30 cctv, ep31 night, ep32 glitch -> next: any, not the same as the previous.
+the crop `crop=405:720:437:0` before uploading. Used: ep28 blood, ep29 eyes, ep30 cctv, ep31 night, ep32 glitch, ep33 blood, ep34 eyes -> next: any, not the same as the previous.

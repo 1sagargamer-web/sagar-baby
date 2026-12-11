@@ -185,3 +185,8 @@ Already made (do not repeat these topics):
 - Ep31 "Hospital Mein Raat 2 Baje" (53.9 s, -14.0 LUFS): CY4M7j_E29U, public 10 Dec 18:00 IST. Ep32 "Raat 2 Baje Anjaan Message" (51.5 s, -14.0 LUFS): jvjovMfNarU, public 11 Dec 08:00 IST. Thumbnails ok, clone voice, synthetic.
 - Quota est: research ~1,250 + 2 x 1,650 = ~4,550.
 - Not heard: clone voice and drone music only measured.
+
+## 2026-12-11 Run 1 + Run 2 (done together in the morning)
+- Numbers: Ep28 lift 705 views, Ep29 hostel 988, Ep31 hospital 592 (public ~12 h), Ep30 train 180; Ep32 public 08:00 today. Horror niyam still far above every other category.
+- Ep33 "School Ki Aakhri Bench" (51.7 s, -14.0 LUFS): 5BVmcOUjVlQ, public 11 Dec 18:00 IST, thumbnail style blood. Ep34 "Sheeshe Mein Koi Hai?" (50.0 s, -14.0 LUFS): tyuic5_fjC4, public 12 Dec 08:00 IST, thumbnail style eyes. Clone voice, synthetic.
+- Quota est: research ~1,250 + 2 x 1,650 = ~4,550. Voice and drone music only measured, not heard.
