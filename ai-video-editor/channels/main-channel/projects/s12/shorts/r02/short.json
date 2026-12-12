@@ -1,16 +1,63 @@
 {
- "name": "s12-r02-flirting-kar-raha-tha-v1",
+ "name": "s12-r02-flirting-kar-raha-tha-v2",
  "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
  "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
- "t0": 38.0, "dur": 22.0,
- "face_crop": [0, 0, 1458, 1080], "face_h": 700,
- "game_crop": [681, 40, 558, 860], "game_fit": "blur", "game_eq": "",
- "voice_gain_db": 24, "game_db": -6,
- "punch": [41.0, 47.0, 53.0, 56.5],
- "bursts": [[56.6, "1f602"]],
+ "t0": 38.0,
+ "dur": 22.0,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  681,
+  40,
+  558,
+  860
+ ],
+ "game_fit": "blur",
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "game_db": 1,
+ "punch": [
+  41.0,
+  47.0,
+  53.0,
+  56.5
+ ],
+ "bursts": [
+  [
+   56.6,
+   "1f602"
+  ]
+ ],
  "cap_style": "carry",
- "caps": [[40.7, 42.4, "tune kuch nahi kiya", "white"], [53.0, 54.6, "bahut down tha", "yellow"], [56.5, 57.8, "kya?!", "cyan"]],
+ "caps": [
+  [
+   40.7,
+   42.4,
+   "tune kuch nahi kiya",
+   "white"
+  ],
+  [
+   53.0,
+   54.6,
+   "bahut down tha",
+   "yellow"
+  ],
+  [
+   56.5,
+   57.8,
+   "kya?!",
+   "cyan"
+  ]
+ ],
  "hook": "FLIRTING KAR RHA THA 😂",
- "end_l1": "AUR REELS 👇", "end_l2": "CHANNEL PE JAKE DEKHO",
- "channel": "THE REAL SAGAR", "speed": 1.0
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "duck_ratio": 2
 }

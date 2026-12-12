@@ -90,7 +90,7 @@ def build_base(S, folder):
         f"[0:a]highpass=f=90,afftdn=nf=-28,volume={S.get('voice_gain_db', 28)}dB,"
         f"acompressor=threshold=-20dB:ratio=3:attack=5:release=150,alimiter=limit=0.9,aresample=48000,asplit=2[vo][vo2];"
         f"[1:a]volume={S.get('game_db', -9)}dB,aresample=48000[gm];"
-        f"[gm][vo2]sidechaincompress=threshold=0.02:ratio=6:attack=10:release=250[gd];"
+        f"[gm][vo2]sidechaincompress=threshold=0.02:ratio={S.get('duck_ratio', 6)}:attack=10:release=250[gd];"
         f"[vo][gd]amix=inputs=2:normalize=0,atempo={speed},afade=t=out:st={out_dur - 0.3}:d=0.3[a]"
     )
     out = folder / "base.mkv"
