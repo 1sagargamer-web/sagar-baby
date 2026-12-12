@@ -95,8 +95,11 @@ def build_base(S, folder):
         f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{FH}:fps=30,setsar=1[f];"
         + gpart +
         f"[f][g]vstack=inputs=2:shortest=1,setpts=PTS/{speed},fps=30,format=yuv420p[v];"
-        f"[0:a]highpass=f=90,afftdn=nf=-28,volume={S.get('voice_gain_db', 28)}dB,"
-        f"acompressor=threshold=-20dB:ratio=3:attack=5:release=150,alimiter=limit=0.9,aresample=48000,asplit=3[vo][vo2][vo3];"
+        + (f"[0:a]highpass=f=80,equalizer=f=300:t=q:w=1:g=-3,equalizer=f=3200:t=q:w=0.9:g=5,equalizer=f=7500:t=h:w=0.7:g=4,"
+         f"volume={S.get('voice_gain_db', 8)}dB,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=200,alimiter=limit=0.9,aresample=48000,asplit=3[vo][vo2][vo3];"
+         if S.get("voice_eq") == "clear" else
+         f"[0:a]highpass=f=90,afftdn=nf=-28,volume={S.get('voice_gain_db', 28)}dB,"
+         f"acompressor=threshold=-20dB:ratio=3:attack=5:release=150,alimiter=limit=0.9,aresample=48000,asplit=3[vo][vo2][vo3];") +
         f"[1:a]volume={S.get('game_db', -9)}dB,aresample=48000[gm];"
         f"[gm][vo2]sidechaincompress=threshold=0.02:ratio={S.get('duck_ratio', 6)}:attack=10:release=250[gd];"
         + (f"[2:a]atrim=0:{round(out_dur - (re_rel - t0), 2)},asetpts=PTS-STARTPTS,volume={S.get('music_db', -17)}dB,"

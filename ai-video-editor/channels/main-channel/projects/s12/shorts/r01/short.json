@@ -1,5 +1,5 @@
 {
- "name": "s12-r01-lo-ban-gayi-girlfriend-v2",
+ "name": "s12-r01-lo-ban-gayi-girlfriend-v3",
  "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
  "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
  "t0": 3.0,
@@ -22,11 +22,7 @@
  "voice_gain_db": 8,
  "game_db": 1,
  "duck_ratio": 2,
- "punch": [
-  10.22,
-  14.98,
-  20.74
- ],
+ "punch": [],
  "bursts": [
   [
    21.0,
@@ -69,6 +65,6 @@
  "reel_end": 32.75,
  "music": "projects/s12/funny-music.wav",
  "music_db": -17,
- "face_cut": true,
- "bg_blur": 7
+ "face_cut": false,
+ "voice_eq": "clear"
 }
