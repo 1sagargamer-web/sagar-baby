@@ -1,0 +1,87 @@
+{
+ "name": "s12-r07-pakistan-tour-part1-v1",
+ "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
+ "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
+ "t0": 213.45,
+ "dur": 59.05,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  681,
+  40,
+  558,
+  860
+ ],
+ "game_fit": "blur",
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [
+  227.2,
+  251.46,
+  258.9,
+  263.62,
+  267.54
+ ],
+ "bursts": [
+  [
+   259.45,
+   "1f602"
+  ],
+  [
+   229.45,
+   "1f602"
+  ]
+ ],
+ "cap_style": "carry",
+ "caps": [
+  [
+   227.2,
+   229.0,
+   "the real show",
+   "white"
+  ],
+  [
+   251.46,
+   253.02,
+   "what is this?",
+   "yellow"
+  ],
+  [
+   258.9,
+   260.88,
+   "if you get selected",
+   "cyan"
+  ],
+  [
+   263.62,
+   265.82,
+   "if you get selected",
+   "purple"
+  ],
+  [
+   267.54,
+   268.86,
+   "someone tell me",
+   "white"
+  ]
+ ],
+ "hook": "YE KYA HO RAHA HAI?! 😳 (PART 1)",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ]
+}

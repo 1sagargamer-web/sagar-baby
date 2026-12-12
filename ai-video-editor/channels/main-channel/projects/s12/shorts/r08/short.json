@@ -1,0 +1,78 @@
+{
+ "name": "s12-r08-pakistan-tour-part2-v1",
+ "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
+ "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
+ "t0": 272.5,
+ "dur": 38.11,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  681,
+  40,
+  558,
+  860
+ ],
+ "game_fit": "blur",
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [
+  284.23,
+  291.5,
+  298.87,
+  302.81,
+  307.5
+ ],
+ "bursts": [
+  [
+   307.5,
+   "1f602"
+  ],
+  [
+   291.5,
+   "1f631"
+  ]
+ ],
+ "cap_style": "carry",
+ "caps": [
+  [
+   284.23,
+   286.43,
+   "The judge himself",
+   "white"
+  ],
+  [
+   298.87,
+   301.07,
+   "You're so ugly",
+   "yellow"
+  ],
+  [
+   302.81,
+   303.91,
+   "You're calling her beautiful?",
+   "cyan"
+  ]
+ ],
+ "hook": "ISKE BAAD KYA HUA?! 😱 (PART 2)",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ],
+ "reel_end": 308.0,
+ "music": "projects/s12/funny-music.wav",
+ "music_db": -17
+}

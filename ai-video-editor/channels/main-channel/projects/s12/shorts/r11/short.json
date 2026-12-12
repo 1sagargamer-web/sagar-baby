@@ -1,0 +1,74 @@
+{
+ "name": "s12-r11-reels-ka-dhamaka-part1-v1",
+ "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
+ "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
+ "t0": 470.2,
+ "dur": 36.3,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  681,
+  40,
+  558,
+  860
+ ],
+ "game_fit": "blur",
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [
+  482.3,
+  486.7,
+  492.7,
+  502.07
+ ],
+ "bursts": [
+  [
+   482.2,
+   "1f602"
+  ],
+  [
+   492.7,
+   "1f631"
+  ]
+ ],
+ "cap_style": "carry",
+ "caps": [
+  [
+   482.3,
+   483.8,
+   "who made all this",
+   "white"
+  ],
+  [
+   486.7,
+   488.9,
+   "this is wrong",
+   "yellow"
+  ],
+  [
+   502.07,
+   503.15,
+   "What is he saying?",
+   "cyan"
+  ]
+ ],
+ "hook": "ITNI REELS EK SAATH?! 😂 (PART 1)",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ]
+}

@@ -1,9 +1,9 @@
 {
- "name": "s12-r02-flirting-kar-raha-tha-v2",
+ "name": "s12-r02-flirting-kar-raha-tha-v1",
  "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
  "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
- "t0": 38.0,
- "dur": 22.0,
+ "t0": 37.7,
+ "dur": 24.5,
  "face_crop": [
   0,
   0,
@@ -21,37 +21,25 @@
  "game_eq": "",
  "voice_gain_db": 8,
  "game_db": 1,
+ "duck_ratio": 2,
  "punch": [
-  41.0,
-  47.0,
-  53.0,
-  56.5
+  45.7,
+  52.48,
+  57.2
  ],
  "bursts": [
   [
-   56.6,
+   51.2,
    "1f602"
   ]
  ],
  "cap_style": "carry",
  "caps": [
   [
-   40.7,
-   42.4,
-   "tune kuch nahi kiya",
+   52.48,
+   53.24,
+   "of a woman",
    "white"
-  ],
-  [
-   53.0,
-   54.6,
-   "bahut down tha",
-   "yellow"
-  ],
-  [
-   56.5,
-   57.8,
-   "kya?!",
-   "cyan"
   ]
  ],
  "hook": "FLIRTING KAR RHA THA 😂",
@@ -59,5 +47,14 @@
  "end_l2": "CHANNEL PE JAKE DEKHO",
  "channel": "THE REAL SAGAR",
  "speed": 1.0,
- "duck_ratio": 2
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ],
+ "reel_end": 60.0,
+ "music": "projects/s12/funny-music.wav",
+ "music_db": -17
 }

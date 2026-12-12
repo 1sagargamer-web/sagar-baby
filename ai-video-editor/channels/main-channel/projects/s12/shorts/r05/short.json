@@ -1,0 +1,59 @@
+{
+ "name": "s12-r05-laakho-me-ek-v1",
+ "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
+ "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
+ "t0": 143.2,
+ "dur": 20.5,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  681,
+  40,
+  558,
+  860
+ ],
+ "game_fit": "blur",
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [
+  154.38,
+  158.7
+ ],
+ "bursts": [
+  [
+   154.7,
+   "1f602"
+  ]
+ ],
+ "cap_style": "carry",
+ "caps": [
+  [
+   154.38,
+   156.16,
+   "you were a winner",
+   "white"
+  ]
+ ],
+ "hook": "LAAKHO ME EK! 😎",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ],
+ "reel_end": 161.5,
+ "music": "projects/s12/funny-music.wav",
+ "music_db": -17
+}

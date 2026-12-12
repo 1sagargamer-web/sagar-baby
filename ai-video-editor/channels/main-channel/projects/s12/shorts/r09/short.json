@@ -1,0 +1,71 @@
+{
+ "name": "s12-r09-gaadi-wali-reel-v1",
+ "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
+ "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
+ "t0": 324.7,
+ "dur": 42.98,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  681,
+  40,
+  558,
+  860
+ ],
+ "game_fit": "blur",
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [
+  341.7,
+  346.24,
+  359.74,
+  363.7
+ ],
+ "bursts": [
+  [
+   360.2,
+   "1f602"
+  ],
+  [
+   346.7,
+   "1f923"
+  ]
+ ],
+ "cap_style": "carry",
+ "caps": [
+  [
+   346.24,
+   346.96,
+   "I forgot after listening",
+   "white"
+  ],
+  [
+   359.74,
+   361.76,
+   "He's indirectly abusing",
+   "yellow"
+  ]
+ ],
+ "hook": "GAADI ME YE KYA?! 😂",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ],
+ "reel_end": 364.75,
+ "music": "projects/s12/funny-music.wav",
+ "music_db": -17
+}

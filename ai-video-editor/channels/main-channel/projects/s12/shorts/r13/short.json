@@ -1,0 +1,77 @@
+{
+ "name": "s12-r13-hasti-hui-ladki-v1",
+ "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
+ "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
+ "t0": 574.2,
+ "dur": 35.75,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  681,
+  40,
+  558,
+  860
+ ],
+ "game_fit": "blur",
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [
+  585.16,
+  589.48,
+  600.5,
+  606.2
+ ],
+ "bursts": [
+  [
+   586.7,
+   "1f602"
+  ],
+  [
+   606.2,
+   "1f923"
+  ]
+ ],
+ "cap_style": "carry",
+ "caps": [
+  [
+   585.16,
+   587.04,
+   "What have you seen",
+   "white"
+  ],
+  [
+   589.48,
+   590.1,
+   "want to see in Modi",
+   "yellow"
+  ],
+  [
+   600.5,
+   602.12,
+   "What is this?",
+   "cyan"
+  ]
+ ],
+ "hook": "HASI NAHI ROK PAYA 😂",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ],
+ "reel_end": 607.75,
+ "music": "projects/s12/funny-music.wav",
+ "music_db": -17
+}

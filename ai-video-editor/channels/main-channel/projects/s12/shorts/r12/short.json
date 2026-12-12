@@ -1,0 +1,91 @@
+{
+ "name": "s12-r12-reels-ka-dhamaka-part2-v1",
+ "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
+ "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
+ "t0": 506.5,
+ "dur": 62.02,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  681,
+  40,
+  558,
+  860
+ ],
+ "game_fit": "blur",
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [
+  515.77,
+  528.52,
+  533.82,
+  539.27,
+  549.5,
+  554.31
+ ],
+ "bursts": [
+  [
+   549.5,
+   "1f602"
+  ],
+  [
+   529.0,
+   "1f631"
+  ]
+ ],
+ "cap_style": "carry",
+ "caps": [
+  [
+   515.77,
+   516.69,
+   "2 minutes",
+   "white"
+  ],
+  [
+   528.52,
+   530.72,
+   "Look at Dadi ji",
+   "yellow"
+  ],
+  [
+   533.82,
+   536.02,
+   "This is content",
+   "cyan"
+  ],
+  [
+   539.27,
+   541.38,
+   "She is bhabhi",
+   "purple"
+  ],
+  [
+   554.31,
+   556.17,
+   "Can you see where",
+   "white"
+  ]
+ ],
+ "hook": "AB AAGE DEKHO! 😱 (PART 2)",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ],
+ "reel_end": 565.5,
+ "music": "projects/s12/funny-music.wav",
+ "music_db": -17
+}

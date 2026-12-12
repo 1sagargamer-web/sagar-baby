@@ -1,0 +1,70 @@
+{
+ "name": "s12-r03-aura-minus-999-v1",
+ "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
+ "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
+ "t0": 67.2,
+ "dur": 25.0,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  681,
+  40,
+  558,
+  860
+ ],
+ "game_fit": "blur",
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [
+  70.4,
+  77.7,
+  84.64
+ ],
+ "bursts": [
+  [
+   87.7,
+   "1f602"
+  ],
+  [
+   77.7,
+   "1f631"
+  ]
+ ],
+ "cap_style": "carry",
+ "caps": [
+  [
+   70.4,
+   71.26,
+   "didn't you come?",
+   "white"
+  ],
+  [
+   84.64,
+   86.84,
+   "I can't stand it",
+   "yellow"
+  ]
+ ],
+ "hook": "AURA -999?! ☠️",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ],
+ "reel_end": 90.0,
+ "music": "projects/s12/funny-music.wav",
+ "music_db": -17
+}

@@ -75,8 +75,10 @@ def build_base(S, folder):
     z = zoom_expr(S.get("punch", []), t0)
     eq = S.get("game_eq", "")
     gfilter = f"crop={gw}:{gh}:{gx}:{gy},scale={W}:{GH}:flags=lanczos" + (f",eq={eq}" if eq else "")
+    re_rel = S.get("reel_end")  # absolute time the reel stops playing: bottom panel freezes on its last frame afterwards
+    freeze = (f",trim=duration={round(re_rel - t0, 2)},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={round(dur - (re_rel - t0) + 1, 2)}" if re_rel else "")
     if S.get("game_fit") == "blur":  # whole reel visible, blurred copy fills the sides (reaction-to-reels videos)
-        gpart = (f"[1:v]crop={gw}:{gh}:{gx}:{gy},fps=30,setsar=1,split=2[g1][g2];"
+        gpart = (f"[1:v]crop={gw}:{gh}:{gx}:{gy},fps=30,setsar=1{freeze},split=2[g1][g2];"
                  f"[g1]scale={W}:{GH}:force_original_aspect_ratio=increase,crop={W}:{GH},boxblur=28:4,eq=brightness=-0.25[gb];"
                  f"[g2]scale=-2:{GH}:flags=lanczos" + (f",eq={eq}" if eq else "") + "[gf];"
                  "[gb][gf]overlay=(W-w)/2:0,setsar=1[g];")
@@ -86,17 +88,39 @@ def build_base(S, folder):
         f"[0:v]crop={fw}:{fh}:{fx}:{fy},scale={fw * 2}:{fh * 2}:flags=bicubic,"
         f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{FH}:fps=30,setsar=1[f];"
         + gpart +
-        f"[f][g]vstack=inputs=2,setpts=PTS/{speed},fps=30,format=yuv420p[v];"
+        f"[f][g]vstack=inputs=2:shortest=1,setpts=PTS/{speed},fps=30,format=yuv420p[v];"
         f"[0:a]highpass=f=90,afftdn=nf=-28,volume={S.get('voice_gain_db', 28)}dB,"
-        f"acompressor=threshold=-20dB:ratio=3:attack=5:release=150,alimiter=limit=0.9,aresample=48000,asplit=2[vo][vo2];"
+        f"acompressor=threshold=-20dB:ratio=3:attack=5:release=150,alimiter=limit=0.9,aresample=48000,asplit=3[vo][vo2][vo3];"
         f"[1:a]volume={S.get('game_db', -9)}dB,aresample=48000[gm];"
         f"[gm][vo2]sidechaincompress=threshold=0.02:ratio={S.get('duck_ratio', 6)}:attack=10:release=250[gd];"
-        f"[vo][gd]amix=inputs=2:normalize=0,atempo={speed},afade=t=out:st={out_dur - 0.3}:d=0.3[a]"
+        + (f"[2:a]atrim=0:{round(out_dur - (re_rel - t0), 2)},asetpts=PTS-STARTPTS,volume={S.get('music_db', -17)}dB,"
+           f"afade=t=in:d=0.5,afade=t=out:st={round(out_dur - (re_rel - t0) - 0.5, 2)}:d=0.5,"
+           f"adelay={int((re_rel - t0) * 1000)}|{int((re_rel - t0) * 1000)},aresample=48000,aformat=channel_layouts=stereo[mu0];"
+           f"[mu0][vo3]sidechaincompress=threshold=0.02:ratio=3:attack=10:release=300[mu];"
+           f"[vo][gd][mu]amix=inputs=3:normalize=0,atempo={speed},afade=t=out:st={out_dur - 0.3}:d=0.3[a]"
+           if S.get("music") and re_rel else
+           f"[vo][gd]amix=inputs=2:normalize=0,atempo={speed},afade=t=out:st={out_dur - 0.3}:d=0.3[a]")
     )
     out = folder / "base.mkv"
+    music_in = ["-stream_loop", "-1", "-i", str(CH / S["music"])] if S.get("music") and re_rel else []
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(t0), "-t", str(dur), "-i", str(CH / S["face"]),
-         "-ss", str(t0), "-t", str(dur), "-i", str(CH / S["game"]), "-filter_complex", fc,
+         "-ss", str(t0), "-t", str(dur), "-i", str(CH / S["game"]), *music_in, "-filter_complex", fc,
          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-c:a", "pcm_s16le", str(out)])
+    return out
+
+
+def append_laugh(S, base, folder):
+    """content -> laugh clip (blurred fill behind the letterboxed clip) -> END s hold for the subscribe end card."""
+    lg = CH / S["laugh"]
+    band = S.get("laugh_band", [1080, 1046, 0, 258])
+    out = folder / "base_ext.mkv"
+    fc = (f"[1:v]fps=30,setsar=1,format=yuv420p,split=2[a][b];"
+          f"[a]crop={band[0]}:{band[1]}:{band[2]}:{band[3]},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:6,eq=brightness=-0.3[bg];"
+          f"[b]crop={band[0]}:{band[1]}:{band[2]}:{band[3]}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,tpad=stop_mode=clone:stop_duration={END}[lv];"
+          f"[1:a]loudnorm=I=-17:TP=-3,aresample=48000,aformat=channel_layouts=stereo,apad=pad_dur={END}[la];"
+          f"[0:v][0:a][lv][la]concat=n=2:v=1:a=1[v][a]")
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(base), "-i", str(lg), "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
+         "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-c:a", "pcm_s16le", str(out)])
     return out
 
 
@@ -128,6 +152,12 @@ def main():
     speed = S.get("speed", 1.0)
     dur = round(S["dur"] / speed, 2)  # output length
     base = build_base(S, folder)
+    if S.get("laugh"):
+        base = append_laugh(S, base, folder)
+        lp = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(CH / S["laugh"])],
+                            capture_output=True, text=True).stdout.strip()
+        dur = round(dur + float(lp) + END, 2)  # overlay (and end card at the very end) now covers content + laugh + hold
+        S["_content"] = round(S["dur"] / speed, 2)
 
     caps_html, caps = caption_html(S["caps"], t0, speed)
     bursts = [[round((t - t0) / speed, 2), e] for t, e in S.get("bursts", [])]

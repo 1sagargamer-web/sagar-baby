@@ -69,3 +69,12 @@ projects/s11/shorts/*/*.png
 projects/s11/shorts/*/*.jpg
 projects/s11/shorts/*/run.log
 projects/live-channel/assets/
+
+# s12 (reaction to reels): voice/audio work files, renders and the uploaded end clip stay out of git
+projects/s12/work/
+projects/s12/laugh-end.mp4
+projects/s12/shorts/*/base.mkv
+projects/s12/shorts/*/base_ext.mkv
+projects/s12/shorts/*/ov/
+projects/s12/shorts/*/overlay.webm
+projects/s12/shorts/*/*.log

@@ -1,0 +1,77 @@
+{
+ "name": "s12-r04-whats-your-poison-v1",
+ "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
+ "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
+ "t0": 100.45,
+ "dur": 39.28,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  681,
+  40,
+  558,
+  860
+ ],
+ "game_fit": "blur",
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [
+  109.95,
+  120.45,
+  125.28,
+  130.35
+ ],
+ "bursts": [
+  [
+   110.95,
+   "1f602"
+  ],
+  [
+   129.95,
+   "1f602"
+  ]
+ ],
+ "cap_style": "carry",
+ "caps": [
+  [
+   109.95,
+   110.93,
+   "are a snake",
+   "white"
+  ],
+  [
+   125.28,
+   126.64,
+   "don't give poison",
+   "yellow"
+  ],
+  [
+   130.35,
+   131.53,
+   "food and give poison",
+   "cyan"
+  ]
+ ],
+ "hook": "WHATS YOUR POISON? 😱",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ],
+ "reel_end": 137.5,
+ "music": "projects/s12/funny-music.wav",
+ "music_db": -17
+}
