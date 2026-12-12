@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#3a2a8c"/>
+      <stop offset="1" stop-color="#120a33"/>
+    </radialGradient>
+    <clipPath id="faceClip">
+      <path id="faceShape" d="M 345 400 C 336 560, 360 690, 420 770 C 456 812, 488 832, 512 834 C 536 832, 568 812, 604 770 C 664 690, 688 560, 679 400 Z"/>
+    </clipPath>
+  </defs>
+
+  <g id="background">
+    <circle cx="512" cy="512" r="512" fill="url(#bg)"/>
+    <circle cx="512" cy="512" r="440" fill="none" stroke="#00e0ff" stroke-width="6" opacity="0.25"/>
+  </g>
+
+  <g stroke="#141414" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- back hair -->
+    <path fill="#1c1716" d="M 322 560 C 290 400, 318 250, 450 200 C 580 160, 720 220, 716 400 C 716 470, 708 530, 700 570 L 660 470 L 370 470 Z"/>
+
+    <!-- ears -->
+    <path fill="#d99b6c" d="M 352 520 C 318 505, 308 560, 322 600 C 332 630, 352 640, 368 632 Z"/>
+    <path fill="#d99b6c" d="M 672 520 C 706 505, 716 560, 702 600 C 692 630, 672 640, 656 632 Z"/>
+
+    <!-- face -->
+    <use href="#faceShape" fill="#e3aa7c"/>
+  </g>
+
+  <!-- face shading (cel) -->
+  <g clip-path="url(#faceClip)">
+    <path fill="#c98a5f" d="M 600 400 C 640 520, 640 640, 560 830 L 700 830 L 700 400 Z" opacity="0.85"/>
+    
+    <!-- stubble -->
+    <path fill="#3b2a22" opacity="0.22" d="M 380 640 C 420 760, 470 820, 512 826 C 554 820, 604 760, 644 640 C 610 730, 570 770, 512 776 C 454 770, 414 730, 380 640 Z"/>
+    <!-- hair shadow on forehead -->
+    <path fill="#a8704c" opacity="0.6" d="M 340 470 L 690 470 L 690 510 C 600 500, 450 500, 340 520 Z"/>
+  </g>
+  <use href="#faceShape" fill="none" stroke="#141414" stroke-width="9"/>
+
+  <g stroke="#141414" stroke-linejoin="round" stroke-linecap="round">
+    <!-- eyebrows -->
+    <path fill="#1c1716" stroke-width="5" d="M 392 508 C 420 492, 462 492, 482 506 C 462 504, 424 506, 396 518 Z"/>
+    <path fill="#1c1716" stroke-width="5" d="M 632 508 C 604 492, 562 492, 542 506 C 562 504, 600 506, 628 518 Z"/>
+
+    <!-- eyes (slightly sleepy almond) -->
+    <path fill="#ffffff" stroke-width="6" d="M 400 556 C 420 532, 466 530, 486 552 C 466 568, 422 570, 400 556 Z"/>
+    <path fill="#ffffff" stroke-width="6" d="M 624 556 C 604 532, 558 530, 538 552 C 558 568, 602 570, 624 556 Z"/>
+    <circle cx="446" cy="552" r="14" fill="#3a2418" stroke-width="0"/>
+    <circle cx="580" cy="552" r="14" fill="#3a2418" stroke-width="0"/>
+    <circle cx="446" cy="552" r="7" fill="#0d0907" stroke-width="0"/>
+    <circle cx="580" cy="552" r="7" fill="#0d0907" stroke-width="0"/>
+    <circle cx="451" cy="547" r="4" fill="#ffffff" stroke-width="0"/>
+    <circle cx="585" cy="547" r="4" fill="#ffffff" stroke-width="0"/>
+    <!-- heavy upper lids -->
+    <path fill="none" stroke-width="9" d="M 398 556 C 420 530, 466 528, 488 550"/>
+    <path fill="none" stroke-width="9" d="M 626 556 C 604 530, 558 528, 536 550"/>
+    <!-- under-eye -->
+    <path fill="none" stroke="#a8704c" stroke-width="4" d="M 414 574 C 432 582, 462 582, 478 572"/>
+    <path fill="none" stroke="#a8704c" stroke-width="4" d="M 610 574 C 592 582, 562 582, 546 572"/>
+
+    <!-- nose -->
+    <path fill="none" stroke-width="6" d="M 522 590 C 528 612, 534 630, 536 646"/>
+    <path fill="#c98a5f" stroke-width="6" d="M 486 650 C 494 666, 530 668, 540 650 C 530 656, 500 658, 486 650 Z"/>
+    <path fill="none" stroke-width="5" d="M 482 640 C 476 650, 482 660, 492 660"/>
+
+    <!-- mouth: open grin -->
+    <path fill="#5a1f1c" stroke-width="7" d="M 448 712 C 480 704, 544 704, 578 708 C 566 742, 536 758, 512 758 C 484 758, 458 742, 448 712 Z"/>
+    <path fill="#ffffff" stroke-width="0" d="M 456 714 C 490 708, 540 708, 570 711 C 566 722, 548 726, 512 726 C 480 726, 462 724, 456 714 Z"/>
+    <path fill="none" stroke-width="7" d="M 448 712 C 480 704, 544 704, 578 708"/>
+    <path fill="none" stroke-width="5" d="M 440 704 C 444 708, 446 712, 450 716"/>
+
+    <!-- thin mustache -->
+    <path fill="#1c1716" stroke-width="3" d="M 446 700 C 470 680, 500 678, 512 686 C 524 678, 556 680, 582 700 C 556 692, 528 692, 512 696 C 496 692, 470 692, 446 700 Z"/>
+
+    <!-- soul patch + chin goatee -->
+    <path fill="#1c1716" stroke-width="3" d="M 500 770 C 506 764, 520 764, 526 770 L 520 790 C 516 794, 508 794, 504 790 Z"/>
+    <path fill="#1c1716" stroke-width="5" d="M 466 802 C 488 790, 536 790, 558 802 C 550 824, 532 838, 512 838 C 492 838, 474 824, 466 802 Z"/>
+  </g>
+
+  <!-- fringe / bangs (messy, over forehead) -->
+  <path fill="#1c1716" stroke="#141414" stroke-width="9" stroke-linejoin="round"
+        d="M 334 560 C 296 470, 290 360, 330 300 C 300 300, 296 270, 318 262 C 350 200, 420 160, 500 150
+           C 520 128, 560 132, 570 152 C 650 160, 720 220, 734 300 C 752 300, 756 330, 732 350
+           C 740 430, 722 500, 698 560
+           L 684 486 C 680 470, 666 468, 664 500 L 652 452 C 634 470, 626 486, 618 512 L 604 446
+           C 590 470, 576 482, 566 500 L 556 438 C 542 462, 528 480, 516 494 L 510 432
+           C 492 456, 476 478, 468 498 L 462 440 C 446 462, 436 484, 428 508 L 416 450
+           C 402 470, 394 490, 388 516 L 372 470 C 360 490, 352 520, 352 548 Z"/>
+  <!-- hair highlights -->
+  <g fill="none" stroke="#4a3d38" stroke-width="7" stroke-linecap="round">
+    <path d="M 430 340 C 446 370, 460 400, 466 450"/>
+    <path d="M 512 340 C 524 380, 530 410, 528 450"/>
+    <path d="M 596 340 C 612 370, 620 400, 622 440"/>
+    <path d="M 372 400 C 380 430, 384 450, 386 480"/>
+    <path d="M 660 400 C 668 430, 670 450, 668 470"/>
+  </g>
+
+  <!-- glasses pushed up on head (clear rectangular frames) -->
+  <g transform="rotate(-5 512 300) translate(-14 -18) scale(1.03)" stroke="#141414" stroke-width="8" stroke-linejoin="round">
+    <rect x="388" y="262" width="108" height="66" rx="14" fill="#9fb8cc" fill-opacity="0.6" stroke-width="18"/>
+    <rect x="528" y="262" width="108" height="66" rx="14" fill="#9fb8cc" fill-opacity="0.6" stroke-width="18"/>
+    <rect x="388" y="262" width="108" height="66" rx="14" fill="none" stroke="#e9f1f8" stroke-width="7"/>
+    <rect x="528" y="262" width="108" height="66" rx="14" fill="none" stroke="#e9f1f8" stroke-width="7"/>
+    <path fill="none" d="M 496 288 C 506 278, 518 278, 528 288"/>
+    <path fill="none" stroke="#ffffff" stroke-width="6" opacity="0.9" d="M 404 280 L 440 280 M 404 296 L 418 296 M 544 280 L 580 280 M 544 296 L 558 296"/>
+  </g>
+
+  <!-- headset -->
+  <g stroke="#141414" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- headband -->
+    <path fill="#2b2f3a" d="M 300 540 C 280 330, 380 170, 512 166 C 644 170, 744 330, 724 540 L 696 540 C 712 350, 630 206, 512 202 C 394 206, 312 350, 328 540 Z"/>
+    <path fill="none" stroke="#00e0ff" stroke-width="6" d="M 330 420 C 350 290, 430 200, 512 196 C 594 200, 674 290, 694 420"/>
+    <!-- ear cups -->
+    <rect x="270" y="478" width="82" height="150" rx="38" fill="#2b2f3a"/>
+    <rect x="672" y="478" width="82" height="150" rx="38" fill="#2b2f3a"/>
+    <rect x="262" y="498" width="40" height="110" rx="20" fill="#00e0ff"/>
+    <rect x="722" y="498" width="40" height="110" rx="20" fill="#00e0ff"/>
+    <!-- mic boom -->
+    <path fill="none" stroke-width="16" d="M 330 600 C 340 690, 380 730, 432 738"/>
+    <path fill="none" stroke="#2b2f3a" stroke-width="6" d="M 330 600 C 340 690, 380 730, 432 738"/>
+    <ellipse cx="444" cy="738" rx="20" ry="16" fill="#2b2f3a"/>
+    <circle cx="452" cy="734" r="5" fill="#00e0ff" stroke-width="0"/>
+  </g>
+</svg>
