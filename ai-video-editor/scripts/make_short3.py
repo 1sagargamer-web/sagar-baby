@@ -84,8 +84,14 @@ def build_base(S, folder):
                  "[gb][gf]overlay=(W-w)/2:0,setsar=1[g];")
     else:
         gpart = f"[1:v]{gfilter},fps=30,setsar=1[g];"
+    if S.get("face_cut"):  # blurred background behind the person: face.mp4 (already cropped to WxFH) + face-cut.webm (alpha)
+        fi = 3 if (S.get("music") and re_rel) else 2
+        fsrc = (f"[{fi}:v]fps=30,gblur=sigma={S.get('bg_blur', 7)},eq=brightness=-0.04[fbg];"
+                f"[fbg][{fi + 1}:v]overlay=0:0:format=auto[fcomp];[fcomp]scale={W * 2}:{FH * 2}:flags=bicubic,")
+    else:
+        fsrc = f"[0:v]crop={fw}:{fh}:{fx}:{fy},scale={fw * 2}:{fh * 2}:flags=bicubic,"
     fc = (
-        f"[0:v]crop={fw}:{fh}:{fx}:{fy},scale={fw * 2}:{fh * 2}:flags=bicubic,"
+        fsrc +
         f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{FH}:fps=30,setsar=1[f];"
         + gpart +
         f"[f][g]vstack=inputs=2:shortest=1,setpts=PTS/{speed},fps=30,format=yuv420p[v];"
@@ -102,9 +108,10 @@ def build_base(S, folder):
            f"[vo][gd]amix=inputs=2:normalize=0,atempo={speed},afade=t=out:st={out_dur - 0.3}:d=0.3[a]")
     )
     out = folder / "base.mkv"
+    face_in = (["-i", str(folder / "face.mp4"), "-c:v", "libvpx-vp9", "-i", str(folder / "face-cut.webm")] if S.get("face_cut") else [])
     music_in = ["-stream_loop", "-1", "-i", str(CH / S["music"])] if S.get("music") and re_rel else []
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(t0), "-t", str(dur), "-i", str(CH / S["face"]),
-         "-ss", str(t0), "-t", str(dur), "-i", str(CH / S["game"]), *music_in, "-filter_complex", fc,
+         "-ss", str(t0), "-t", str(dur), "-i", str(CH / S["game"]), *music_in, *face_in, "-filter_complex", fc,
          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-c:a", "pcm_s16le", str(out)])
     return out
 
