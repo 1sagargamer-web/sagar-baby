@@ -75,10 +75,17 @@ def build_base(S, folder):
     z = zoom_expr(S.get("punch", []), t0)
     eq = S.get("game_eq", "")
     gfilter = f"crop={gw}:{gh}:{gx}:{gy},scale={W}:{GH}:flags=lanczos" + (f",eq={eq}" if eq else "")
+    if S.get("game_fit") == "blur":  # whole reel visible, blurred copy fills the sides (reaction-to-reels videos)
+        gpart = (f"[1:v]crop={gw}:{gh}:{gx}:{gy},fps=30,setsar=1,split=2[g1][g2];"
+                 f"[g1]scale={W}:{GH}:force_original_aspect_ratio=increase,crop={W}:{GH},boxblur=28:4,eq=brightness=-0.25[gb];"
+                 f"[g2]scale=-2:{GH}:flags=lanczos" + (f",eq={eq}" if eq else "") + "[gf];"
+                 "[gb][gf]overlay=(W-w)/2:0,setsar=1[g];")
+    else:
+        gpart = f"[1:v]{gfilter},fps=30,setsar=1[g];"
     fc = (
         f"[0:v]crop={fw}:{fh}:{fx}:{fy},scale={fw * 2}:{fh * 2}:flags=bicubic,"
         f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{FH}:fps=30,setsar=1[f];"
-        f"[1:v]{gfilter},fps=30,setsar=1[g];"
+        + gpart +
         f"[f][g]vstack=inputs=2,setpts=PTS/{speed},fps=30,format=yuv420p[v];"
         f"[0:a]highpass=f=90,afftdn=nf=-28,volume={S.get('voice_gain_db', 28)}dB,"
         f"acompressor=threshold=-20dB:ratio=3:attack=5:release=150,alimiter=limit=0.9,aresample=48000,asplit=2[vo][vo2];"
