@@ -1,5 +1,5 @@
 {
- "name": "s12-r01-lo-ban-gayi-girlfriend-v1",
+ "name": "s12-r01-lo-ban-gayi-girlfriend-v2",
  "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
  "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
  "t0": 3.0,
@@ -68,5 +68,7 @@
  ],
  "reel_end": 32.75,
  "music": "projects/s12/funny-music.wav",
- "music_db": -17
+ "music_db": -17,
+ "face_cut": true,
+ "bg_blur": 7
 }
