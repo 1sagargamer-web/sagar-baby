@@ -108,7 +108,7 @@ def build_base(S, folder):
            f"[mu0][vo3]sidechaincompress=threshold=0.02:ratio=3:attack=10:release=300[mu];"
            f"[vo][gd][mu]amix=inputs=3:normalize=0,atempo={speed},afade=t=out:st={out_dur - 0.3}:d=0.3[a]"
            if S.get("music") and re_rel else
-           f"[vo][gd]amix=inputs=2:normalize=0,atempo={speed},afade=t=out:st={out_dur - 0.3}:d=0.3[a]")
+           f"[vo3]anullsink;[vo][gd]amix=inputs=2:normalize=0,atempo={speed},afade=t=out:st={out_dur - 0.3}:d=0.3[a]")
     )
     out = folder / "base.mkv"
     face_in = (["-i", str(folder / "face.mp4"), "-c:v", "libvpx-vp9", "-i", str(folder / "face-cut.webm")] if S.get("face_cut") else [])
