@@ -1,5 +1,5 @@
 {
- "name": "s12-r02-flirting-kar-raha-tha-v1",
+ "name": "s12-r02-flirting-kar-raha-tha-v3",
  "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
  "game": "Raw/s12/display2026-12-13 00-32-53.mkv",
  "t0": 37.7,
@@ -20,13 +20,10 @@
  "game_fit": "blur",
  "game_eq": "",
  "voice_gain_db": 8,
+ "voice_eq": "clear",
  "game_db": 1,
  "duck_ratio": 2,
- "punch": [
-  45.7,
-  52.48,
-  57.2
- ],
+ "punch": [],
  "bursts": [
   [
    51.2,

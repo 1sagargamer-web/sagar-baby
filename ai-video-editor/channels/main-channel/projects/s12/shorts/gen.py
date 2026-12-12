@@ -89,14 +89,16 @@ def build(rid, slug, si, hook, o):
         t = round(t0 + i * 0.5, 2)
         if t > t0 + 3 and all(abs(t - x[0]) > 6 for x in bursts) and len(bursts) < 2:
             bursts.append([t, EMO[k % 3]])
-    d = {"name": f"s12-r{rid:02d}-{slug}-v1", "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
+    d = {"name": f"s12-r{rid:02d}-{slug}-v{3 if rid == 2 else 1}", "face": "Raw/s12/facecam-2026-12-13 00-32-53.mkv",
          "game": "Raw/s12/display2026-12-13 00-32-53.mkv", "t0": round(t0, 2), "dur": dur,
          "face_crop": [0, 0, 1458, 945], "face_h": 700, "game_crop": [681, 40, 558, 860], "game_fit": "blur", "game_eq": "",
-         "voice_gain_db": 8, "game_db": 1, "duck_ratio": 2, "punch": sorted(punch), "bursts": bursts, "cap_style": "carry",
+         "voice_gain_db": 8, "voice_eq": "clear", "game_db": 1, "duck_ratio": 2, "punch": [], "bursts": bursts, "cap_style": "carry",
          "caps": caps, "hook": hook, "end_l1": "AUR REELS 👇", "end_l2": "CHANNEL PE JAKE DEKHO", "channel": "THE REAL SAGAR",
          "speed": 1.0, "laugh": "projects/s12/laugh-end.mp4", "laugh_band": [1080, 1046, 0, 258]}
     if not cont:
         d.update({"reel_end": round(reel_end, 2), "music": "projects/s12/funny-music.wav", "music_db": -17})
+    if rid == 1:  # reel 1 is approved (v3), keep its spec
+        return
     os.makedirs(f"{HERE}/r{rid:02d}", exist_ok=True)
     json.dump(d, open(f"{HERE}/r{rid:02d}/short.json", "w"), indent=1, ensure_ascii=False)
     print(rid, slug, f"t0={t0:.1f} reel_end={reel_end:.1f} tail_end={tail_end:.1f} dur={dur}", len(caps), "caps", [c[2] for c in caps])

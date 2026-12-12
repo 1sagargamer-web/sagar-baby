@@ -20,14 +20,10 @@
  "game_fit": "blur",
  "game_eq": "",
  "voice_gain_db": 8,
+ "voice_eq": "clear",
  "game_db": 1,
  "duck_ratio": 2,
- "punch": [
-  482.3,
-  486.7,
-  492.7,
-  502.07
- ],
+ "punch": [],
  "bursts": [
   [
    482.2,
