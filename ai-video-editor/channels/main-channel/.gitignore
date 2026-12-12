@@ -80,3 +80,5 @@ projects/s12/shorts/*/overlay.webm
 projects/s12/shorts/*/*.log
 projects/s12/shorts/*/face.mp4
 projects/s12/shorts/*/face-cut.webm
+projects/s12/shorts/*/.overlay.hf-transaction*/
+projects/s12/shorts/*/work-*/
