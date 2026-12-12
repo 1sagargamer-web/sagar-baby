@@ -190,3 +190,7 @@ Already made (do not repeat these topics):
 - Numbers: Ep28 lift 705 views, Ep29 hostel 988, Ep31 hospital 592 (public ~12 h), Ep30 train 180; Ep32 public 08:00 today. Horror niyam still far above every other category.
 - Ep33 "School Ki Aakhri Bench" (51.7 s, -14.0 LUFS): 5BVmcOUjVlQ, public 11 Dec 18:00 IST, thumbnail style blood. Ep34 "Sheeshe Mein Koi Hai?" (50.0 s, -14.0 LUFS): tyuic5_fjC4, public 12 Dec 08:00 IST, thumbnail style eyes. Clone voice, synthetic.
 - Quota est: research ~1,250 + 2 x 1,650 = ~4,550. Voice and drone music only measured, not heard.
+
+## 12 Dec 2026 (Run 1+2 together)
+Views: horror EP28 707, EP29 1010, EP30 202, EP31 695, EP33 53; sims not public yet. New: EP38 maze water (nxm8N5HWStc, 14 Dec 11:00 IST),
+EP39 cut in half (3qP9pD0qFjs, 14 Dec 18:00 IST); both thumbnails ok; loudness -13.9/-13.7 LUFS. Quota about 3,300 units. Sound only measured, not heard.

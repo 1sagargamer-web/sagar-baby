@@ -1,36 +1,38 @@
 ep,date,slot,category,title,youtube_id,views_now,likes_now,age_days,views_per_day
-Ep02,2026-11-27,A,emotional-human,Aunty Ka Sawal,AQ7IxqJPdBw,3,0,14.4,0.2
-Ep03,2026-11-26,B,emotional-human,Last Bench Wala,T_etu-tH-3w,1,0,14.9,0.1
-Ep04,2026-11-27,B,emotional-human,Maa Ki Parchi,sVh7yCpM-Ts,1,0,13.9,0.1
-Ep05,2026-11-28,A,motivation-quote,Tulna Ka Rule,zLrrCH9ZgrA,3,0,13.4,0.2
-Ep06,2026-11-28,B,emotional-human,Papa Ki Cycle,BNuHV322Emw,30,0,12.9,2.3
-Ep07,2026-11-29,A,emotional-human,Reject Mail,THTr1VS3EVs,3,0,12.4,0.2
-Ep08,2026-11-29,B,emotional-human,Sunday Shaam Ka Dar,tToW0aKKRDY,0,0,11.9,0.0
-Ep09,2026-11-30,A,motivation-quote,Topper Ka Raaz,lGAIIISou4k,5,0,11.4,0.4
-Ep10,2026-11-30,B,emotional-human,Dadi Ka Message,9_g3kAxpXxw,0,0,10.9,0.0
-Ep11,2026-12-01,A,motivation-quote,Chhota Shehar Bada Sapna,LpjIu_5kTvU,1,0,10.4,0.1
-Ep12,2026-12-01,B,emotional-human,Papa Ka Note,1iUR54rkJF0,15,0,9.9,1.5
-Ep13,2026-12-02,A,motivation-quote,Phone Ka Rang,pEtE16UPfQ0,0,0,9.4,0.0
-Ep14,2026-12-02,B,emotional-human,Bhaiya Ki Scooter,tybIZO9Cmsk,3,0,8.9,0.3
-Ep15,2026-12-03,A,emotional-human,Band Lifafa,Svo37m1fcyQ,0,0,8.4,0.0
-Ep16,2026-12-03,B,emotional-human,Mummy Ka Khana,mj3zbxgaFBc,44,0,7.9,5.5
-Ep17,2026-12-04,A,motivation-quote,Ek Galti Ka Fal,K3ojFw_cBK0,9,0,7.4,1.2
-Ep18,2026-12-04,B,emotional-human,Purana Dost,wlSkfQfHHY8,2,0,6.9,0.3
-Ep19,2026-12-05,A,emotional-human,Fail Ki Mithai,NYJ_bHEoaT8,0,0,6.4,0.0
-Ep20,2026-12-05,B,moral-animal,Sher Aur Khargosh Ki Kahani,469e8jDI6hw,0,0,5.9,0.0
-Ep21,2026-12-06,A,facts-mystery,Khaali Gaon Ka Raaz,Mbz9-jGooKg,14,1,5.4,2.6
-Ep22,2026-12-06,B,light-horror,Raat 2 Baje Kaun Tha,CdJmOqIlzIM,0,0,4.9,0.0
-Ep23,2026-12-07,A,krishna-kahani,Sudama Ki Dosti,V2Q2gCqylbo,0,0,4.4,0.0
-Ep25,2026-12-07,B,facts-mystery,Mehrangarh Ka Raaz,a4i2GvYClmY,15,0,3.9,3.8
-Ep24,2026-12-08,A,moral-animal,Pyaasa Kauwa Aur Ghada,FPXZmEiECU0,1,0,3.4,0.3
-EP28,2026-12-08,A,horror-niyam,Lift Mein Extra Button,9Bx6kDlgfj0,706,2,2.9,240.5
-EP26,2026-12-08,A,facts-mystery,Hawa Mahal 953 Khidki,ZeN5cDvdhfA,15,0,2.4,6.4
-EP29,2026-12-09,A,horror-niyam,Hostel Mein 3 Baje Khatkhata,0pONCdaduhk,1007,9,1.9,520.4
-EP30,2026-12-09,B,horror-niyam,Train Mein Koi Hai,7MbEmEAUyKQ,191,2,1.4,141.3
-EP31,2026-12-10,B,horror-niyam,Hospital Mein Raat 2 Baje,CY4M7j_E29U,625,14,0.9,668.5
-EP32,2026-12-10,A,horror-niyam,Raat 2 Baje Anjaan Message,jvjovMfNarU,5,0,0.5,10.0
-EP33,2026-12-11,B,horror-niyam,School Ki Aakhri Bench,5BVmcOUjVlQ,0,0,0.5,0.0
-EP34,2026-12-11,A,horror-niyam,Sheeshe Mein Koi Hai,tyuic5_fjC4,0,0,0.5,0.0
-EP35,2026-12-11,B,satisfying-sim,1 Bounce = +1 Ball,LHJmb8GE-Qw,0,0,0.5,0.0
-EP36,2026-12-11,B,satisfying-sim,Every Bounce = Ball Grows,H7uF7PQo7rc,0,0,0.5,0.0
-EP37,2026-12-11,A,satisfying-sim,Every Bounce = Ring Shrinks,41HhaJHXBUk,0,0,0.5,0.0
+Ep02,2026-11-27,A,emotional-human,Aunty Ka Sawal,AQ7IxqJPdBw,3,0,15.0,0.2
+Ep03,2026-11-26,B,emotional-human,Last Bench Wala,T_etu-tH-3w,1,0,15.6,0.1
+Ep04,2026-11-27,B,emotional-human,Maa Ki Parchi,sVh7yCpM-Ts,1,0,14.6,0.1
+Ep05,2026-11-28,A,motivation-quote,Tulna Ka Rule,zLrrCH9ZgrA,3,0,14.0,0.2
+Ep06,2026-11-28,B,emotional-human,Papa Ki Cycle,BNuHV322Emw,30,0,13.6,2.2
+Ep07,2026-11-29,A,emotional-human,Reject Mail,THTr1VS3EVs,3,0,13.0,0.2
+Ep08,2026-11-29,B,emotional-human,Sunday Shaam Ka Dar,tToW0aKKRDY,0,0,12.6,0.0
+Ep09,2026-11-30,A,motivation-quote,Topper Ka Raaz,lGAIIISou4k,5,0,12.0,0.4
+Ep10,2026-11-30,B,emotional-human,Dadi Ka Message,9_g3kAxpXxw,0,0,11.6,0.0
+Ep11,2026-12-01,A,motivation-quote,Chhota Shehar Bada Sapna,LpjIu_5kTvU,1,0,11.0,0.1
+Ep12,2026-12-01,B,emotional-human,Papa Ka Note,1iUR54rkJF0,15,0,10.6,1.4
+Ep13,2026-12-02,A,motivation-quote,Phone Ka Rang,pEtE16UPfQ0,0,0,10.0,0.0
+Ep14,2026-12-02,B,emotional-human,Bhaiya Ki Scooter,tybIZO9Cmsk,3,0,9.6,0.3
+Ep15,2026-12-03,A,emotional-human,Band Lifafa,Svo37m1fcyQ,0,0,9.0,0.0
+Ep16,2026-12-03,B,emotional-human,Mummy Ka Khana,mj3zbxgaFBc,50,0,8.6,5.8
+Ep17,2026-12-04,A,motivation-quote,Ek Galti Ka Fal,K3ojFw_cBK0,9,0,8.0,1.1
+Ep18,2026-12-04,B,emotional-human,Purana Dost,wlSkfQfHHY8,2,0,7.6,0.3
+Ep19,2026-12-05,A,emotional-human,Fail Ki Mithai,NYJ_bHEoaT8,0,0,7.0,0.0
+Ep20,2026-12-05,B,moral-animal,Sher Aur Khargosh Ki Kahani,469e8jDI6hw,0,0,6.6,0.0
+Ep21,2026-12-06,A,facts-mystery,Khaali Gaon Ka Raaz,Mbz9-jGooKg,14,1,6.0,2.3
+Ep22,2026-12-06,B,light-horror,Raat 2 Baje Kaun Tha,CdJmOqIlzIM,0,0,5.6,0.0
+Ep23,2026-12-07,A,krishna-kahani,Sudama Ki Dosti,V2Q2gCqylbo,0,0,5.0,0.0
+Ep25,2026-12-07,B,facts-mystery,Mehrangarh Ka Raaz,a4i2GvYClmY,15,0,4.6,3.3
+Ep24,2026-12-08,A,moral-animal,Pyaasa Kauwa Aur Ghada,FPXZmEiECU0,1,0,4.0,0.2
+EP28,2026-12-08,A,horror-niyam,Lift Mein Extra Button,9Bx6kDlgfj0,707,2,3.6,195.9
+EP26,2026-12-08,A,facts-mystery,Hawa Mahal 953 Khidki,ZeN5cDvdhfA,15,0,3.0,5.0
+EP29,2026-12-09,A,horror-niyam,Hostel Mein 3 Baje Khatkhata,0pONCdaduhk,1010,9,2.6,387.2
+EP30,2026-12-09,B,horror-niyam,Train Mein Koi Hai,7MbEmEAUyKQ,202,3,2.0,99.8
+EP31,2026-12-10,B,horror-niyam,Hospital Mein Raat 2 Baje,CY4M7j_E29U,695,16,1.6,432.1
+EP32,2026-12-10,A,horror-niyam,Raat 2 Baje Anjaan Message,jvjovMfNarU,14,0,1.0,13.7
+EP33,2026-12-11,B,horror-niyam,School Ki Aakhri Bench,5BVmcOUjVlQ,53,0,0.6,87.1
+EP34,2026-12-11,A,horror-niyam,Sheeshe Mein Koi Hai,tyuic5_fjC4,0,0,1.0,0.0
+EP35,2026-12-11,B,satisfying-sim,1 Bounce = +1 Ball,LHJmb8GE-Qw,0,0,0.7,0.0
+EP36,2026-12-11,B,satisfying-sim,Every Bounce = Ball Grows,H7uF7PQo7rc,0,0,0.7,0.0
+EP37,2026-12-11,A,satisfying-sim,Every Bounce = Ring Shrinks,41HhaJHXBUk,0,0,0.7,0.0
+EP38,2026-12-12,A,satisfying-sim,Will The Water Find The Exit,nxm8N5HWStc,0,0,0.5,0.0
+EP39,2026-12-12,B,satisfying-sim,Cut It In Half 30 Times,3qP9pD0qFjs,0,0,0.5,0.0

@@ -129,3 +129,8 @@ Never copy a reference video's exact visuals; only the genre idea.
 Everywhere above "08:00 IST (02:30Z)" now means 11:00 IST (05:30Z). Already moved: EP34 = 12 Dec 11:00 IST, EP36 = 13 Dec 11:00 IST.
 Schedule now: EP33 11 Dec 18:00, EP34 12 Dec 11:00, EP35 12 Dec 18:00, EP36 13 Dec 11:00, EP37 13 Dec 18:00 (all IST).
 Next free slot: 14 Dec 11:00 IST (05:30Z). Option A = tomorrow 11:00 IST, option B = today 18:00 IST.
+
+## Sims done (update every day) - 12 Dec 2026
+sim01 ring +1 ball | sim02 ball grows | sim03 ring shrinks | sim04 maze flooding with water (`sim_maze.py`, EP38 nxm8N5HWStc, 14 Dec 11:00 IST)
+| sim05 cut a block in half 30 times (`sim_cuts.py`, EP39 3qP9pD0qFjs, 14 Dec 18:00 IST). Shared helpers: `sim_common.py`.
+Next free slot: 15 Dec 11:00 IST. Still to do: saw blade teeth, cup shuffle, plinko, dominoes, tower stacking, tiles wave, territory war...
