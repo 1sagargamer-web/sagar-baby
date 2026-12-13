@@ -23,6 +23,11 @@ def run(proj, tmp, mode, shot):
     html = html.replace("R.render(S,cam);", inj + "R.setSize(1920,1080,false);R.render(S,cam);", 1)
     html = html.replace("</style>", ".cap,#title,#watermark{display:none!important}</style>", 1)
     html = re.sub(r"<audio[^>]*></audio>", "", html)
+    if os.environ.get("CHARS_V2"):
+        eye_js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "chars_v2_eye.js")).read()
+        html = re.sub(r"function eye\(.*?return e;\}\n", lambda m: eye_js, html, count=1, flags=re.S)
+        html = html.replace("(c,r=.55)=>", "(c,r=.38)=>", 1)
+        html = html.replace("S.add(hemi);", "S.add(hemi);{const rl=new THREE.DirectionalLight(0xfff0d8,1.0);rl.position.set(-6,5,-7);S.add(rl);}", 1)
     d = os.path.join(tmp, mode + shot)
     if os.path.exists(d): shutil.rmtree(d)
     os.makedirs(d)
