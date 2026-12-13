@@ -1,0 +1,13 @@
+{
+ "name": "s13-s01-dada-ji-ne-kya-bol-diya-v2-style4",
+ "face": "Raw/s13/facecam-2026-12-13 00-51-20.mkv",
+ "game": "Raw/s13/display2026-12-13 00-51-20.mkv",
+ "t0": 88.4, "dur": 52.0,
+ "game_crop": [681, 308, 558, 462],
+ "title": "dada ji ne kya bol diya 😱🤯", "title_y": 400, "win_y": 560,
+ "cut_w": 720, "zoom": 1.75,
+ "voice_gain_db": 8, "game_db": 1, "duck_ratio": 2,
+ "music": "projects/s12/funny-music.wav", "music_db": -22,
+ "laugh": "projects/s12/laugh-end.mp4", "laugh_band": [1080, 1046, 0, 258],
+ "end_l1": "AUR REELS 👇", "end_l2": "CHANNEL PE JAKE DEKHO", "channel": "THE REAL SAGAR", "speed": 1.0
+}
