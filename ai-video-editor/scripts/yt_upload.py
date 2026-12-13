@@ -28,11 +28,12 @@ def main() -> None:
     ap.add_argument("--meta", required=True)
     ap.add_argument("--thumb")
     ap.add_argument("--publish-at")
+    ap.add_argument("--unlisted", action="store_true", help="upload as unlisted (no schedule); owner publishes later")
     ap.add_argument("--synthetic", action="store_true", help="mark as altered/synthetic content")
     a = ap.parse_args()
     tok = access_token()
     m = json.loads(Path(a.meta).read_text())
-    status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False}
+    status = {"privacyStatus": "unlisted" if a.unlisted else "private", "selfDeclaredMadeForKids": False}
     if a.publish_at:
         status["publishAt"] = a.publish_at
     if a.synthetic:
