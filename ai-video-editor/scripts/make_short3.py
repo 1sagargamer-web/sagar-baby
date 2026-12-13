@@ -31,6 +31,7 @@ CH = HERE / "channels" / "main-channel"
 HFCLI = ["node", str(HERE / ".agents/skills/hyperframes/scripts/plugin-cli.mjs")]
 W, H = 1080, 1920
 END = 3.2
+FPS = 60  # output frame rate (Sagar: 50-60 fps for quality); overridable per short with "fps"
 
 
 def run(cmd):
@@ -56,11 +57,11 @@ def level_to(path, target=-14.0):
 
 
 def zoom_expr(punches, t0):
-    """zoompan zoom: quick punch-in at each reaction, eased back over 0.9 s (time = on/30)."""
+    """zoompan zoom: quick punch-in at each reaction, eased back over 0.9 s (time = on/FPS)."""
     terms = []
     for p in punches:
         a = round(p - t0, 2)
-        terms.append(f"0.16*between(on/30,{a},{a + 0.9})*(1-(on/30-{a})/0.9)")
+        terms.append(f"0.16*between(on/{FPS},{a},{a + 0.9})*(1-(on/{FPS}-{a})/0.9)")
     return "1+" + "+".join(terms) if terms else "1"
 
 
@@ -75,26 +76,27 @@ def build_base(S, folder):
     z = zoom_expr(S.get("punch", []), t0)
     eq = S.get("game_eq", "")
     gfilter = f"crop={gw}:{gh}:{gx}:{gy},scale={W}:{GH}:flags=lanczos" + (f",eq={eq}" if eq else "")
-    re_rel = S.get("reel_end")  # absolute time the reel stops playing: bottom panel freezes on its last frame afterwards
+    re_rel = S.get("reel_end")
+    under = S.get("music") and S.get("music_mode") == "under"  # absolute time the reel stops playing: bottom panel freezes on its last frame afterwards
     freeze = (f",trim=duration={round(re_rel - t0, 2)},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={round(dur - (re_rel - t0) + 1, 2)}" if re_rel else "")
     if S.get("game_fit") == "blur":  # whole reel visible, blurred copy fills the sides (reaction-to-reels videos)
-        gpart = (f"[1:v]crop={gw}:{gh}:{gx}:{gy},fps=30,setsar=1{freeze},split=2[g1][g2];"
+        gpart = (f"[1:v]crop={gw}:{gh}:{gx}:{gy},fps={FPS},setsar=1{freeze},split=2[g1][g2];"
                  f"[g1]scale={W}:{GH}:force_original_aspect_ratio=increase,crop={W}:{GH},boxblur=28:4,eq=brightness=-0.25[gb];"
                  f"[g2]scale=-2:{GH}:flags=lanczos" + (f",eq={eq}" if eq else "") + "[gf];"
                  "[gb][gf]overlay=(W-w)/2:0,setsar=1[g];")
     else:
-        gpart = f"[1:v]{gfilter},fps=30,setsar=1[g];"
+        gpart = f"[1:v]{gfilter},fps={FPS},setsar=1[g];"
     if S.get("face_cut"):  # blurred background behind the person: face.mp4 (already cropped to WxFH) + face-cut.webm (alpha)
-        fi = 3 if (S.get("music") and re_rel) else 2
-        fsrc = (f"[{fi}:v]fps=30,gblur=sigma={S.get('bg_blur', 7)},eq=brightness=-0.04[fbg];"
+        fi = 3 if (S.get("music") and (re_rel or S.get("music_mode") == "under")) else 2
+        fsrc = (f"[{fi}:v]fps={FPS},gblur=sigma={S.get('bg_blur', 7)},eq=brightness=-0.04[fbg];"
                 f"[fbg][{fi + 1}:v]overlay=0:0:format=auto[fcomp];[fcomp]scale={W * 2}:{FH * 2}:flags=bicubic,")
     else:
         fsrc = f"[0:v]crop={fw}:{fh}:{fx}:{fy},scale={fw * 2}:{fh * 2}:flags=bicubic,"
     fc = (
         fsrc +
-        f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{FH}:fps=30,setsar=1[f];"
+        f"fps={FPS},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{FH}:fps={FPS},setsar=1[f];"
         + gpart +
-        f"[f][g]vstack=inputs=2:shortest=1,setpts=PTS/{speed},fps=30,format=yuv420p[v];"
+        f"[f][g]vstack=inputs=2:shortest=1,setpts=PTS/{speed},fps={FPS},format=yuv420p[v];"
         + (f"[0:a]highpass=f=80,equalizer=f=300:t=q:w=1:g=-3,equalizer=f=3200:t=q:w=0.9:g=5,equalizer=f=7500:t=h:w=0.7:g=4,"
          f"volume={S.get('voice_gain_db', 8)}dB,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=200,alimiter=limit=0.9,aresample=48000,asplit=3[vo][vo2][vo3];"
          if S.get("voice_eq") == "clear" else
@@ -102,7 +104,13 @@ def build_base(S, folder):
          f"acompressor=threshold=-20dB:ratio=3:attack=5:release=150,alimiter=limit=0.9,aresample=48000,asplit=3[vo][vo2][vo3];") +
         f"[1:a]volume={S.get('game_db', -9)}dB,aresample=48000[gm];"
         f"[gm][vo2]sidechaincompress=threshold=0.02:ratio={S.get('duck_ratio', 6)}:attack=10:release=250[gd];"
-        + (f"[2:a]atrim=0:{round(out_dur - (re_rel - t0), 2)},asetpts=PTS-STARTPTS,volume={S.get('music_db', -17)}dB,"
+        + (f"[2:a]atrim=0:{round(out_dur, 2)},asetpts=PTS-STARTPTS,volume={S.get('music_db', -20)}dB,"
+           f"afade=t=in:d=0.8,afade=t=out:st={round(out_dur - 0.8, 2)}:d=0.8,aresample=48000,aformat=channel_layouts=stereo[mu0];"
+           f"[gd]asplit=2[gd1][gk];[vo3][gk]amix=inputs=2:normalize=0[key];"
+           f"[mu0][key]sidechaincompress=threshold=0.02:ratio=4:attack=10:release=300[mu];"
+           f"[vo][gd1][mu]amix=inputs=3:normalize=0,atempo={speed},afade=t=out:st={out_dur - 0.3}:d=0.3[a]"
+           if S.get("music") and S.get("music_mode") == "under" else
+           f"[2:a]atrim=0:{round(out_dur - (re_rel - t0), 2)},asetpts=PTS-STARTPTS,volume={S.get('music_db', -17)}dB,"
            f"afade=t=in:d=0.5,afade=t=out:st={round(out_dur - (re_rel - t0) - 0.5, 2)}:d=0.5,"
            f"adelay={int((re_rel - t0) * 1000)}|{int((re_rel - t0) * 1000)},aresample=48000,aformat=channel_layouts=stereo[mu0];"
            f"[mu0][vo3]sidechaincompress=threshold=0.02:ratio=3:attack=10:release=300[mu];"
@@ -112,7 +120,8 @@ def build_base(S, folder):
     )
     out = folder / "base.mkv"
     face_in = (["-i", str(folder / "face.mp4"), "-c:v", "libvpx-vp9", "-i", str(folder / "face-cut.webm")] if S.get("face_cut") else [])
-    music_in = ["-stream_loop", "-1", "-i", str(CH / S["music"])] if S.get("music") and re_rel else []
+    under = S.get("music") and S.get("music_mode") == "under"
+    music_in = ["-stream_loop", "-1", "-i", str(CH / S["music"])] if S.get("music") and (re_rel or under) else []
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(t0), "-t", str(dur), "-i", str(CH / S["face"]),
          "-ss", str(t0), "-t", str(dur), "-i", str(CH / S["game"]), *music_in, *face_in, "-filter_complex", fc,
          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-c:a", "pcm_s16le", str(out)])
@@ -124,7 +133,7 @@ def append_laugh(S, base, folder):
     lg = CH / S["laugh"]
     band = S.get("laugh_band", [1080, 1046, 0, 258])
     out = folder / "base_ext.mkv"
-    fc = (f"[1:v]fps=30,setsar=1,format=yuv420p,split=2[a][b];"
+    fc = (f"[1:v]fps={FPS},setsar=1,format=yuv420p,split=2[a][b];"
           f"[a]crop={band[0]}:{band[1]}:{band[2]}:{band[3]},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:6,eq=brightness=-0.3[bg];"
           f"[b]crop={band[0]}:{band[1]}:{band[2]}:{band[3]}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,tpad=stop_mode=clone:stop_duration={END}[lv];"
           f"[1:a]loudnorm=I=-17:TP=-3,aresample=48000,aformat=channel_layouts=stereo,apad=pad_dur={END}[la];"
@@ -155,7 +164,9 @@ def caption_html(caps, t0, speed=1.0):
 
 def main():
     spec = Path(sys.argv[1]).resolve()
+    global FPS
     S = json.loads(spec.read_text())
+    FPS = int(S.get("fps", FPS))
     folder = spec.parent
     folder.mkdir(parents=True, exist_ok=True)
     t0 = S["t0"]
@@ -211,7 +222,7 @@ def main():
         subprocess.run(HFCLI + ["check"], cwd=ov, env=env)
         return
     run_env = dict(env)
-    subprocess.run(HFCLI + ["render", "--format", "webm", "--fps", "30", "-o", "../overlay.webm"], cwd=ov, check=True,
+    subprocess.run(HFCLI + ["render", "--format", "webm", "--fps", str(FPS), "-o", "../overlay.webm"], cwd=ov, check=True,
                    env=run_env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     out = CH / "Export" / f"{S['name']}.mp4"
     run(["ffmpeg", "-v", "error", "-y", "-i", str(base), "-c:v", "libvpx-vp9", "-i", str(folder / "overlay.webm"),
@@ -219,7 +230,7 @@ def main():
          "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v];"
          "[1:a]aresample=48000,aformat=channel_layouts=stereo[oa];[0:a]aformat=channel_layouts=stereo[ba];"
          "[ba][oa]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-2:LRA=9[a]",
-         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "15", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)])
     level_to(out)
     print("saved", out, dur, "s", flush=True)

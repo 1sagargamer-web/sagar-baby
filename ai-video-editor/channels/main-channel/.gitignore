@@ -82,3 +82,11 @@ projects/s12/shorts/*/face.mp4
 projects/s12/shorts/*/face-cut.webm
 projects/s12/shorts/*/.overlay.hf-transaction*/
 projects/s12/shorts/*/work-*/
+
+# s13
+projects/s13/work/
+projects/s13/shorts/*/base*.mkv
+projects/s13/shorts/*/ov/
+projects/s13/shorts/*/overlay.webm
+projects/s13/shorts/*/work-*/
+projects/s13/shorts/*/.overlay*/
