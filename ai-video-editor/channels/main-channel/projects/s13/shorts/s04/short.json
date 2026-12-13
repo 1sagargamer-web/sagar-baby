@@ -1,0 +1,88 @@
+{
+ "name": "s13-s04-flower-wala-scene-v1",
+ "fps": 60,
+ "face": "Raw/s13/facecam-2026-12-13 00-51-20.mkv",
+ "game": "Raw/s13/display2026-12-13 00-51-20.mkv",
+ "t0": 344.0,
+ "dur": 52.0,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  755,
+  308,
+  409,
+  462
+ ],
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "voice_eq": "clear",
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [],
+ "bursts": [],
+ "cap_style": "carry",
+ "caps": [
+  [
+   347.12,
+   348.12,
+   "Don't be shy",
+   "white"
+  ],
+  [
+   350.12,
+   350.94,
+   "Get a flower",
+   "yellow"
+  ],
+  [
+   357.18,
+   359.38,
+   "5 lines",
+   "cyan"
+  ],
+  [
+   362.54,
+   364.2,
+   "it will be done",
+   "purple"
+  ],
+  [
+   366.15,
+   367.07,
+   "don't worry mom",
+   "white"
+  ],
+  [
+   372.19,
+   374.39,
+   "no this is not good",
+   "yellow"
+  ],
+  [
+   382.96,
+   383.64,
+   "do you want to make",
+   "cyan"
+  ]
+ ],
+ "hook": "ISNE FLOWER KYUN MANGA? 🌸😂",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "music": "projects/s12/funny-music.wav",
+ "music_mode": "under",
+ "music_db": -22,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ]
+}

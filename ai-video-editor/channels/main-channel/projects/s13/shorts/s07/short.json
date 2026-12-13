@@ -1,0 +1,94 @@
+{
+ "name": "s13-s07-dada-ji-expectation-v1",
+ "fps": 60,
+ "face": "Raw/s13/facecam-2026-12-13 00-51-20.mkv",
+ "game": "Raw/s13/display2026-12-13 00-51-20.mkv",
+ "t0": 34.0,
+ "dur": 52.0,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  755,
+  308,
+  409,
+  462
+ ],
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "voice_eq": "clear",
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [],
+ "bursts": [],
+ "cap_style": "carry",
+ "caps": [
+  [
+   39.13,
+   40.49,
+   "Kanhaiya hoti matlab",
+   "white"
+  ],
+  [
+   42.95,
+   43.75,
+   "bhai ko",
+   "yellow"
+  ],
+  [
+   47.01,
+   48.59,
+   "bhola hai toh dekhna bhi",
+   "cyan"
+  ],
+  [
+   54.34,
+   56.54,
+   "Agle saal expectation hai dada",
+   "purple"
+  ],
+  [
+   59.34,
+   61.32,
+   "Saurabh bhai paan saal wait",
+   "white"
+  ],
+  [
+   67.94,
+   69.64,
+   "When the process will progress",
+   "yellow"
+  ],
+  [
+   73.0,
+   75.2,
+   "What is the meaning",
+   "cyan"
+  ],
+  [
+   78.26,
+   79.5,
+   "You don't know",
+   "purple"
+  ]
+ ],
+ "hook": "DADA JI KI EXPECTATION 😱",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "music": "projects/s12/funny-music.wav",
+ "music_mode": "under",
+ "music_db": -22,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ]
+}

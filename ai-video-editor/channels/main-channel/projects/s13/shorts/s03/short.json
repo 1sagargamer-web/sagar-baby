@@ -1,0 +1,94 @@
+{
+ "name": "s13-s03-youtuber-banna-padega-v1",
+ "fps": 60,
+ "face": "Raw/s13/facecam-2026-12-13 00-51-20.mkv",
+ "game": "Raw/s13/display2026-12-13 00-51-20.mkv",
+ "t0": 243.0,
+ "dur": 52.0,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  755,
+  308,
+  409,
+  462
+ ],
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "voice_eq": "clear",
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [],
+ "bursts": [],
+ "cap_style": "carry",
+ "caps": [
+  [
+   249.28,
+   250.76,
+   "I have to say",
+   "white"
+  ],
+  [
+   256.47,
+   258.09,
+   "The reason is that you",
+   "yellow"
+  ],
+  [
+   266.09,
+   267.85,
+   "Earlier they didn't know",
+   "cyan"
+  ],
+  [
+   271.15,
+   271.77,
+   "is the only way",
+   "purple"
+  ],
+  [
+   277.19,
+   278.71,
+   "One day they also got",
+   "white"
+  ],
+  [
+   281.85,
+   282.75,
+   "Now we will make",
+   "yellow"
+  ],
+  [
+   286.94,
+   288.12,
+   "They are learning",
+   "cyan"
+  ],
+  [
+   290.56,
+   291.26,
+   "The work has",
+   "purple"
+  ]
+ ],
+ "hook": "YOUTUBER BANNA PADEGA? 😳",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "music": "projects/s12/funny-music.wav",
+ "music_mode": "under",
+ "music_db": -22,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ]
+}

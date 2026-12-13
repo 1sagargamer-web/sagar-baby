@@ -1,0 +1,76 @@
+{
+ "name": "s13-s06-innocent-family-v1",
+ "fps": 60,
+ "face": "Raw/s13/facecam-2026-12-13 00-51-20.mkv",
+ "game": "Raw/s13/display2026-12-13 00-51-20.mkv",
+ "t0": 469.0,
+ "dur": 52.0,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  755,
+  308,
+  409,
+  462
+ ],
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "voice_eq": "clear",
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [],
+ "bursts": [],
+ "cap_style": "carry",
+ "caps": [
+  [
+   474.94,
+   476.76,
+   "What a happy family!",
+   "white"
+  ],
+  [
+   482.43,
+   484.23,
+   "Oh my God!",
+   "yellow"
+  ],
+  [
+   496.41,
+   498.39,
+   "everyone here is innocent",
+   "cyan"
+  ],
+  [
+   506.67,
+   507.55,
+   "say in any birth",
+   "purple"
+  ],
+  [
+   512.2,
+   514.4,
+   "that I can't tell you",
+   "white"
+  ]
+ ],
+ "hook": "KITNI INNOCENT FAMILY HAI 😭",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "music": "projects/s12/funny-music.wav",
+ "music_mode": "under",
+ "music_db": -22,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ]
+}

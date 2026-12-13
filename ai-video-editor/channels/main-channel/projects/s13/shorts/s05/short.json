@@ -1,0 +1,82 @@
+{
+ "name": "s13-s05-saurabh-ki-mummy-v1",
+ "fps": 60,
+ "face": "Raw/s13/facecam-2026-12-13 00-51-20.mkv",
+ "game": "Raw/s13/display2026-12-13 00-51-20.mkv",
+ "t0": 405.0,
+ "dur": 52.0,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  755,
+  308,
+  409,
+  462
+ ],
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "voice_eq": "clear",
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [],
+ "bursts": [],
+ "cap_style": "carry",
+ "caps": [
+  [
+   408.32,
+   410.52,
+   "I get confused",
+   "white"
+  ],
+  [
+   412.68,
+   414.88,
+   "I understand that she",
+   "yellow"
+  ],
+  [
+   416.0,
+   418.2,
+   "I love you",
+   "cyan"
+  ],
+  [
+   422.51,
+   424.71,
+   "what did you say",
+   "purple"
+  ],
+  [
+   433.97,
+   435.91,
+   "Whatever you want to say",
+   "white"
+  ],
+  [
+   440.22,
+   441.06,
+   "what happened?",
+   "yellow"
+  ]
+ ],
+ "hook": "SAURABH KI MUMMY KAUN? 🤯",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "music": "projects/s12/funny-music.wav",
+ "music_mode": "under",
+ "music_db": -22,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ]
+}

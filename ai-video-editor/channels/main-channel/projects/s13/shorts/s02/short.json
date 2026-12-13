@@ -1,0 +1,88 @@
+{
+ "name": "s13-s02-saurabh-bhai-ki-shaadi-v1",
+ "fps": 60,
+ "face": "Raw/s13/facecam-2026-12-13 00-51-20.mkv",
+ "game": "Raw/s13/display2026-12-13 00-51-20.mkv",
+ "t0": 144.4,
+ "dur": 52.0,
+ "face_crop": [
+  0,
+  0,
+  1458,
+  945
+ ],
+ "face_h": 700,
+ "game_crop": [
+  755,
+  308,
+  409,
+  462
+ ],
+ "game_eq": "",
+ "voice_gain_db": 8,
+ "voice_eq": "clear",
+ "game_db": 1,
+ "duck_ratio": 2,
+ "punch": [],
+ "bursts": [],
+ "cap_style": "carry",
+ "caps": [
+  [
+   153.4,
+   154.88,
+   "Saurabh bhai is married",
+   "white"
+  ],
+  [
+   156.56,
+   157.24,
+   "5 years",
+   "yellow"
+  ],
+  [
+   159.68,
+   161.04,
+   "He will get married",
+   "cyan"
+  ],
+  [
+   167.72,
+   169.92,
+   "We keep thinking about",
+   "purple"
+  ],
+  [
+   170.72,
+   172.06,
+   "but they will reach",
+   "white"
+  ],
+  [
+   178.03,
+   179.65,
+   "The girl who will get",
+   "yellow"
+  ],
+  [
+   187.74,
+   189.36,
+   "he is feeling shy",
+   "cyan"
+  ]
+ ],
+ "hook": "SHAADI KE BAAD KYA HOGA? 😂",
+ "end_l1": "AUR REELS 👇",
+ "end_l2": "CHANNEL PE JAKE DEKHO",
+ "channel": "THE REAL SAGAR",
+ "speed": 1.0,
+ "music": "projects/s12/funny-music.wav",
+ "music_mode": "under",
+ "music_db": -22,
+ "laugh": "projects/s12/laugh-end.mp4",
+ "laugh_band": [
+  1080,
+  1046,
+  0,
+  258
+ ]
+}

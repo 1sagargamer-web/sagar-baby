@@ -92,3 +92,7 @@ Sagar wants more Shorts in this style, with the **premium 3D text of the long vi
   spikes, a clear joke line) and say so. `projects/s11/shorts/gen.py` + `run_all.sh` build a batch from a transcript
   (`scripts/transcribe_boosted.py` for very quiet mics).
 - Final loudness is levelled to -14 LUFS with peak below -1 dB (`level_to` in make_short3.py).
+
+### ALWAYS 50-60 fps, full quality (Sagar, Dec 2026)
+- Every Short, reel, clip or any video: export at **60 fps** (HyperFrames `--fps 60`, `"fps":60`), full quality (crf ~15). Never 30 fps.
+- Style 3 final: face panel 700 px (crop 1458x945), reel fills the bottom panel (no blur bars), light bg music (under), laugh clip then subscribe card, 50-55 s.

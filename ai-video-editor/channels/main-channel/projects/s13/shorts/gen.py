@@ -6,7 +6,13 @@ words = json.load(open(f"{W}/words.json"))
 COL = ["white", "yellow", "cyan", "purple"]
 STOP = {"a", "the", "in", "to", "and", "then", "who", "he", "of", "is", "are", "so", "that", "his", "because", "going", "i", "we"}
 # id, slug, start, length, hook
-SHORTS = [(1, "dada-ji-ne-kya-bol-diya", 88.4, 52.0, "DADA JI NE YE KYA BOL DIYA?! 😱")]
+SHORTS = [(1, "dada-ji-ne-kya-bol-diya", 88.4, 52.0, "DADA JI NE YE KYA BOL DIYA?! 😱"),
+          (2, "saurabh-bhai-ki-shaadi", 144.4, 52.0, "SHAADI KE BAAD KYA HOGA? 😂"),
+          (3, "youtuber-banna-padega", 243.0, 52.0, "YOUTUBER BANNA PADEGA? 😳"),
+          (4, "flower-wala-scene", 344.0, 52.0, "ISNE FLOWER KYUN MANGA? 🌸😂"),
+          (5, "saurabh-ki-mummy", 405.0, 52.0, "SAURABH KI MUMMY KAUN? 🤯"),
+          (6, "innocent-family", 469.0, 52.0, "KITNI INNOCENT FAMILY HAI 😭"),
+          (7, "dada-ji-expectation", 34.0, 52.0, "DADA JI KI EXPECTATION 😱")]
 
 
 def build(sid, slug, t0, dur, hook):
@@ -30,7 +36,7 @@ def build(sid, slug, t0, dur, hook):
             if caps and caps[-1][2].lower() == txt.lower(): continue
             caps.append([round(st, 2), round(min(ch[-1]["e"] + 0.4, st + 2.2), 2), " ".join(tw).strip(" .,"), COL[len(caps) % 4]])
             last = st
-    d = {"name": f"s13-s{sid:02d}-{slug}-v3", "fps": 60,
+    d = {"name": f"s13-s{sid:02d}-{slug}-v1", "fps": 60,
          "face": "Raw/s13/facecam-2026-12-13 00-51-20.mkv", "game": "Raw/s13/display2026-12-13 00-51-20.mkv",
          "t0": t0, "dur": dur, "face_crop": [0, 0, 1458, 945], "face_h": 700,
          "game_crop": [755, 308, 409, 462], "game_eq": "",  # reel fills the whole bottom panel (no blur bars)
