@@ -150,3 +150,6 @@ Sagar sent q10-q15 and set the NEW WAY (daily/scene-rules.md): scenes/actions fo
 ## 11 Dec evening build
 - q14 -> duo16 (NFHbpSOGO-U, 12 Dec 18:00 IST), q15 -> duo17 (np4yleB6LLY, 13 Dec 11:00 IST). Queue now EMPTY (0 waiting).
 - q14 speaker uncertainty: 1.0-1.7 'Haan', 6.6-9.6 lines uncaptioned; 'mummy' lines assigned to boy by pitch (~200-290 Hz). q15: 'Kinder Joy' line by boy, 'Chal!' by girl.
+
+## 13 Dec - LONG day1 "Krishna ji aur Bhookha Bandar" (3D, 8:22)
+YouTube SBu3kU7RSbQ, UNLISTED (Sagar will say when to publish). Thumb: crying monkey frame + yellow/white text. Test: story with 3 morals, 5 dance interludes.
