@@ -215,7 +215,7 @@ def main():
     html = (TEMPLATE.replace("{{T}}", str(dur)).replace("{{CAPS}}", caps_html).replace("{{AUDIO}}", audio)
             .replace("{{EMO}}", emo_html).replace("{{DATA}}", json.dumps(data)).replace("{{TAG}}", escape(S.get("tag", ""))).replace("{{TAGDISPLAY}}", "block" if S.get("tag") else "none")
             .replace("{{CH}}", escape(S.get("channel", "THE REAL SAGAR")))
-            .replace("{{TITLE}}", escape(S.get("title", ""))).replace("{{TITLEY}}", str(S.get("title_y", 380))).replace("{{TITLEDISPLAY}}", "block" if S.get("title") else "none")
+            .replace("{{TITLE}}", escape(S.get("title", ""))).replace("{{TITLEY}}", str(S.get("title_y", 380))).replace("{{TITLESIZE}}", str(S.get("title_size", 84))).replace("{{TITLEDISPLAY}}", "block" if S.get("title") else "none")
             .replace("{{CAPSTYLE}}", S.get("cap_style", "carry")).replace("{{HOOK}}", escape(hook))
             .replace("{{END1}}", escape(S.get("end_l1", "FULL VIDEO 👇"))).replace("{{END2}}", escape(S.get("end_l2", "YOUTUBE PE DEKHO"))).replace("{{SEAM}}", str(S.get("face_h", 800))))
     (ov / "index.html").write_text(html)
@@ -264,7 +264,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: transp
   font-family: "PB", sans-serif; font-weight: 900; font-size: 92px; line-height: 1.08; color: #ffe600;
   -webkit-text-stroke: 16px #000; paint-order: stroke fill; text-shadow: 0 9px 0 #000, 0 14px 30px rgba(0,0,0,.7); }
 #title { position: absolute; left: 40px; width: 1000px; top: {{TITLEY}}px; text-align: center; color: #fff;
-  font-family: "PB", sans-serif; font-weight: 900; font-size: 84px; line-height: 1.1; letter-spacing: 0; display: {{TITLEDISPLAY}}; }
+  font-family: "PB", sans-serif; font-weight: 900; font-size: {{TITLESIZE}}px; line-height: 1.1; letter-spacing: 0; display: {{TITLEDISPLAY}}; }
 #tag { position: absolute; right: 30px; top: 30px; padding: 10px 22px; border-radius: 30px; background: #ff0033;
   color: #fff; font-size: 32px; opacity: 0; box-shadow: 0 6px 16px rgba(0,0,0,.4); }
 .emo { position: absolute; width: 210px; height: 210px; opacity: 0; filter: drop-shadow(0 10px 16px rgba(0,0,0,.4)); }
