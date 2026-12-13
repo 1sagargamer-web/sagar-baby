@@ -22,12 +22,16 @@ def main(p: Path):
     t = LEAD; clips = []
     for i, ln in enumerate(spec["lines"]):
         v = VOICES[ln["who"]]
-        smp, rate = k.create(ln["text"], voice=v["voice"], speed=v["speed"], lang="hi")
-        with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
-            sf.write(tmp.name, smp, rate)
-            out = adir / f"line{i}.wav"
-            pit = v["pitch"]
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp.name, "-af", f"asetrate={rate}*{pit},aresample={SR},atempo={1/pit:.4f},loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", str(SR), str(out)], check=True)
+        out = adir / f"line{i}.wav"
+        raw = adir / f"line{i}_raw.wav"
+        if raw.exists():  # natural Chatterbox voice (scripts/cb_lines.py)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", str(SR), str(out)], check=True)
+        else:
+            smp, rate = k.create(ln["text"], voice=v["voice"], speed=v["speed"], lang="hi")
+            with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
+                sf.write(tmp.name, smp, rate)
+                pit = v["pitch"]
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp.name, "-af", f"asetrate={rate}*{pit},aresample={SR},atempo={1/pit:.4f},loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", str(SR), str(out)], check=True)
         d, _ = sf.read(str(out)); dur = len(d) / SR
         ln["t0"], ln["t1"] = round(t, 2), round(t + dur, 2)
         clips.append((t, d)); t += dur + GAP
