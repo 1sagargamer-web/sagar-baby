@@ -39,3 +39,5 @@ Next videos: try category 24 for one, 1 (Film & Animation) for another, titles i
 | duo17 | np4yleB6LLY | 13 Dec 11:00 IST | 23 (Comedy) | Roman short title + emoji | SHORT description | only 4 tags | T17 black top bar, yellow text | NEW WAY, meadow, 11 s |
 
 - 13 Dec long day1: thumbnail "BHOOKHA BANDAR!" (emotion frame). Check stats after publish.
+
+- Thumbnail style: cutout + white outline + blurred bg (scripts/make_thumb3d.py) + glow text (scripts/glow_text.py). Sagar said still not like Baby Bobo; characters need upgrade (v2 eyes via CHARS_V2=1).

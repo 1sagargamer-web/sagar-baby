@@ -153,3 +153,5 @@ Sagar sent q10-q15 and set the NEW WAY (daily/scene-rules.md): scenes/actions fo
 
 ## 13 Dec - LONG day1 "Krishna ji aur Bhookha Bandar" (3D, 8:22)
 YouTube SBu3kU7RSbQ, UNLISTED (Sagar will say when to publish). Thumb: crying monkey frame + yellow/white text. Test: story with 3 morals, 5 dance interludes.
+
+- 13 Dec: day1 SCHEDULED by Sagar order for 19:00 IST (13:30Z) today. Kids flag ON, Hindi+English SEO, chapters. Thumb: cow+calf+Krishna with glow text "KRISHNA JI AUR GAAY MAA" (Sagar: every Baby Bobo thumb has a cow; wants glow text kids like).
