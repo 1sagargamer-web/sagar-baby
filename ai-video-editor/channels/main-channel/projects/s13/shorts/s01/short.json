@@ -1,21 +1,21 @@
 {
- "name": "s13-s01-dada-ji-ne-kya-bol-diya-v2",
+ "name": "s13-s01-dada-ji-ne-kya-bol-diya-v3",
  "fps": 60,
  "face": "Raw/s13/facecam-2026-12-13 00-51-20.mkv",
  "game": "Raw/s13/display2026-12-13 00-51-20.mkv",
  "t0": 88.4,
  "dur": 52.0,
  "face_crop": [
-  192,
   0,
-  1136,
-  1080
+  0,
+  1458,
+  945
  ],
- "face_h": 1026,
+ "face_h": 700,
  "game_crop": [
-  681,
+  755,
   308,
-  558,
+  409,
   462
  ],
  "game_eq": "",
