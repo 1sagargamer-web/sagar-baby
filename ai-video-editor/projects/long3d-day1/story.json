@@ -58,7 +58,7 @@
    "who": "none",
    "scene": "meadow",
    "text": "",
-   "dur": 24,
+   "dur": 34,
    "dance": true,
    "cap": "Khel ka time!",
    "mood": {
@@ -325,7 +325,7 @@
    "who": "none",
    "scene": "meadow",
    "text": "",
-   "dur": 24,
+   "dur": 34,
    "dance": true,
    "cap": "Chalte chalte gaana",
    "mood": {
@@ -425,7 +425,7 @@
    "who": "none",
    "scene": "pond",
    "text": "",
-   "dur": 24,
+   "dur": 34,
    "dance": true,
    "cap": "Safai ka time!",
    "mood": {
@@ -623,7 +623,7 @@
    "who": "none",
    "scene": "pond",
    "text": "",
-   "dur": 24,
+   "dur": 34,
    "dance": true,
    "cap": "Makkhan party!",
    "mood": {
@@ -693,7 +693,7 @@
    "who": "none",
    "scene": "pond",
    "text": "",
-   "dur": 28,
+   "dur": 38,
    "dance": true,
    "cap": "Khushi ka gaana!",
    "mood": {

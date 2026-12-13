@@ -116,7 +116,7 @@ function makeCow(sc){const g=new THREE.Group();const T={};const wh=0xfaf6ee,bl=0
  h.add(ball(.05,0x7a3a4a,.76,-.18,.16),ball(.05,0x7a3a4a,.76,-.18,-.16));
  for(const s of[-1,1]){const horn=mk(new THREE.ConeGeometry(.1,.34,10),M(0xe9dcb0),-.12,.6,s*.3);horn.rotation.x=s*.4;h.add(horn);const ear=ball(.17,wh,-.08,.2,s*.66,1.4,.5,.7);h.add(ear);}
  // eyes face +x: build eyes on side facing +x by rotating a sub group
- const f=new THREE.Group();f.rotation.y=Math.PI/2;f.position.set(.2,.12,0);f.scale.setScalar(.95);h.add(f);
+ const f=new THREE.Group();f.rotation.y=Math.PI/2;f.position.set(-.3,.12,0);f.scale.setScalar(.95);h.add(f);
  T.eL=eye(f,-.3,.9);T.eR=eye(f,.3,.9);
  T.open=ball(.11,0x8a1d2b,0,-.42,.7,1,.1,.4);T.smile=mk(new THREE.TorusGeometry(.14,.02,8,24,Math.PI),M(0x8a2a3a),0,-.34,.72,false);T.smile.rotation.z=Math.PI;T.frown=mk(new THREE.TorusGeometry(.13,.02,8,24,Math.PI),M(0x8a2a3a),0,-.5,.7,false);
  f.add(T.open,T.smile,T.frown);const bm=M(0x2a2a2a);T.bL=mk(new THREE.CapsuleGeometry(.022,.16,4,8),bm,-.3,.3,.75,false);T.bR=mk(new THREE.CapsuleGeometry(.022,.16,4,8),bm,.3,.3,.75,false);T.bL.rotation.z=T.bR.rotation.z=Math.PI/2;f.add(T.bL,T.bR);
@@ -179,7 +179,7 @@ function render(t){
   if(dn&&mo.show){Mk.position.y=Math.abs(Math.sin(t*5+.8))*.55;Mk.rotation.y=-.45+Math.sin(t*3)*.5;}else Mk.rotation.y=-.45;
   // cow + calf
   Cow.visible=Calf.visible=!!ln.cow;if(ln.cow){const talkC=ln.who==="gaay"&&t>=ln.t0&&t<=ln.t1,lc=D.lv.gaay[fi]||0;const cm=ln.water==="clean"?"happy":"sad";
-    setFace(Cow.userData,cm,talkC?lc:0,t,2.0,false);setFace(Calf.userData,cm,0,t,3.3,false);Cow.userData.tail.rotation.z=.25+Math.sin(t*3)*.2;
+    setFace(Cow.userData,cm,talkC?lc:0,t,2.0,false);setFace(Calf.userData,cm,0,t,3.3,false);for(const q of[Cow.userData,Calf.userData]){q.smile.visible=q.frown.visible=q.open.visible=false;}Cow.userData.tail.rotation.z=.25+Math.sin(t*3)*.2;
     Cow.userData.head.rotation.z=talkC?Math.sin(t*5)*.06:Math.sin(t*1)*.03;Calf.userData.head.rotation.z=ln.water==="clean"?-.5+Math.sin(t*2.4)*.15:Math.sin(t*1.4)*.04;
     if(dn){Cow.position.y=Math.abs(Math.sin(t*4))*.2;Calf.position.y=Math.abs(Math.sin(t*5+1))*.35;}else{Cow.position.y=0;Calf.position.y=0;}}
   // laddoo
