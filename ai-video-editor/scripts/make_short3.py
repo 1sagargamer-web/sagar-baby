@@ -82,8 +82,8 @@ def build_base(S, folder):
     if S.get("game_fit") == "blur":  # whole reel visible, blurred copy fills the sides (reaction-to-reels videos)
         gpart = (f"[1:v]crop={gw}:{gh}:{gx}:{gy},fps={FPS},setsar=1{freeze},split=2[g1][g2];"
                  f"[g1]scale={W}:{GH}:force_original_aspect_ratio=increase,crop={W}:{GH},boxblur=28:4,eq=brightness=-0.25[gb];"
-                 f"[g2]scale=-2:{GH}:flags=lanczos" + (f",eq={eq}" if eq else "") + "[gf];"
-                 "[gb][gf]overlay=(W-w)/2:0,setsar=1[g];")
+                 f"[g2]scale={W}:{GH}:force_original_aspect_ratio=decrease:flags=lanczos" + (f",eq={eq}" if eq else "") + "[gf];"
+                 "[gb][gf]overlay=(W-w)/2:(H-h)/2,setsar=1[g];")
     else:
         gpart = f"[1:v]{gfilter},fps={FPS},setsar=1[g];"
     if S.get("face_cut"):  # blurred background behind the person: face.mp4 (already cropped to WxFH) + face-cut.webm (alpha)
