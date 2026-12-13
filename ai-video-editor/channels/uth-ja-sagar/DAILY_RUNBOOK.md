@@ -134,3 +134,8 @@ Next free slot: 14 Dec 11:00 IST (05:30Z). Option A = tomorrow 11:00 IST, option
 sim01 ring +1 ball | sim02 ball grows | sim03 ring shrinks | sim04 maze flooding with water (`sim_maze.py`, EP38 nxm8N5HWStc, 14 Dec 11:00 IST)
 | sim05 cut a block in half 30 times (`sim_cuts.py`, EP39 3qP9pD0qFjs, 14 Dec 18:00 IST). Shared helpers: `sim_common.py`.
 Next free slot: 15 Dec 11:00 IST. Still to do: saw blade teeth, cup shuffle, plinko, dominoes, tower stacking, tiles wave, territory war...
+
+## Sims done - 13 Dec 2026
+sim06 dominoes, each 17% bigger (`sim_dominoes.py`, EP40 wwk4QraK5LE, 15 Dec 11:00 IST) | sim07 cup shuffle, find the ball (`sim_cups.py`, EP41 EZvJ3RnQddo, 15 Dec 18:00 IST).
+Next free slot: 16 Dec 11:00 IST. EP35 (ring +1 ball) got 1,012 views in under a day (best so far), so the genre works.
+Still to do: saw blade teeth, plinko, tower stacking, tiles wave, territory war, magnet shavings, rope cut, DVD-logo corner...
