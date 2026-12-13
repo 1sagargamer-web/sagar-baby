@@ -1,0 +1,678 @@
+{
+ "title": "Krishna ji aur Bhookha Bandar",
+ "watermark": "Made By Sagar Mishra",
+ "lines": [
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "सुबह का समय था। वृंदावन के हरे भरे मैदान में ठंडी ठंडी हवा चल रही थी। चिड़ियाँ चहक रही थीं और रंग बिरंगे फूल हवा में झूम रहे थे।",
+   "cap": "Subah ka samay tha. Vrindavan ke maidan mein thandi hawa chal rahi thi. Chidiyan chehak rahi thin.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "इसी मैदान में कृष्ण जी और राधा जी रोज़ खेलने आते थे। आज भी दोनों बहुत खुश थे।",
+   "cap": "Isi maidan mein Krishna ji aur Radha ji roz khelne aate the.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "krishna",
+   "scene": "meadow",
+   "text": "राधा, देखो आज मौसम कितना सुहाना है! चलो, आज हम खूब खेलते हैं।",
+   "cap": "Radha, dekho aaj mausam kitna suhana hai! Chalo, aaj hum khoob khelte hain.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "meadow",
+   "text": "हाँ कृष्ण! पहले हम दौड़ लगाएँगे, फिर झूला झूलेंगे।",
+   "cap": "Haan Krishna! Pehle hum daud lagayenge, phir jhoola jhoolenge.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "none",
+   "scene": "meadow",
+   "text": "",
+   "dur": 20,
+   "dance": true,
+   "cap": "Khel ka time!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "arms": {
+    "krishna": "wave",
+    "radha": "wave"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "krishna",
+   "scene": "meadow",
+   "text": "राधा, क्या तुम जानती हो कि सच्ची दोस्ती क्या होती है?",
+   "cap": "Radha, kya tum jaanti ho ki sachchi dosti kya hoti hai?",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "meadow",
+   "text": "हाँ कृष्ण! सच्ची दोस्ती का मतलब है, एक दूसरे की मदद करना, और सुख दुख में हमेशा साथ रहना।",
+   "cap": "Haan Krishna! Sachchi dosti ka matlab hai ek doosre ki madad karna aur sukh dukh mein saath rehna.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "सच कहा राधा जी ने। जो दूसरों के काम आता है, वही सबसे अच्छा दोस्त होता है।",
+   "cap": "Sach kaha Radha ji ne. Jo doosron ke kaam aata hai, wahi sabse accha dost hota hai.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "meadow",
+   "text": "कृष्ण, रुको! सुनो, पेड़ के पास से कोई रो रहा है।",
+   "cap": "Krishna, ruko! Suno, ped ke paas se koi ro raha hai.",
+   "mood": {
+    "krishna": "neutral",
+    "radha": "shock"
+   },
+   "monkey": {
+    "show": false
+   },
+   "arms": {
+    "radha": "wave"
+   }
+  },
+  {
+   "who": "krishna",
+   "scene": "tree",
+   "text": "अरे! बंदर भैया, तुम क्यों रो रहे हो? क्या हुआ?",
+   "cap": "Arre! Bandar bhaiya, tum kyun ro rahe ho? Kya hua?",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "bandar",
+   "scene": "tree",
+   "text": "मुझे सुबह से कुछ खाने को नहीं मिला, कृष्ण भैया। मेरे पेट में बहुत दर्द हो रहा है।",
+   "cap": "Mujhe subah se kuchh khane ko nahi mila, Krishna bhaiya. Mere pet mein bahut dard hai.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "n",
+   "scene": "tree",
+   "text": "बंदर बहुत भूखा था। उसके पास खाने के लिए कुछ भी नहीं था। उसकी आँखों से आँसू बह रहे थे।",
+   "cap": "Bandar bahut bhookha tha. Uske paas khane ko kuchh bhi nahi tha.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "tree",
+   "text": "कृष्ण, मेरे पास मीठे लड्डू हैं। चलो, बंदर को देते हैं।",
+   "cap": "Krishna, mere paas mithe laddoo hain. Chalo, bandar ko dete hain.",
+   "mood": {
+    "krishna": "neutral",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "ladoo": "radha"
+  },
+  {
+   "who": "krishna",
+   "scene": "tree",
+   "text": "हाँ राधा! मिल बाँटकर खाने में ही असली खुशी है।",
+   "cap": "Haan Radha! Mil baantkar khane mein hi asli khushi hai.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "ladoo": "radha"
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "दोनों ने प्यार से बंदर को लड्डू दिए। बंदर खुशी से झूम उठा!",
+   "cap": "Dono ne pyaar se bandar ko laddoo diye. Bandar khushi se jhoom utha!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "ladoo": "give",
+   "sfx": "pop",
+   "water": "dirty"
+  },
+  {
+   "who": "bandar",
+   "scene": "pond",
+   "text": "धन्यवाद कृष्ण भैया, धन्यवाद राधा दीदी! आप बहुत अच्छे हो।",
+   "cap": "Dhanyavaad Krishna bhaiya, Radha didi! Aap bahut ache ho.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty"
+  },
+  {
+   "who": "krishna",
+   "scene": "pond",
+   "text": "बंदर भैया, तुम्हारे और दोस्त कहाँ हैं? क्या वो भी भूखे हैं?",
+   "cap": "Bandar bhaiya, tumhare aur dost kahan hain? Kya wo bhi bhookhe hain?",
+   "mood": {
+    "krishna": "happy",
+    "radha": "neutral"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty"
+  },
+  {
+   "who": "bandar",
+   "scene": "pond",
+   "text": "हाँ भैया! तालाब के पास गोपी गाय माँ बहुत उदास बैठी हैं। उनके बछड़े को पीने का साफ़ पानी नहीं मिल रहा।",
+   "cap": "Haan bhaiya! Talab ke paas Gopi gaay maa bahut udaas baithi hain.",
+   "mood": {
+    "krishna": "neutral",
+    "radha": "neutral"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty"
+  },
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "तीनों दोस्त हँसते हुए तालाब की तरफ़ चल पड़े। रास्ते में रंग बिरंगी तितलियाँ उनके आगे आगे उड़ रही थीं।",
+   "cap": "Teeno dost hanste hue talab ki taraf chal pade. Rang birangi titliyan ud rahi thin.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "none",
+   "scene": "meadow",
+   "text": "",
+   "dur": 20,
+   "dance": true,
+   "cap": "Chalte chalte gaana",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "arms": {
+    "krishna": "wave",
+    "radha": "wave"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "तीनों तालाब के पास पहुँचे। वहाँ गोपी गाय माँ एक कोने में उदास खड़ी थीं। पास में उनका छोटा बछड़ा प्यास से बेहाल था।",
+   "cap": "Teeno talab ke paas pahunche. Gopi gaay maa udaas khadi thin.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty",
+   "cow": true
+  },
+  {
+   "who": "radha",
+   "scene": "pond",
+   "text": "गोपी माँ, आप उदास क्यों हैं? हमें बताइए, हम आपकी मदद करेंगे।",
+   "cap": "Gopi maa, aap udaas kyun hain? Humein bataiye, hum aapki madad karenge.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty",
+   "cow": true
+  },
+  {
+   "who": "gaay",
+   "scene": "pond",
+   "text": "बेटी, इस तालाब का पानी गंदा हो गया है। कोई इसमें कूड़ा फेंक गया। मेरे बछड़े को बहुत प्यास लगी है।",
+   "cap": "Beti, is talab ka paani ganda ho gaya hai. Koi isme kooda phenk gaya.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty",
+   "cow": true
+  },
+  {
+   "who": "krishna",
+   "scene": "pond",
+   "text": "अरे! तालाब में कूड़ा? ये तो बहुत गलत बात है। पानी तो हमारा जीवन है।",
+   "cap": "Arre! Talab mein kooda? Ye toh bahut galat baat hai. Paani toh hamara jeevan hai.",
+   "mood": {
+    "krishna": "angry",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty",
+   "cow": true
+  },
+  {
+   "who": "radha",
+   "scene": "pond",
+   "text": "हम सब मिलकर सफ़ाई करेंगे! जब सब साथ हों तो कोई काम मुश्किल नहीं होता।",
+   "cap": "Hum sab milkar safai karenge! Jab sab saath hon toh koi kaam mushkil nahi hota.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty",
+   "cow": true
+  },
+  {
+   "who": "none",
+   "scene": "pond",
+   "text": "",
+   "dur": 20,
+   "dance": true,
+   "cap": "Safai ka time!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "arms": {
+    "krishna": "wave",
+    "radha": "wave"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty",
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "कृष्ण जी ने कूड़ा उठाया। राधा जी ने उसे टोकरी में भरा। बंदर ने पेड़ पर चढ़कर सूखी टहनियाँ हटाईं।",
+   "cap": "Krishna ji ne kooda uthaya. Radha ji ne tokri mein bhara. Bandar ne sookhi tehniyan hataayin.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty",
+   "cow": true
+  },
+  {
+   "who": "bandar",
+   "scene": "pond",
+   "text": "वाह! मुझे भी काम करने में बहुत मज़ा आ रहा है!",
+   "cap": "Wah! Mujhe bhi kaam karne mein bahut maza aa raha hai!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "थोड़ी ही देर में तालाब का पानी फिर से साफ़ और चमकदार हो गया। सूरज की किरणें उस पर नाच रही थीं।",
+   "cap": "Thodi der mein talab ka paani saaf aur chamakdaar ho gaya.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "gaay",
+   "scene": "pond",
+   "text": "बहुत बहुत धन्यवाद बच्चों! तुमने मेरे बछड़े की जान बचा ली। भगवान तुम्हें हमेशा खुश रखे।",
+   "cap": "Bahut bahut dhanyavaad bachchon! Tumne mere bachde ki jaan bacha li.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "krishna",
+   "scene": "pond",
+   "text": "माँ, ये तो हमारा फ़र्ज़ था। हमें हमेशा दूसरों की मदद करनी चाहिए।",
+   "cap": "Maa, ye toh hamara farz tha. Humein hamesha doosron ki madad karni chahiye.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "radha",
+   "scene": "pond",
+   "text": "और हमें कभी गंदगी नहीं फैलानी चाहिए। तालाब और नदियाँ हमारी माँ जैसी होती हैं।",
+   "cap": "Aur humein kabhi gandagi nahi phailani chahiye. Talab aur nadiyan humari maa jaisi hoti hain.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "तभी बछड़ा दौड़ता हुआ आया और ठंडा ठंडा साफ़ पानी पीने लगा। यह देखकर सब खुशी से हँस पड़े।",
+   "cap": "Tabhi bachda daudta hua aaya aur thanda saaf paani peene laga. Sab khushi se hans pade.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "none",
+   "scene": "pond",
+   "text": "",
+   "dur": 20,
+   "dance": true,
+   "cap": "Khushi ka gaana!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "arms": {
+    "krishna": "wave",
+    "radha": "wave"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "bandar",
+   "scene": "pond",
+   "text": "कृष्ण भैया, राधा दीदी, आज मैंने बहुत कुछ सीखा। अब मैं भी हमेशा सबकी मदद करूँगा।",
+   "cap": "Krishna bhaiya, Radha didi, aaj maine bahut kuchh seekha. Ab main bhi hamesha sabki madad karunga.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "शाम हो चली थी। आसमान लाल और सुनहरा हो गया था। चिड़ियाँ अपने घोंसलों की ओर लौट रही थीं।",
+   "cap": "Shaam ho chali thi. Aasmaan laal aur sunehra ho gaya tha.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "krishna",
+   "scene": "meadow",
+   "text": "चलो राधा, अब घर चलने का समय हो गया है। माँ इंतज़ार कर रही होंगी।",
+   "cap": "Chalo Radha, ab ghar chalne ka samay ho gaya hai. Maa intezaar kar rahi hongi.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "meadow",
+   "text": "हाँ कृष्ण! आज का दिन बहुत अच्छा बीता। हमने नए दोस्त भी बनाए।",
+   "cap": "Haan Krishna! Aaj ka din bahut accha beeta. Humne naye dost bhi banaye.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "n",
+   "scene": "night",
+   "text": "रात हुई तो आसमान में चाँद और तारे चमकने लगे। सारे जानवर आराम से सो गए।",
+   "cap": "Raat hui toh aasmaan mein chaand aur taare chamakne lage. Saare jaanwar so gaye.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "n",
+   "scene": "night",
+   "text": "बच्चों, आज की कहानी से हमने तीन बातें सीखीं।",
+   "cap": "Bachchon, aaj ki kahani se humne teen baatein seekhin.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "n",
+   "scene": "night",
+   "text": "पहली, भूखे को खाना खिलाना चाहिए। दूसरी, मिल बाँटकर खाने में ही खुशी है। और तीसरी, पानी और धरती को हमेशा साफ़ रखना चाहिए।",
+   "cap": "Pehli, bhookhe ko khana khilana chahiye. Doosri, mil baantkar khana. Teesri, paani aur dharti saaf rakhna.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "krishna",
+   "scene": "night",
+   "text": "जय श्री कृष्ण! सब बच्चे हमेशा खुश रहो।",
+   "cap": "Jai Shri Krishna! Sab bachche hamesha khush raho.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   },
+   "arms": {
+    "krishna": "pray",
+    "radha": "pray"
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "night",
+   "text": "अगली कहानी में फिर मिलेंगे। तब तक हँसते रहो और सबकी मदद करते रहो।",
+   "cap": "Agli kahani mein phir milenge. Tab tak hanste raho aur sabki madad karte raho.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   },
+   "arms": {
+    "krishna": "pray",
+    "radha": "pray"
+   }
+  },
+  {
+   "who": "n",
+   "scene": "night",
+   "text": "अगर आपको कहानी अच्छी लगी तो वीडियो को लाइक करो और चैनल को सब्सक्राइब करो।",
+   "cap": "Agar kahani achi lagi toh video ko like karo aur channel ko subscribe karo.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   },
+   "sfx": "ding"
+  }
+ ]
+}

@@ -11,6 +11,7 @@ VOICES = {  # fixed voices: never change between videos
     "krishna": dict(voice="hm_psi", speed=0.95, pitch=1.18),
     "radha": dict(voice="hf_beta", speed=0.95, pitch=1.1),
     "bandar": dict(voice="hm_psi", speed=1.0, pitch=1.4),
+    "gaay": dict(voice="hf_alpha", speed=0.88, pitch=0.93),
 }
 GAP, LEAD = 0.7, 0.8
 SR = 48000
@@ -21,6 +22,8 @@ def main(p: Path):
     k = Kokoro(str(HERE / "models/kokoro/kokoro-v1.0.onnx"), str(HERE / "models/kokoro/voices-v1.0.bin"))
     t = LEAD; clips = []
     for i, ln in enumerate(spec["lines"]):
+        if not ln.get("text"):  # music-only dance/action interlude
+            ln["t0"], ln["t1"] = round(t, 2), round(t + ln["dur"], 2); t += ln["dur"] + GAP; continue
         v = VOICES[ln["who"]]
         out = adir / f"line{i}.wav"
         raw = adir / f"line{i}_raw.wav"
