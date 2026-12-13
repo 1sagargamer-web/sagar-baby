@@ -90,3 +90,6 @@ projects/s13/shorts/*/ov/
 projects/s13/shorts/*/overlay.webm
 projects/s13/shorts/*/work-*/
 projects/s13/shorts/*/.overlay*/
+projects/s13/shorts/*/face4*
+projects/s13/shorts/*/voice.wav
+projects/s13/shorts/*/short.resolved.json

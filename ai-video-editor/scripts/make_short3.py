@@ -172,7 +172,7 @@ def main():
     t0 = S["t0"]
     speed = S.get("speed", 1.0)
     dur = round(S["dur"] / speed, 2)  # output length
-    base = build_base(S, folder)
+    base = (folder / "base.mkv") if S.get("base_ready") else build_base(S, folder)  # base_ready: built by make_short4.py
     if S.get("laugh"):
         base = append_laugh(S, base, folder)
         lp = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(CH / S["laugh"])],
@@ -190,6 +190,7 @@ def main():
         sfx.append(["r-pop" if i % 2 else "r-pop-big", round(a, 2), 0.16])
     for t, e in bursts:
         sfx += [["r-boom", t, 0.2], ["r-sparkle", round(t + 0.05, 2), 0.16]]
+    sfx += [["r-whoosh", round((t - t0) / speed, 2), 0.14] for t in S.get("sfx_at", [])]  # soft whoosh on hard-cut zooms (Style 4)
     sfx += [["r-riser", round(dur - END - 0.9, 2), 0.2], ["r-pop-big", round(dur - END + 0.1, 2), 0.3],
             ["r-sub", round(dur - END + 1.3, 2), 0.35]] + \
         [["r-pop", round(dur - END + 1.75 + 0.22 * k, 2), 0.25] for k in range(3)]
@@ -214,6 +215,7 @@ def main():
     html = (TEMPLATE.replace("{{T}}", str(dur)).replace("{{CAPS}}", caps_html).replace("{{AUDIO}}", audio)
             .replace("{{EMO}}", emo_html).replace("{{DATA}}", json.dumps(data)).replace("{{TAG}}", escape(S.get("tag", ""))).replace("{{TAGDISPLAY}}", "block" if S.get("tag") else "none")
             .replace("{{CH}}", escape(S.get("channel", "THE REAL SAGAR")))
+            .replace("{{TITLE}}", escape(S.get("title", ""))).replace("{{TITLEY}}", str(S.get("title_y", 380))).replace("{{TITLEDISPLAY}}", "block" if S.get("title") else "none")
             .replace("{{CAPSTYLE}}", S.get("cap_style", "carry")).replace("{{HOOK}}", escape(hook))
             .replace("{{END1}}", escape(S.get("end_l1", "FULL VIDEO 👇"))).replace("{{END2}}", escape(S.get("end_l2", "YOUTUBE PE DEKHO"))).replace("{{SEAM}}", str(S.get("face_h", 800))))
     (ov / "index.html").write_text(html)
@@ -261,6 +263,8 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: transp
 #hook { position: absolute; left: 40px; width: 1000px; top: calc({{SEAM}}px - 150px); text-align: center; opacity: 0;
   font-family: "PB", sans-serif; font-weight: 900; font-size: 92px; line-height: 1.08; color: #ffe600;
   -webkit-text-stroke: 16px #000; paint-order: stroke fill; text-shadow: 0 9px 0 #000, 0 14px 30px rgba(0,0,0,.7); }
+#title { position: absolute; left: 40px; width: 1000px; top: {{TITLEY}}px; text-align: center; color: #fff;
+  font-family: "PB", sans-serif; font-weight: 900; font-size: 84px; line-height: 1.1; letter-spacing: 0; display: {{TITLEDISPLAY}}; }
 #tag { position: absolute; right: 30px; top: 30px; padding: 10px 22px; border-radius: 30px; background: #ff0033;
   color: #fff; font-size: 32px; opacity: 0; box-shadow: 0 6px 16px rgba(0,0,0,.4); }
 .emo { position: absolute; width: 210px; height: 210px; opacity: 0; filter: drop-shadow(0 10px 16px rgba(0,0,0,.4)); }
@@ -285,6 +289,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: transp
 <div id="root" class="{{CAPSTYLE}}" data-composition-id="main" data-start="0" data-duration="{{T}}" data-width="1080" data-height="1920">
  <div id="layer" class="clip" data-start="0" data-duration="{{T}}" data-track-index="1" data-layout-allow-overlap data-layout-allow-overflow>
   <div id="tag" style="display:{{TAGDISPLAY}}">{{TAG}}</div>
+  <div id="title">{{TITLE}}</div>
   <div id="hook">{{HOOK}}</div>
   {{CAPS}}
   {{EMO}}
