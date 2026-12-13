@@ -58,7 +58,7 @@
    "who": "none",
    "scene": "meadow",
    "text": "",
-   "dur": 20,
+   "dur": 24,
    "dance": true,
    "cap": "Khel ka time!",
    "mood": {
@@ -235,6 +235,51 @@
   {
    "who": "krishna",
    "scene": "pond",
+   "text": "बंदर भैया, तुम्हारा नाम क्या है?",
+   "cap": "Bandar bhaiya, tumhara naam kya hai?",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty"
+  },
+  {
+   "who": "bandar",
+   "scene": "pond",
+   "text": "मेरा नाम चीकू है। मैं इसी पेड़ पर रहता हूँ, और मेरे बहुत सारे दोस्त हैं।",
+   "cap": "Mera naam Chiku hai. Main isi ped par rehta hoon, aur mere bahut saare dost hain.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty"
+  },
+  {
+   "who": "radha",
+   "scene": "pond",
+   "text": "चीकू! कितना प्यारा नाम है। आज से हम भी तुम्हारे दोस्त हैं।",
+   "cap": "Chiku! Kitna pyaara naam hai. Aaj se hum bhi tumhare dost hain.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "dirty"
+  },
+  {
+   "who": "krishna",
+   "scene": "pond",
    "text": "बंदर भैया, तुम्हारे और दोस्त कहाँ हैं? क्या वो भी भूखे हैं?",
    "cap": "Bandar bhaiya, tumhare aur dost kahan hain? Kya wo bhi bhookhe hain?",
    "mood": {
@@ -280,7 +325,7 @@
    "who": "none",
    "scene": "meadow",
    "text": "",
-   "dur": 20,
+   "dur": 24,
    "dance": true,
    "cap": "Chalte chalte gaana",
    "mood": {
@@ -380,7 +425,7 @@
    "who": "none",
    "scene": "pond",
    "text": "",
-   "dur": 20,
+   "dur": 24,
    "dance": true,
    "cap": "Safai ka time!",
    "mood": {
@@ -463,6 +508,140 @@
    "cow": true
   },
   {
+   "who": "gaay",
+   "scene": "pond",
+   "text": "बेटा कृष्ण, मैं तुम सबके लिए ताज़ा मक्खन और दूध लाई हूँ। पहले तुम सब थोड़ा खा लो।",
+   "cap": "Beta Krishna, main tum sabke liye taaza makkhan aur doodh laayi hoon.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "krishna",
+   "scene": "pond",
+   "text": "वाह माँ! मक्खन तो मुझे बहुत पसंद है। पर पहले चीकू भैया और बछड़े को दीजिए।",
+   "cap": "Wah maa! Makkhan toh mujhe bahut pasand hai. Par pehle Chiku bhaiya aur bachde ko dijiye.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "देखो बच्चों, कृष्ण जी हमेशा पहले दूसरों के बारे में सोचते थे, फिर अपने बारे में।",
+   "cap": "Dekho bachchon, Krishna ji hamesha pehle doosron ke baare mein sochte the.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "bandar",
+   "scene": "pond",
+   "text": "कृष्ण भैया, आप बहुत अच्छे हो! मैं भी आपकी तरह सबके साथ बाँटकर खाऊँगा।",
+   "cap": "Krishna bhaiya, aap bahut ache ho! Main bhi aapki tarah sabke saath baantkar khaunga.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "radha",
+   "scene": "pond",
+   "text": "कृष्ण, तुम्हारा मुँह तो मक्खन से भर गया है! हा हा हा!",
+   "cap": "Krishna, tumhara munh toh makkhan se bhar gaya hai! Ha ha ha!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "krishna",
+   "scene": "pond",
+   "text": "हा हा! राधा, ये मक्खन है ही इतना स्वादिष्ट।",
+   "cap": "Ha ha! Radha, ye makkhan hai hi itna swaadisht.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "सब हँसने लगे। गोपी माँ ने बछड़े को प्यार से चाटा और बछड़ा मस्ती में उछलने लगा।",
+   "cap": "Sab hansne lage. Gopi maa ne bachde ko pyaar se chaata.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
+   "who": "none",
+   "scene": "pond",
+   "text": "",
+   "dur": 24,
+   "dance": true,
+   "cap": "Makkhan party!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "arms": {
+    "krishna": "wave",
+    "radha": "wave"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "water": "clean",
+   "cow": true
+  },
+  {
    "who": "krishna",
    "scene": "pond",
    "text": "माँ, ये तो हमारा फ़र्ज़ था। हमें हमेशा दूसरों की मदद करनी चाहिए।",
@@ -514,7 +693,7 @@
    "who": "none",
    "scene": "pond",
    "text": "",
-   "dur": 20,
+   "dur": 28,
    "dance": true,
    "cap": "Khushi ka gaana!",
    "mood": {

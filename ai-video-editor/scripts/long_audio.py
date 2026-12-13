@@ -1,6 +1,6 @@
 """Long-video audio: per-line TTS (Kokoro, own made voices, NO clone), timing, music + sfx mix.
 Usage: python3 scripts/long_audio.py projects/<name>/story.json   -> writes assets/audio/{vo.wav,mix.wav}, timing.json"""
-import json, subprocess, sys, tempfile
+import hashlib, json, subprocess, sys, tempfile
 from pathlib import Path
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
@@ -26,7 +26,8 @@ def main(p: Path):
             ln["t0"], ln["t1"] = round(t, 2), round(t + ln["dur"], 2); t += ln["dur"] + GAP; continue
         v = VOICES[ln["who"]]
         out = adir / f"line{i}.wav"
-        raw = adir / f"line{i}_raw.wav"
+        raw = adir / ("raw_" + hashlib.md5((ln["who"] + "|" + ln["text"]).encode()).hexdigest()[:10] + ".wav")
+        if not raw.exists(): raw = adir / f"line{i}_raw.wav"
         if raw.exists():  # natural Chatterbox voice (scripts/cb_lines.py)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", str(SR), str(out)], check=True)
         else:
