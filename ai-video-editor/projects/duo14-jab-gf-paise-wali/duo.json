@@ -1,0 +1,167 @@
+{
+ "title": "Jab girlfriend paise wali ho",
+ "source": "/home/user/sagar-private/reels/duo-q12-kavyasharma_365.mp4",
+ "start": 0,
+ "end": 17.0,
+ "scene": "meadow",
+ "left": "radha",
+ "watermark": "Made By Sagar Mishra",
+ "burst_text": "THAAP!",
+ "top_caption": "Jab girlfriend <b>paise wali</b> ho",
+ "moves": [],
+ "fx": [
+  {
+   "type": "shake",
+   "who": "krishna",
+   "at": 13.6,
+   "dur": 1.4
+  },
+  {
+   "type": "jump",
+   "who": "radha",
+   "at": 13.6,
+   "dur": 0.3
+  },
+  {
+   "type": "recoil",
+   "who": "krishna",
+   "at": 14.2,
+   "dx": 60,
+   "dur": 0.8
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "smug"
+   },
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 0.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "smug"
+   },
+   "caption": "Ameer ladka gareeb ladki se shaadi kar sakta hai",
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 4.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "smug"
+   },
+   "caption": "Par ameer ladki gareeb ladke se shaadi nahi kar sakti",
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 7.5,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "shock",
+    "krishna": "smug"
+   },
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 8.2,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "smug"
+   },
+   "caption": "Kitne paise chahiye?",
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 9.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "shock",
+    "krishna": "smug"
+   },
+   "caption": "500... samajh rahe ho?",
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 11.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "shock",
+    "krishna": "happy"
+   },
+   "caption": "Samajh raha hai? Thank you",
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 13.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Aur ye drame mere saamne mat kiya karo",
+   "arms": {
+    "radha": "wave"
+   }
+  },
+  {
+   "start": 15.7,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "arms": {
+    "radha": "wave"
+   }
+  }
+ ]
+}
