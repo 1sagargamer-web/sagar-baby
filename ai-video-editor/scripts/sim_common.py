@@ -75,3 +75,23 @@ def pad(n, T, chord, peak_t, lo=0.02, hi=0.07):
     for f, g in chord:
         p += g * np.sin(2 * np.pi * f * tt + np.sin(2 * np.pi * 0.09 * tt))
     return p * (lo + (hi - lo) * np.clip(tt / peak_t, 0, 1) ** 1.5) * np.clip(tt / 2, 0, 1) * np.clip((T - tt) / 1.5, 0, 1)
+
+
+def subscribe_card(frame, t, T, last=3.5):
+    """Sagar's rule (14 Dec 2026): EVERY video ends with a SUBSCRIBE call. Call in every frame loop, after the HUD text.
+    Shows a red SUBSCRIBE button + 'Uth Ja Sagar' in the last `last` seconds (fades in over 0.5 s)."""
+    t0 = T - last
+    if t < t0:
+        return
+    al = min(1.0, (t - t0) / 0.5)
+    cy = 1480
+    x0, x1, h = 250, 830, 130
+    ov = frame.copy()
+    cv2.rectangle(ov, (x0 + h // 2, cy - h // 2), (x1 - h // 2, cy + h // 2), (40, 30, 230), -1, cv2.LINE_AA)
+    cv2.circle(ov, (x0 + h // 2, cy), h // 2, (40, 30, 230), -1, cv2.LINE_AA)
+    cv2.circle(ov, (x1 - h // 2, cy), h // 2, (40, 30, 230), -1, cv2.LINE_AA)
+    frame[:] = cv2.addWeighted(ov, al, frame, 1 - al, 0)
+    pulse = 1.0 + 0.04 * np.sin((t - t0) * 9)
+    blit(frame, "SUBSCRIBE", int(66 * pulse), cy, al, spacing=4)
+    blit(frame, "FOR MORE SATISFYING VIDEOS", 36, cy + 105, al * 0.85, spacing=3)
+    blit(frame, "UTH JA SAGAR", 44, cy - 130, al * 0.9, color=(255, 214, 120), spacing=6)

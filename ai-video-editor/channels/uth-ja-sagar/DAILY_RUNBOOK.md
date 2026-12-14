@@ -144,3 +144,9 @@ Still to do: saw blade teeth, plinko, tower stacking, tiles wave, territory war,
 sim08 territory war, 4 colour armies (`sim_territory.py`, EP42 M5JOhPnNA0M, 16 Dec 11:00 IST) | sim09 plinko / bell curve (`sim_plinko.py`, EP43 v8r1OfE6YcU, 16 Dec 18:00 IST).
 Views at 14 Dec: EP35 1,044 | EP36 ball grows 1,128 | EP37 ring shrinks 811 (rings did fine, but Sagar wants variety).
 Next free slot: 17 Dec 11:00 IST. Still to do: saw blade teeth, tower stacking, magnet shavings, rope cut, DVD-logo corner, bars sorting, sand fill...
+
+## NEW RULE (Sagar, 14 Dec 2026): EVERY NEW VIDEO ENDS WITH A SUBSCRIBE CALL
+Last 3.5 s of every new satisfying video: red SUBSCRIBE button + "UTH JA SAGAR" + "FOR MORE SATISFYING VIDEOS".
+Use `subscribe_card(frame, t, T)` from `scripts/sim_common.py` in the frame loop (after the HUD text; it draws at y 1340-1590, so keep the
+payoff/hook text out of that area in the last 3.5 s, e.g. move the final card up, and leave the sound's closing chord under it).
+Videos already uploaded (EP35-EP43) stay as they are. Check a frame at T-1 s before uploading.
