@@ -1,0 +1,706 @@
+{
+ "title": "Chiku ka Sach",
+ "watermark": "Made By Sagar Mishra",
+ "lines": [
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "एक और सुनहरी सुबह हुई। वृंदावन के मैदान में सूरज की किरणें घास पर नाच रही थीं। मोर नाच रहे थे और तितलियाँ उड़ रही थीं।",
+   "cap": "Ek aur sunehri subah hui. Vrindavan ke maidan mein suraj ki kirnein ghaas par naach rahi thin.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "आज गोपी गाय माँ के छोटे बछड़े का जन्मदिन था। राधा जी सुबह से बहुत खुश थीं।",
+   "cap": "Aaj Gopi gaay maa ke chhote bachde ka janamdin tha.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "meadow",
+   "text": "कृष्ण, आज हम बछड़े के लिए मीठे मीठे लड्डू बनाएँगे। उसे लड्डू बहुत पसंद हैं।",
+   "cap": "Krishna, aaj hum bachde ke liye mithe laddoo banayenge.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "krishna",
+   "scene": "meadow",
+   "text": "वाह राधा! बहुत अच्छा विचार है। बछड़ा लड्डू खाकर बहुत खुश हो जाएगा।",
+   "cap": "Wah Radha! Bachda laddoo khakar bahut khush ho jayega.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "none",
+   "scene": "meadow",
+   "text": "",
+   "dur": 30,
+   "dance": true,
+   "cap": "Taiyari ka time!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "arms": {
+    "krishna": "wave",
+    "radha": "wave"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "राधा जी ने बड़ी थाली में गोल गोल लड्डू सजाए। लड्डू सुनहरे थे और उनकी खुशबू दूर दूर तक फैल गई।",
+   "cap": "Radha ji ne badi thali mein gol gol laddoo sajaye. Khushbu door door tak phail gayi.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   },
+   "ladoo": "radha"
+  },
+  {
+   "who": "radha",
+   "scene": "meadow",
+   "text": "कृष्ण, चलो हम गोपी माँ और बछड़े को बुलाकर लाते हैं। थाली पेड़ के नीचे रख देते हैं।",
+   "cap": "Krishna, chalo hum Gopi maa aur bachde ko bulakar late hain. Thali ped ke neeche rakh dete hain.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "krishna",
+   "scene": "meadow",
+   "text": "ठीक है राधा। जल्दी जाएँगे और जल्दी आएँगे।",
+   "cap": "Theek hai Radha. Jaldi jayenge aur jaldi aayenge.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "n",
+   "scene": "tree",
+   "text": "पेड़ के ऊपर चिकू बंदर बैठा था। उसने लड्डुओं की मीठी खुशबू सूँघी और उसके मुँह में पानी आ गया।",
+   "cap": "Ped ke upar Chiku bandar baitha tha. Laddoo ki khushbu se uske munh mein paani aa gaya.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "bandar",
+   "scene": "tree",
+   "text": "अरे वाह! कितने सारे मीठे लड्डू! बस एक खा लेता हूँ, किसी को पता नहीं चलेगा।",
+   "cap": "Arre wah! Kitne saare mithe laddoo! Bas ek kha leta hu, kisi ko pata nahi chalega.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "n",
+   "scene": "tree",
+   "text": "लेकिन एक के बाद एक, चिकू ने सारे लड्डू खा लिए। थाली खाली हो गई। अब चिकू को बहुत डर लगने लगा।",
+   "cap": "Lekin ek ke baad ek, Chiku ne saare laddoo kha liye. Thali khali ho gayi. Ab Chiku ko dar lagne laga.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "bandar",
+   "scene": "tree",
+   "text": "हाय राम! अब मैं क्या करूँ? राधा दीदी बहुत नाराज़ होंगी।",
+   "cap": "Haye Ram! Ab main kya karu? Radha didi bahut naraz hongi.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "n",
+   "scene": "tree",
+   "text": "तभी छोटा बछड़ा घास चरता हुआ वहाँ आ गया। चिकू के मन में एक बुरा विचार आया।",
+   "cap": "Tabhi chhota bachda ghaas charta hua wahan aa gaya. Chiku ke man mein ek bura vichar aaya.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "थोड़ी देर बाद कृष्ण जी, राधा जी और गोपी माँ वापस लौटे। राधा जी ने खाली थाली देखी तो वे चौंक गईं।",
+   "cap": "Thodi der baad sab wapas laute. Radha ji ne khali thali dekhi to wo chaunk gayin.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "radha",
+   "scene": "meadow",
+   "text": "अरे! मेरी थाली के सारे लड्डू कहाँ गए? किसने खाए?",
+   "cap": "Arre! Meri thali ke saare laddoo kahan gaye? Kisne khaye?",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "bandar",
+   "scene": "meadow",
+   "text": "दीदी, मैंने नहीं खाए! मैंने तो उस बछड़े को खाते हुए देखा था।",
+   "cap": "Didi, maine nahi khaye! Maine to us bachde ko khate hue dekha tha.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "बेचारा बछड़ा बहुत घबरा गया। उसकी आँखों में आँसू आ गए।",
+   "cap": "Bechara bachda bahut ghabra gaya. Uski aankhon mein aansu aa gaye.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "gaay",
+   "scene": "meadow",
+   "text": "नहीं नहीं, मेरे बच्चे ने कुछ नहीं खाया। वह तो सुबह से मेरे पास ही था।",
+   "cap": "Nahi nahi, mere bachche ne kuchh nahi khaya. Wo to subah se mere paas hi tha.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "krishna",
+   "scene": "meadow",
+   "text": "चिकू, एक बात बताओ। तुम्हारे मुँह पर गुड़ कैसे लगा है?",
+   "cap": "Chiku, ek baat batao. Tumhare munh par gud kaise laga hai?",
+   "mood": {
+    "krishna": "neutral",
+    "radha": "neutral"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "चिकू का चेहरा उतर गया। उसने धीरे से सिर झुका लिया।",
+   "cap": "Chiku ka chehra utar gaya. Usne dheere se sir jhuka liya.",
+   "mood": {
+    "krishna": "neutral",
+    "radha": "neutral"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "krishna",
+   "scene": "meadow",
+   "text": "चिकू, झूठ बोलने से बात छुपती नहीं, बल्कि दूसरों को दुख पहुँचता है। सच बोलो, हम तुम्हें माफ़ कर देंगे।",
+   "cap": "Chiku, jhooth bolne se baat chhupti nahi. Sach bolo, hum tumhe maaf kar denge.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "bandar",
+   "scene": "meadow",
+   "text": "मुझे माफ़ कर दो! मैंने ही सारे लड्डू खाए थे। मुझे बहुत भूख लगी थी, और फिर डर के मारे मैंने झूठ बोल दिया।",
+   "cap": "Mujhe maaf kar do! Maine hi saare laddoo khaye the. Dar ke maare maine jhooth bol diya.",
+   "mood": {
+    "krishna": "neutral",
+    "radha": "neutral"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "radha",
+   "scene": "meadow",
+   "text": "चिकू, तुमने ग़लती की, पर सच बोलकर तुमने बहादुरी दिखाई। मुझे तुम पर गुस्सा नहीं है।",
+   "cap": "Chiku, tumne galti ki, par sach bolkar bahaduri dikhayi. Mujhe gussa nahi hai.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "gaay",
+   "scene": "meadow",
+   "text": "बेटा चिकू, ग़लती सबसे होती है। सच बोलना सबसे बड़ी हिम्मत है।",
+   "cap": "Beta Chiku, galti sabse hoti hai. Sach bolna sabse badi himmat hai.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true
+  },
+  {
+   "who": "bandar",
+   "scene": "meadow",
+   "text": "बछड़े भाई, मुझे माफ़ करना। मैंने तुम पर झूठा इलज़ाम लगाया था।",
+   "cap": "Bachde bhai, mujhe maaf karna. Maine tum par jhootha ilzaam lagaya tha.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "बछड़े ने मुस्कुराकर चिकू को माफ़ कर दिया। सब फिर से पक्के दोस्त बन गए।",
+   "cap": "Bachde ne muskurakar Chiku ko maaf kar diya. Sab phir se pakke dost ban gaye.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true
+  },
+  {
+   "who": "none",
+   "scene": "meadow",
+   "text": "",
+   "dur": 30,
+   "dance": true,
+   "cap": "Dosti ka time!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "arms": {
+    "krishna": "wave",
+    "radha": "wave"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true
+  },
+  {
+   "who": "krishna",
+   "scene": "meadow",
+   "text": "चलो दोस्तो, अब सब मिलकर नए लड्डू बनाते हैं। चिकू, तुम भी हमारी मदद करना।",
+   "cap": "Chalo doston, ab sab milkar naye laddoo banate hain. Chiku, tum bhi madad karna.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "सबने मिलकर आटा गूँधा, गुड़ मिलाया और गोल गोल लड्डू बनाए। चिकू ने सबसे ज़्यादा मेहनत की।",
+   "cap": "Sabne milkar aata goondha, gud milaya aur gol gol laddoo banaye. Chiku ne sabse zyada mehnat ki.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean",
+   "ladoo": "radha"
+  },
+  {
+   "who": "bandar",
+   "scene": "pond",
+   "text": "वाह! अपने हाथ से बनाए लड्डू खाने में और भी मज़ा आएगा!",
+   "cap": "Wah! Apne haath se banaye laddoo khane mein aur bhi maza aayega!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
+  },
+  {
+   "who": "radha",
+   "scene": "pond",
+   "text": "अब पहला लड्डू चिकू खुद बछड़े को देगा।",
+   "cap": "Ab pehla laddoo Chiku khud bachde ko dega.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean",
+   "ladoo": "radha"
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "चिकू ने प्यार से बछड़े को लड्डू दिया। बछड़ा खुशी से उछल पड़ा।",
+   "cap": "Chiku ne pyaar se bachde ko laddoo diya. Bachda khushi se uchhal pada.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean",
+   "ladoo": "give",
+   "sfx": "pop"
+  },
+  {
+   "who": "gaay",
+   "scene": "pond",
+   "text": "बच्चों, तुमने मेरे बेटे का जन्मदिन बहुत खास बना दिया। मैं तुम सबको आशीर्वाद देती हूँ।",
+   "cap": "Bachcho, tumne mere bete ka janamdin bahut khaas bana diya. Main tum sabko ashirwad deti hu.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
+  },
+  {
+   "who": "none",
+   "scene": "pond",
+   "text": "",
+   "dur": 34,
+   "dance": true,
+   "cap": "Happy birthday!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "arms": {
+    "krishna": "wave",
+    "radha": "wave"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "फिर सब तालाब के किनारे बैठकर लड्डू खाने लगे। हवा ठंडी थी और साफ़ पानी चमक रहा था।",
+   "cap": "Phir sab talab ke kinare baithkar laddoo khane lage. Hawa thandi thi aur paani chamak raha tha.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
+  },
+  {
+   "who": "krishna",
+   "scene": "pond",
+   "text": "चिकू, आज तुमने सच बोलकर बहुत अच्छा काम किया। इसीलिए तुम हमारे सबसे अच्छे दोस्त हो।",
+   "cap": "Chiku, aaj tumne sach bolkar bahut accha kaam kiya. Isiliye tum hamare sabse acche dost ho.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
+  },
+  {
+   "who": "bandar",
+   "scene": "pond",
+   "text": "कृष्ण भैया, अब मैं कभी झूठ नहीं बोलूँगा। चाहे डर लगे या शर्म आए।",
+   "cap": "Krishna bhaiya, ab main kabhi jhooth nahi bolunga. Chahe dar lage ya sharm aaye.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "धीरे धीरे सूरज डूबने लगा और आसमान लाल सुनहरा हो गया। चिड़ियाँ अपने घोंसलों में लौटने लगीं।",
+   "cap": "Dheere dheere suraj dubne laga aur aasmaan laal sunehra ho gaya.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
+  },
+  {
+   "who": "radha",
+   "scene": "pond",
+   "text": "देखो, कितना सुंदर सूर्यास्त है! जब मन साफ़ होता है, तो सब कुछ सुंदर लगता है।",
+   "cap": "Dekho, kitna sundar suryast hai! Jab man saaf hota hai, to sab kuchh sundar lagta hai.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
+  },
+  {
+   "who": "none",
+   "scene": "pond",
+   "text": "",
+   "dur": 30,
+   "dance": true,
+   "cap": "Shaam ka dance!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "arms": {
+    "krishna": "wave",
+    "radha": "wave"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
+  },
+  {
+   "who": "n",
+   "scene": "night",
+   "text": "रात हुई तो आसमान में चाँद और तारे चमकने लगे। सब थककर अपने अपने घर लौट गए।",
+   "cap": "Raat hui to aasmaan mein chaand aur taare chamakne lage. Sab apne ghar laut gaye.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "n",
+   "scene": "night",
+   "text": "बच्चों, आज की कहानी से हमने तीन बातें सीखीं।",
+   "cap": "Bachchon, aaj ki kahani se humne teen baatein seekhin.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "krishna",
+   "scene": "night",
+   "text": "पहली बात: हमेशा सच बोलो, चाहे डर ही क्यों न लगे।",
+   "cap": "Pehli baat: hamesha sach bolo, chahe dar hi kyun na lage.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "night",
+   "text": "दूसरी बात: ग़लती हो जाए तो माफ़ी माँगो। माफ़ी माँगने वाला बहादुर होता है।",
+   "cap": "Doosri baat: galti ho jaye to maafi maango. Maafi maangne wala bahadur hota hai.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "gaay",
+   "scene": "night",
+   "text": "तीसरी बात: किसी पर झूठा इलज़ाम कभी मत लगाओ। इससे किसी का दिल टूट जाता है।",
+   "cap": "Teesri baat: kisi par jhootha ilzaam kabhi mat lagao.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   },
+   "cow": true
+  },
+  {
+   "who": "n",
+   "scene": "night",
+   "text": "अगर कहानी अच्छी लगी तो लाइक करना, शेयर करना और चैनल को सब्सक्राइब करना। कल फिर मिलेंगे एक नई कहानी के साथ। राधे राधे!",
+   "cap": "Agar kahani acchi lagi to like karna, share karna aur subscribe karna. Kal phir milenge. Radhe Radhe!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  }
+ ]
+}
