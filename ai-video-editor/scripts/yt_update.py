@@ -9,9 +9,9 @@ def curl(*a): return subprocess.run(["curl", "-sS", *a], capture_output=True, te
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--id", required=True); ap.add_argument("--meta", required=True)
-ap.add_argument("--thumb"); ap.add_argument("--publish-at"); ap.add_argument("--kids", action="store_true"); ap.add_argument("--synthetic", action="store_true")
+ap.add_argument("--thumb"); ap.add_argument("--publish-at"); ap.add_argument("--kids", action="store_true"); ap.add_argument("--synthetic", action="store_true"); ap.add_argument("--public", action="store_true")
 a = ap.parse_args(); tok = access_token(); m = json.loads(Path(a.meta).read_text())
-status = {"privacyStatus": "private" if a.publish_at else "unlisted", "selfDeclaredMadeForKids": bool(a.kids), "embeddable": True, "publicStatsViewable": True}
+status = {"privacyStatus": "private" if a.publish_at else ("public" if a.public else "unlisted"), "selfDeclaredMadeForKids": bool(a.kids), "embeddable": True, "publicStatsViewable": True}
 if a.publish_at: status["publishAt"] = a.publish_at
 if a.synthetic: status["containsSyntheticMedia"] = True
 body = {"id": a.id, "snippet": {"title": m["title"][:100], "description": m["description"], "tags": m.get("tags", []),
