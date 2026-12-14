@@ -58,7 +58,7 @@
    "who": "none",
    "scene": "meadow",
    "text": "",
-   "dur": 30,
+   "dur": 40,
    "dance": true,
    "cap": "Taiyari ka time!",
    "mood": {
@@ -111,6 +111,20 @@
    },
    "monkey": {
     "show": false
+   }
+  },
+  {
+   "who": "n",
+   "scene": "tree",
+   "text": "चिकू बंदर बहुत शरारती था, पर दिल का बहुत अच्छा था। आज सुबह से उसने कुछ भी नहीं खाया था।",
+   "cap": "Chiku bandar bahut shararti tha, par dil ka bahut accha tha. Aaj subah se usne kuchh nahi khaya tha.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
    }
   },
   {
@@ -245,6 +259,21 @@
    "cow": true
   },
   {
+   "who": "krishna",
+   "scene": "meadow",
+   "text": "रुको सब लोग। पहले हमें पूरी बात समझनी चाहिए। बिना सोचे किसी पर इलज़ाम नहीं लगाते।",
+   "cap": "Ruko sab log. Bina soche kisi par ilzaam nahi lagate.",
+   "mood": {
+    "krishna": "neutral",
+    "radha": "neutral"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   },
+   "cow": true
+  },
+  {
    "who": "gaay",
    "scene": "meadow",
    "text": "नहीं नहीं, मेरे बच्चे ने कुछ नहीं खाया। वह तो सुबह से मेरे पास ही था।",
@@ -335,6 +364,21 @@
    "cow": true
   },
   {
+   "who": "n",
+   "scene": "meadow",
+   "text": "चिकू की आँखों में खुशी के आँसू आ गए। उसके मन का सारा बोझ उतर गया था।",
+   "cap": "Chiku ki aankhon mein khushi ke aansu aa gaye. Uske man ka saara bojh utar gaya tha.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true
+  },
+  {
    "who": "gaay",
    "scene": "meadow",
    "text": "बेटा चिकू, ग़लती सबसे होती है। सच बोलना सबसे बड़ी हिम्मत है।",
@@ -383,7 +427,7 @@
    "who": "none",
    "scene": "meadow",
    "text": "",
-   "dur": 30,
+   "dur": 40,
    "dance": true,
    "cap": "Dosti ka time!",
    "mood": {
@@ -431,6 +475,22 @@
    "cow": true,
    "water": "clean",
    "ladoo": "radha"
+  },
+  {
+   "who": "krishna",
+   "scene": "pond",
+   "text": "देखो, कितने सुंदर और सुनहरे लड्डू बने हैं! इनकी खुशबू तो सबसे अलग है।",
+   "cap": "Dekho, kitne sundar aur sunehre laddoo bane hain! Inki khushbu to sabse alag hai.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
   },
   {
    "who": "bandar",
@@ -486,6 +546,22 @@
   {
    "who": "gaay",
    "scene": "pond",
+   "text": "धन्यवाद चिकू भैया! ये मेरी ज़िंदगी का सबसे मीठा जन्मदिन है।",
+   "cap": "Dhanyavaad Chiku bhaiya! Ye mera ab tak ka sabse meetha janamdin hai.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "cow": true,
+   "water": "clean"
+  },
+  {
+   "who": "gaay",
+   "scene": "pond",
    "text": "बच्चों, तुमने मेरे बेटे का जन्मदिन बहुत खास बना दिया। मैं तुम सबको आशीर्वाद देती हूँ।",
    "cap": "Bachcho, tumne mere bete ka janamdin bahut khaas bana diya. Main tum sabko ashirwad deti hu.",
    "mood": {
@@ -503,7 +579,7 @@
    "who": "none",
    "scene": "pond",
    "text": "",
-   "dur": 34,
+   "dur": 44,
    "dance": true,
    "cap": "Happy birthday!",
    "mood": {
@@ -605,7 +681,7 @@
    "who": "none",
    "scene": "pond",
    "text": "",
-   "dur": 30,
+   "dur": 40,
    "dance": true,
    "cap": "Shaam ka dance!",
    "mood": {
@@ -628,6 +704,19 @@
    "scene": "night",
    "text": "रात हुई तो आसमान में चाँद और तारे चमकने लगे। सब थककर अपने अपने घर लौट गए।",
    "cap": "Raat hui to aasmaan mein chaand aur taare chamakne lage. Sab apne ghar laut gaye.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "night",
+   "text": "चलो, अब सब आराम करते हैं। कल फिर नए खेल खेलेंगे और नई बातें सीखेंगे।",
+   "cap": "Chalo, ab sab aaram karte hain. Kal phir naye khel khelenge.",
    "mood": {
     "krishna": "happy",
     "radha": "happy"
