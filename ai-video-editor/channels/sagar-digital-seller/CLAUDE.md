@@ -47,4 +47,4 @@ Whisper model + `.venv-tts` (see `../../CLAUDE.md`). Chatterbox: `python3 -m ven
 
 ## Offer (Sagar, 14 Dec 2026)
 Original price **Rs 499**, offer price **Rs 49 only for today** (about 90% off). Show Rs 499 struck, "AAJ SIRF Rs 49".
-Say it in the voice: "aaj ke liye sirf 49 mein" so people buy now. Website link: ASK Sagar (not given yet).
+Say it in the voice: "aaj ke liye sirf 49 mein" so people buy now. NO website link in the video (Sagar, 14 Dec): end card + voice say "neeche click karke buy karo", with a down arrow and BUY NOW button.
