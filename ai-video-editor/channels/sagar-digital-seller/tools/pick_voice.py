@@ -1,7 +1,7 @@
 """Pick the best take per line (Whisper round trip), polish it, join all lines into voice.wav + timeline.json.
 Usage (system python3, from channel dir): python3 tools/pick_voice.py projects/ad1-lines.json voices/ad1 [gap=0.16]
 Score = text similarity to the script line (Whisper) + confidence - length sanity (babble / cut-off lines are rejected)."""
-import difflib, json, subprocess, sys, tempfile, re
+import difflib, json, os, subprocess, sys, tempfile, re
 from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parents[3]
@@ -14,7 +14,8 @@ def norm(s): return re.sub(r"[^\w]", "", s.replace("़", "")).lower()
 def dur(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout)
 POLISH = ("silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.04,areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.12,areverse,"
           "highpass=f=80,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1:g=2.2,acompressor=threshold=-20dB:ratio=3:attack=5:release=90:makeup=3,"
-          "atempo=1.06,loudnorm=I=-16:TP=-1.5:LRA=7")
+          "atempo=" + os.environ.get("ATEMPO", "1.06") + ",loudnorm=I=-16:TP=-1.5:LRA=7")
+picks = json.load(open(d / "picks.json")) if (d / "picks.json").exists() else {}
 spk = json.load(open(d / "raw" / "scores.json")) if (d / "raw" / "scores.json").exists() else {}
 chosen, tl, t = [], [], 0.0
 for L in lines:
@@ -28,6 +29,7 @@ for L in lines:
         sc = sim * 0.7 + conf * 0.3 - pen
         if tk.name in spk: sc += 0.6 * (spk[tk.name] - 0.85)  # closer to the reference voice is better
         print(f"{tk.name}: spk={spk.get(tk.name, 0):.2f} sim={sim:.2f} conf={conf:.2f} dur={dd:.1f}s (est {est:.1f}) score={sc:.2f}  '{text}'")
+        if tk.name == picks.get(L["id"]): sc += 5  # manual pick (voice_dir/picks.json)
         if best is None or sc > best[0]: best = (sc, tk, sim, (words[0]["start"], words[-1]["end"]) if words else (0, dd))
     if best is None: sys.exit(f"no takes for {L['id']}")
     out = d / f"{L['id']}-final.wav"
@@ -36,7 +38,8 @@ for L in lines:
     r = tr(out); ws = r["words"]; ln = dur(out)
     tl.append({"id": L["id"], "file": out.name, "take": best[1].name, "score": round(best[0], 2), "sim": round(best[2], 2),
                "start": round(t, 3), "end": round(t + ln, 3), "speech_start": round(t + (ws[0]["start"] if ws else 0), 3),
-               "speech_end": round(t + (ws[-1]["end"] if ws else ln), 3), "cap": L["cap"]})
+               "speech_end": round(t + (ws[-1]["end"] if ws else ln), 3), "cap": L["cap"],
+               "words": [{"t": w["text"], "s": round(t + w["start"], 3), "e": round(t + w["end"], 3)} for w in ws]})
     print(f"==> {L['id']}: chose {best[1].name} score {best[0]:.2f}, polished {ln:.2f}s")
     t += ln + gap
 # join with gaps

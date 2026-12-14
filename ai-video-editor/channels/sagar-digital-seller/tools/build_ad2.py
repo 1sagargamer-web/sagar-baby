@@ -42,15 +42,23 @@ KEY_GREEN = re.compile(r"neeche|click|download|upload|turant|seedha|grow", re.I)
 cap_data = []
 for e in L:
     words = e["cap"].split()
-    w = [len(x) + 2 for x in words]
-    a, b = e["speech_start"], e["speech_end"] + 0.05
-    cum = 0
+    W = e.get("words") or []
+    M, N = len(words), len(W)
+    if N:
+        # map the i-th Roman caption word to the Whisper word at the same relative place (exact 1:1 when counts match)
+        starts = [W[min(N - 1, int(i * N / M))]["s"] for i in range(M)]
+        for i in range(1, M):  # strictly increasing
+            starts[i] = max(starts[i], starts[i - 1] + 0.05)
+        ends = starts[1:] + [e["speech_end"]]
+    else:
+        w = [len(x) + 2 for x in words]
+        a, b = e["speech_start"], e["speech_end"] + 0.05
+        cum, starts, ends = 0, [], []
+        for i in range(M):
+            starts.append(a + (b - a) * cum / sum(w)); cum += w[i]; ends.append(a + (b - a) * cum / sum(w))
     for i, x in enumerate(words):
-        s0 = a + (b - a) * cum / sum(w)
-        cum += w[i]
-        s1 = a + (b - a) * cum / sum(w)
         k = "g" if KEY_GOLD.search(x) else ("n" if KEY_GREEN.search(x) else "")
-        cap_data.append({"t": x, "s": round(s0, 3), "e": round(s1, 3), "k": k, "line": e["id"]})
+        cap_data.append({"t": x, "s": round(starts[i], 3), "e": round(max(ends[i], starts[i] + 0.12), 3), "k": k, "line": e["id"], "exact": N == M})
 # chunks of up to 3 words (never across lines)
 chunks, cur = [], []
 for c in cap_data:
@@ -128,7 +136,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05070f}
 #glow2{position:absolute;right:-250px;top:900px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(34,226,122,.18),transparent 65%)}
 .spark{position:absolute;width:14px;height:14px;background:var(--gold);border-radius:50%;box-shadow:0 0 18px 6px rgba(255,200,61,.6);opacity:.0}
 .scene{position:absolute;inset:0;opacity:0}
-.bgv{position:absolute;inset:0;opacity:.30}.bgv video{width:1080px;height:1920px;object-fit:cover}
+.bgv{position:absolute;inset:0;opacity:.24}.bgv video{width:1080px;height:1920px;object-fit:cover}
 #flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:40;pointer-events:none}
 #tag{position:absolute;left:50%;top:262px;width:560px;margin-left:-280px;text-align:center;padding:12px 0;border-radius:50px;font-size:44px;letter-spacing:.04em;
   background:linear-gradient(180deg,#ffe27a,#ffb300);color:#1a1100;border:5px solid #fff4c2;box-shadow:0 0 40px rgba(255,190,0,.7);opacity:0;z-index:25}
