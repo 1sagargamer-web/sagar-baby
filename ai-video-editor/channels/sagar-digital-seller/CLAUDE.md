@@ -44,3 +44,7 @@ Say clearly what Claude measured vs. could not hear/see (e.g. music quality).
 
 ## Setup in a fresh container
 Whisper model + `.venv-tts` (see `../../CLAUDE.md`). Chatterbox: `python3 -m venv ../../.venv-tts && ../../.venv-tts/bin/pip install chatterbox-tts "setuptools<81"`.
+
+## Offer (Sagar, 14 Dec 2026)
+Original price **Rs 499**, offer price **Rs 49 only for today** (about 90% off). Show Rs 499 struck, "AAJ SIRF Rs 49".
+Say it in the voice: "aaj ke liye sirf 49 mein" so people buy now. Website link: ASK Sagar (not given yet).
