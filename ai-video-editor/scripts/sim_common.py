@@ -77,21 +77,53 @@ def pad(n, T, chord, peak_t, lo=0.02, hi=0.07):
     return p * (lo + (hi - lo) * np.clip(tt / peak_t, 0, 1) ** 1.5) * np.clip(tt / 2, 0, 1) * np.clip((T - tt) / 1.5, 0, 1)
 
 
-def subscribe_card(frame, t, T, last=3.5):
-    """Sagar's rule (14 Dec 2026): EVERY video ends with a SUBSCRIBE call. Call in every frame loop, after the HUD text.
-    Shows a red SUBSCRIBE button + 'Uth Ja Sagar' in the last `last` seconds (fades in over 0.5 s)."""
+SUB_LINES = [
+    ("TOMORROW'S VIDEO IS CRAZIER", "SUBSCRIBE SO YOU DON'T MISS IT"),
+    ("YOU WATCHED TILL THE END", "NOW SUBSCRIBE, YOU EARNED IT"),
+    ("ONLY 1 IN 10 WILL SUBSCRIBE", "BE ONE OF THEM"),
+    ("DON'T SCROLL AWAY YET", "TAP SUBSCRIBE FOR THE NEXT ONE"),
+    ("NEW SATISFYING VIDEO EVERY DAY", "SUBSCRIBE SO YOU NEVER MISS ONE"),
+    ("THE NEXT ONE IS EVEN BETTER", "SUBSCRIBE TO SEE IT FIRST"),
+    ("WANT MORE OF THIS?", "HIT SUBSCRIBE RIGHT NOW"),
+    ("YOUR BRAIN WANTS MORE", "SUBSCRIBE TO FEED IT"),
+    ("YOU'LL FORGET THIS CHANNEL", "SUBSCRIBE BEFORE YOU SCROLL"),
+    ("SUBSCRIBE KAR DO", "WARNA NEXT VIDEO MISS HO JAYEGA"),
+    ("DON'T LEAVE YET", "THE NEXT ONE IS WILD, SUBSCRIBE"),
+    ("JOIN BEFORE EVERYONE ELSE", "THIS CHANNEL IS GROWING FAST"),
+    ("1 TAP = DAILY SATISFACTION", "SUBSCRIBE NOW"),
+    ("AAJ KA AAKHRI VIDEO NAHI HAI", "SUBSCRIBE KARO, ROZ NAYA AAYEGA"),
+    ("THIS WAS JUST THE START", "SUBSCRIBE FOR THE CRAZY ONES"),
+    ("DID YOU GUESS IT RIGHT?", "SUBSCRIBE AND TRY THE NEXT ONE"),
+]
+
+
+def _fit(text, size, maxw=900, spacing=3):
+    from PIL import ImageFont
+    f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", size)
+    while size > 24 and sum(f.getlength(c) + spacing for c in text) > maxw:
+        size -= 2
+        f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", size)
+    return size
+
+
+def subscribe_card(frame, t, T, variant=0, lines=None, last=4.0):
+    """Sagar's rule (14 Dec 2026): EVERY video ends with a strong SUBSCRIBE call, a DIFFERENT line every time.
+    variant = episode number (picks SUB_LINES[variant % len]); or pass lines=("LINE ONE", "LINE TWO") written for this video's payoff.
+    Call in every frame loop after the HUD text. Last `last` seconds: gold hook line, red SUBSCRIBE button, second line."""
     t0 = T - last
     if t < t0:
         return
+    l1, l2 = lines if lines else SUB_LINES[variant % len(SUB_LINES)]
     al = min(1.0, (t - t0) / 0.5)
+    al2 = min(1.0, max(0.0, (t - t0 - 0.5) / 0.5))
     cy = 1480
     x0, x1, h = 250, 830, 130
     ov = frame.copy()
     cv2.rectangle(ov, (x0 + h // 2, cy - h // 2), (x1 - h // 2, cy + h // 2), (40, 30, 230), -1, cv2.LINE_AA)
     cv2.circle(ov, (x0 + h // 2, cy), h // 2, (40, 30, 230), -1, cv2.LINE_AA)
     cv2.circle(ov, (x1 - h // 2, cy), h // 2, (40, 30, 230), -1, cv2.LINE_AA)
-    frame[:] = cv2.addWeighted(ov, al, frame, 1 - al, 0)
-    pulse = 1.0 + 0.04 * np.sin((t - t0) * 9)
-    blit(frame, "SUBSCRIBE", int(66 * pulse), cy, al, spacing=4)
-    blit(frame, "FOR MORE SATISFYING VIDEOS", 36, cy + 105, al * 0.85, spacing=3)
-    blit(frame, "UTH JA SAGAR", 44, cy - 130, al * 0.9, color=(255, 214, 120), spacing=6)
+    frame[:] = cv2.addWeighted(ov, al2, frame, 1 - al2, 0)
+    pulse = 1.0 + 0.05 * np.sin((t - t0) * 10)
+    blit(frame, l1, _fit(l1, 54), cy - 135, al, color=(255, 214, 120), spacing=3)
+    blit(frame, "SUBSCRIBE", int(66 * pulse), cy, al2, spacing=4)
+    blit(frame, l2, _fit(l2, 44), cy + 110, al2 * 0.95, spacing=3)

@@ -150,3 +150,10 @@ Last 3.5 s of every new satisfying video: red SUBSCRIBE button + "UTH JA SAGAR" 
 Use `subscribe_card(frame, t, T)` from `scripts/sim_common.py` in the frame loop (after the HUD text; it draws at y 1340-1590, so keep the
 payoff/hook text out of that area in the last 3.5 s, e.g. move the final card up, and leave the sound's closing chord under it).
 Videos already uploaded (EP35-EP43) stay as they are. Check a frame at T-1 s before uploading.
+
+## UPDATE (Sagar, 14 Dec 2026): the subscribe call must be STRONG and DIFFERENT EVERY TIME
+Not a plain "subscribe". Gold hook line above the red button + a pushy second line below, e.g. "YOU WATCHED TILL THE END / NOW SUBSCRIBE, YOU EARNED IT",
+"ONLY 1 IN 10 WILL SUBSCRIBE / BE ONE OF THEM", "THE NEXT ONE IS EVEN BETTER / SUBSCRIBE TO SEE IT FIRST".
+`subscribe_card(frame, t, T, variant=<EP number>)` in `scripts/sim_common.py` has 16 lines (`SUB_LINES`) and picks a new one per episode;
+better still: pass `lines=("...", "...")` written for THIS video's payoff (e.g. a dominoes video: "THE NEXT ONE IS 1000x BIGGER / SUBSCRIBE"). Never reuse the
+line of the previous 5 videos. Shown for the last 4 s. Lines used so far: none (EP44 onwards).
