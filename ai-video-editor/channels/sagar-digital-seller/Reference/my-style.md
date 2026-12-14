@@ -29,3 +29,9 @@ never copy their art, box, names, music or exact lines.
 ## Fixed choices (Sagar)
 Vertical 1080x1920 (+4K on request), 25 to 35 s, no watermark, fixed AI male voice, Hinglish captions, hype beat,
 dark + gold + electric green, own SVG art/mockups.
+
+## Hook formula (Sagar, 15 Dec 2026: "log majboor ho jaye lene pe")
+First second shows the offer itself: Rs499 struck and a huge Rs49, then the product count ("2500+ AI SHERU BHAI REELS"). Voice
+line 1 repeats it as a surprise ("Sirf 49 rupaye mein 2500 reels! Haan, sahi suna!"). Then pain (no shoot/edit/idea), product
+reveal, proof (500+ customers), price again with 90% OFF, honest urgency ("sirf aaj ke liye"), BUY NOW. Retention: cut every 2 to
+3 s, flash on cuts, motion in every scene, sticky price tag, real lion clips visible all through.

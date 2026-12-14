@@ -15,6 +15,7 @@ def dur(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entrie
 POLISH = ("silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.04,areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.12,areverse,"
           "highpass=f=80,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1:g=2.2,acompressor=threshold=-20dB:ratio=3:attack=5:release=90:makeup=3,"
           "atempo=1.06,loudnorm=I=-16:TP=-1.5:LRA=7")
+spk = json.load(open(d / "raw" / "scores.json")) if (d / "raw" / "scores.json").exists() else {}
 chosen, tl, t = [], [], 0.0
 for L in lines:
     best = None
@@ -25,7 +26,8 @@ for L in lines:
         dd = dur(tk); est = len(norm(L["hi"])) * 0.16  # about 0.16 s per char (letters+matras)
         pen = 0.0 if 0.6 * est <= dd <= 1.8 * est else 0.4
         sc = sim * 0.7 + conf * 0.3 - pen
-        print(f"{tk.name}: sim={sim:.2f} conf={conf:.2f} dur={dd:.1f}s (est {est:.1f}) score={sc:.2f}  '{text}'")
+        if tk.name in spk: sc += 0.6 * (spk[tk.name] - 0.85)  # closer to the reference voice is better
+        print(f"{tk.name}: spk={spk.get(tk.name, 0):.2f} sim={sim:.2f} conf={conf:.2f} dur={dd:.1f}s (est {est:.1f}) score={sc:.2f}  '{text}'")
         if best is None or sc > best[0]: best = (sc, tk, sim, (words[0]["start"], words[-1]["end"]) if words else (0, dd))
     if best is None: sys.exit(f"no takes for {L['id']}")
     out = d / f"{L['id']}-final.wav"
