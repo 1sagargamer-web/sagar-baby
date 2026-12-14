@@ -41,3 +41,5 @@ Next videos: try category 24 for one, 1 (Film & Animation) for another, titles i
 - 13 Dec long day1: thumbnail "BHOOKHA BANDAR!" (emotion frame). Check stats after publish.
 
 - Thumbnail style: cutout + white outline + blurred bg (scripts/make_thumb3d.py) + glow text (scripts/glow_text.py). Sagar said still not like Baby Bobo; characters need upgrade (v2 eyes via CHARS_V2=1).
+
+- 14 Dec: thumbnail shot H (t=200, cam -3.9,2.0,6.6) works well for cow+calf+Krishna; glow text at top slightly touches Krishna's head - use shorter 2nd line next time.
