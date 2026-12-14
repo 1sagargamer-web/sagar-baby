@@ -31,7 +31,7 @@ voice files (gitignored) | `assets/` logos, box mockups, sample clips Sagar sent
 - **No watermark** (Sagar chose option 1). Brand name shows only in the product/end card.
 - Ending (every ad): big **BUY NOW** button + hand cursor click, lines like "Buy karo", "Buy now", "Buy and grow your
   channel", link = Sagar's own website. **Instant download link right after payment; download and upload everything.**
-- Proof Sagar gave: **20000+ customers** already, **full quality reels**. Use only true claims (Sagar's numbers, 2500+
+- Proof Sagar gave (CORRECTED 14 Dec: **500+ customers**, NOT 20000): **500+ customers** already, **full quality reels**. Use only true claims (Sagar's numbers, 2500+
   reels, Full HD, instant delivery). Never invent customer numbers, ratings, or earnings. No "lakhon kamao" income
   promises; say "grow your page", not guaranteed money.
 - Inspired by the reference ads, never copied: no copy of their box art, names, logos, characters, music, exact lines.

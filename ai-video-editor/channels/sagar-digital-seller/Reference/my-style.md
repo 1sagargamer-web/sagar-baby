@@ -21,7 +21,7 @@ never copy their art, box, names, music or exact lines.
 - Hook inside 2 s, with a number + pain ("2500+ reels, ek bhi banana nahi padega"). Pattern interrupt on frame 1.
 - Show the real product quickly: Sheru Bhai clips in a phone frame + animated folder/Drive download.
 - Price anchoring: show Rs 99 struck, "aaj sirf Rs 49" (only if Sagar confirms the offer is real).
-- Real proof only: "20000+ customers" (Sagar's number), "Full quality reels", "Instant download after payment".
+- Real proof only: "500+ customers" (Sagar's number), "Full quality reels", "Instant download after payment".
 - Loop-friendly ending: BUY NOW button pulses, hand taps it, voice "Buy karo", end card = SAGAR DIGITAL SELLER + site link.
 - One idea per second; text changes every 1 to 1.5 s; sfx on every beat; no dead time.
 - Make several hook variants of the same ad to test (A/B), each a new version.
