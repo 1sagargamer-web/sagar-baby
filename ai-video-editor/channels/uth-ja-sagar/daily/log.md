@@ -198,3 +198,7 @@ EP39 cut in half (3qP9pD0qFjs, 14 Dec 18:00 IST); both thumbnails ok; loudness -
 ## 13 Dec 2026 (Run 1+2 together)
 Views: EP35 sim ring +1 ball 1,012 (best), horror EP29 1,017, EP31 728, EP28 707, EP30 203, EP34 81. New: EP40 dominoes (wwk4QraK5LE, 15 Dec 11:00 IST),
 EP41 cup shuffle (EZvJ3RnQddo, 15 Dec 18:00 IST); thumbnails ok; loudness -14.5 / -14.0 LUFS. Quota about 3,300 units. Sound only measured, not heard.
+
+## 14 Dec 2026 (Run 1+2 together)
+Views: EP35 1,044, EP36 1,128, EP37 811 (sims work), horror EP29 ~1,017. New: EP42 territory (M5JOhPnNA0M, 16 Dec 11:00 IST),
+EP43 plinko (v8r1OfE6YcU, 16 Dec 18:00 IST); thumbnails ok; loudness -13.9 / -14.0 LUFS. Quota about 3,300. Sound only measured, not heard.

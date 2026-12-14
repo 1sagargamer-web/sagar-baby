@@ -139,3 +139,8 @@ Next free slot: 15 Dec 11:00 IST. Still to do: saw blade teeth, cup shuffle, pli
 sim06 dominoes, each 17% bigger (`sim_dominoes.py`, EP40 wwk4QraK5LE, 15 Dec 11:00 IST) | sim07 cup shuffle, find the ball (`sim_cups.py`, EP41 EZvJ3RnQddo, 15 Dec 18:00 IST).
 Next free slot: 16 Dec 11:00 IST. EP35 (ring +1 ball) got 1,012 views in under a day (best so far), so the genre works.
 Still to do: saw blade teeth, plinko, tower stacking, tiles wave, territory war, magnet shavings, rope cut, DVD-logo corner...
+
+## Sims done - 14 Dec 2026
+sim08 territory war, 4 colour armies (`sim_territory.py`, EP42 M5JOhPnNA0M, 16 Dec 11:00 IST) | sim09 plinko / bell curve (`sim_plinko.py`, EP43 v8r1OfE6YcU, 16 Dec 18:00 IST).
+Views at 14 Dec: EP35 1,044 | EP36 ball grows 1,128 | EP37 ring shrinks 811 (rings did fine, but Sagar wants variety).
+Next free slot: 17 Dec 11:00 IST. Still to do: saw blade teeth, tower stacking, magnet shavings, rope cut, DVD-logo corner, bars sorting, sand fill...
