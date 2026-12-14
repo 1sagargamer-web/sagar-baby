@@ -29,3 +29,10 @@ voices/sagar*
 # meme clips belong to other people: never in the public repo
 projects/*/assets/meme/
 projects/*/cb.log
+
+# Channel 2: private voice files and Sagar uploads
+channels/*/voices/
+channels/*/Raw/*
+!channels/*/Raw/.gitkeep
+channels/*/Export/*
+!channels/*/Export/.gitkeep
