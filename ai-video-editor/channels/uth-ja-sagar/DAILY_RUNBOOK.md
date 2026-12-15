@@ -157,3 +157,10 @@ Not a plain "subscribe". Gold hook line above the red button + a pushy second li
 `subscribe_card(frame, t, T, variant=<EP number>)` in `scripts/sim_common.py` has 16 lines (`SUB_LINES`) and picks a new one per episode;
 better still: pass `lines=("...", "...")` written for THIS video's payoff (e.g. a dominoes video: "THE NEXT ONE IS 1000x BIGGER / SUBSCRIBE"). Never reuse the
 line of the previous 5 videos. Shown for the last 4 s. Lines used so far: none (EP44 onwards).
+
+## Sims done - 15 Dec 2026
+sim10 120 bars sorting themselves, quicksort (`sim_sort.py`, EP44 zaG4dQIJJAg, 17 Dec 11:00 IST) | sim11 golden angle sunflower (`sim_flower.py`, EP45 fuyHQ64IKxU, 17 Dec 18:00 IST).
+Subscribe lines used: EP44 "DID YOU WATCH IT SORT? / SUBSCRIBE FOR MORE ORDER FROM CHAOS", EP45 "NATURE'S SECRET, YOU JUST SAW IT / SUBSCRIBE TO SEE WHAT'S NEXT". (Do not reuse for the next 5 videos.)
+Views at 15 Dec: EP35 1,055 | EP36 1,131 | EP37 1,040 | EP38 maze 1,069 | EP39 cut 248 (new).
+Next free slot: 18 Dec 11:00 IST. Note: the golden-angle flower is round; next ones should be clearly NOT round (grid, lines, blocks, waves, bars ...).
+Ideas left: tower stacking, tiles wave, magnet shavings, rope cut, DVD-logo corner, sand fill, laser/mirror bounce, wave interference lines, pendulum wave.
