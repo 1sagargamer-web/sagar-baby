@@ -29,3 +29,14 @@ voices/sagar*
 # meme clips belong to other people: never in the public repo
 projects/*/assets/meme/
 projects/*/cb.log
+
+# Other channels (channels/<name>/): raw footage, exports, voices and reference videos never go to git
+channels/*/Raw/*
+!channels/*/Raw/.gitkeep
+channels/*/Export/*
+!channels/*/Export/.gitkeep
+channels/*/Reference/*.mp4
+channels/*/Reference/*.mov
+channels/*/Reference/*.wav
+channels/*/voices/
+channels/*/projects/*/assets/audio/
