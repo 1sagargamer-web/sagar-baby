@@ -1,0 +1,32 @@
+# Live Gaming channel (DRAFT, Sagar's answers so far)
+
+Talk to Sagar in simple Hinglish. Everything for this channel lives in `channels/live-gaming/`. The first channel
+(Bhagwan + Sagar cartoon reels) is NOT touched. Shared tools in `../scripts/`, `../.agents/skills/`, `../models/`, `../sfx/`.
+
+## Answers (15 Dec 2026)
+1. Channel: LIVE GAMING channel (exact name still to ask; folder is `live-gaming`).
+2. Video type: gameplay + facecam, heavily edited like reference "Video 2" ("I Busted 40 Myths in GTA 6" style):
+   kinetic intro, verdict stamps, replay effect, subtitles with a highlighted keyword, meme-style reactions (our OWN, not copied).
+3. Platform: FIRST a YouTube LONG video, landscape 1920x1080, FULL QUALITY, 50-60 fps (60 fps if the source is 60).
+   AFTER the long video: cut 3-4 best moments as Shorts (1080x1920).
+
+4. Game: GTA (GTA 6 / Vice City style gameplay). Length: not fixed, whatever the raw video is; edit-time estimate after the raw video arrives.
+   Reference videos: the 2 uploaded are enough for now (Sagar did not send more). Sagar will upload the raw video after ALL setup questions are done; then editing starts.
+
+5. Recording: OBS, 3 separate files per session (names like `2026-12-15 01-08-19.mp4` = gameplay+facecam combined,
+   `display<date time>.mkv` = gameplay only, `facecam-<date time>.mkv` = facecam only). Edit from the two .mkv files
+   (facecam separate => resize/border/replay effects possible); the combined mp4 is only a backup/preview.
+   Characters: Sagar's face comes from his own facecam video (no photo needed). Chosen by default: facecam + a small
+   cartoon/mascot of Sagar only in intro/replays (Sagar did not pick a number, said "photo will come from my video").
+   Never upload his face/video anywhere.
+
+6. Script/text: Claude writes and chooses ALL of: subtitles (from transcript, keyword highlighted), intro text + video title,
+   funny captions/verdict stamps, YouTube title/description/thumbnail text, and which moments get a replay. Show Sagar first; he may reject/change.
+7. Voice: ONLY Sagar's real voice from the OBS recording (clean noise, even out volume, game sound must not cover him). No AI voice, no clone.
+
+## Rules
+- Reference videos are other creators' work: take principles only (see `Reference/study-ref-a-b.md`).
+- Raw footage, recordings, exports, references never go to git (public repo). Sagar uploads files to the private
+  Hugging Face dataset `sagar5582/live-gaming-raw`.
+- Every change = new version (`name-v1.mp4`, `name-v2.mp4`), never overwrite.
+- Render check: ffprobe duration/fps/resolution, loudness about -14 LUFS, frames looked at before the final render.
