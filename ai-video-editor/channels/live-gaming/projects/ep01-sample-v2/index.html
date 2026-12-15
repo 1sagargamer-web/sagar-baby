@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+ *{margin:0;padding:0;box-sizing:border-box} html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+ #root{position:relative;width:1920px;height:1080px;background:#000;overflow:hidden}
+ .vid{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+ #pip{position:absolute;right:28px;top:28px;width:420px;height:315px;border:4px solid #fff;border-radius:22px;overflow:hidden;transform-origin:100% 0;opacity:0;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+ #pip video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+ .host{position:absolute;left:0;top:0;width:1920px;height:1080px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="120.0" data-width="1920" data-height="1080">
+  <video id="vface" class="clip vid" src="assets/facecam_intro.mp4" muted playsinline data-start="0" data-duration="10.2" data-media-start="0.9" data-track-index="0"></video>
+  <video id="vdisp" class="clip vid" src="assets/display.mp4" muted playsinline data-start="11.7" data-duration="108.3" data-media-start="1.5" data-track-index="0"></video>
+  <video id="vmos" class="clip vid" src="assets/mosaic.mp4" muted playsinline data-start="10.2" data-duration="1.5" data-track-index="1"></video>
+  <div id="pip"><video id="vpip" class="clip" src="assets/facecam_pip.mp4" muted playsinline data-start="10.2" data-duration="109.8" data-track-index="2"></video></div>
+  <div id="h-intro" class="clip host" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="0" data-duration="10.2" data-track-index="4" data-width="1920" data-height="1080"></div>
+  <div id="h-popup" class="clip host" data-composition-id="popup" data-composition-src="compositions/popup.html" data-start="113.5" data-duration="3.7" data-track-index="6" data-width="1920" data-height="1080"></div>
+  <div id="h-caps" data-track-kind="captions" class="clip host" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="120.0" data-track-index="7" data-width="1920" data-height="1080"></div>
+  <audio id="amix" src="assets/audio/mix.wav" data-start="0" data-duration="120.0" data-track-index="8"></audio>
+</div>
+<script>
+ const tl = gsap.timeline({ paused: true });
+ tl.fromTo("#pip", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 10.2);
+ tl.to("#pip", { scale: 1.64, duration: 0.45, ease: "power3.inOut" }, 25.5);
+ tl.to("#pip", { scale: 1, duration: 0.45, ease: "power3.inOut" }, 31.0);
+ tl.to("#pip", { scale: 1.64, duration: 0.45, ease: "power3.inOut" }, 46.0);
+ tl.to("#pip", { scale: 1, duration: 0.45, ease: "power3.inOut" }, 52.0);
+ tl.to("#pip", { scale: 1.64, duration: 0.45, ease: "power3.inOut" }, 102.0);
+ tl.to("#pip", { scale: 1, duration: 0.45, ease: "power3.inOut" }, 110.0);
+ window.__timelines["main"] = tl;
+</script></body></html>
