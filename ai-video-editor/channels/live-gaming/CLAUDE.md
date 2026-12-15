@@ -24,6 +24,10 @@ Talk to Sagar in simple Hinglish. Everything for this channel lives in `channels
    funny captions/verdict stamps, YouTube title/description/thumbnail text, and which moments get a replay. Show Sagar first; he may reject/change.
 7. Voice: ONLY Sagar's real voice from the OBS recording (clean noise, even out volume, game sound must not cover him). No AI voice, no clone.
 
+8. Subtitles: Hinglish (Roman letters), keyword highlighted. Music: mix (calm normally, energetic on funny/action moments), original synthesised.
+   Sound effects: medium amount (Sagar did not answer C; default "beech ka"), all synthesised.
+9. Watermark: NONE. No watermark text anywhere (Sagar, 15 Dec 2026). Channel name still unknown.
+
 ## Rules
 - Reference videos are other creators' work: take principles only (see `Reference/study-ref-a-b.md`).
 - Raw footage, recordings, exports, references never go to git (public repo). Sagar uploads files to the private
