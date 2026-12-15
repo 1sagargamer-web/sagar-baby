@@ -1,0 +1,66 @@
+{
+  "title": "Ep 29 - Monday se diet",
+  "scene": "yamuna",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "Monday se diet 🥗",
+  "meme": "memes/meme-ref8.mp4",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, आज आखिरी समोसा, कल सोमवार से पक्का डाइट!",
+      "caption": "Prabhu, aaj aakhri samosa, kal Monday se pakka diet!",
+      "face": {
+        "eyes": "open",
+        "brows": "normal",
+        "mouth": "smirk",
+        "pose": "thumb"
+      },
+      "krishna_face": {
+        "eyes": "open"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "वत्स, पिछले सोमवार को भी तूने यही बोला था।",
+      "caption": "Vatsa, pichhle Monday ko bhi tune yahi bola tha.",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "side",
+        "brows": "sad",
+        "mouth": "closed",
+        "sweat": true
+      },
+      "pause_before": 0.25
+    },
+    {
+      "who": "sagar",
+      "hi": "प्रभु, आप तो मेरा दर्द समझिए... आप भी तो माखन छोड़ नहीं पाए!",
+      "caption": "Prabhu, aap toh mera dard samjhiye... aap bhi toh makhan chhod nahi paaye!",
+      "face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "smirk"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "हाँ वत्स... पाँच हज़ार साल से कल से छोड़ने वाला हूँ।",
+      "caption": "Haan Vatsa... paanch hazaar saal se kal se chhodne wala hoon.",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      }
+    }
+  ]
+}

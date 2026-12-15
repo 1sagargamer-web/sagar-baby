@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="three.min.js"></script>
+<style>*{margin:0;padding:0}html,body{width:1920px;height:1080px;overflow:hidden;background:#8fd6ff}#root{position:relative;width:1920px;height:1080px}canvas{position:absolute;left:0;top:0;width:1920px;height:1080px}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="3" data-width="1920" data-height="1080"><canvas id="c" width="1920" height="1080"></canvas></div>
+<script>
+const R=new THREE.WebGLRenderer({canvas:document.getElementById("c"),antialias:true,preserveDrawingBuffer:true});R.setSize(1920,1080,false);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+const S=new THREE.Scene();S.background=new THREE.Color(0x9ad8ff);S.fog=new THREE.Fog(0x9ad8ff,18,40);
+const cam=new THREE.PerspectiveCamera(32,16/9,.1,100);cam.position.set(0,2.2,9.5);cam.lookAt(0,1.7,0);
+S.add(new THREE.HemisphereLight(0xffffff,0x6aa84f,1.0));const sun=new THREE.DirectionalLight(0xffffff,2.2);sun.position.set(4,8,6);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-8,right:8,top:8,bottom:-8});S.add(sun);
+const M=(c,r=.55)=>new THREE.MeshStandardMaterial({color:c,roughness:r});
+const ground=new THREE.Mesh(new THREE.CircleGeometry(40,64),M(0x6fcf5a,.9));ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;S.add(ground);
+function ball(r,c,x,y,z,sx=1,sy=1,sz=1){const m=new THREE.Mesh(new THREE.SphereGeometry(r,48,32),M(c));m.position.set(x,y,z);m.scale.set(sx,sy,sz);m.castShadow=true;return m;}
+function kid(skin,cloth,cloth2,hair,girl){const g=new THREE.Group();
+ const body=ball(.62,cloth,0,.95,0,1,1.15,.9);g.add(body);const legs=ball(.55,cloth2,0,.4,0,1,.8,.9);g.add(legs);
+ for(const s of[-1,1]){g.add(ball(.2,skin,s*.62,1.0,.05,1,1.3,1));g.add(ball(.2,skin,s*.2,.08,.22,1.1,.6,1.5));}
+ const head=new THREE.Group();head.position.set(0,2.15,0);g.add(head);head.add(ball(.95,skin,0,0,0));
+ head.add(ball(.97,hair,0,.18,-.12,1,.9,1));
+ for(const s of[-1,1]){head.add(ball(.2,0xffffff,s*.36,0,.83));head.add(ball(.11,0x1a1a1a,s*.36,0,.97));head.add(ball(.04,0xffffff,s*.33,.04,1.05));head.add(ball(.16,0xff8fa8,s*.62,-.28,.66,1,.7,.5));}
+ head.add(ball(.07,0xc0405a,0,-.42,.91,1.8,.9,.7));
+ if(girl)head.add(ball(.07,0xffd34d,0,.5,.9));else{head.add(ball(.3,hair,0,1.0,-.1));const f=ball(.1,0x1fa89a,.18,1.15,.1,.6,2.2,.4);f.rotation.z=-.4;head.add(f);}
+ g.userData.head=head;return g;}
+const K=kid(0x4f8ff0,0xf7d246,0xf5b800,0x1b1b2a,false);K.position.set(-1.7,0,0);K.rotation.y=.25;S.add(K);
+const Rd=kid(0xffd6b0,0x2b6fd6,0x2457a8,0x1b1b2a,true);Rd.position.set(1.7,0,0);Rd.rotation.y=-.25;S.add(Rd);
+const tl=gsap.timeline({paused:true});tl.to(K.userData.head.rotation,{z:.12,duration:1.5,yoyo:true,repeat:1,ease:"sine.inOut"},0);
+tl.eventCallback("onUpdate",()=>R.render(S,cam));
+window.__timelines={main:tl};R.render(S,cam);
+</script></body></html>
