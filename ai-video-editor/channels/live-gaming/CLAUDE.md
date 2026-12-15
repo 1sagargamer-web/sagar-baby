@@ -4,7 +4,9 @@ Talk to Sagar in simple Hinglish. Everything for this channel lives in `channels
 (Bhagwan + Sagar cartoon reels) is NOT touched. Shared tools in `../scripts/`, `../.agents/skills/`, `../models/`, `../sfx/`.
 
 ## Answers (15 Dec 2026)
-1. Channel: LIVE GAMING channel (exact name still to ask; folder is `live-gaming`).
+1. Channel: "SagarisLive" (@SAGARRISLIVE on YouTube, ~56K subscribers; live streams, gaming, vlogs, reactions). Folder stays `live-gaming`.
+   Brand look (from his banner): bold yellow-to-orange heavy text + white, red "LIVE" pill, dark background with teal/purple glow;
+   tags GAMING / REACTIONS / LIVE CHAT. Use these colours for intro text, stamps, titles so the channel looks consistent.
 2. Video type: gameplay + facecam, heavily edited like reference "Video 2" ("I Busted 40 Myths in GTA 6" style):
    kinetic intro, verdict stamps, replay effect, subtitles with a highlighted keyword, meme-style reactions (our OWN, not copied).
 3. Platform: FIRST a YouTube LONG video, landscape 1920x1080, FULL QUALITY, 50-60 fps (60 fps if the source is 60).
