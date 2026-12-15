@@ -1,0 +1,65 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    .blk { position: absolute; left: 0; width: 1920px; text-align: center; }
+    .inner { display: inline-block; font-family: 'Archivo Black', sans-serif; text-transform: uppercase; line-height: 0.95;
+      color: #fff; text-shadow: 0 8px 0 rgba(0,0,0,.6), 0 0 28px rgba(0,0,0,.45); letter-spacing: 2px; }
+    .y { background: linear-gradient(180deg, #FFE066 0%, #FFC31A 45%, #FF7A00 100%); -webkit-background-clip: text; background-clip: text;
+      color: transparent; -webkit-text-fill-color: transparent; filter: drop-shadow(0 8px 0 rgba(0,0,0,.65)); text-shadow: none; }
+    #in-flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+    .chipwrap { position: absolute; }
+    .chip { font-family: 'Archivo Black', sans-serif; color: #fff; font-size: 120px; line-height: 1; padding: 18px 40px 22px;
+      border-radius: 26px; border: 6px solid #fff; background: linear-gradient(135deg, #ff3d8b 0%, #ff8a00 100%);
+      box-shadow: 0 14px 0 rgba(0,0,0,.45); letter-spacing: 3px; }
+    .chip b { font-size: 150px; margin-left: 18px; color: #2a0e00; }
+    #in-lt-i { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 50px; color: #fff; padding: 14px 44px 16px;
+      background: rgba(10,10,18,.82); border: 4px solid #FFC31A; border-radius: 60px; white-space: nowrap; }
+    #in-lt-i span { color: #FFC31A; }
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+    <div id="in-flash"></div>
+
+    <div id="in-w1" class="clip blk" style="top:455px" data-start="0.35" data-duration="1.95"><div id="in-w1-i" class="inner" style="font-size:190px">Welcome</div></div>
+    <div id="in-w2" class="clip blk" style="top:640px" data-start="0.5" data-duration="1.8"><div id="in-w2-i" class="inner y" style="font-size:250px">Back!</div></div>
+
+    <div id="in-cl" class="clip chipwrap" style="left:90px;top:300px" data-start="4.4" data-duration="4.3"><div id="in-cl-i" class="chip">GTA<b>6</b></div></div>
+    <div id="in-cr" class="clip chipwrap" style="right:90px;top:300px" data-start="4.5" data-duration="4.2"><div id="in-cr-i" class="chip">GTA<b>6</b></div></div>
+    <div id="in-lt" class="clip blk" style="top:56px" data-start="4.7" data-duration="3.9"><div id="in-lt-i">GTA 6 <span>|</span> KYA DEAL HOGI?</div></div>
+
+    <div id="in-c1" class="clip blk" style="top:395px" data-start="9.5" data-duration="3.1"><div id="in-c1-i" class="inner y" style="font-size:215px">600 Crore</div></div>
+    <div id="in-c2" class="clip blk" style="top:595px" data-start="9.65" data-duration="2.95"><div id="in-c2-i" class="inner" style="font-size:270px">Ki Deal</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const slam = (id, t, fx) => {
+      tl.fromTo(id, { scale: 2.8, opacity: 0, rotation: fx || -5, y: -40 },
+        { scale: 1, opacity: 1, rotation: 0, y: 0, duration: 0.2, ease: "power4.out" }, t);
+    };
+    const flash = (t) => {
+      tl.fromTo("#in-flash", { opacity: 0 }, { opacity: 0.4, duration: 0.05, ease: "none" }, t);
+      tl.to("#in-flash", { opacity: 0, duration: 0.18, ease: "power2.out" }, t + 0.05);
+    };
+    // WELCOME BACK! (local time = global time, host starts at 0)
+    slam("#in-w1-i", 0.35, -5); flash(0.35);
+    slam("#in-w2-i", 0.5, 5);
+    tl.to("#in-w1-i", { rotation: 1.5, duration: 1.0, ease: "sine.inOut" }, 0.6);
+    tl.to("#in-w1-i", { x: -2300, rotation: -14, duration: 0.35, ease: "power3.in" }, 1.9);
+    tl.to("#in-w2-i", { x: 2300, rotation: 14, duration: 0.35, ease: "power3.in" }, 1.9);
+    // GTA 6 chips + lower third (aligned to "GTA 6" at 4.4 s)
+    tl.fromTo("#in-cl-i", { x: -700, rotation: -30, opacity: 0 }, { x: 0, rotation: -9, opacity: 1, duration: 0.4, ease: "back.out(1.8)" }, 4.4);
+    tl.fromTo("#in-cr-i", { x: 700, rotation: 30, opacity: 0 }, { x: 0, rotation: 9, opacity: 1, duration: 0.4, ease: "back.out(1.8)" }, 4.5);
+    tl.to("#in-cl-i", { y: -14, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 1 }, 5.0);
+    tl.to("#in-cr-i", { y: 14, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 1 }, 5.0);
+    tl.fromTo("#in-lt-i", { y: -160, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 4.7);
+    tl.to("#in-cl-i", { x: -900, opacity: 0, duration: 0.3, ease: "power3.in" }, 8.3);
+    tl.to("#in-cr-i", { x: 900, opacity: 0, duration: 0.3, ease: "power3.in" }, 8.3);
+    tl.to("#in-lt-i", { y: -160, opacity: 0, duration: 0.3, ease: "power3.in" }, 8.3);
+    // 600 CRORE KI DEAL (aligned to "600 crore" at 9.7 s)
+    slam("#in-c1-i", 9.5, -4); flash(9.5);
+    slam("#in-c2-i", 9.65, 4);
+    tl.to("#in-c1-i", { rotation: 1.5, duration: 1.2, ease: "sine.inOut" }, 9.8);
+    tl.to("#in-c1-i", { x: -2400, rotation: -12, duration: 0.35, ease: "power3.in" }, 12.25);
+    tl.to("#in-c2-i", { x: 2400, rotation: 12, duration: 0.35, ease: "power3.in" }, 12.25);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>

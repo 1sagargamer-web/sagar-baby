@@ -40,3 +40,7 @@ channels/*/Reference/*.mov
 channels/*/Reference/*.wav
 channels/*/voices/
 channels/*/projects/*/assets/audio/
+# live-gaming project media proxies / premixed audio / snapshots (never commit)
+channels/*/projects/*/assets/*.mp4
+channels/*/projects/*/assets/*.mkv
+channels/*/projects/*/.hyperframes/
