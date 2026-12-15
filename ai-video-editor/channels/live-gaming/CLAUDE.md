@@ -1,4 +1,4 @@
-# Live Gaming channel (DRAFT, Sagar's answers so far)
+# SagarisLive channel (live gaming) - FINAL setup answers, 15 Dec 2026
 
 Talk to Sagar in simple Hinglish. Everything for this channel lives in `channels/live-gaming/`. The first channel
 (Bhagwan + Sagar cartoon reels) is NOT touched. Shared tools in `../scripts/`, `../.agents/skills/`, `../models/`, `../sfx/`.
@@ -29,6 +29,15 @@ Talk to Sagar in simple Hinglish. Everything for this channel lives in `channels
 8. Subtitles: Hinglish (Roman letters), keyword highlighted. Music: mix (calm normally, energetic on funny/action moments), original synthesised.
    Sound effects: medium amount (Sagar did not answer C; default "beech ka"), all synthesised.
 9. Watermark: NONE. No watermark text anywhere (Sagar, 15 Dec 2026). Channel name still unknown.
+
+10. Outro: farewell like reference Video 1 (facecam full screen, animated Subscribe button clicks into "SUBSCRIBED"+bell) then an
+    END-SCREEN (our own design, never copy the reference picture; ~20 s for YouTube end cards).
+    Intro: big kinetic text, Claude writes it (brand colours), shown to Sagar first. Plus 2 logo/graphic fly-ins.
+    Profanity: Sagar says none. If any slip appears, cover it with a SHORT, soft beep (never loud) and tell Sagar the time.
+    CUTS: do NOT cut silences, "umm", pauses, game loading (Sagar is rarely silent; cutting would spoil it).
+    ONLY cut the parts where YouTube ads ran and Sagar was quiet. Show Sagar the list of cuts (time ranges) BEFORE cutting.
+    Title/description/thumbnail: LATER (Sagar will ask). Claude does not upload; Sagar uploads himself.
+    Style source: `Reference/my-style.md` (read before every edit).
 
 ## Rules
 - Reference videos are other creators' work: take principles only (see `Reference/study-ref-a-b.md`).
