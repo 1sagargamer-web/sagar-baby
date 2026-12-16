@@ -164,3 +164,7 @@ Subscribe lines used: EP44 "DID YOU WATCH IT SORT? / SUBSCRIBE FOR MORE ORDER FR
 Views at 15 Dec: EP35 1,055 | EP36 1,131 | EP37 1,040 | EP38 maze 1,069 | EP39 cut 248 (new).
 Next free slot: 18 Dec 11:00 IST. Note: the golden-angle flower is round; next ones should be clearly NOT round (grid, lines, blocks, waves, bars ...).
 Ideas left: tower stacking, tiles wave, magnet shavings, rope cut, DVD-logo corner, sand fill, laser/mirror bounce, wave interference lines, pendulum wave.
+
+## 16 Dec update
+Sims done also: sim12 tower stacking (EP46), sim13 tile wave (EP47). Subscribe lines used: EP46 "YOU STAYED TILL THE TOP / NOW SUBSCRIBE, TAKE IT HIGHER"; EP47 "THAT WAVE FELT GOOD, RIGHT? / SUBSCRIBE OR MISS THE NEXT ONE".
+Next free slot: 19 Dec 11:00 IST (2026-12-19T05:30:00Z). Unused ideas: magnet shavings, rope cut, DVD-logo corner, sand fill, laser/mirror bounce, wave lines, pendulum wave, saw blade.
