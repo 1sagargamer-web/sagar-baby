@@ -47,3 +47,17 @@ exact text, music or the meme clips of the references.
 3. After Sagar's OK: build, check + snapshot frames (look at them), render `name-v1.mp4` (new version each time).
 4. ffprobe duration/fps/resolution, loudness check, send to Sagar, commit+push notes (never video/recordings).
 5. Title/description/thumbnail only when Sagar asks.
+
+## Sagar's feedback notes (17 Dec 2026, EP02) - FOLLOW IN EVERY LIVE-GAMING VIDEO
+- **Text: ONE word at a time** (intro cards AND subtitles). Never several words together.
+- Every word is **bold, thick, big** (big but never filling the whole screen), **glowing**, and the **colour changes each time**
+  (yellow, orange, cyan, green, pink, red ...). 3D tumbling-in motion for the intro words; subtitles pop in.
+- Less text overall: only what is needed; intro = few cards.
+- **No background music at all** (it hides the game sound).
+- **Sound effects: Sagar's own pack** (`sfx-pack/`, private, never in git). Use only where needed (text moments, facecam grow,
+  popups), NOT everywhere; keep them below his voice (peak about -8 dBFS) but still audible.
+- **Game sound must be heard ONCE** (no double voice): mic echo-cancelled against the game track (per-block lag) + gate. Keep his voice
+  original (no denoise/compressor, only gain).
+- Facecam small top-right, sometimes grows while he talks (not always).
+- Gameplay is another creator's YouTube video: commentary/reaction framing; Sagar credits in the description. Do not cover their logo.
+- Always show a 1-minute sample first; each change = new version.
