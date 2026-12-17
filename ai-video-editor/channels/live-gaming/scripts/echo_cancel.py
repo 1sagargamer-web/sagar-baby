@@ -3,7 +3,7 @@
 Per-block frequency-domain echo cancellation (estimates the room transfer function H(f) and subtracts H*game from the mic).
 Sagar's own voice is untouched except for the removed game component.
 usage: echo_cancel.py mic.wav game.wav out.wav [--report]    (mono 48 kHz wav files, same start time)"""
-import sys, numpy as np, wave
+import sys, os, numpy as np, wave
 from scipy.signal import stft, istft, correlate
 def rd(p):
     w=wave.open(p); sr=w.getframerate(); x=np.frombuffer(w.readframes(w.getnframes()),dtype=np.int16).astype(np.float32)/32768; return x,sr
@@ -19,18 +19,44 @@ print('lag mic-vs-game: %d samples (%.1f ms)'%(lag,1000*lag/sr))
 g=np.roll(game,lag) if lag else game
 if lag>0: g[:lag]=0
 elif lag<0: g[lag:]=0
-NP,HOP=8192,2048; BLK=sr*45; OV=sr*2
+NP,HOP=4096,1024; BLK=sr*20; OV=sr*1
+BETA=float(os.environ.get('EC_BETA','0.5')); FLOOR=float(os.environ.get('EC_FLOOR','0.08'))
 out=np.zeros(n,np.float32); wsum=np.zeros(n,np.float32)
-start=0
+gg=game  # un-shifted; lag is estimated per block because the two recordings drift (~0.01%)
+start=0; cur=lag
 while start<n:
     s0=max(0,start-OV); s1=min(n,start+BLK+OV)
-    y=mic[s0:s1]; x=g[s0:s1]
+    y=mic[s0:s1]
+    # per-block lag refinement around previous lag (+-60 ms)
+    ref=gg[max(0,s0-sr):s1+sr]
+    best=cur; 
+    if ref.std()>1e-4 and y.std()>1e-4:
+        yy=y[::2]; 
+        def shifted(l):
+            i0=s0-l
+            x=np.zeros(len(y),np.float32); lo=max(0,i0); hi=min(n,i0+len(y))
+            if hi>lo: x[lo-i0:hi-i0]=gg[lo:hi]
+            return x
+        sc=[];ls=list(range(cur-int(sr*0.06),cur+int(sr*0.06)+1,48))
+        for l in ls:
+            x=shifted(l); sc.append(abs(np.dot(y[::4],x[::4])))
+        best=ls[int(np.argmax(sc))]
+        # fine search +-48 samples
+        ls2=list(range(best-48,best+49,4)); sc2=[abs(np.dot(y[::2],shifted(l)[::2])) for l in ls2]; best=ls2[int(np.argmax(sc2))]
+        cur=best
+    i0=s0-cur; x=np.zeros(len(y),np.float32); lo=max(0,i0); hi=min(n,i0+len(y))
+    if hi>lo: x[lo-i0:hi-i0]=gg[lo:hi]
     f,t,Y=stft(y,fs=sr,nperseg=NP,noverlap=NP-HOP); _,_,X=stft(x,fs=sr,nperseg=NP,noverlap=NP-HOP)
     Sxy=(np.conj(X)*Y).sum(axis=1); Sxx=(np.abs(X)**2).sum(axis=1)+1e-9
     H=(Sxy/Sxx)
-    # smooth H over frequency a bit to limit overfitting
     k=np.ones(5)/5; H=np.convolve(H.real,k,'same')+1j*np.convolve(H.imag,k,'same')
-    E=Y-H[:,None]*X
+    EC=H[:,None]*X
+    E=Y-EC
+    # residual-echo suppression: where the estimated echo is strong compared with what is left, pull the bin down
+    mask=1-BETA*np.abs(EC)**2/(np.abs(E)**2+1e-10); mask=np.clip(mask,FLOOR,1)
+    from scipy.ndimage import uniform_filter
+    mask=uniform_filter(mask,size=(3,3))
+    E=E*mask
     _,e=istft(E,fs=sr,nperseg=NP,noverlap=NP-HOP); e=e[:len(y)]
     if len(e)<len(y): e=np.pad(e,(0,len(y)-len(e)))
     w=np.ones(len(y),np.float32); r=min(OV,len(y)//2)

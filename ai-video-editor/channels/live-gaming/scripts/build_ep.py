@@ -222,30 +222,31 @@ open(f"{P}/index.html","w").write(f"""<!doctype html>
 # ---- music ----
 mus=f"{A}/audio/music.wav"
 hype=",".join(f"{a}:{b}" for a,b in plan.get("music",{}).get("hype",[[0,INTRO_END]]))
-if not SKIP_MEDIA or not os.path.exists(mus):
+USE_MUSIC=plan.get("music",{}).get("on",False)   # Sagar: NO background music (it hid the game sound)
+if USE_MUSIC and (not SKIP_MEDIA or not os.path.exists(mus)):
     sh(f'python3 {HERE}/../../../scripts/make_music_gaming.py {mus} --seconds {int(DUR)+2} --bpm 92 --seed 7 --hype {hype}')
 # ---- audio ----
-sfx=[]   # (file, output time, volume) - premium set, soft, locked to the on-screen text / facecam motion
+sfx=[]   # (file, output time, volume): CC0 "SFX Kit" (wyzowl) sounds, each placed so its sync point meets the on-screen moment
 for i,c in enumerate(cards):
-    sfx += [("p-whoosh-in",c["t"]-0.30,0.30),("p-hit",c["t"]+0.10,0.34)]
-    if c.get("chip"): sfx.append(("p-pop",c["t"]+0.25,0.30))
-for o,st in stamps: sfx += [("p-riser",o-1.0,0.22),("p-stamp",o+0.05,0.40)]
-for a_,b_ in GROWS: sfx += [("p-whoosh-in",a_-0.25,0.24),("p-whoosh-out",b_,0.20)]
-if plan.get("popup_at_end",True) and DUR>20: sfx += [("p-whoosh-in",POP_T-0.1,0.26),("p-pop",POP_T+0.3,0.30),("p-click",POP_T+2.2,0.30),("p-ding",POP_T+2.4,0.26)]
+    sfx += [("w-whoosh-fast",c["t"]-0.10,0.30),("w-hit",c["t"]+0.03,0.26)]
+    if c.get("chip"): sfx.append(("w-pop",c["t"]+0.25,0.30))
+for o,st in stamps: sfx += [("w-riser",o-1.0,0.25),("w-hit-big",o,0.30)]
+for a_,b_ in GROWS: sfx += [("w-zoom-in",a_-0.10,0.32),("w-zoom-out",b_-0.10,0.28)]
+if plan.get("popup_at_end",True) and DUR>20: sfx += [("w-whoosh-med",POP_T-0.2,0.28),("w-pop",POP_T+0.3,0.30),("w-click",POP_T+2.2,0.35),("w-ding",POP_T+2.4,0.45),("w-shimmer",POP_T+2.4,0.18)]
 beeps=[]
 for a,b in plan.get("beeps",[]):
     oa,ob=out_of_face(a),out_of_face(b)
     if oa is not None: beeps.append((oa,ob)); sfx.append(("g-beep",oa,0.45))
-ins=[f'-i "{A}/audio/mic_raw.wav"',f'-i "{A}/audio/game_raw.wav"',f'-i "{mus}"']+[f'-i "{SFX}/{n}.wav"' for n,_,_v in sfx]
+ins=[f'-i "{A}/audio/mic_raw.wav"',f'-i "{A}/audio/game_raw.wav"',(f'-i "{mus}"' if USE_MUSIC else '-f lavfi -t 1 -i anullsrc=r=48000:cl=mono')]+[f'-i "{SFX}/{n}.wav"' for n,_,_v in sfx]
 f=[]
 mute="".join(f",volume=enable='between(t,{a},{b})':volume=0" for a,b in beeps)
 f.append(f"[0:a]aformat=sample_rates=48000:channel_layouts=mono,highpass=f=80,agate=threshold=0.0126:ratio=5:range=0.04:attack=4:release=160:knee=2{mute},volume={MIC_GAIN}dB,alimiter=limit=0.9:level=disabled[mic0]")
-f.append("[mic0]asplit=4[mic][sc1][sc2][sc3]")
+f.append("[mic0]asplit=4[mic][sc1][sc2][sc3]" if USE_MUSIC else "[mic0]asplit=3[mic][sc1][sc3]")
 f.append("[1:a]aformat=sample_rates=48000:channel_layouts=mono[g0]")
 f.append("[g0][sc1]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[gd]")
-f.append(f"[2:a]atrim=0:{DUR},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono,volume=0.3[m0]")
-f.append("[m0][sc2]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=500[md]")
-labels=["[mic]","[gd]","[md]"]
+if USE_MUSIC: f.append(f"[2:a]atrim=0:{DUR},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono,volume=0.3[m0]")
+if USE_MUSIC: f.append("[m0][sc2]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=500[md]")
+labels=["[mic]","[gd]"]+(["[md]"] if USE_MUSIC else [])
 sl=[]
 for k,(n,t,v) in enumerate(sfx):
     f.append(f"[{k+3}:a]aformat=sample_rates=48000:channel_layouts=mono,volume={v},adelay={int(max(0,t)*1000)}:all=1[s{k}]"); sl.append(f"[s{k}]")
@@ -256,6 +257,6 @@ f.append("".join(labels)+f"amix=inputs={len(labels)}:normalize=0:duration=longes
 open(f"{P}/audio-filter.txt","w").write(";\n".join(f))
 if not SKIP_MEDIA:
     sh(f'ffmpeg -y -v error {" ".join(ins)} -filter_complex_script {P}/audio-filter.txt -map "[out]" -ar 48000 -c:a pcm_s16le {A}/audio/mix_raw.wav')
-    sh(f'ffmpeg -y -v error -i {A}/audio/mix_raw.wav -af "volume=0.9dB,alimiter=limit=0.89:level=disabled" {A}/audio/mix.wav && rm {A}/audio/mix_raw.wav')
+    sh(f'ffmpeg -y -v error -i {A}/audio/mix_raw.wav -af "volume=2.0dB,alimiter=limit=0.89:level=disabled" {A}/audio/mix.wav && rm {A}/audio/mix_raw.wav')
 json.dump(dict(dur=DUR,segments=segs,captions=len(CAP),stamps=[(o,s["l1"]) for o,s in stamps],beeps=beeps),open(f"{P}/build-info.json","w"),ensure_ascii=False,indent=1)
 print("built",DUR,"s;",len(CAP),"captions;",len(stamps),"stamps;",len(beeps),"beeps")
