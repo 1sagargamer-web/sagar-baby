@@ -10,7 +10,7 @@ plan.json:
  music: {"hype":[[0,10]]}
 """
 import subprocess, sys, os, html, json
-P, OBS, PLAN = sys.argv[1], sys.argv[2], sys.argv[3]
+P, OBS, PLAN = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2]), sys.argv[3]
 LIMIT = float(sys.argv[sys.argv.index('--limit')+1]) if '--limit' in sys.argv else None
 SKIP_MEDIA = '--skip-media' in sys.argv
 plan = json.load(open(PLAN))
@@ -31,15 +31,20 @@ def out_of_face(x):
         if s["f"][0]-0.01<=x<=s["f"][1]+0.01: return round(s["o"]+x-s["f"][0],2)
     return None
 # ---- media ----
-def vcat(src, key, post):
-    parts=[]; 
-    fc=[f"[0:v]trim={s[key][0]}:{s[key][1]},setpts=PTS-STARTPTS,fps=30{post}[v{i}]" for i,s in enumerate(segs)]
-    fc.append("".join(f"[v{i}]" for i in range(len(segs)))+f"concat=n={len(segs)}:v=1:a=0[v]")
-    return fc
+def run_segments(src, key, vf, name, extra):
+    parts=[]
+    for i,sg in enumerate(segs):
+        o=f"{A}/_{name}{i}.mp4"
+        sh(f'ffmpeg -y -v error -ss {sg[key][0]} -t {round(sg["L"],3)} -i "{src}" -an -vf "fps=30{vf}" {extra} -r 30 -pix_fmt yuv420p {o}')
+        parts.append(o)
+    with open(f"{A}/_{name}.txt","w") as fh:
+        for o in parts: fh.write(f"file '{o}'\n")
+    sh(f'ffmpeg -y -v error -f concat -safe 0 -i {A}/_{name}.txt -c copy {A}/{name}.mp4')
+    for o in parts: os.remove(o)
 if not SKIP_MEDIA:
-    for name,src,key,post,crf in [("game.mp4",f"{OBS}/display.mkv","d","",17),("pip.mp4",f"{OBS}/facecam.mkv","f",",crop=1440:1080:240:0,scale=960:720",17)]:
-        fc=";".join(vcat(src,key,post))
-        sh(f'ffmpeg -y -v error -i "{src}" -filter_complex "{fc}" -map "[v]" -an -c:v libx264 -preset veryfast -crf {crf} -g 30 -r 30 -pix_fmt yuv420p {A}/{name}')
+    enc="-c:v libx264 -preset veryfast -crf 17 -g 30"
+    run_segments(f"{OBS}/display.mkv","d","","game",enc)
+    run_segments(f"{OBS}/facecam.mkv","f",",crop=1440:1080:240:0,scale=960:720","pip",enc)
 # ---- captions ----
 CAP=[]
 for a,b,txt,hl in plan.get("captions",[]):
@@ -80,8 +85,8 @@ CL={"w":"w","y":"y","o":"o"}
 ie=[];ia=[]
 for i,c in enumerate(cards):
     t0,d=c["t"],c["d"]; r=1 if i%2==0 else -1
-    ie.append(f'    <div id="x{i}a" class="clip ln" style="top:640px" data-start="{t0}" data-duration="{d}"><div id="x{i}ai" class="t {CL[c.get("c1","w")]}" style="font-size:100px">{html.escape(c["l1"])}</div></div>')
-    ie.append(f'    <div id="x{i}b" class="clip ln" style="top:745px" data-start="{t0+0.2}" data-duration="{round(d-0.2,2)}"><div id="x{i}bi" class="t {CL[c.get("c2","y")]}" style="font-size:130px">{html.escape(c["l2"])}</div></div>')
+    ie.append(f'    <div id="x{i}a" class="clip ln" style="top:430px" data-start="{t0}" data-duration="{d}"><div id="x{i}ai" class="t {CL[c.get("c1","w")]}" style="font-size:100px">{html.escape(c["l1"])}</div></div>')
+    ie.append(f'    <div id="x{i}b" class="clip ln" style="top:535px" data-start="{t0+0.2}" data-duration="{round(d-0.2,2)}"><div id="x{i}bi" class="t {CL[c.get("c2","y")]}" style="font-size:130px">{html.escape(c["l2"])}</div></div>')
     ia.append(f'    IN("#x{i}ai", {t0}, {-2*r}, {-r}); IN("#x{i}bi", {t0+0.2}, {2*r}, {r}); OUT("#x{i}ai", {round(t0+d-0.3,2)}, {r}); OUT("#x{i}bi", {round(t0+d-0.3,2)}, {-r});')
     if c.get("chip"):
         ie.append(f'    <div id="x{i}c" class="clip" style="left:40px;top:40px;width:300px;height:120px" data-start="{t0+0.1}" data-duration="{round(d-0.1,2)}"><div id="x{i}ci" class="chip">{html.escape(c["chip"][0])}<b>{html.escape(c["chip"][1])}</b></div></div>')
@@ -175,7 +180,7 @@ open(f"{P}/index.html","w").write(f"""<!doctype html>
 mus=f"{A}/audio/music.wav"
 hype=",".join(f"{a}:{b}" for a,b in plan.get("music",{}).get("hype",[[0,INTRO_END]]))
 if not SKIP_MEDIA or not os.path.exists(mus):
-    sh(f'python3 {HERE}/../../scripts/make_music_gaming.py {mus} --seconds {int(DUR)+2} --bpm 92 --seed 7 --hype {hype}')
+    sh(f'python3 {HERE}/../../../scripts/make_music_gaming.py {mus} --seconds {int(DUR)+2} --bpm 92 --seed 7 --hype {hype}')
 # ---- audio ----
 sfx=[]
 for i,c in enumerate(cards):
@@ -187,19 +192,25 @@ beeps=[]
 for a,b in plan.get("beeps",[]):
     oa,ob=out_of_face(a),out_of_face(b)
     if oa is not None: beeps.append((oa,ob)); sfx.append(("g-beep",oa))
-ins=[f'-i "{OBS}/facecam.mkv"',f'-i "{OBS}/display.mkv"',f'-i "{mus}"']+[f'-i "{SFX}/{n}.wav"' for n,_ in sfx]
+def audio_cat(src, key, name, gain_key=None):
+    parts=[]
+    for i,sg in enumerate(segs):
+        o=f"{A}/audio/_{name}{i}.wav"; g=f",volume={sg['gv']}" if gain_key else ""
+        pan=",pan=mono|c0=0.5*c0+0.5*c1" if gain_key else ""
+        sh(f'ffmpeg -y -v error -ss {sg[key][0]} -t {round(sg["L"],3)} -i "{src}" -vn -af "aformat=sample_rates=48000:channel_layouts={"stereo" if gain_key else "mono"}{pan}{g},afade=t=in:st=0:d=0.03,afade=t=out:st={round(sg["L"]-0.03,3)}:d=0.03" -ac 1 -ar 48000 {o}')
+        parts.append(o)
+    with open(f"{A}/audio/_{name}.txt","w") as fh:
+        for o in parts: fh.write(f"file '{o}'\n")
+    sh(f'ffmpeg -y -v error -f concat -safe 0 -i {A}/audio/_{name}.txt -c copy {A}/audio/{name}.wav')
+    for o in parts: os.remove(o)
+if not SKIP_MEDIA:
+    audio_cat(f"{OBS}/facecam.mkv","f","mic_raw"); audio_cat(f"{OBS}/display.mkv","d","game_raw",True)
+ins=[f'-i "{A}/audio/mic_raw.wav"',f'-i "{A}/audio/game_raw.wav"',f'-i "{mus}"']+[f'-i "{SFX}/{n}.wav"' for n,_ in sfx]
 f=[]
-f.append("[0:a]aformat=sample_rates=48000:channel_layouts=mono,asplit=%d%s"%(len(segs),"".join(f"[ma{i}]" for i in range(len(segs)))))
-for i,s in enumerate(segs):
-    f.append(f"[ma{i}]atrim={s['f'][0]}:{s['f'][1]},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.03,afade=t=out:st={round(s['L']-0.03,3)}:d=0.03[m{i}]")
-f.append("".join(f"[m{i}]" for i in range(len(segs)))+f"concat=n={len(segs)}:v=0:a=1[mraw]")
 mute="".join(f",volume=enable='between(t,{a},{b})':volume=0" for a,b in beeps)
-f.append(f"[mraw]highpass=f=90,afftdn=nr=12:nf=-40{mute},acompressor=threshold=-30dB:ratio=3:attack=10:release=150:makeup=12,loudnorm=I=-16:TP=-2:LRA=7[mic0]")
+f.append(f"[0:a]aformat=sample_rates=48000:channel_layouts=mono,highpass=f=90,afftdn=nr=12:nf=-40{mute},acompressor=threshold=-30dB:ratio=3:attack=10:release=150:makeup=12,loudnorm=I=-16:TP=-2:LRA=7[mic0]")
 f.append("[mic0]asplit=3[mic][sc1][sc2]")
-f.append("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,pan=mono|c0=0.5*c0+0.5*c1,asplit=%d%s"%(len(segs),"".join(f"[ga{i}]" for i in range(len(segs)))))
-for i,s in enumerate(segs):
-    f.append(f"[ga{i}]atrim={s['d'][0]}:{s['d'][1]},asetpts=PTS-STARTPTS,volume={s['gv']},afade=t=in:st=0:d=0.03,afade=t=out:st={round(s['L']-0.03,3)}:d=0.03[g{i}]")
-f.append("".join(f"[g{i}]" for i in range(len(segs)))+f"concat=n={len(segs)}:v=0:a=1[g0]")
+f.append("[1:a]aformat=sample_rates=48000:channel_layouts=mono[g0]")
 f.append("[g0][sc1]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[gd]")
 f.append(f"[2:a]atrim=0:{DUR},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono,volume=0.3[m0]")
 f.append("[m0][sc2]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=500[md]")
@@ -210,6 +221,6 @@ f.append("".join(labels)+f"amix=inputs={len(labels)}:normalize=0:duration=longes
 open(f"{P}/audio-filter.txt","w").write(";\n".join(f))
 if not SKIP_MEDIA:
     sh(f'ffmpeg -y -v error {" ".join(ins)} -filter_complex_script {P}/audio-filter.txt -map "[out]" -ar 48000 -c:a pcm_s16le {A}/audio/mix_raw.wav')
-    sh(f'ffmpeg -y -v error -i {A}/audio/mix_raw.wav -af "volume=2dB,alimiter=limit=0.89:level=disabled" {A}/audio/mix.wav && rm {A}/audio/mix_raw.wav')
+    sh(f'ffmpeg -y -v error -i {A}/audio/mix_raw.wav -af "volume=0.9dB,alimiter=limit=0.89:level=disabled" {A}/audio/mix.wav && rm {A}/audio/mix_raw.wav')
 json.dump(dict(dur=DUR,segments=segs,captions=len(CAP),stamps=[(o,s["l1"]) for o,s in stamps],beeps=beeps),open(f"{P}/build-info.json","w"),ensure_ascii=False,indent=1)
 print("built",DUR,"s;",len(CAP),"captions;",len(stamps),"stamps;",len(beeps),"beeps")

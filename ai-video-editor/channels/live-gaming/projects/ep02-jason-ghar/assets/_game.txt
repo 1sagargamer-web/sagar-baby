@@ -1,0 +1,4 @@
+file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_game0.mp4'
+file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_game1.mp4'
+file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_game2.mp4'
+file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_game3.mp4'

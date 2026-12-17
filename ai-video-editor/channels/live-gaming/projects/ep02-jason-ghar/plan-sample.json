@@ -1,0 +1,369 @@
+{
+ "segments": [
+  {
+   "disp": [
+    545.0,
+    570.9
+   ],
+   "face": [
+    0.4,
+    26.3
+   ],
+   "gamevol": 0.0
+  },
+  {
+   "disp": [
+    570.9,
+    573.0
+   ],
+   "face": [
+    31.3,
+    33.4
+   ],
+   "gamevol": 0.0
+  },
+  {
+   "disp": [
+    33.4,
+    45.3
+   ]
+  },
+  {
+   "disp": [
+    56.1,
+    79.5
+   ]
+  },
+  {
+   "disp": [
+    92.2,
+    482.0
+   ]
+  },
+  {
+   "disp": [
+    511.4,
+    835.9
+   ]
+  },
+  {
+   "disp": [
+    848.6,
+    1345.0
+   ]
+  }
+ ],
+ "intro_cards": [
+  {
+   "t": 1.2,
+   "d": 1.6,
+   "l1": "WELCOME",
+   "l2": "BACK!",
+   "c1": "w",
+   "c2": "y"
+  },
+  {
+   "t": 2.6,
+   "d": 2.2,
+   "l1": "ANOTHER",
+   "l2": "GTA 6 VIDEO",
+   "c1": "w",
+   "c2": "o",
+   "chip": [
+    "GTA",
+    "6"
+   ]
+  },
+  {
+   "t": 4.8,
+   "d": 1.8,
+   "l1": "BAHUT SAARI",
+   "l2": "CHEEZEIN!",
+   "c1": "w",
+   "c2": "y"
+  },
+  {
+   "t": 8.0,
+   "d": 1.4,
+   "l1": "JAIL JAANA",
+   "l2": "PADEGA?",
+   "c1": "w",
+   "c2": "y"
+  },
+  {
+   "t": 9.5,
+   "d": 1.9,
+   "l1": "PEECHE",
+   "l2": "POLICE!",
+   "c1": "w",
+   "c2": "o"
+  },
+  {
+   "t": 15.2,
+   "d": 1.9,
+   "l1": "GUNDON SE",
+   "l2": "KHATRA!",
+   "c1": "w",
+   "c2": "o"
+  },
+  {
+   "t": 20.0,
+   "d": 2.0,
+   "l1": "GHAR BHI",
+   "l2": "TOOT GAYA!",
+   "c1": "w",
+   "c2": "y"
+  },
+  {
+   "t": 22.8,
+   "d": 2.2,
+   "l1": "LET'S",
+   "l2": "GO!",
+   "c1": "w",
+   "c2": "y"
+  }
+ ],
+ "captions": [
+  [
+   0.9,
+   2.0,
+   "hey guys welcome",
+   [
+    2
+   ]
+  ],
+  [
+   2.0,
+   3.0,
+   "back to another",
+   []
+  ],
+  [
+   3.0,
+   4.0,
+   "GTA video",
+   [
+    0
+   ]
+  ],
+  [
+   4.0,
+   5.1,
+   "toh aaj ki video mein",
+   []
+  ],
+  [
+   5.1,
+   5.9,
+   "hum log bahut saari",
+   []
+  ],
+  [
+   5.9,
+   7.0,
+   "cheezein karne waale hain",
+   [
+    0
+   ]
+  ],
+  [
+   7.0,
+   8.3,
+   "like hum pehle waale",
+   []
+  ],
+  [
+   8.3,
+   9.3,
+   "toh JAIL mein chale jaayenge",
+   [
+    1
+   ]
+  ],
+  [
+   9.3,
+   10.1,
+   "kyunki hamare peeche",
+   []
+  ],
+  [
+   10.1,
+   11.0,
+   "POLICE lag gayi hai",
+   [
+    0
+   ]
+  ],
+  [
+   11.0,
+   12.1,
+   "doosri cheez hamein",
+   []
+  ],
+  [
+   12.1,
+   13.35,
+   "ek ROBBERY mein",
+   [
+    1
+   ]
+  ],
+  [
+   13.4,
+   15.0,
+   "nahi hai, uska bhi TAX nahi kiya",
+   [
+    4
+   ]
+  ],
+  [
+   15.1,
+   15.9,
+   "toh abhi-abhi hum",
+   []
+  ],
+  [
+   15.9,
+   17.2,
+   "log GUNDON se maare jaayenge",
+   [
+    1
+   ]
+  ],
+  [
+   17.3,
+   19.2,
+   "aur teesre mein DEAL karne",
+   [
+    3
+   ]
+  ],
+  [
+   19.3,
+   20.3,
+   "yeh sabhi ke beech",
+   []
+  ],
+  [
+   20.3,
+   20.95,
+   "abhi hamara GHAR",
+   [
+    2
+   ]
+  ],
+  [
+   21.0,
+   21.6,
+   "TOOT gaya hai",
+   [
+    0
+   ]
+  ],
+  [
+   21.6,
+   22.4,
+   "toh woh sabhi cheezon",
+   []
+  ],
+  [
+   22.4,
+   23.2,
+   "phir karna hai",
+   []
+  ],
+  [
+   23.2,
+   24.4,
+   "and LET'S GO!",
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   24.5,
+   25.6,
+   "ki kya hota jaata hai",
+   []
+  ],
+  [
+   31.5,
+   32.4,
+   "ke liye filhaal",
+   []
+  ],
+  [
+   32.4,
+   33.4,
+   "hum log ghar par",
+   []
+  ],
+  [
+   33.4,
+   34.3,
+   "aa chuke hain",
+   []
+  ],
+  [
+   36.5,
+   37.7,
+   "meri GIRLFRIEND ka call",
+   [
+    1
+   ]
+  ],
+  [
+   57.7,
+   58.6,
+   "nahi hoga",
+   []
+  ],
+  [
+   62.9,
+   64.5,
+   "LITERALLY",
+   [
+    0
+   ]
+  ],
+  [
+   65.0,
+   67.2,
+   "agar aisa ho jaata hai",
+   []
+  ],
+  [
+   67.3,
+   70.0,
+   "toh hum dono saath mein",
+   []
+  ],
+  [
+   70.0,
+   71.0,
+   "aa jaayenge",
+   [
+    0
+   ]
+  ],
+  [
+   75.2,
+   77.0,
+   "nahi, BILKUL nahi",
+   [
+    2
+   ]
+  ]
+ ],
+ "red_words": [],
+ "music": {
+  "hype": [
+   [
+    0,
+    28
+   ]
+  ]
+ },
+ "popup_at_end": true
+}
