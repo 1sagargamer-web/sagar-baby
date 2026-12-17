@@ -50,13 +50,20 @@ CAP=[]
 for a,b,txt,hl in plan.get("captions",[]):
     oa,ob=out_of_face(a),out_of_face(b-0.02)
     if oa is None or ob is None: continue
-    CAP.append((oa,round(ob+0.02,2),txt,hl))
+    ws=txt.split(); n=len(ws)
+    if n<=3: CAP.append((oa,round(ob+0.02,2),txt,hl)); continue
+    parts=-(-n//3); per=-(-n//parts); tot=sum(len(w) for w in ws)+n; pos=oa
+    for p in range(parts):
+        sub=ws[p*per:(p+1)*per]
+        if not sub: continue
+        dur=(ob+0.02-oa)*(sum(len(w) for w in sub)+len(sub))/tot
+        CAP.append((round(pos,2),round(pos+dur,2),' '.join(sub),[j-p*per for j in hl if p*per<=j<(p+1)*per])); pos+=dur
 RED=set(plan.get("red_words",[]))
 els=[];anim=[]
 for i,(s,e,tx,hl) in enumerate(CAP):
     sp="".join(f'<span class="{"hl" if j in hl else ""}{" rd" if w.strip("!?,.").upper() in RED else ""}">{html.escape(w.upper())}</span> ' for j,w in enumerate(tx.split()))
     els.append(f'    <div id="cp{i}" class="clip cap" data-start="{s}" data-duration="{round(e-s,2)}"><div id="cp{i}-i" class="ci">{sp}</div></div>')
-    anim.append(f'    tl.fromTo("#cp{i}-i", {{ y: 18, opacity: 0, scale: 0.85 }}, {{ y: 0, opacity: 1, scale: 1, duration: 0.12, ease: "back.out(2)" }}, {s});\n    tl.set("#cp{i}-i", {{ opacity: 0 }}, {round(e-0.01,2)});')
+    anim.append(f'    tl.fromTo("#cp{i}-i", {{ y: 22, opacity: 0, scale: 0.7 }}, {{ y: 0, opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.6)" }}, {s});\n    tl.set("#cp{i}-i", {{ opacity: 0 }}, {round(e-0.01,2)});')
 # captions split in files of <=40 elements to keep scenes small
 CH=40; capfiles=[]
 for k in range(0,max(1,len(els)),CH):
@@ -79,26 +86,38 @@ for k in range(0,max(1,len(els)),CH):
   </script>
 </template>
 """ % (name,"\n".join(els[k:k+CH]),"\n".join(anim[k:k+CH]),name))
-# ---- intro ----
+# ---- intro: big 3D kinetic text (few cards, letter by letter, extruded, tumbling in) ----
 cards=[c for c in plan.get("intro_cards",[]) if c["t"]<DUR]
-CL={"w":"w","y":"y","o":"o"}
+EXT={"w":"#2b3a8c","y":"#b04a00","o":"#7a1500"}
+def extr(col): return ",".join(f"{i}px {i}px 0 {col}" for i in range(1,15))+",0 28px 34px rgba(0,0,0,.6)"
+def letters(txt,pre):
+    out=[]
+    for j,ch in enumerate(txt):
+        out.append('<span class="sp"> </span>' if ch==" " else f'<span class="L {pre}">{html.escape(ch)}</span>')
+    return "".join(out)
 ie=[];ia=[]
 for i,c in enumerate(cards):
-    t0,d=c["t"],c["d"]; r=1 if i%2==0 else -1
-    ie.append(f'    <div id="x{i}a" class="clip ln" style="top:430px" data-start="{t0}" data-duration="{d}"><div id="x{i}ai" class="t {CL[c.get("c1","w")]}" style="font-size:100px">{html.escape(c["l1"])}</div></div>')
-    ie.append(f'    <div id="x{i}b" class="clip ln" style="top:535px" data-start="{t0+0.2}" data-duration="{round(d-0.2,2)}"><div id="x{i}bi" class="t {CL[c.get("c2","y")]}" style="font-size:130px">{html.escape(c["l2"])}</div></div>')
-    ia.append(f'    IN("#x{i}ai", {t0}, {-2*r}, {-r}); IN("#x{i}bi", {t0+0.2}, {2*r}, {r}); OUT("#x{i}ai", {round(t0+d-0.3,2)}, {r}); OUT("#x{i}bi", {round(t0+d-0.3,2)}, {-r});')
+    t0,d=c["t"],c["d"]
+    c1,c2=c.get("c1","w"),c.get("c2","y")
+    ie.append(f'    <div id="x{i}a" class="clip ln" style="top:360px" data-start="{t0}" data-duration="{d}"><div id="x{i}ai" class="t {c1}" style="font-size:135px;text-shadow:{extr(EXT[c1])}">{letters(c["l1"],f"a{i}")}</div></div>')
+    ie.append(f'    <div id="x{i}b" class="clip ln" style="top:510px" data-start="{round(t0+0.12,2)}" data-duration="{round(d-0.12,2)}"><div id="x{i}bi" class="t {c2}" style="font-size:215px;text-shadow:{extr(EXT[c2])}">{letters(c["l2"],f"b{i}")}</div></div>')
+    x=round(t0+d-0.38,2)
+    ia.append(f'    tl.fromTo(".a{i}", {{ y: -260, z: -700, rotationX: -110, rotationY: 35, scale: 2.4, opacity: 0 }}, {{ y: 0, z: 0, rotationX: 0, rotationY: 0, scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.6)", stagger: 0.04 }}, {t0});')
+    ia.append(f'    tl.fromTo(".b{i}", {{ y: -320, z: -900, rotationX: -120, rotationY: -30, scale: 2.8, opacity: 0 }}, {{ y: 0, z: 0, rotationX: 0, rotationY: 0, scale: 1, opacity: 1, duration: 0.55, ease: "back.out(1.7)", stagger: 0.05 }}, {round(t0+0.12,2)});')
+    ia.append(f'    tl.fromTo("#x{i}ai", {{ rotationY: -7 }}, {{ rotationY: 7, y: -8, duration: {round(d-0.4,2)}, ease: "sine.inOut" }}, {t0}); tl.fromTo("#x{i}bi", {{ rotationY: 8 }}, {{ rotationY: -8, y: 8, duration: {round(d-0.4,2)}, ease: "sine.inOut" }}, {round(t0+0.12,2)});')
+    ia.append(f'    tl.to(".a{i}", {{ y: 160, rotationX: 95, scale: 0.5, opacity: 0, duration: 0.3, ease: "power3.in", stagger: 0.02 }}, {x}); tl.to(".b{i}", {{ y: 220, rotationX: 95, scale: 0.5, opacity: 0, duration: 0.3, ease: "power3.in", stagger: 0.025 }}, {x});')
     if c.get("chip"):
         ie.append(f'    <div id="x{i}c" class="clip" style="left:40px;top:40px;width:300px;height:120px" data-start="{t0+0.1}" data-duration="{round(d-0.1,2)}"><div id="x{i}ci" class="chip">{html.escape(c["chip"][0])}<b>{html.escape(c["chip"][1])}</b></div></div>')
-        ia.append(f'    tl.fromTo("#x{i}ci", {{ x: -500, rotation: -25, opacity: 0 }}, {{ x: 0, rotation: -6, opacity: 1, duration: 0.4, ease: "back.out(1.8)" }}, {t0+0.1}); tl.to("#x{i}ci", {{ x: -600, opacity: 0, duration: 0.25, ease: "power3.in" }}, {round(t0+d-0.3,2)});')
+        ia.append(f'    tl.fromTo("#x{i}ci", {{ x: -500, rotation: -25, opacity: 0 }}, {{ x: 0, rotation: -6, opacity: 1, duration: 0.4, ease: "back.out(1.8)" }}, {t0+0.1}); tl.to("#x{i}ci", {{ x: -600, opacity: 0, duration: 0.25, ease: "power3.in" }}, {x});')
 INTRO_END=max([c["t"]+c["d"] for c in cards] or [1])
 open(f"{P}/compositions/intro.html","w").write("""<template>
   <style>
     #root { position: absolute; inset: 0; }
-    .ln { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; }
-    .t { display: inline-block; font-family: 'Archivo Black', sans-serif; text-transform: uppercase; line-height: .95; letter-spacing: 1px;
-         -webkit-text-stroke: 10px #0b0b12; paint-order: stroke fill; text-shadow: 0 8px 0 rgba(0,0,0,.45); }
-    .w { color: #fff; } .y { color: #FFD21A; } .o { color: #FF4B1F; }
+    .ln { position: absolute; left: 0; width: 1920px; text-align: center; white-space: nowrap; perspective: 1100px; }
+    .t { display: inline-block; font-family: 'Archivo Black', sans-serif; text-transform: uppercase; line-height: 1; letter-spacing: 2px; transform-style: preserve-3d; }
+    .L { display: inline-block; transform-style: preserve-3d; transform-origin: 50% 100%; }
+    .sp { display: inline-block; width: .32em; }
+    .w { color: #fff; } .y { color: #FFD21A; } .o { color: #FF5A24; }
     .chip { position: absolute; left: 0; top: 0; font-family: 'Archivo Black', sans-serif; color: #fff; font-size: 64px; line-height: 1; padding: 10px 26px 12px;
       border-radius: 18px; border: 5px solid #fff; background: linear-gradient(135deg, #ff3d8b 0%, #ff8a00 100%); box-shadow: 0 8px 0 rgba(0,0,0,.45); }
     .chip b { font-size: 80px; margin-left: 10px; color: #2a0e00; }
@@ -108,8 +127,6 @@ open(f"{P}/compositions/intro.html","w").write("""<template>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    const IN = (id, t, rot, dir) => tl.fromTo(id, { x: dir * 900, rotation: rot * 2, scale: 1.3, opacity: 0 }, { x: 0, rotation: rot, scale: 1, opacity: 1, duration: 0.22, ease: "power4.out" }, t);
-    const OUT = (id, t, dir) => tl.to(id, { x: -dir * 1400, rotation: dir * 6, opacity: 0, duration: 0.25, ease: "power3.in" }, t);
 """+"\n".join(ia)+"""
     window.__timelines["intro"] = tl;
   </script>
@@ -226,18 +243,23 @@ USE_MUSIC=plan.get("music",{}).get("on",False)   # Sagar: NO background music (i
 if USE_MUSIC and (not SKIP_MEDIA or not os.path.exists(mus)):
     sh(f'python3 {HERE}/../../../scripts/make_music_gaming.py {mus} --seconds {int(DUR)+2} --bpm 92 --seed 7 --hype {hype}')
 # ---- audio ----
-sfx=[]   # (file, output time, volume): CC0 "SFX Kit" (wyzowl) sounds, each placed so its sync point meets the on-screen moment
+# Sagar's own SFX pack (private, gitignored): sfx-pack/*.wav + info.json (peak_t = the moment of the hit inside the file).
+SFXP=f"{HERE}/../sfx-pack"; SINFO=json.load(open(f"{SFXP}/info.json"))
+sfx=[]   # (file, output time of the hit, vol 0..1)  - only where it fits; peak of every pack sound is normalised to PEAK_LVL below
 for i,c in enumerate(cards):
-    sfx += [("w-whoosh-fast",c["t"]-0.10,0.30),("w-hit",c["t"]+0.03,0.26)]
-    if c.get("chip"): sfx.append(("w-pop",c["t"]+0.25,0.30))
-for o,st in stamps: sfx += [("w-riser",o-1.0,0.25),("w-hit-big",o,0.30)]
-for a_,b_ in GROWS: sfx += [("w-zoom-in",a_-0.10,0.32),("w-zoom-out",b_-0.10,0.28)]
-if plan.get("popup_at_end",True) and DUR>20: sfx += [("w-whoosh-med",POP_T-0.2,0.28),("w-pop",POP_T+0.3,0.30),("w-click",POP_T+2.2,0.35),("w-ding",POP_T+2.4,0.45),("w-shimmer",POP_T+2.4,0.18)]
+    k=c.get("sfx",["swoosh","short_pluck_hit"])
+    sfx += [(k[0],c["t"]+0.06,0.70),(k[1],c["t"]+0.30,0.85)]
+    if c.get("chip"): sfx.append(("pop2",c["t"]+0.30,0.7))
+for o,st in stamps: sfx += [("camera_and_shutter_combined",o,0.8),("low_hit",o+0.05,0.85)]
+for a_,b_ in GROWS: sfx += [("woop",a_+0.10,0.75),("woop_2",b_,0.6)]
+if plan.get("popup_at_end",True) and DUR>20: sfx += [("swoosh",POP_T,0.6),("pop2",POP_T+0.35,0.7),("mouse_click",POP_T+2.2,0.7),("ding",POP_T+2.45,0.7),("shine",POP_T+2.5,0.5)]
+for t_,nm,v_ in plan.get("sfx_extra",[]):   # [out_time, name, vol] hand-placed
+    sfx.append((nm,t_,v_))
 beeps=[]
 for a,b in plan.get("beeps",[]):
     oa,ob=out_of_face(a),out_of_face(b)
     if oa is not None: beeps.append((oa,ob)); sfx.append(("g-beep",oa,0.45))
-ins=[f'-i "{A}/audio/mic_raw.wav"',f'-i "{A}/audio/game_raw.wav"',(f'-i "{mus}"' if USE_MUSIC else '-f lavfi -t 1 -i anullsrc=r=48000:cl=mono')]+[f'-i "{SFX}/{n}.wav"' for n,_,_v in sfx]
+ins=[f'-i "{A}/audio/mic_raw.wav"',f'-i "{A}/audio/game_raw.wav"',(f'-i "{mus}"' if USE_MUSIC else '-f lavfi -t 1 -i anullsrc=r=48000:cl=mono')]+[(f'-i "{SFXP}/{n}.wav"' if n in SINFO else f'-i "{SFX}/{n}.wav"') for n,_,_v in sfx]
 f=[]
 mute="".join(f",volume=enable='between(t,{a},{b})':volume=0" for a,b in beeps)
 f.append(f"[0:a]aformat=sample_rates=48000:channel_layouts=mono,highpass=f=80,agate=threshold=0.0126:ratio=5:range=0.04:attack=4:release=160:knee=2{mute},volume={MIC_GAIN}dB,alimiter=limit=0.9:level=disabled[mic0]")
@@ -248,10 +270,14 @@ if USE_MUSIC: f.append(f"[2:a]atrim=0:{DUR},asetpts=PTS-STARTPTS,aformat=sample_
 if USE_MUSIC: f.append("[m0][sc2]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=500[md]")
 labels=["[mic]","[gd]"]+(["[md]"] if USE_MUSIC else [])
 sl=[]
+PEAK_LVL=0.40   # = -8 dBFS: below Sagar's voice peaks (about -3 dBFS) but clearly audible
 for k,(n,t,v) in enumerate(sfx):
-    f.append(f"[{k+3}:a]aformat=sample_rates=48000:channel_layouts=mono,volume={v},adelay={int(max(0,t)*1000)}:all=1[s{k}]"); sl.append(f"[s{k}]")
+    if n in SINFO: g_=PEAK_LVL*v/max(SINFO[n]["peak"],1e-3); st=t-SINFO[n]["peak_t"]
+    else: g_=v; st=t
+    trim=f"atrim=start={round(-st,3)},asetpts=PTS-STARTPTS," if st<0 else ""
+    f.append(f"[{k+3}:a]aformat=sample_rates=48000:channel_layouts=mono,{trim}volume={round(g_,3)},adelay={int(max(0,st)*1000)}:all=1[s{k}]"); sl.append(f"[s{k}]")
 f.append("".join(sl)+f"amix=inputs={len(sl)}:normalize=0:duration=longest,atrim=0:{DUR}[sfxraw]")
-f.append("[sfxraw][sc3]sidechaincompress=threshold=0.02:ratio=4:attack=10:release=250[sfxd]")
+f.append("[sfxraw][sc3]sidechaincompress=threshold=0.04:ratio=2:attack=10:release=250[sfxd]")
 labels.append("[sfxd]")
 f.append("".join(labels)+f"amix=inputs={len(labels)}:normalize=0:duration=longest,atrim=0:{DUR},loudnorm=I=-14:TP=-1.5:LRA=9,aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={DUR},atrim=0:{DUR}[out]")
 open(f"{P}/audio-filter.txt","w").write(";\n".join(f))

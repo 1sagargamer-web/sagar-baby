@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    .cap { position: absolute; left: 0; width: 1920px; bottom: 135px; text-align: center; }
+    .ci { display: inline-block; font-family: 'Archivo Black', sans-serif; font-size: 54px; color: #fff; line-height: 1.1; letter-spacing: 1px;
+      -webkit-text-stroke: 9px #0b0b12; paint-order: stroke fill; text-shadow: 0 6px 0 rgba(0,0,0,.5); max-width: 1750px; }
+    .hl { color: #FFD21A; font-size: 62px; } .rd { color: #FF4B1F; font-size: 62px; }
+  </style>
+  <div id="root" data-composition-id="captions1" data-width="1920" data-height="1080">
+    <div id="cp40" class="clip cap" data-start="31.1" data-duration="0.8"><div id="cp40-i" class="ci"><span class="">MERI</span> <span class="hl">GIRLFRIEND</span> </div></div>
+    <div id="cp41" class="clip cap" data-start="31.9" data-duration="0.4"><div id="cp41-i" class="ci"><span class="">KA</span> <span class="">CALL</span> </div></div>
+    <div id="cp42" class="clip cap" data-start="41.5" data-duration="0.9"><div id="cp42-i" class="ci"><span class="">NAHI</span> <span class="">HOGA</span> </div></div>
+    <div id="cp43" class="clip cap" data-start="46.7" data-duration="1.6"><div id="cp43-i" class="ci"><span class="hl">LITERALLY</span> </div></div>
+    <div id="cp44" class="clip cap" data-start="48.8" data-duration="1.24"><div id="cp44-i" class="ci"><span class="">AGAR</span> <span class="">AISA</span> <span class="">HO</span> </div></div>
+    <div id="cp45" class="clip cap" data-start="50.04" data-duration="0.96"><div id="cp45-i" class="ci"><span class="">JAATA</span> <span class="">HAI</span> </div></div>
+    <div id="cp46" class="clip cap" data-start="51.1" data-duration="1.46"><div id="cp46-i" class="ci"><span class="">TOH</span> <span class="">HUM</span> <span class="">DONO</span> </div></div>
+    <div id="cp47" class="clip cap" data-start="52.56" data-duration="1.24"><div id="cp47-i" class="ci"><span class="">SAATH</span> <span class="">MEIN</span> </div></div>
+    <div id="cp48" class="clip cap" data-start="53.8" data-duration="1.0"><div id="cp48-i" class="ci"><span class="hl">AA</span> <span class="">JAAYENGE</span> </div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cp40-i", { y: 22, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.6)" }, 31.1);
+    tl.set("#cp40-i", { opacity: 0 }, 31.89);
+    tl.fromTo("#cp41-i", { y: 22, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.6)" }, 31.9);
+    tl.set("#cp41-i", { opacity: 0 }, 32.29);
+    tl.fromTo("#cp42-i", { y: 22, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.6)" }, 41.5);
+    tl.set("#cp42-i", { opacity: 0 }, 42.39);
+    tl.fromTo("#cp43-i", { y: 22, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.6)" }, 46.7);
+    tl.set("#cp43-i", { opacity: 0 }, 48.29);
+    tl.fromTo("#cp44-i", { y: 22, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.6)" }, 48.8);
+    tl.set("#cp44-i", { opacity: 0 }, 50.03);
+    tl.fromTo("#cp45-i", { y: 22, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.6)" }, 50.04);
+    tl.set("#cp45-i", { opacity: 0 }, 50.99);
+    tl.fromTo("#cp46-i", { y: 22, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.6)" }, 51.1);
+    tl.set("#cp46-i", { opacity: 0 }, 52.55);
+    tl.fromTo("#cp47-i", { y: 22, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.6)" }, 52.56);
+    tl.set("#cp47-i", { opacity: 0 }, 53.79);
+    tl.fromTo("#cp48-i", { y: 22, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.6)" }, 53.8);
+    tl.set("#cp48-i", { opacity: 0 }, 54.79);
+    window.__timelines["captions1"] = tl;
+  </script>
+</template>

@@ -56,71 +56,63 @@
  "intro_cards": [
   {
    "t": 1.2,
-   "d": 1.6,
+   "d": 2.2,
    "l1": "WELCOME",
    "l2": "BACK!",
    "c1": "w",
-   "c2": "y"
-  },
-  {
-   "t": 2.6,
-   "d": 2.2,
-   "l1": "ANOTHER",
-   "l2": "GTA 6 VIDEO",
-   "c1": "w",
-   "c2": "o",
-   "chip": [
-    "GTA",
-    "6"
+   "c2": "y",
+   "sfx": [
+    "swoosh",
+    "short_pluck_hit"
    ]
   },
   {
-   "t": 4.8,
-   "d": 1.8,
-   "l1": "BAHUT SAARI",
-   "l2": "CHEEZEIN!",
+   "t": 3.7,
+   "d": 2.3,
+   "l1": "ANOTHER",
+   "l2": "GTA 6!",
    "c1": "w",
-   "c2": "y"
+   "c2": "o",
+   "sfx": [
+    "swoosh",
+    "soft_electronic_hit"
+   ]
   },
   {
    "t": 8.0,
-   "d": 1.4,
+   "d": 2.0,
    "l1": "JAIL JAANA",
    "l2": "PADEGA?",
    "c1": "w",
-   "c2": "y"
-  },
-  {
-   "t": 9.5,
-   "d": 1.9,
-   "l1": "PEECHE",
-   "l2": "POLICE!",
-   "c1": "w",
-   "c2": "o"
+   "c2": "y",
+   "sfx": [
+    "swoosh",
+    "short_digital_hit"
+   ]
   },
   {
    "t": 15.2,
-   "d": 1.9,
+   "d": 2.0,
    "l1": "GUNDON SE",
    "l2": "KHATRA!",
    "c1": "w",
-   "c2": "o"
-  },
-  {
-   "t": 20.0,
-   "d": 2.0,
-   "l1": "GHAR BHI",
-   "l2": "TOOT GAYA!",
-   "c1": "w",
-   "c2": "y"
+   "c2": "o",
+   "sfx": [
+    "swoosh",
+    "low_pluck"
+   ]
   },
   {
    "t": 22.8,
-   "d": 2.2,
+   "d": 2.4,
    "l1": "LET'S",
    "l2": "GO!",
    "c1": "w",
-   "c2": "y"
+   "c2": "y",
+   "sfx": [
+    "whoosh_cine",
+    "low_hit"
+   ]
   }
  ],
  "captions": [
@@ -357,13 +349,17 @@
   ]
  ],
  "red_words": [],
- "music": {
-  "hype": [
-   [
-    0,
-    28
-   ]
+ "popup_at_end": true,
+ "sfx_extra": [
+  [
+   25.9,
+   "swoosh",
+   0.5
+  ],
+  [
+   31.1,
+   "massage",
+   0.6
   ]
- },
- "popup_at_end": true
+ ]
 }
