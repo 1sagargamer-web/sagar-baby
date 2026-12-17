@@ -13,6 +13,7 @@ import subprocess, sys, os, html, json
 P, OBS, PLAN = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2]), sys.argv[3]
 LIMIT = float(sys.argv[sys.argv.index('--limit')+1]) if '--limit' in sys.argv else None
 SKIP_MEDIA = '--skip-media' in sys.argv
+SKIP_VIDEO = '--skip-video' in sys.argv   # reuse assets/game.mp4, pip.mp4, outro.mp4 (audio is still rebuilt)
 plan = json.load(open(PLAN))
 A = f"{P}/assets"; os.makedirs(f"{A}/audio", exist_ok=True); os.makedirs(f"{P}/compositions", exist_ok=True)
 HERE = os.path.dirname(os.path.abspath(__file__)); SFX = os.path.abspath(f"{HERE}/../../../sfx")
@@ -45,7 +46,7 @@ def run_segments(src, key, vf, name, extra):
         for o in parts: fh.write(f"file '{o}'\n")
     sh(f'ffmpeg -y -v error -f concat -safe 0 -i {A}/_{name}.txt -c copy {A}/{name}.mp4')
     for o in parts: os.remove(o)
-if not SKIP_MEDIA:
+if not SKIP_MEDIA and not SKIP_VIDEO:
     enc="-c:v libx264 -preset veryfast -crf 17 -g 30"
     run_segments(f"{OBS}/display.mkv","d","","game",enc)
     run_segments(f"{OBS}/facecam.mkv","f",",crop=1440:1080:240:0,scale=960:720","pip",enc)
