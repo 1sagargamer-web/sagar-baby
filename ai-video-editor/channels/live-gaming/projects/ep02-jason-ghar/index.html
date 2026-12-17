@@ -20,5 +20,6 @@
 <script>
  const tl = gsap.timeline({ paused: true });
  tl.fromTo("#pip", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)", transformOrigin: "100% 0" }, 0.05);
+ tl.to("#pip", { scale: 1.62, duration: 0.45, ease: "power3.inOut" }, 37.2); tl.to("#pip", { scale: 1, duration: 0.45, ease: "power3.inOut" }, 43);
  window.__timelines["main"] = tl;
 </script></body></html>
