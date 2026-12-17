@@ -2,3 +2,7 @@ file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-j
 file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_pip1.mp4'
 file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_pip2.mp4'
 file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_pip3.mp4'
+file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_pip4.mp4'
+file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_pip5.mp4'
+file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_pip6.mp4'
+file '/home/user/sagar-baby/ai-video-editor/channels/live-gaming/projects/ep02-jason-ghar/assets/_pip7.mp4'

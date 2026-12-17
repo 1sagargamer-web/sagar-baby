@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #pp-bar { position: absolute; left: 0; width: 1920px; bottom: 210px; transform: scale(1.0); transform-origin: 50% 100%; display: flex; justify-content: center; }
+    #pp-i { position: relative; display: flex; align-items: center; gap: 34px; background: #fff; border-radius: 70px; padding: 18px 40px;
+      box-shadow: 0 16px 40px rgba(0,0,0,.5); font-family: 'Poppins', sans-serif; font-weight: 700; }
+    .ico { width: 60px; height: 60px; fill: #111; }
+    #pp-sub { position: relative; width: 260px; height: 78px; }
+    #pp-sub .b { position: absolute; inset: 0; border-radius: 40px; display: flex; align-items: center; justify-content: center; font-size: 36px; }
+    #pp-red { background: #ff0000; color: #fff; }
+    #pp-gray { background: #e6e6e6; color: #222; opacity: 0; }
+    #pp-bell { transform-origin: 50% 10%; }
+    #pp-cur { position: absolute; left: 0; top: 0; width: 56px; height: 70px; }
+  </style>
+  <div id="root" data-composition-id="popup10" data-width="1920" data-height="1080">
+    <div id="pp-bar" class="clip" data-start="0" data-duration="3.7">
+      <div id="pp-i">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>
+        <svg class="ico" viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>
+        <div id="pp-sub"><div id="pp-red" class="b">Subscribe</div><div id="pp-gray" class="b">Subscribed</div></div>
+        <svg id="pp-bell" class="ico" viewBox="0 0 24 24"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+        <svg id="pp-cur" viewBox="0 0 21 31"><polygon points="0,0 0,26 7,20 12,31 17,29 12,18 21,18" fill="#fff" stroke="#111" stroke-width="2"/></svg>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#pp-i", { y: 160, opacity: 0, scale: 0.85 }, { y: 0, opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 0.05);
+    // cursor glides to the Subscribe button, clicks at 2.0 s (global 118.2)
+    tl.fromTo("#pp-cur", { x: 520, y: 140, opacity: 0 }, { x: 330, y: 22, opacity: 1, duration: 1.2, ease: "power2.inOut" }, 0.7);
+    tl.to("#pp-cur", { scale: 0.85, duration: 0.08, ease: "power1.in", yoyo: true, repeat: 1 }, 2.0);
+    tl.set("#pp-red", { opacity: 0 }, 2.05);
+    tl.set("#pp-gray", { opacity: 1 }, 2.05);
+    tl.to("#pp-bell", { rotation: 22, duration: 0.1, yoyo: true, repeat: 5, ease: "sine.inOut" }, 2.2);
+    tl.to("#pp-cur", { opacity: 0, duration: 0.25 }, 2.7);
+    tl.to("#pp-i", { y: 160, opacity: 0, duration: 0.3, ease: "power2.in" }, 3.35);
+    window.__timelines["popup10"] = tl;
+  </script>
+</template>

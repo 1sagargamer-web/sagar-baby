@@ -17,7 +17,7 @@ for i,q in enumerate(d):
     raw=q['w'].strip('।,.?!-—"\' ')
     if not raw or '�' in raw: continue
     if rng and not any(a<=q['t']<b for a,b in rng): continue
-    if db(q['t'],q['e'])<-38: continue
+    if db(q['t'],q['e'])<-38 or q['p']<0.4: continue
     r=FIX.get(raw)
     if r=="": continue
     if r is None: r=tl(raw)

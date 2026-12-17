@@ -202,8 +202,8 @@ def pick_grow():
         if (seg>-45).mean()>=0.8: cands.append((seg.mean(),i))   # mostly speech, loud
     cands.sort(reverse=True); chosen=[]
     for sc,i in cands:
-        if len(chosen)>=max(1,int(DUR_MAIN/55)): break
-        if all(abs(i-j)>=45 for j in chosen): chosen.append(i)
+        if len(chosen)>=max(1,int(DUR_MAIN/85)): break
+        if all(abs(i-j)>=70 for j in chosen): chosen.append(i)
     return [(i+0.2,i+L) for i in sorted(chosen)]
 # ---- popup (own scene file copied from ep01) ----
 import shutil
