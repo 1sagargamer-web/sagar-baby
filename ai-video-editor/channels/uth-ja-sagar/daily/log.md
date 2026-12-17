@@ -210,3 +210,7 @@ EP45 golden angle (fuyHQ64IKxU, 17 Dec 18:00 IST); thumbnails ok; loudness -14.1
 ## 16 Dec 2026 (Run 1+2 together)
 Views: EP35 1,063, EP36 1,131, EP37 1,139, EP38 1,124, EP39 350, EP40 315, EP41 259. New (with subscribe call): EP46 tower stacking (cqV8UpGKpQM, 18 Dec 11:00 IST),
 EP47 tile wave (q75z7_T1Zzc, 18 Dec 18:00 IST); thumbnails ok; loudness -13.8 / -14.1 LUFS. Quota about 3,300. Sound only measured, not heard.
+
+## 17 Dec 2026 (Run 1+2 together)
+Views: EP42 territory 697 (best per day), EP38 1,224, EP36 1,131, EP37 1,138, EP39 368, EP40 405, EP41 315, EP43 365. New (with subscribe call): EP48 DVD corner (CWVZ16_SjJY, 19 Dec 11:00 IST),
+EP49 snake fills board (6t2pqVnHBp4, 19 Dec 18:00 IST); thumbnails ok; loudness -13.7 / -14.3 LUFS. Quota about 3,300. Sound only measured, not heard.

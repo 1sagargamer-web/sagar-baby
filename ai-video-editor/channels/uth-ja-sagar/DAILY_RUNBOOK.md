@@ -168,3 +168,7 @@ Ideas left: tower stacking, tiles wave, magnet shavings, rope cut, DVD-logo corn
 ## 16 Dec update
 Sims done also: sim12 tower stacking (EP46), sim13 tile wave (EP47). Subscribe lines used: EP46 "YOU STAYED TILL THE TOP / NOW SUBSCRIBE, TAKE IT HIGHER"; EP47 "THAT WAVE FELT GOOD, RIGHT? / SUBSCRIBE OR MISS THE NEXT ONE".
 Next free slot: 19 Dec 11:00 IST (2026-12-19T05:30:00Z). Unused ideas: magnet shavings, rope cut, DVD-logo corner, sand fill, laser/mirror bounce, wave lines, pendulum wave, saw blade.
+
+## 17 Dec update
+Sims done also: sim14 DVD corner (EP48), sim15 snake fills board (EP49). Subscribe lines used: EP48 "YOU WAITED FOR THAT CORNER / SUBSCRIBE, THE NEXT ONE IS WILDER"; EP49 "YOU JUST SAW A PERFECT SNAKE / SUBSCRIBE BEFORE IT GETS HUNGRY".
+Next free slot: 20 Dec 11:00 IST (2026-12-20T05:30:00Z). Unused ideas: magnet shavings, rope cut, sand fill, laser/mirror bounce, wave lines, pendulum wave, saw blade, tetris autoplay.
