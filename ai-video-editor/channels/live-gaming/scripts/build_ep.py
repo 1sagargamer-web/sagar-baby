@@ -309,7 +309,7 @@ for t_,nm,v_ in plan.get("sfx_extra",[]):   # [out_time, name, vol] hand-placed
 beeps=[]
 for a,b in plan.get("beeps",[]):
     oa,ob=out_of_face(a),out_of_face(b)
-    if oa is not None: beeps.append((oa,ob)); sfx.append(("g-beep",oa,0.45))
+    if oa is not None: beeps.append((oa,ob)); sfx.append(("g-beep",oa,0.22))
 ins=[f'-i "{A}/audio/mic_raw.wav"',f'-i "{A}/audio/game_raw.wav"',(f'-i "{mus}"' if USE_MUSIC else '-f lavfi -t 1 -i anullsrc=r=48000:cl=mono')]+[(f'-i "{SFXP}/{n}.wav"' if n in SINFO else f'-i "{SFX}/{n}.wav"') for n,_,_v in sfx]
 f=[]
 mute="".join(f",volume=enable='between(t,{a},{b})':volume=0" for a,b in beeps)
