@@ -61,3 +61,7 @@ exact text, music or the meme clips of the references.
 - Facecam small top-right, sometimes grows while he talks (not always).
 - Gameplay is another creator's YouTube video: commentary/reaction framing; Sagar credits in the description. Do not cover their logo.
 - Always show a 1-minute sample first; each change = new version.
+
+## Shorts rules (18 Dec 2026)
+- Face on top, gameplay below, 40-47 s, one-word captions at the seam.
+- Shorts text is WHITE and smaller (not coloured).
