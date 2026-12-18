@@ -25,14 +25,14 @@ caps=[c for c in caps if not any(c[0]<bb[1]+0.05 and c[1]>bb[0]-0.05 for bb in b
 PAL=[("#FFD21A","255,210,26"),("#FF8A1F","255,138,31"),("#27E1FF","39,225,255"),("#3DFF8A","61,255,138"),("#FF4FA3","255,79,163"),("#FF4B3A","255,75,58"),("#B26BFF","178,107,255")]
 els=[];an=[]
 for i,(s,e,t,_) in enumerate(caps):
-    col,rgb=PAL[(i*3+i//7)%len(PAL)]; fs=150 if len(t)<=5 else 132 if len(t)<=8 else 112 if len(t)<=11 else 92
-    els.append(f'    <div id="c{i}" class="clip cap" data-start="{s}" data-duration="{round(e-s,2)}"><div id="c{i}i" class="ci" style="font-size:{fs}px;color:{col};text-shadow:0 0 16px rgba({rgb},.95),0 0 44px rgba({rgb},.7),0 8px 0 rgba(0,0,0,.6)">{html.escape(t)}</div></div>')
+    col,rgb=("#FFFFFF","255,255,255"); fs=112 if len(t)<=5 else 98 if len(t)<=8 else 84 if len(t)<=11 else 70   # Sagar: text only WHITE and a bit smaller
+    els.append(f'    <div id="c{i}" class="clip cap" data-start="{s}" data-duration="{round(e-s,2)}"><div id="c{i}i" class="ci" style="font-size:{fs}px;color:{col};text-shadow:0 0 10px rgba(255,255,255,.55),0 7px 0 rgba(0,0,0,.65)">{html.escape(t)}</div></div>')
     an.append(f'    tl.fromTo("#c{i}i",{{y:30,opacity:0,scale:0.55}},{{y:0,opacity:1,scale:1,duration:0.14,ease:"back.out(3)"}},{s}); tl.set("#c{i}i",{{opacity:0}},{round(e-0.01,2)});')
 open(f"{P}/compositions/caps.html","w").write("""<template>
   <style>
     #root{position:absolute;inset:0}
     .cap{position:absolute;left:0;width:1080px;top:%dpx;text-align:center;transform:translateY(-50%%)}
-    .ci{display:inline-block;font-family:'Archivo Black',sans-serif;text-transform:uppercase;line-height:1.05;letter-spacing:2px;-webkit-text-stroke:11px #0b0b12;paint-order:stroke fill;white-space:nowrap}
+    .ci{display:inline-block;font-family:'Archivo Black',sans-serif;text-transform:uppercase;line-height:1.05;letter-spacing:2px;-webkit-text-stroke:9px #0b0b12;paint-order:stroke fill;white-space:nowrap}
   </style>
   <div id="root" data-composition-id="caps" data-width="1080" data-height="1920">
 %s

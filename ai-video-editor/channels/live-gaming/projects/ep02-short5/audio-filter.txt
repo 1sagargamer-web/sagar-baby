@@ -1,0 +1,8 @@
+[0:a]aformat=sample_rates=48000:channel_layouts=mono,highpass=f=80,agate=threshold=0.0126:ratio=5:range=0.04:attack=4:release=160:knee=2,volume=5.3dB,alimiter=limit=0.9:level=disabled[mic0];
+[mic0]asplit=3[mic][sc1][sc3];
+[1:a]aformat=sample_rates=48000:channel_layouts=mono[g0];
+[g0][sc1]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[gd];
+[2:a]aformat=sample_rates=48000:channel_layouts=mono,atrim=start=0.032,asetpts=PTS-STARTPTS,volume=0.267,adelay=0:all=1[s0];
+[s0]amix=inputs=1:normalize=0:duration=longest,atrim=0:43.06[sfxraw];
+[sfxraw][sc3]sidechaincompress=threshold=0.04:ratio=2:attack=10:release=250[sfxd];
+[mic][gd][sfxd]amix=inputs=3:normalize=0:duration=longest,atrim=0:43.06,loudnorm=I=-14:TP=-1.5:LRA=9,aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur=43.06,atrim=0:43.06[out]

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>*{margin:0;padding:0;box-sizing:border-box} html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+ #root{position:relative;width:1080px;height:1920px;background:#000;overflow:hidden}
+ .v{position:absolute;left:0;width:1080px;object-fit:cover} .host{position:absolute;left:0;top:0;width:1080px;height:1920px}
+ #seam{position:absolute;left:0;top:877px;width:1080px;height:6px;background:#fff;box-shadow:0 0 18px rgba(255,255,255,.8)}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="47.27" data-width="1080" data-height="1920">
+  <video id="vface" class="clip v" style="top:0;height:880px" src="assets/face.mp4" muted playsinline data-start="0" data-duration="47.27" data-media-start="0" data-track-index="0"></video>
+  <video id="vgame" class="clip v" style="top:880px;height:1040px" src="assets/game.mp4" muted playsinline data-start="0" data-duration="47.27" data-media-start="0" data-track-index="1"></video>
+  <div id="seam" class="clip" data-start="0" data-duration="47.27" data-track-index="2"></div>
+  <div id="h-caps" data-track-kind="captions" class="clip host" data-composition-id="caps" data-composition-src="compositions/caps.html" data-start="0" data-duration="47.27" data-track-index="5" data-width="1080" data-height="1920"></div>
+  <audio id="amix" src="assets/audio/mix.wav" data-start="0" data-duration="47.07" data-track-index="8"></audio>
+</div>
+<script>const tl=gsap.timeline({paused:true}); window.__timelines["main"]=tl;</script></body></html>
