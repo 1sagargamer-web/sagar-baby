@@ -13,7 +13,7 @@ subprocess.run(["python3",f"{H}/make_captions.py",OBS,f"{PRJ}/captions.json","--
 caps=json.load(open(f"{PRJ}/captions.json"))
 # abusive-looking words -> soft beep (face/source time)
 d=json.load(open(f"{OBS}/tr.json")); beeps=[]
-BAD=['बहन','चूत','चुत','चोद','मादर','भोस','गांड','लंड','रंडी','हराम','कमीन']
+BAD=['बहन','बेहन','बैहन','चुट्ट','चूत','चुत','चोद','मादर','भोस','गांड','लंड','रंडी','हराम','कमीन']
 for i,q in enumerate(d):
     w=q['w'].strip('।,.?!- ')
     if any(w.startswith(b) for b in BAD) or (w=='चू' ):

@@ -1,4 +1,4 @@
-[0:a]aformat=sample_rates=48000:channel_layouts=mono,highpass=f=80,agate=threshold=0.0126:ratio=5:range=0.04:attack=4:release=160:knee=2,volume=enable='between(t,354.52,355.85)':volume=0,volume=enable='between(t,371.0,371.57)':volume=0,volume=enable='between(t,805.02,805.69)':volume=0,volume=enable='between(t,815.82,816.37)':volume=0,volume=5.3dB,alimiter=limit=0.9:level=disabled[mic0];
+[0:a]aformat=sample_rates=48000:channel_layouts=mono,highpass=f=80,agate=threshold=0.0126:ratio=5:range=0.04:attack=4:release=160:knee=2,volume=enable='between(t,354.52,355.85)':volume=0,volume=enable='between(t,371.0,371.57)':volume=0,volume=enable='between(t,624.52,624.97)':volume=0,volume=enable='between(t,676.8,677.35)':volume=0,volume=enable='between(t,805.02,805.69)':volume=0,volume=enable='between(t,815.82,816.37)':volume=0,volume=5.3dB,alimiter=limit=0.9:level=disabled[mic0];
 [mic0]asplit=3[mic][sc1][sc3];
 [1:a]aformat=sample_rates=48000:channel_layouts=mono[g0];
 [g0][sc1]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[gd];
@@ -56,8 +56,10 @@
 [54:a]aformat=sample_rates=48000:channel_layouts=mono,volume=0.394,adelay=31017:all=1[s51];
 [55:a]aformat=sample_rates=48000:channel_layouts=mono,volume=0.22,adelay=354520:all=1[s52];
 [56:a]aformat=sample_rates=48000:channel_layouts=mono,volume=0.22,adelay=371000:all=1[s53];
-[57:a]aformat=sample_rates=48000:channel_layouts=mono,volume=0.22,adelay=805020:all=1[s54];
-[58:a]aformat=sample_rates=48000:channel_layouts=mono,volume=0.22,adelay=815820:all=1[s55];
-[s0][s1][s2][s3][s4][s5][s6][s7][s8][s9][s10][s11][s12][s13][s14][s15][s16][s17][s18][s19][s20][s21][s22][s23][s24][s25][s26][s27][s28][s29][s30][s31][s32][s33][s34][s35][s36][s37][s38][s39][s40][s41][s42][s43][s44][s45][s46][s47][s48][s49][s50][s51][s52][s53][s54][s55]amix=inputs=56:normalize=0:duration=longest,atrim=0:1304.0[sfxraw];
+[57:a]aformat=sample_rates=48000:channel_layouts=mono,volume=0.22,adelay=624520:all=1[s54];
+[58:a]aformat=sample_rates=48000:channel_layouts=mono,volume=0.22,adelay=676800:all=1[s55];
+[59:a]aformat=sample_rates=48000:channel_layouts=mono,volume=0.22,adelay=805020:all=1[s56];
+[60:a]aformat=sample_rates=48000:channel_layouts=mono,volume=0.22,adelay=815820:all=1[s57];
+[s0][s1][s2][s3][s4][s5][s6][s7][s8][s9][s10][s11][s12][s13][s14][s15][s16][s17][s18][s19][s20][s21][s22][s23][s24][s25][s26][s27][s28][s29][s30][s31][s32][s33][s34][s35][s36][s37][s38][s39][s40][s41][s42][s43][s44][s45][s46][s47][s48][s49][s50][s51][s52][s53][s54][s55][s56][s57]amix=inputs=58:normalize=0:duration=longest,atrim=0:1304.0[sfxraw];
 [sfxraw][sc3]sidechaincompress=threshold=0.04:ratio=2:attack=10:release=250[sfxd];
 [mic][gd][sfxd]amix=inputs=3:normalize=0:duration=longest,atrim=0:1304.0,loudnorm=I=-14:TP=-1.5:LRA=9,aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur=1304.0,atrim=0:1304.0[out]
