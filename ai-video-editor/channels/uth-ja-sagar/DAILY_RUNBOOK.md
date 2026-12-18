@@ -198,3 +198,9 @@ Sagar: viewers replay a video 5-6 times if they cannot tell where it ends (reten
 (4) Loop scripts: `scripts/loop_<name>.py` (examples loop_tunnel.py, loop_tusi.py). Every new idea starts with research (yt_viral_research.py with loop/illusion queries).
 Done: loop01 tunnel (EP54, rcJbIknKQvk, 19 Dec 11:00 IST), loop02 Tusi (EP55, H0GXZpCIoCs, 19 Dec 18:00 IST). The first EP52/EP53 (with end card) were unscheduled and stay PRIVATE (Sagar can delete in Studio). EP48-EP51 (sims with end card, not loops) are still scheduled 20-21 Dec.
 Next free slot: 22 Dec 11:00 IST (2026-12-22T05:30:00Z).
+
+## 19 Dec 2026 (late): sims removed, 4 more loops (Sagar chose "sim videos hatao")
+EP48-EP51 (sims with end card) unscheduled, private. New loops (scripts/loop_common.py = shared helper; loop_spiral/hex/saw/moire.py), 16 s, -14.0 LUFS, thumbnails loop-*.jpg:
+EP56 spiral (9nUs1wbDWpQ, 20 Dec 11:00 IST), EP57 hexagons (2CgS7itavk4, 20 Dec 18:00 IST).
+PENDING (6-uploads/day limit reached on 19 Dec Pacific day): upload after 08:00Z (13:30 IST) on 19 Dec: Export/loop-saw-v1.mp4 (thumb loop-saw.jpg, meta m-saw.json in scratchpad, slot 21 Dec 05:30Z, EP58) and Export/loop-moire-v1.mp4 (thumb loop-moire.jpg, slot 21 Dec 12:30Z, EP59). If the scratchpad meta files are gone, write new Hinglish titles with 'Loop'.
+Next free slot after those: 22 Dec 11:00 IST.
