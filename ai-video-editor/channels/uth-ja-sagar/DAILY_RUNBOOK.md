@@ -202,5 +202,5 @@ Next free slot: 22 Dec 11:00 IST (2026-12-22T05:30:00Z).
 ## 19 Dec 2026 (late): sims removed, 4 more loops (Sagar chose "sim videos hatao")
 EP48-EP51 (sims with end card) unscheduled, private. New loops (scripts/loop_common.py = shared helper; loop_spiral/hex/saw/moire.py), 16 s, -14.0 LUFS, thumbnails loop-*.jpg:
 EP56 spiral (9nUs1wbDWpQ, 20 Dec 11:00 IST), EP57 hexagons (2CgS7itavk4, 20 Dec 18:00 IST).
-PENDING (6-uploads/day limit reached on 19 Dec Pacific day): upload after 08:00Z (13:30 IST) on 19 Dec: Export/loop-saw-v1.mp4 (thumb loop-saw.jpg, meta m-saw.json in scratchpad, slot 21 Dec 05:30Z, EP58) and Export/loop-moire-v1.mp4 (thumb loop-moire.jpg, slot 21 Dec 12:30Z, EP59). If the scratchpad meta files are gone, write new Hinglish titles with 'Loop'.
+PENDING (6-uploads/day limit reached on 19 Dec Pacific day): upload after 08:00Z (13:30 IST) on 19 Dec: Export/loop-saw-v1.mp4 (thumb loop-saw.jpg, meta daily/meta/m-saw.json, slot 21 Dec 05:30Z, EP58) and Export/loop-moire-v1.mp4 (thumb loop-moire.jpg, meta daily/meta/m-moire.json, slot 21 Dec 12:30Z, EP59). If the scratchpad meta files are gone, write new Hinglish titles with 'Loop'.
 Next free slot after those: 22 Dec 11:00 IST.
