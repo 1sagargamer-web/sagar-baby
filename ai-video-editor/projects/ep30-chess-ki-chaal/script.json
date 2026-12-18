@@ -1,0 +1,65 @@
+{
+  "title": "Ep 30 - Chess ki chaal",
+  "scene": "park",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "Chess mein haar ♟️",
+  "meme": "memes/meme-ref6.mp4",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, शतरंज में हमेशा हार जाता हूँ, कोई ट्रिक बताओ।",
+      "caption": "Prabhu, shatranj mein hamesha haar jaata hoon, koi trick batao.",
+      "face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "closed"
+      },
+      "krishna_face": {
+        "eyes": "open"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "वत्स, पहले ये बता, प्यादा आगे क्यों बढ़ाया?",
+      "caption": "Vatsa, pehle ye bata, pyaada aage kyun badhaya?",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "open",
+        "brows": "normal",
+        "mouth": "closed"
+      },
+      "pause_before": 0.25
+    },
+    {
+      "who": "sagar",
+      "hi": "प्रभु, वो तो मुझे बोला... आगे बढ़ो, पीछे मत देखो!",
+      "caption": "Prabhu, wo toh mujhe bola... aage badho, peeche mat dekho!",
+      "face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "smirk",
+        "pose": "thumb"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "प्यादा एक बार आगे बढ़ गया तो पीछे नहीं आता... बिल्कुल तेरी सैलरी की तरह!",
+      "caption": "Pyaada ek baar aage badh gaya toh peeche nahi aata... bilkul teri salary ki tarah!",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      }
+    }
+  ]
+}

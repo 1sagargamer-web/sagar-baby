@@ -1,0 +1,205 @@
+{
+ "title": "Pyaarii girlfriend",
+ "source": "/home/user/sagar-private/reels/duo-q14-iamshrutidubeyy.mp4",
+ "start": 0,
+ "end": 29.9,
+ "scene": "bazaar",
+ "left": "radha",
+ "watermark": "Made By Sagar Mishra",
+ "burst_text": "THAAP!",
+ "top_caption": "<b>Pyaarii</b> girlfriend",
+ "moves": [],
+ "fx": [
+  {
+   "type": "jump",
+   "who": "radha",
+   "at": 0.0,
+   "dur": 0.3
+  },
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 16.5,
+   "dur": 0.3
+  },
+  {
+   "type": "shake",
+   "who": "radha",
+   "at": 16.6,
+   "dur": 1.0
+  },
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 19.3,
+   "dur": 0.3
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Juice piyoge?"
+  },
+  {
+   "start": 1.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Haan"
+  },
+  {
+   "start": 1.8,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 4.3,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Samosa khayega?"
+  },
+  {
+   "start": 6.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 7.7,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 9.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Haan bhaiya"
+  },
+  {
+   "start": 10.5,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 12.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "Main chalti hoon, apna dhyan rakhna",
+   "arms": {
+    "radha": "wave"
+   }
+  },
+  {
+   "start": 15.1,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 16.5,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "smug"
+   },
+   "caption": "Mummy..."
+  },
+  {
+   "start": 19.2,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "smug"
+   },
+   "caption": "Pata nahi, aaj aapko dekhke mummy bolne ka mann kar gaya"
+  },
+  {
+   "start": 21.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 22.6,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "bazaar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "caption": "♪ Teri meharbaniyan ♪"
+  }
+ ]
+}

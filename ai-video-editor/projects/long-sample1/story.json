@@ -1,0 +1,173 @@
+{
+ "title": "Krishna ji aur Bhookha Bandar",
+ "watermark": "Made By Sagar Mishra",
+ "lines": [
+  {
+   "who": "n",
+   "scene": "meadow",
+   "text": "एक दिन वृंदावन के हरे भरे मैदान में, कृष्ण जी और राधा जी खेल रहे थे।",
+   "cap": "Ek din Vrindavan ke maidan mein Krishna ji aur Radha ji khel rahe the.",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "monkey": {
+    "show": false
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "meadow",
+   "text": "कृष्ण, सुनो! पेड़ के पास से कोई रो रहा है।",
+   "cap": "Krishna, suno! Ped ke paas se koi ro raha hai.",
+   "mood": {
+    "radha": "shock",
+    "krishna": "neutral"
+   },
+   "arms": {
+    "radha": "wave"
+   }
+  },
+  {
+   "who": "krishna",
+   "scene": "tree",
+   "text": "अरे! बंदर भैया, तुम क्यों रो रहे हो?",
+   "cap": "Arre! Bandar bhaiya, tum kyun ro rahe ho?",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "bandar",
+   "scene": "tree",
+   "text": "मुझे सुबह से कुछ खाने को नहीं मिला, कृष्ण भैया।",
+   "cap": "Mujhe subah se kuchh khane ko nahi mila, Krishna bhaiya.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "n",
+   "scene": "tree",
+   "text": "बंदर बहुत भूखा था। उसके पास खाने के लिए कुछ नहीं था।",
+   "cap": "Bandar bahut bhookha tha. Uske paas khane ko kuchh nahi tha.",
+   "mood": {
+    "krishna": "sad",
+    "radha": "sad"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "radha",
+   "scene": "tree",
+   "text": "कृष्ण, मेरे पास मीठे लड्डू हैं। चलो, बंदर को देते हैं।",
+   "cap": "Krishna, mere paas mithe laddoo hain. Chalo, bandar ko dete hain.",
+   "mood": {
+    "radha": "happy",
+    "krishna": "neutral"
+   },
+   "ladoo": "radha"
+  },
+  {
+   "who": "krishna",
+   "scene": "tree",
+   "text": "हाँ राधा! मिल बाँटकर खाने में ही असली खुशी है।",
+   "cap": "Haan Radha! Mil baantkar khane mein hi asli khushi hai.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "ladoo": "radha"
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "दोनों ने बंदर को लड्डू दिए। बंदर खुशी से झूम उठा!",
+   "cap": "Dono ne bandar ko laddoo diye. Bandar khushi se jhoom utha!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "ladoo": "give",
+   "sfx": "pop"
+  },
+  {
+   "who": "bandar",
+   "scene": "pond",
+   "text": "धन्यवाद कृष्ण भैया, धन्यवाद राधा दीदी! आप बहुत अच्छे हो।",
+   "cap": "Dhanyavaad Krishna bhaiya, Radha didi! Aap bahut ache ho.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "krishna",
+   "scene": "pond",
+   "text": "देखो, बाँटने से खुशी दोगुनी हो जाती है!",
+   "cap": "Dekho, baantne se khushi doguni ho jaati hai!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "n",
+   "scene": "pond",
+   "text": "सीख: हमेशा दूसरों की मदद करो, और अपनी चीज़ें बाँटो।",
+   "cap": "Seekh: Hamesha doosron ki madad karo, aur apni cheezein baanto.",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   },
+   "arms": {
+    "krishna": "pray",
+    "radha": "pray"
+   },
+   "sfx": "ding"
+  },
+  {
+   "who": "radha",
+   "scene": "pond",
+   "text": "चलो, अब हम सब मिलकर खेलते हैं!",
+   "cap": "Chalo, ab hum sab milkar khelte hain!",
+   "mood": {
+    "krishna": "happy",
+    "radha": "happy"
+   },
+   "monkey": {
+    "show": true,
+    "mood": "happy"
+   }
+  }
+ ]
+}
