@@ -172,3 +172,7 @@ Next free slot: 19 Dec 11:00 IST (2026-12-19T05:30:00Z). Unused ideas: magnet sh
 ## 17 Dec update
 Sims done also: sim14 DVD corner (EP48), sim15 snake fills board (EP49). Subscribe lines used: EP48 "YOU WAITED FOR THAT CORNER / SUBSCRIBE, THE NEXT ONE IS WILDER"; EP49 "YOU JUST SAW A PERFECT SNAKE / SUBSCRIBE BEFORE IT GETS HUNGRY".
 Next free slot: 20 Dec 11:00 IST (2026-12-20T05:30:00Z). Unused ideas: magnet shavings, rope cut, sand fill, laser/mirror bounce, wave lines, pendulum wave, saw blade, tetris autoplay.
+
+## 18 Dec update
+Sims done also: sim16 sand vs 3 rocks (EP50), sim17 perfect pack / tetris-style (EP51). Subscribe lines used: EP50 "THAT FILLED UP FAST, RIGHT? / SUBSCRIBE, MORE SAND IS COMING"; EP51 "PERFECT FIT, ZERO GAPS / SUBSCRIBE TO LOCK IN THE NEXT ONE".
+Next free slot: 21 Dec 11:00 IST (2026-12-21T05:30:00Z). Unused ideas: magnet shavings, rope cut, laser/mirror bounce, wave lines, pendulum wave, saw blade.
