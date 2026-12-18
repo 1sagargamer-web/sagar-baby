@@ -189,3 +189,12 @@ Next free slot: 22 Dec 11:00 IST (2026-12-22T05:30:00Z). (Last scheduled: EP52 2
 ## 18 Dec 2026 (late): schedule moved, illusions first (Sagar said yes)
 Now: EP52 tunnel 19 Dec 11:00 IST, EP53 Tusi 19 Dec 18:00 IST; sims moved 2 days later: EP48 20 Dec 11:00, EP49 20 Dec 18:00, EP50 21 Dec 11:00, EP51 21 Dec 18:00.
 Next free slot: 22 Dec 11:00 IST (2026-12-22T05:30:00Z) - unchanged.
+
+## NEW RULE (Sagar, 19 Dec 2026): LOOP VIDEOS, NO END CARD, SMALL SUBSCRIBE POP-UP IN THE MIDDLE
+Sagar: viewers replay a video 5-6 times if they cannot tell where it ends (retention 200-300%). The old end card tells them it ended. So:
+(1) Videos are SEAMLESS LOOPS: last frame flows into the first frame (picture AND sound: use whole cycles per loop, fold the audio tail back to the start with `fold_loop`, no riser, no ending chord, no fade, no fade-out of text). Test: mean frame difference last->first must be about the same as between two normal frames.
+(2) NO end card. Use `subscribe_popup(frame, t, T, at=T*0.5)` from scripts/sim_common.py: ONE small SUBSCRIBE button pop-up in the middle of the video (~2.6 s) + `popup_pop` sound. Never in the last 4 s. (`subscribe_card` is retired for new videos.)
+(3) Research 19 Dec (research/2026-12-19-loops.json, 160 Shorts): top loops are SHORT: median 9 s (p75 17 s). Best: "loop satisfying animation" (median 1.8M, max 70M star-becomes-saw 20 s), "infinite loop 3d animation" (median 408K, glass dice 10M), seamless 3D loops of small channels (tunnel 38M, zombie loop 24M, cube roll 5M from a 2K channel). Titles carry the word "Loop"/"Satisfying 3D Loop". => make loops of 10-20 s (16 s tunnel/Tusi examples), a question or 'impossible' hook as a PERSISTENT caption (not one that disappears after 5 s), title with "Loop".
+(4) Loop scripts: `scripts/loop_<name>.py` (examples loop_tunnel.py, loop_tusi.py). Every new idea starts with research (yt_viral_research.py with loop/illusion queries).
+Done: loop01 tunnel (EP54, rcJbIknKQvk, 19 Dec 11:00 IST), loop02 Tusi (EP55, H0GXZpCIoCs, 19 Dec 18:00 IST). The first EP52/EP53 (with end card) were unscheduled and stay PRIVATE (Sagar can delete in Studio). EP48-EP51 (sims with end card, not loops) are still scheduled 20-21 Dec.
+Next free slot: 22 Dec 11:00 IST (2026-12-22T05:30:00Z).

@@ -127,3 +127,40 @@ def subscribe_card(frame, t, T, variant=0, lines=None, last=4.0):
     blit(frame, l1, _fit(l1, 54), cy - 135, al, color=(255, 214, 120), spacing=3)
     blit(frame, "SUBSCRIBE", int(66 * pulse), cy, al2, spacing=4)
     blit(frame, l2, _fit(l2, 44), cy + 110, al2 * 0.95, spacing=3)
+
+
+def subscribe_popup(frame, t, T, at=None, dur=2.6, cy=1640, line="SUBSCRIBE FOR MORE"):
+    """Sagar's rule (19 Dec 2026): LOOP videos must never show that they end. No end card. One small SUBSCRIBE pop-up in the MIDDLE
+    of the video (pops in, stays ~2.6 s, pops out). Call in every frame loop. `at` = start time (default 45% of T)."""
+    at = T * 0.45 if at is None else at
+    u = t - at
+    if u < 0 or u > dur:
+        return
+    k = min(1.0, u / 0.3) if u < dur - 0.3 else max(0.0, (dur - u) / 0.3)
+    k = 1 - (1 - k) ** 3 if u < dur - 0.3 else k
+    s = (0.5 + 0.5 * k) * (1.0 + 0.04 * np.sin(u * 9))
+    w, h = int(520 * s), int(104 * s)
+    cx = W // 2
+    ov = frame.copy()
+    x0, x1, y0, y1 = cx - w // 2, cx + w // 2, cy - h // 2, cy + h // 2
+    cv2.rectangle(ov, (x0 + h // 2, y0), (x1 - h // 2, y1), (40, 30, 230), -1, cv2.LINE_AA)
+    cv2.circle(ov, (x0 + h // 2, cy), h // 2, (40, 30, 230), -1, cv2.LINE_AA)
+    cv2.circle(ov, (x1 - h // 2, cy), h // 2, (40, 30, 230), -1, cv2.LINE_AA)
+    frame[:] = cv2.addWeighted(ov, k, frame, 1 - k, 0)
+    blit(frame, "SUBSCRIBE", int(54 * s), cy, k, spacing=4)
+    if u > 0.35:
+        blit(frame, line, int(30 * s), cy + 82, min(1.0, (u - 0.35) / 0.3) * k * 0.9, spacing=3)
+
+
+def popup_pop(L, R, at, gain=0.25):
+    """A soft 'pop' for subscribe_popup."""
+    tt = np.arange(int(0.25 * SR)) / SR
+    w = (np.sin(2 * np.pi * (500 + 900 * tt / 0.25) * tt) * np.exp(-tt / 0.06) * 0.6).astype(np.float32)
+    add(L, R, int(at * SR), w * gain)
+
+
+def fold_loop(L, R, N):
+    """Wrap audio that rings past the end back to the start so the sound loops without a click."""
+    ex = min(len(L) - N, N)
+    L[:ex] += L[N:N + ex]
+    R[:ex] += R[N:N + ex]

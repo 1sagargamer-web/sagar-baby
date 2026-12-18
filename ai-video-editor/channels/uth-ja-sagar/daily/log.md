@@ -221,3 +221,6 @@ thumbnails ok; loudness -13.9 / -14.2 LUFS. Sand sim first tried as a jar-fill w
 
 ## 18 Dec 2026 (Sagar's change: research + illusions)
 Sagar said views fell (50-700 each), sims are boring, wants illusion videos made from daily research. Research file research/2026-12-18-illusion.json (illusion loops dominate). New: EP52 endless 3D tunnel (-3JrEnbLxm0, 21 Dec 11:00 IST), EP53 Tusi straight lines -> circle (qfPJtDsWE30, 21 Dec 18:00 IST); thumbnails ok; 28 s / 30 s; loudness -13.9 / -14.0 LUFS. Sound only measured, not heard.
+
+## 19 Dec 2026 (Sagar: loops, no end card, subscribe pop-up in the middle)
+Research loops (research/2026-12-19-loops.json): short 7-20 s loops win. New seamless-loop versions: EP54 tunnel (rcJbIknKQvk, 19 Dec 11:00 IST), EP55 Tusi (H0GXZpCIoCs, 19 Dec 18:00 IST), 16 s each, loudness -14.0 LUFS, thumbnails ok. EP52/EP53 (end card) unscheduled, private. Sound only measured, not heard.
