@@ -161,3 +161,6 @@ Uploaded UNLISTED (id gGlnFyWLU8A), made-for-kids ON, no schedule. Thumbnail: co
 
 ## 14 Dec (baad me) - Sagar: "IS TYPE KI VIDEO NHI CHALEGA, AB MT BANANA, MAI SOUNGA KYA KARNA H TAB BANANA AUR UPLOAD KRNA". Day-2 PUBLIC kiya (gGlnFyWLU8A).
 Daily trigger trig_01PnLRDvjkLPk9u8C2ZLAJiA DISABLED. Ab koi video banana/upload karna nahi jab tak Sagar naya order na de.
+
+## 18 Dec - NEW JOB: daily trend research (no video making)
+Sagar: daily research of what goes viral (YouTube + Instagram, small and big creators, Shorts vs Long, triggered/fukra-insaan style) and a daily report with video suggestions; he picks what to make. Channel he names: "The Real Sagar". Built scripts/yt_research.py (YouTube Data API); trigger trig_01FK3qVbL3YeSWKAXFNbU7os daily 08:07 IST. First report: daily/research/2026-12-18.md.
