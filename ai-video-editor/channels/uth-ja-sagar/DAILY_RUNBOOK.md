@@ -185,3 +185,7 @@ Read the outliers (big views from small channels), pick the 2 formats that work,
 Ideas still to build: rotating-snakes style spiral motion, Troxler/after-image (stare then look away), Ames-like forced perspective sphere, moire circles/grids, rotating spiral hypnosis then freeze (motion aftereffect), checker-shadow, cafe-wall lines that look slanted, impossible staircase loop (Penrose) animation, infinite zoom fractal, Ouchi, "which line is longer", colour-change after 20 s stare (negative afterimage flag), wobbly lines (hollow-face style moving), mirror/kaleidoscope loops, pendulum wave.
 Sims (old type) stop unless they have an illusion/'how is this possible' hook. Subscribe lines used: EP52 "YOUR EYES JUST GOT FOOLED / SUBSCRIBE FOR MORE BRAIN TRICKS"; EP53 "YOUR BRAIN JUST LOST / SUBSCRIBE, THE NEXT TRICK IS WORSE".
 Next free slot: 22 Dec 11:00 IST (2026-12-22T05:30:00Z). (Last scheduled: EP52 21 Dec 11:00, EP53 21 Dec 18:00.)
+
+## 18 Dec 2026 (late): schedule moved, illusions first (Sagar said yes)
+Now: EP52 tunnel 19 Dec 11:00 IST, EP53 Tusi 19 Dec 18:00 IST; sims moved 2 days later: EP48 20 Dec 11:00, EP49 20 Dec 18:00, EP50 21 Dec 11:00, EP51 21 Dec 18:00.
+Next free slot: 22 Dec 11:00 IST (2026-12-22T05:30:00Z) - unchanged.
