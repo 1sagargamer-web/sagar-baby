@@ -218,3 +218,6 @@ EP49 snake fills board (6t2pqVnHBp4, 19 Dec 18:00 IST); thumbnails ok; loudness 
 ## 18 Dec 2026 (Run 1+2 together)
 New (with subscribe call): EP50 sand vs 3 rocks (A22VH2Rh8c0, 20 Dec 11:00 IST), EP51 tetris-style perfect pack (EoQnLstU2o4, 20 Dec 18:00 IST);
 thumbnails ok; loudness -13.9 / -14.2 LUFS. Sand sim first tried as a jar-fill with shelves: sand piled on the shelf, so it became "sand vs 3 rocks" (honest text, jar not full). Quota about 3,300. Sound only measured, not heard.
+
+## 18 Dec 2026 (Sagar's change: research + illusions)
+Sagar said views fell (50-700 each), sims are boring, wants illusion videos made from daily research. Research file research/2026-12-18-illusion.json (illusion loops dominate). New: EP52 endless 3D tunnel (-3JrEnbLxm0, 21 Dec 11:00 IST), EP53 Tusi straight lines -> circle (qfPJtDsWE30, 21 Dec 18:00 IST); thumbnails ok; 28 s / 30 s; loudness -13.9 / -14.0 LUFS. Sound only measured, not heard.
