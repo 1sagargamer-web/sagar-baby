@@ -164,3 +164,5 @@ Daily trigger trig_01PnLRDvjkLPk9u8C2ZLAJiA DISABLED. Ab koi video banana/upload
 
 ## 18 Dec - NEW JOB: daily trend research (no video making)
 Sagar: daily research of what goes viral (YouTube + Instagram, small and big creators, Shorts vs Long, triggered/fukra-insaan style) and a daily report with video suggestions; he picks what to make. Channel he names: "The Real Sagar". Built scripts/yt_research.py (YouTube Data API); trigger trig_01FK3qVbL3YeSWKAXFNbU7os daily 08:07 IST. First report: daily/research/2026-12-18.md.
+
+## 19 Dec - research report #2 sent (daily/research/2026-12-19.md). Web search gave no solid Instagram numbers (only general year-end articles).
