@@ -169,3 +169,6 @@ Sagar: daily research of what goes viral (YouTube + Instagram, small and big cre
 
 ## 19 Dec - Sagar's rule: every report must show proof (screenshot) of each video mentioned
 YouTube blocks this container with a captcha (no real screenshots; never bypass). Built scripts/yt_proof.py: proof card per video (real thumbnail + API stats + exact link) + sheet. Trigger prompt updated. Allowed hosts added to the environment: img.youtube.com (youtube/ytimg/ggpht/instagram hosts already allowed).
+
+## 19 Dec - Sagar: report SHORT + CLEAR, last 15 days only, different creators every day, research all day, report 8 AM
+yt_research.py rewritten (collect/report, channel average views, 7-day creator rotation, pool.json). Triggers: collectors 10:13/13:13/16:13/19:13/22:13 IST (silent) + final report 07:40 IST (trig_01FK3qVbL3YeSWKAXFNbU7os). Search quota is ~100 searches/day: 5 collectors x 10 = 50.
