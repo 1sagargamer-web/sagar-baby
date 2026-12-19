@@ -38,6 +38,22 @@ def trim(x, thr=0.01):
     return x[max(idx[0] - int(.03 * SR), 0): idx[-1] + int(.08 * SR)] if len(idx) else x
 
 
+def squeeze_pauses(x, max_gap=0.14, min_gap=0.2, thr=0.012):
+    """Cut dead air inside a narration line: every silence longer than min_gap is shortened to max_gap (Sagar: no pauses)."""
+    w = int(.01 * SR); n = len(x) // w
+    quiet = np.array([np.abs(x[i * w:(i + 1) * w]).max() < thr for i in range(n)])
+    out, i = [], 0
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]: j += 1
+            keep = (j - i) if (j - i) * .01 <= min_gap else int(max_gap / .01)
+            out.append(x[i * w:(i + keep) * w]); i = j
+        else:
+            out.append(x[i * w:(i + 1) * w]); i += 1
+    out.append(x[n * w:]); return np.concatenate(out)
+
+
 def speed(x, f):
     tmp = ROOT / "tmp_speed"; tmp.mkdir(exist_ok=True)
     a, b = tmp / "a.wav", tmp / "b.wav"
@@ -77,12 +93,12 @@ def music(total, mode, bpm, seed):
 def main(vp):
     cfg = json.loads(vp.read_text()); P = vp.parent; A = P / "assets/audio"; A.mkdir(parents=True, exist_ok=True)
     th = THEMES[cfg["kind"]]; sc = cfg["scenes"]
-    LEAD, GAP, TAIL = .25, .30, .35
+    LEAD, GAP, TAIL = .10, .05, .12
     t = 0.0; voice_parts = []
     for i, s in enumerate(sc):
         raw = A / ("raw_" + hashlib.md5((cfg.get("voice", "") + "|" + s["say"]).encode()).hexdigest()[:10] + ".wav")
         if not raw.exists(): raise SystemExit(f"missing voice for scene {i}: run short_tts.py first")
-        w = speed(trim(load_wav(raw)), cfg.get("speed", 1.12))
+        w = speed(squeeze_pauses(trim(load_wav(raw))), cfg.get("speed", 1.12))
         s["t0"] = round(t, 2); s["vo0"] = round(t + LEAD, 2); s["vo"] = round(len(w) / SR, 2); s["dur"] = round(LEAD + s["vo"] + TAIL, 2)
         voice_parts.append((s["vo0"], w)); t += s["dur"] + (GAP if i < len(sc) - 1 else 0.2)
     total = round(t, 2); n = int((total + .5) * SR); mix = np.zeros(n, np.float32)
