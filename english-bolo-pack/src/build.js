@@ -1,4 +1,4 @@
-// English Bolo: 3 separate books (Kids / Interview / Parents), each in PDF and Audio edition.
+// Confident English Kit: 3 separate books (Kids / Interview / Parents), each in PDF and Audio edition.
 // Usage: node src/build.js [--book=bachche|interview|parents|all] [--edition=pdf|audio|both] [--png]
 const fs = require('fs');
 const path = require('path');
@@ -130,7 +130,7 @@ h1{font-family:'Noto Serif Deva','Playfair',serif;font-weight:700;font-size:27px
 .cover .note{position:absolute;left:22px;right:22px;bottom:18px;font-size:10.5px;line-height:1.5;color:rgba(255,255,255,.55)}
 `;
 
-function head(B, right) { return `<div class="hd"><span>ENGLISH BOLO · ${B.en}</span><span>${right}</span></div>`; }
+function head(B, right) { return `<div class="hd"><span>CONFIDENT ENGLISH KIT · ${B.en}</span><span>${right}</span></div>`; }
 const ft = (n) => `<div class="ft">${n}</div>`;
 const vars = (B) => `--a:${B.accent};--d:${B.dark};--g:${B.gold};--s:${B.soft}`;
 
@@ -195,8 +195,8 @@ function makeCtx(key, edition) {
   };
 
   const cover = () => `<section class="page cover" style="${vars(B)}"><div class="glow"></div><div class="inner" style="padding-top:34px;position:relative">
-    <div class="brand">ENGLISH BOLO${E === 'audio' ? ' · AUDIO' : ''}</div>
-    <div class="big">English<br><em>Bolo</em></div>
+    <div class="brand">CONFIDENT ENGLISH KIT${E === 'audio' ? ' · AUDIO' : ''}</div>
+    <div class="big">Confident<br><em>English Kit</em></div>
     <div class="sub">${B.hi}</div>
     <span class="tag">${B.en}${E === 'audio' ? ' + AUDIO' : ''}</span>
     <div class="scenebox">${scene(B.cover)}</div>
@@ -227,7 +227,7 @@ function makeCtx(key, edition) {
   </div>${ft(3)}</section>`;
 
   const closing = () => `<section class="page cover" style="${vars(B)}"><div class="glow"></div><div class="inner" style="padding-top:150px;text-align:center;position:relative">
-    <div class="brand">ENGLISH BOLO · ${B.en}</div>
+    <div class="brand">CONFIDENT ENGLISH KIT · ${B.en}</div>
     <div class="big" style="font-size:38px;margin-top:18px">शाबाश<em>!</em></div>
     <p style="font-size:16px;margin-top:18px">आपने ${L.length} पाठ पूरे किए।<br>${B.last}</p>
     <p style="font-size:12px;color:rgba(255,255,255,.6);margin-top:30px">यह किताब सीखने में मदद करती है। नतीजे आपकी रोज़ की प्रैक्टिस पर निर्भर करते हैं।</p>
@@ -267,7 +267,7 @@ function makeCtx(key, edition) {
     let pages = C.cover() + C.howTo() + C.indexPage();
     for (const l of C.L) pages += C.lessonPages(l, C.startPage[l.id]);
     pages += C.closing();
-    const html = `<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8"><title>English Bolo - ${C.B.en}</title><style>${css}</style></head><body>${pages}</body></html>`;
+    const html = `<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8"><title>Confident English Kit - ${C.B.en}</title><style>${css}</style></head><body>${pages}</body></html>`;
     const htmlPath = path.join(OUT, `book-${key}-${edition}.html`);
     fs.writeFileSync(htmlPath, html);
     await page.goto('file://' + htmlPath);
@@ -283,7 +283,7 @@ function makeCtx(key, edition) {
       const els = await page.$$('.page');
       for (let i = 0; i < els.length; i++) await els[i].screenshot({ path: path.join(dir, `p${pad(i + 1)}.png`) });
     }
-    await page.pdf({ path: path.join(OUT, `English-Bolo-${C.B.file}-${edition === 'audio' ? 'Audio' : 'PDF'}.pdf`), width: '360px', height: '640px', printBackground: true });
+    await page.pdf({ path: path.join(OUT, `Confident-English-Kit-${C.B.file}-${edition === 'audio' ? 'Audio' : 'PDF'}.pdf`), width: '360px', height: '640px', printBackground: true });
   }
   await browser.close();
 })();
