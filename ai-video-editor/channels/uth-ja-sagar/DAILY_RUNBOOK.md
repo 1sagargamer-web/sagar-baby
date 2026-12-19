@@ -214,3 +214,11 @@ PENDING UPLOADS (YouTube quota of the 18 Dec Pacific day is used up: 6 uploads; 
  EP61 Export/loop-squares-v1.mp4 (thumb loop-squares.jpg, daily/meta/m-squares.json) -> 2026-12-22T12:30:00Z
  Command: python3 scripts/yt_upload.py --channel uth-ja-sagar --video <mp4> --meta <json> --thumb channels/uth-ja-sagar/assets/brand/thumbs/<jpg> --require-thumb --publish-at <UTC>; register yt_experiments.py --add EPxx <date> A|B optical-illusion "<title>" <id>.
 After that the next free slot is 23 Dec 11:00 IST (2026-12-23T05:30:00Z).
+
+## 19 Dec NEW RULE: PROOF WITH EVERY REPORT (Sagar's request)
+Every report to Sagar (daily scheduled reports too, from 20 Dec on) must let him check each video himself on YouTube:
+1. Run `cd scripts && python3 yt_report_card.py --channel uth-ja-sagar --last 8 --out <scratchpad>/cards` just before reporting. It draws report PNG cards (4 videos per image: thumbnail, EP, PUBLIC/SCHEDULED/PRIVATE, title, views, likes, comments, link) from the real YouTube API numbers.
+2. Send the PNGs with SendUserFile, and write every `youtube.com/shorts/<id>` link in the message for each video mentioned (also videos only referenced for views).
+3. For research outliers (other people's videos) also give the exact youtube.com link and the numbers as seen in the research JSON.
+4. Be honest: a real YouTube screenshot is NOT possible from the cloud (Google shows a bot check, HTTP 429, to datacenter IPs). The card is drawn from the API, not a screenshot. Say this once, plainly. If Sagar ever runs a session on his own computer, real screenshots can be taken there.
+5. Thumbnail host needs `i.ytimg.com` allowed in the environment network (already added).
