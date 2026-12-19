@@ -24,6 +24,7 @@ body{margin:0;width:1280px;height:720px;background:radial-gradient(circle at 70%
 .card:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,22,48,0) 45%,rgba(11,22,48,.95))}
 .cap{position:absolute;left:16px;right:12px;bottom:16px;z-index:3;font-weight:700;font-size:22px;line-height:1.25}
 .cap i{display:block;font-style:normal;font-size:14px;letter-spacing:2.5px;color:#f0c36a;margin-bottom:4px}
+.pill{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.4);font-weight:700;font-size:22px;padding:7px 16px;border-radius:99px}
 .mk{position:absolute;width:150px;height:267px;border-radius:16px;border:4px solid #0a1224;overflow:hidden;box-shadow:0 12px 26px rgba(0,0,0,.55);z-index:6}
 .mk img{width:100%;height:100%;object-fit:cover;display:block}
 `;
@@ -65,6 +66,17 @@ const L = {
     <div class="card" style="left:700px;top:60px;width:260px;height:330px;transform:rotate(-5deg)"><img src="${P('kids')}" style="object-position:50% 25%">${cap('BACCHE', 'Class mein himmat')}</div>
     <div class="card" style="left:940px;top:40px;width:300px;height:300px;transform:rotate(4deg);z-index:3"><img src="${P('interview')}">${cap('INTERVIEW', 'Jawab ready')}</div>
     <div class="card" style="left:790px;top:370px;width:420px;height:300px;transform:rotate(-2deg);z-index:4"><img src="${P('parents')}" style="object-position:50% 38%">${cap('MAA-BAAP', 'Bachche ko ghar par sikhao')}</div>`,
+  4: `<div style="position:absolute;left:48px;top:38px;width:640px">
+      <span class="k" style="font-size:24px;padding:9px 20px">🔥 INTERVIEW SPECIAL</span>
+      <div class="h" style="font-size:70px;margin-top:16px;line-height:1.1">Interview ke<br>sawal ka<br><u style="font-size:88px;white-space:nowrap">JAWAB READY</u></div>
+      <div style="margin-top:14px;font-size:26px;font-weight:700;line-height:1.3">Hinglish mein · <span style="color:#f0c36a">Ratna nahi, samajh ke bolo</span></div>
+      <div style="display:flex;gap:10px;margin-top:14px">
+        <span class="pill">📘 Bachche</span><span class="pill">🏠 Maa-Baap</span><span class="pill" style="background:#f0c36a;color:#0b1630">+ 2 BONUS BOOKS</span></div>
+    </div>
+    <div class="price" style="position:absolute;left:48px;bottom:34px"><div class="a" style="font-size:64px;padding:4px 34px">₹99</div><div class="b" style="font-size:24px;font-weight:700;color:#fff">TEENO BOOKS<br><span style="font-size:18px;font-weight:600;color:#d9e1f1">30 paath · PDF · turant download</span></div></div>
+    <div class="card" style="left:720px;top:34px;width:520px;height:400px;transform:rotate(-2deg);z-index:3"><img src="${P('interview')}" style="object-position:50% 35%">${cap('INTERVIEW', 'Har sawal ka jawab ready')}</div>
+    <div class="card" style="left:700px;top:455px;width:250px;height:230px;transform:rotate(-4deg);z-index:2"><img src="${P('kids')}" style="object-position:50% 25%">${cap('BACCHE', 'Class mein himmat')}</div>
+    <div class="card" style="left:985px;top:455px;width:260px;height:230px;transform:rotate(3deg);z-index:2"><img src="${P('parents')}" style="object-position:50% 38%">${cap('MAA-BAAP', 'Ghar par sikhao')}</div>`,
 };
 
 (async () => {
