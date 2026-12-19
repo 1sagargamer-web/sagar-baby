@@ -118,6 +118,20 @@ const L = {
     <div style="position:absolute;left:920px;top:420px;z-index:9;width:56px;height:56px;border-radius:50%;background:#f0c36a;color:#0b1630;font-weight:700;font-size:44px;line-height:52px;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.5)">+</div>
     <div class="card" style="left:700px;top:462px;width:252px;height:226px;transform:rotate(-3deg);z-index:2;border-color:#f0c36a"><img src="${P('kids')}" style="object-position:50% 25%"><div class="free">🎁 FREE</div>${cap('BACCHE BOOK', 'Class mein sabse<br>tez bano!')}</div>
     <div class="card" style="left:985px;top:462px;width:262px;height:226px;transform:rotate(3deg);z-index:2;border-color:#f0c36a"><img src="${P('parents')}" style="object-position:50% 38%"><div class="free">🎁 FREE</div>${cap('MAA-BAAP BOOK', 'Bina tuition,<br>khud padhao')}</div>`,
+  8: `<div style="position:absolute;left:44px;top:30px;width:660px">
+      <span class="k" style="font-size:30px;padding:10px 24px">🔥 INTERVIEW SPECIAL</span>
+      <div class="h" style="font-size:80px;margin-top:10px;line-height:1.04">Interview ke<br><u>Sawal-Jawab</u></div>
+      <div class="h" style="font-size:118px;line-height:1;letter-spacing:1px">READY<span style="color:#f0c36a">.</span></div>
+      <div style="margin-top:14px;display:inline-flex;align-items:center;gap:16px;background:linear-gradient(90deg,#f0c36a,#ffd98a);color:#0b1630;border-radius:18px;padding:12px 26px;font-weight:700;font-size:42px;line-height:1.1"><span style="font-size:56px">🎁</span><span>2 BOOKS FREE!</span></div>
+    </div>
+    <div style="position:absolute;left:44px;bottom:10px;display:flex;align-items:center;gap:22px">
+      <div style="width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe3a0,#f0c36a 60%,#d9a83f);color:#0b1630;text-align:center;box-shadow:0 0 0 7px rgba(240,195,106,.3),0 10px 30px rgba(0,0,0,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;border:5px solid #fff;transform:rotate(-6deg)"><div style="font-size:26px;font-weight:700;letter-spacing:3px">SIRF</div><div style="font-size:84px;font-weight:700;line-height:1">₹99</div><div style="font-size:19px;font-weight:700;letter-spacing:1px">EK BAAR KA</div></div>
+      <div style="font-size:30px;font-weight:700;line-height:1.35;color:#fff">3 Books · 30 Paath<br><span style="color:#f0c36a">Hindi + English · PDF</span></div></div>
+    <div class="card" style="left:730px;top:24px;width:520px;height:420px;transform:rotate(-2deg);z-index:3;border:6px solid #f0c36a;box-shadow:0 0 0 7px rgba(240,195,106,.25),0 0 70px rgba(240,195,106,.6),0 18px 40px rgba(0,0,0,.5)"><img src="${P('interview')}" style="object-position:50% 35%">${cap('INTERVIEW BOOK', 'Har sawal ka jawab')}</div>
+    <div style="position:absolute;left:935px;top:424px;z-index:9;width:62px;height:62px;border-radius:50%;background:#f0c36a;color:#0b1630;font-weight:700;font-size:50px;line-height:58px;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.5)">+</div>
+    <div class="card" style="left:712px;top:466px;width:258px;height:232px;transform:rotate(-3deg);z-index:2;border-color:#f0c36a"><img src="${P('kids')}" style="object-position:50% 25%"><div class="free" style="font-size:30px;padding:6px 20px 6px 14px">🎁 FREE</div>${cap('BACCHE', 'Class mein sabse tez')}</div>
+    <div class="card" style="left:994px;top:466px;width:262px;height:232px;transform:rotate(3deg);z-index:2;border-color:#f0c36a"><img src="${P('parents')}" style="object-position:50% 38%"><div class="free" style="font-size:30px;padding:6px 20px 6px 14px">🎁 FREE</div>${cap('MAA-BAAP', 'Bina tuition')}</div>`,
+
 };
 
 (async () => {
