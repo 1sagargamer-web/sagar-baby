@@ -45,3 +45,9 @@ Talk to Sagar in simple Hinglish. Everything for this channel lives in `channels
   Hugging Face dataset `sagar5582/live-gaming-raw`.
 - Every change = new version (`name-v1.mp4`, `name-v2.mp4`), never overwrite.
 - Render check: ffprobe duration/fps/resolution, loudness about -14 LUFS, frames looked at before the final render.
+
+## STANDING TASK: Daily morning report (Sagar's order, 19 Dec 2026)
+- Every morning ~8:00 IST give Sagar a daily report without being asked. He has no time to research.
+- Research mainly YouTube (he uploads mainly there): what is trending today, which CATEGORY/niche and which TYPE of video can get more views for his channel, small creators who beat their own average (with proof links and numbers; never invent, write "pata nahi" if unverified).
+- Suggest the category + the exact video type/idea to make, with proof. Instagram/Reels only secondary.
+- Save to research/YYYY-MM-DD.md, push, and send it to him. Write in simple Hinglish. Scheduled task: "SagarisLive subah 8 ki report".
