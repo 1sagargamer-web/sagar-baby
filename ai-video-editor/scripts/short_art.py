@@ -20,7 +20,7 @@ tl.fromTo(q('.fl'),{scale:.6,opacity:0,transformOrigin:'350px 400px'},{scale:1,o
 # ---------------------------------------------------------------- science 1: baking soda + vinegar volcano
 ART["volcano"] = ("""
 <path d="M60 640 L270 300 Q350 250 430 300 L640 640 Z" fill="#7a4a2b"/><path d="M270 300 Q350 330 430 300 Q350 240 270 300Z" fill="#3b2415"/>
-<g class="foam"></g><text x="350" y="690" text-anchor="middle" font-size="40" fill="#ffd9a0" font-weight="700">बेकिंग सोडा + सिरका = CO₂ गैस</text>""",
+<g class="foam"></g><text x="350" y="60" text-anchor="middle" font-size="40" fill="#ffd9a0" font-weight="700">बेकिंग सोडा + सिरका = CO₂ गैस</text>""",
 """
 const f=q('.foam');const N=26;
 for(let i=0;i<N;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');const r=18+rng()*26;c.setAttribute('r',r);c.setAttribute('cx',350+(rng()-.5)*60);c.setAttribute('cy',290);c.setAttribute('fill',i%3?'#ff6a2b':'#ffb347');f.appendChild(c);
@@ -31,17 +31,18 @@ tl.fromTo(q('path'),{scale:.9,transformOrigin:'350px 640px'},{scale:1,duration:.
 
 # ---------------------------------------------------------------- science 2: density tower
 ART["density"] = ("""
+<g transform="translate(-110 0)">
 <rect x="180" y="150" width="240" height="460" rx="26" fill="rgba(255,255,255,.08)"/>
 <rect class="l1" x="192" y="610" width="216" height="0" fill="#e08a00"/><rect class="l2" x="192" y="610" width="216" height="0" fill="#37d67a"/>
 <rect class="l3" x="192" y="610" width="216" height="0" fill="#3d8bff"/><rect class="l4" x="192" y="610" width="216" height="0" fill="#ffe14d"/>
 <rect x="180" y="150" width="240" height="460" rx="26" fill="none" stroke="#fff" stroke-width="12"/>
-<g font-size="44" font-weight="700" fill="#fff"><text class="t1" x="450" y="560" opacity="0">शहद (सबसे भारी)</text><text class="t2" x="450" y="470" opacity="0">साबुन</text>
-<text class="t3" x="450" y="380" opacity="0">पानी</text><text class="t4" x="450" y="290" opacity="0">तेल (सबसे हल्का)</text></g>""",
+<g font-size="38" font-weight="700" fill="#fff"><text class="t1" x="450" y="560" opacity="0">शहद (सबसे भारी)</text><text class="t2" x="450" y="470" opacity="0">साबुन</text>
+<text class="t3" x="450" y="380" opacity="0">पानी</text><text class="t4" x="450" y="290" opacity="0">तेल (सबसे हल्का)</text></g></g>""",
 """
 const hs=[[1,90,520],[2,90,430],[3,90,340],[4,90,250]];
 let b=610;const col=[ '#e08a00','#37d67a','#3d8bff','#ffe14d'];
 [[1,520],[2,430],[3,340],[4,250]].forEach(([k,top],i)=>{const h=90+(k==4?0:0);
-tl.to(q('.l'+k),{attr:{y:top+(i==3?0:0),height:610-top-(i>0?0:0)},duration:.9,ease:'power2.out'},T+.4+i*1.1);
+tl.to(q('.l'+k),{attr:{y:top,height:90},duration:.9,ease:'power2.out'},T+.4+i*1.1);
 tl.to(q('.t'+k),{opacity:1,duration:.3},T+.9+i*1.1);});
 """)
 
@@ -61,8 +62,8 @@ tl.to(q('.e2'),{y:'+=14',duration:.9,yoyo:true,repeat:5,ease:'sine.inOut'},T+2.7
 ART["static"] = ("""
 <rect x="90" y="60" width="150" height="40" rx="14" fill="#9aa7b4"/><rect x="150" y="98" width="30" height="40" fill="#9aa7b4"/>
 <path class="st" d="M165 140 L165 640" stroke="#4fb8ff" stroke-width="16" fill="none" stroke-linecap="round"/>
-<g class="bal"><ellipse cx="0" cy="0" rx="96" ry="120" fill="#ff4d6d"/><path d="M-14 120 L14 120 L0 140Z" fill="#ff4d6d"/><ellipse cx="-34" cy="-44" rx="20" ry="34" fill="rgba(255,255,255,.4)"/></g>
-<g class="plus" font-size="46" font-weight="800" fill="#fff"><text x="-40" y="10">− − −</text></g>""",
+<g class="bal"><ellipse cx="0" cy="0" rx="96" ry="120" fill="#ff4d6d"/><path d="M-14 120 L14 120 L0 140Z" fill="#ff4d6d"/><ellipse cx="-34" cy="-44" rx="20" ry="34" fill="rgba(255,255,255,.4)"/><text x="0" y="14" text-anchor="middle" font-size="64" font-weight="800" fill="#fff">− − −</text></g>
+""",
 """
 const st=q('.st'),bal=q('.bal');const o={x:560,b:0};
 gsap.set(bal,{x:560,y:300});
@@ -74,14 +75,13 @@ tl.to(o,{x:560,b:0,duration:1.2,ease:'power2.inOut',onUpdate:()=>{gsap.set(bal,{
 
 # ---------------------------------------------------------------- science 5: water stays in the upside-down glass
 ART["glass"] = ("""
-<g class="gl"><rect class="w" x="250" y="300" width="200" height="150" fill="#43b3ff"/><rect x="250" y="190" width="200" height="260" rx="14" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="10"/>
-<rect class="card" x="236" y="448" width="228" height="12" rx="4" fill="#fff6d6"/></g>
+<g class="gl"><rect class="w" x="252" y="192" width="196" height="256" fill="#43b3ff"/><rect x="250" y="190" width="200" height="260" rx="14" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="10"/>
+<rect class="card" x="236" y="178" width="228" height="12" rx="4" fill="#fff6d6"/></g>
 <g class="ar" opacity="0" fill="#ffd34d"><path d="M350 600 L310 540 L340 540 L340 480 L360 480 L360 540 L390 540Z"/><path d="M200 600 L170 550 L192 550 L192 500 L208 500 L208 550 L230 550Z"/><path d="M500 600 L470 550 L492 550 L492 500 L508 500 L508 550 L530 550Z"/></g>
 <text x="350" y="690" text-anchor="middle" font-size="40" fill="#ffd34d" font-weight="700">हवा का दबाव नीचे से ऊपर धक्का देता है</text>""",
 """
 const gl=q('.gl');gsap.set(gl,{svgOrigin:'350px 320px'});
 tl.to(gl,{rotation:180,duration:1.5,ease:'power2.inOut'},T+.9);
-tl.to(q('.w'),{attr:{y:300},duration:1.5,ease:'power2.inOut'},T+.9);
 tl.to(q('.ar'),{opacity:1,duration:.5},T+2.6);
 tl.fromTo(q('.ar'),{y:0},{y:-18,duration:.5,yoyo:true,repeat:5,ease:'sine.inOut'},T+2.6);""")
 

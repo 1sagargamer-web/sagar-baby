@@ -174,3 +174,6 @@ YouTube blocks this container with a captcha (no real screenshots; never bypass)
 yt_research.py rewritten (collect/report, channel average views, 7-day creator rotation, pool.json). Triggers: collectors 10:13/13:13/16:13/19:13/22:13 IST (silent) + final report 07:40 IST (trig_01FK3qVbL3YeSWKAXFNbU7os). Search quota is ~100 searches/day: 5 collectors x 10 = 50.
 
 ## 19 Dec (late) - NICHE CHANGE by Sagar: only FACELESS content Claude can make alone (mystery/history/facts/stories/AI visuals), zero Sagar involvement. Comedy research dropped (old pool kept as pool-comedy-old.json). Query sets in yt_research.py replaced; collectors moved to 14:13/17:13/20:13/23:13/02:13 IST because the YouTube search quota resets at 13:30 IST.
+
+## 20 Dec - Sagar: start making 2 faceless Shorts DAILY (science experiments + psychology), publish public, copy proven format (not content)
+Built scripts/short_art.py + make_short.py + short_tts.py (Chatterbox, synthetic ref voices voices/bhagwan-options). Day 1: science-d1 (68 s, YouTube 8jwub-yeEEc, public 20 Dec 18:00 IST) and psych-d1 (74 s, see upload, public 20 Dec 17:00 IST). Daily production trigger trig_01SotCJUTzwoyH5xDixCqdJ6 at 09:03 IST. Notes: Reference/science-psych-style.md. Ideas to improve: longer science Shorts (1:40-3:00 like Vortex/Science Lab), more experiments per video, richer art.

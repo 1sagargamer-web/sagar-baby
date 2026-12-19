@@ -133,6 +133,11 @@ def main(vp):
 <script>let sd=12345;const rng=()=>{{sd=(sd*1664525+1013904223)%4294967296;return sd/4294967296}};
 const tl=gsap.timeline({{paused:true}});{''.join(js)}
 window.__timelines={{main:tl}};</script></body></html>"""
+    import shutil
+    (P / "assets/fonts").mkdir(parents=True, exist_ok=True)
+    for src, dst in (("/usr/share/fonts/truetype/freefont/FreeSansBold.ttf", "FreeSansBold.ttf"), ("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", "NotoColorEmoji.ttf")):
+        if not (P / "assets/fonts" / dst).exists(): shutil.copy(src, P / "assets/fonts" / dst)
+    html = html.replace("<style>", "<style>@font-face{font-family:'FreeSans';src:url('assets/fonts/FreeSansBold.ttf');font-weight:800}@font-face{font-family:'Noto Color Emoji';src:url('assets/fonts/NotoColorEmoji.ttf')}", 1)
     (P / "index.html").write_text(html)
     for f in ("hyperframes.json", "package.json"):
         src = ROOT / "projects" / "test-title" / f
