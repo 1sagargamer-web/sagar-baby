@@ -172,3 +172,5 @@ YouTube blocks this container with a captcha (no real screenshots; never bypass)
 
 ## 19 Dec - Sagar: report SHORT + CLEAR, last 15 days only, different creators every day, research all day, report 8 AM
 yt_research.py rewritten (collect/report, channel average views, 7-day creator rotation, pool.json). Triggers: collectors 10:13/13:13/16:13/19:13/22:13 IST (silent) + final report 07:40 IST (trig_01FK3qVbL3YeSWKAXFNbU7os). Search quota is ~100 searches/day: 5 collectors x 10 = 50.
+
+## 19 Dec (late) - NICHE CHANGE by Sagar: only FACELESS content Claude can make alone (mystery/history/facts/stories/AI visuals), zero Sagar involvement. Comedy research dropped (old pool kept as pool-comedy-old.json). Query sets in yt_research.py replaced; collectors moved to 14:13/17:13/20:13/23:13/02:13 IST because the YouTube search quota resets at 13:30 IST.

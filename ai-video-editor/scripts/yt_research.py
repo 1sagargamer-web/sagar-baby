@@ -1,4 +1,4 @@
-"""Daily trend research for the owner's niche (funny / relatable / triggered / fukra / reaction / challenge, India, Hindi).
+"""Daily trend research for the owner's niche (FACELESS content that Claude can make 100% alone with AI: mystery, history, facts, stories, etc.).
 Real numbers from the YouTube Data API. Works in two steps so research can run all day and the report is ready at 8 AM:
 
   python3 scripts/yt_research.py collect --set N     # N = 0..4, each set searches different topics and deep-dives channels
@@ -18,12 +18,12 @@ from yt_common import access_token
 ROOT = Path(__file__).resolve().parents[1] / "daily" / "research"
 POOL, FEAT = ROOT / "pool.json", ROOT / "featured.json"
 IST = timezone(timedelta(hours=5, minutes=30))
-SETS = [
-    ["triggered insaan", "fukra insaan", "live insaan", "roast video hindi", "reaction video hindi funny"],
-    ["relatable comedy hindi", "funny vlog hindi", "challenge video hindi", "public prank india", "indian family comedy"],
-    ["bigg boss funny hindi", "tera bhai funny shorts", "school life funny hindi", "ghar ki ladai funny", "desi jugaad funny"],
-    ["gaming funny moments hindi", "minecraft hindi funny", "free fire funny hindi", "mythpat", "tech roast hindi"],
-    ["stand up comedy hindi short", "couple comedy hindi", "dost ki comedy shorts", "college life funny hindi", "exam tension funny hindi"],
+SETS = [  # FACELESS / fully AI-makeable niches only (no human on camera, no owner involvement). "en:" = worldwide English
+    ["history mystery hindi", "rahasya kahani hindi", "duniya ke rahasya", "unsolved mystery hindi", "ancient history facts hindi"],
+    ["amazing facts hindi", "psychology facts hindi", "space facts hindi", "science facts hindi shorts", "human body facts hindi"],
+    ["horror story hindi", "bhoot ki kahani hindi", "true crime hindi", "kahani hindi animation", "moral story hindi ai"],
+    ["en:history mystery documentary ai narration", "en:untold history shorts", "en:ancient civilization mystery", "en:true crime story animated", "en:facts shorts faceless"],
+    ["motivational story hindi", "sacchi kahani hindi", "dharmik kahani hindi", "pauranik katha hindi", "raja ki kahani hindi"],
 ]
 SHORT_MAX = 180
 tok = None
@@ -76,15 +76,21 @@ def collect(a):
     pool = load(POOL, {"videos": {}, "channels": {}})
     qs = a.queries or SETS[a.set % len(SETS)]
     since = cutoff(a.days)
-    ids = []
+    ids, en_ids = [], set()
     for q in qs:
         for dt in ("short", "medium"):
-            d = api(f"search?part=id&type=video&videoDuration={dt}&regionCode=IN&relevanceLanguage=hi&order=viewCount&maxResults=15"
-                    f"&publishedAfter={since}&q=" + urllib.parse.quote(q))
+            en = q.startswith("en:")
+            loc = "" if en else "&regionCode=IN&relevanceLanguage=hi"
+            d = api(f"search?part=id&type=video&videoDuration={dt}{loc}&order=viewCount&maxResults=15"
+                    f"&publishedAfter={since}&q=" + urllib.parse.quote(q[3:] if en else q))
             ids += [i["id"]["videoId"] for i in d.get("items", [])]
+            if en:
+                en_ids.update(i["id"]["videoId"] for i in d.get("items", []))
     new = [v for v in fetch_videos(list(dict.fromkeys(ids)))]
     for v in new:
         pool["videos"][v["id"]] = rec(v)
+        if v["id"] in en_ids:
+            pool["videos"][v["id"]]["en"] = True
     # channel stats + deep dive: the channel's own last uploads give its average views per video
     cids = list({pool["videos"][v["id"]]["cid"] for v in new})
     cids += [c for c, ch in pool["channels"].items() if "country" not in ch and c not in cids]  # backfill older entries
@@ -124,7 +130,7 @@ def report(a):
         v["views"] = int(fresh[v["id"]]["statistics"].get("viewCount", 0))
         ch = pool["channels"].get(v["cid"], {})
         avg, subs = ch.get("avg"), ch.get("subs")
-        if v.get("cat") == "10" or ch.get("country") not in ("IN", None):
+        if v.get("cat") == "10" or (not v.get("en") and ch.get("country") not in ("IN", None)):
             continue  # music videos and non-Indian channels are not our niche
         if feat.get(v["cid"], "0000") >= (now - timedelta(days=7)).strftime("%Y-%m-%d"):
             continue  # shown in the last 7 days: pick other creators
