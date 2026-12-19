@@ -65,7 +65,7 @@ def main():
                 vd = api(tok, "videos?part=snippet,statistics,contentDetails&id=" + ",".join(vids[:50]))
                 for v in vd.get("items", []):
                     rows.append({"id": v["id"], "title": v["snippet"]["title"], "views": int(v["statistics"].get("viewCount", 0)),
-                                 "secs": secs(v["contentDetails"]["duration"]), "published": v["snippet"]["publishedAt"][:10]})
+                                 "secs": secs(v.get("contentDetails", {}).get("duration")), "published": v["snippet"]["publishedAt"][:10]})
             views = [r["views"] for r in rows]
             res.append({"channelId": ch["id"], "name": ch["snippet"]["title"], "subs": int(ch["statistics"].get("subscriberCount", 0)),
                         "videos_in_window": len(rows), "avg_views": int(st.mean(views)) if views else 0,
