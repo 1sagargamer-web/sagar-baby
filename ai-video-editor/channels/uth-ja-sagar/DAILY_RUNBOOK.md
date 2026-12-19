@@ -222,3 +222,12 @@ Every report to Sagar (daily scheduled reports too, from 20 Dec on) must let him
 3. For research outliers (other people's videos) also give the exact youtube.com link and the numbers as seen in the research JSON.
 4. Be honest: a real YouTube screenshot is NOT possible from the cloud (Google shows a bot check, HTTP 429, to datacenter IPs). The card is drawn from the API, not a screenshot. Say this once, plainly. If Sagar ever runs a session on his own computer, real screenshots can be taken there.
 5. Thumbnail host needs `i.ytimg.com` allowed in the environment network (already added).
+
+## 19 Dec NEW RULE: SHORT MORNING REPORT AT 08:00 IST + ALL-DAY RESEARCH (Sagar)
+Sagar gets confused by long text. His rules:
+1. REPORT = SHORT, CLEAR, at 08:00 IST every day, covering ONLY the last 20 days (never older, never 1-2 years). Format (nothing else, no extra advice, no reminders, no explanations):
+   - one title line, then a small table: Creator | Subs | Videos | Avg views | Best video link (top 6-8, from `python3 scripts/yt_morning_report.py --channel uth-ja-sagar --out <scratchpad>/cards`, send the PNG with SendUserFile),
+   - then 2-3 lines: "IS TYPE PE BANAO: <type 1>, <type 2>" (what is working now, clear verdict),
+   - then our own last videos in one line each: EP, views (links via yt_report_card.py card).
+2. RESEARCH = all day, many creators, NEVER the same creator every time. Use `scripts/yt_channel_scan.py --channel uth-ja-sagar` (about 2 quota units per channel, remembers scanned channels in research/scanned.json and skips those scanned in the last 7 days) plus `yt_viral_research.py` once a day with CHANGED queries to find new channels. Scan new channels in several passes during the day (morning, noon, evening).
+3. Report uses the newest channels-*.json only (20-day window). Do not mention research details Sagar did not ask for.
