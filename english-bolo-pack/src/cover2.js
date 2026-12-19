@@ -25,6 +25,7 @@ body{margin:0;width:1280px;height:720px;background:radial-gradient(circle at 70%
 .cap{position:absolute;left:16px;right:12px;bottom:16px;z-index:3;font-weight:700;font-size:22px;line-height:1.25}
 .cap i{display:block;font-style:normal;font-size:14px;letter-spacing:2.5px;color:#f0c36a;margin-bottom:4px}
 .pill{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.4);font-weight:700;font-size:22px;padding:7px 16px;border-radius:99px}
+.free{position:absolute;top:14px;left:-4px;z-index:5;background:#f0c36a;color:#0b1630;font-weight:700;font-size:21px;padding:5px 16px 5px 12px;border-radius:0 10px 10px 0;box-shadow:0 4px 10px rgba(0,0,0,.4)}
 .mk{position:absolute;width:150px;height:267px;border-radius:16px;border:4px solid #0a1224;overflow:hidden;box-shadow:0 12px 26px rgba(0,0,0,.55);z-index:6}
 .mk img{width:100%;height:100%;object-fit:cover;display:block}
 `;
@@ -77,6 +78,18 @@ const L = {
     <div class="card" style="left:720px;top:34px;width:520px;height:400px;transform:rotate(-2deg);z-index:3"><img src="${P('interview')}" style="object-position:50% 35%">${cap('INTERVIEW', 'Har sawal ka jawab ready')}</div>
     <div class="card" style="left:700px;top:455px;width:250px;height:230px;transform:rotate(-4deg);z-index:2"><img src="${P('kids')}" style="object-position:50% 25%">${cap('BACCHE', 'Class mein himmat')}</div>
     <div class="card" style="left:985px;top:455px;width:260px;height:230px;transform:rotate(3deg);z-index:2"><img src="${P('parents')}" style="object-position:50% 38%">${cap('MAA-BAAP', 'Ghar par sikhao')}</div>`,
+  5: `<div style="position:absolute;left:48px;top:36px;width:640px">
+      <span class="k" style="font-size:24px;padding:9px 20px">🔥 INTERVIEW SPECIAL</span>
+      <div class="h" style="font-size:62px;margin-top:16px;line-height:1.1">Interview ke<br><u>Sawal-Jawab</u></div>
+      <div class="h" style="font-size:96px;margin-top:0;line-height:1;color:#fff;letter-spacing:1px">READY<span style="color:#f0c36a">.</span></div>
+      <div style="margin-top:12px;font-size:25px;font-weight:700;line-height:1.35;color:#f0c36a">Hinglish mein · Ratna nahi, samajh ke bolo</div>
+      <div style="margin-top:18px;display:inline-flex;align-items:center;gap:14px;background:linear-gradient(90deg,#f0c36a,#ffd98a);color:#0b1630;border-radius:14px;padding:12px 20px;font-weight:700;font-size:26px;line-height:1.2"><span style="font-size:38px">🎁</span><span>SAATH MEIN 2 BOOKS<br><span style="font-size:30px">BILKUL FREE!</span></span></div>
+    </div>
+    <div class="price" style="position:absolute;left:48px;bottom:34px"><div class="a" style="font-size:64px;padding:4px 34px">₹99</div><div class="b" style="font-size:24px;font-weight:700;color:#f0c36a">Sirf ek price<br><span style="font-size:18px;font-weight:600;color:#fff">3 books · 30 paath · PDF · turant download</span></div></div>
+    <div class="card" style="left:716px;top:26px;width:528px;height:410px;transform:rotate(-2deg);z-index:3;border:5px solid #f0c36a;box-shadow:0 0 0 6px rgba(240,195,106,.25),0 0 60px rgba(240,195,106,.55),0 18px 40px rgba(0,0,0,.5)"><img src="${P('interview')}" style="object-position:50% 35%">${cap('INTERVIEW BOOK', 'Har sawal ka jawab, ready')}</div>
+    <div style="position:absolute;left:920px;top:420px;z-index:9;width:56px;height:56px;border-radius:50%;background:#f0c36a;color:#0b1630;font-weight:700;font-size:44px;line-height:52px;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.5)">+</div>
+    <div class="card" style="left:700px;top:462px;width:252px;height:226px;transform:rotate(-3deg);z-index:2;border-color:#f0c36a"><img src="${P('kids')}" style="object-position:50% 25%"><div class="free">🎁 FREE</div>${cap('BACCHE BOOK', 'Class mein himmat')}</div>
+    <div class="card" style="left:985px;top:462px;width:262px;height:226px;transform:rotate(3deg);z-index:2;border-color:#f0c36a"><img src="${P('parents')}" style="object-position:50% 38%"><div class="free">🎁 FREE</div>${cap('MAA-BAAP BOOK', 'Ghar par sikhao')}</div>`,
 };
 
 (async () => {
