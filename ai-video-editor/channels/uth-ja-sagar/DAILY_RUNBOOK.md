@@ -204,3 +204,13 @@ EP48-EP51 (sims with end card) unscheduled, private. New loops (scripts/loop_com
 EP56 spiral (9nUs1wbDWpQ, 20 Dec 11:00 IST), EP57 hexagons (2CgS7itavk4, 20 Dec 18:00 IST).
 PENDING (6-uploads/day limit reached on 19 Dec Pacific day): upload after 08:00Z (13:30 IST) on 19 Dec: Export/loop-saw-v1.mp4 (thumb loop-saw.jpg, meta daily/meta/m-saw.json, slot 21 Dec 05:30Z, EP58) and Export/loop-moire-v1.mp4 (thumb loop-moire.jpg, meta daily/meta/m-moire.json, slot 21 Dec 12:30Z, EP59). If the scratchpad meta files are gone, write new Hinglish titles with 'Loop'.
 Next free slot after those: 22 Dec 11:00 IST.
+
+## 19 Dec 2026, 03:xx UTC (Run 1): research b + 2 more loops built; ALL UPLOADS WAIT FOR QUOTA RESET (08:00Z)
+Research 19 Dec (research/2026-12-19b-loops.json): domino spiral loop (2.8M from a 1K channel), dice physics loops (5 s, 1-2M), infinite zoom loops (median 269K, "Last Cell Zoom" 1M), cube-in-cube transformation loop. Built: loop_domino.py, loop_squares.py (nested squares turned 45 deg, endless zoom).
+PENDING UPLOADS (YouTube quota of the 18 Dec Pacific day is used up: 6 uploads; resets 08:00Z = 13:30 IST). Do NOT build more videos until these are uploaded; do NOT upload before 08:10Z:
+ EP58 Export/loop-saw-v1.mp4 (thumb loop-saw.jpg, daily/meta/m-saw.json) -> 2026-12-21T05:30:00Z
+ EP59 Export/loop-moire-v1.mp4 (thumb loop-moire.jpg, daily/meta/m-moire.json) -> 2026-12-21T12:30:00Z
+ EP60 Export/loop-domino-v1.mp4 (thumb loop-domino.jpg, daily/meta/m-domino.json) -> 2026-12-22T05:30:00Z
+ EP61 Export/loop-squares-v1.mp4 (thumb loop-squares.jpg, daily/meta/m-squares.json) -> 2026-12-22T12:30:00Z
+ Command: python3 scripts/yt_upload.py --channel uth-ja-sagar --video <mp4> --meta <json> --thumb channels/uth-ja-sagar/assets/brand/thumbs/<jpg> --require-thumb --publish-at <UTC>; register yt_experiments.py --add EPxx <date> A|B optical-illusion "<title>" <id>.
+After that the next free slot is 23 Dec 11:00 IST (2026-12-23T05:30:00Z).
