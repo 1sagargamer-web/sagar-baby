@@ -1,0 +1,85 @@
+पाठ 5। दोस्तों से बात।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Hi! How are you?
+<break time="2.5s" />
+हाय! कैसे हो?
+<break time="0.8s" />
+Hi! How are you?
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+I am fine, thank you. And you?
+<break time="2.5s" />
+मैं ठीक हूँ, धन्यवाद। और तुम?
+<break time="0.8s" />
+I am fine, thank you. And you?
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Let us play together.
+<break time="2.5s" />
+चलो साथ खेलते हैं।
+<break time="0.8s" />
+Let us play together.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Do you want to play cricket?
+<break time="2.5s" />
+क्या तुम क्रिकेट खेलना चाहते हो?
+<break time="0.8s" />
+Do you want to play cricket?
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Can I join you?
+<break time="2.5s" />
+क्या मैं भी शामिल हो जाऊँ?
+<break time="0.8s" />
+Can I join you?
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Can I borrow your pencil?
+<break time="2.5s" />
+क्या मैं तुम्हारी पेंसिल ले सकता हूँ?
+<break time="0.8s" />
+Can I borrow your pencil?
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Wait for me.
+<break time="2.5s" />
+मेरा इंतज़ार करो।
+<break time="0.8s" />
+Wait for me.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+That is great!
+<break time="2.5s" />
+वाह! यह तो बढ़िया है!
+<break time="0.8s" />
+That is great!
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+See you tomorrow.
+<break time="2.5s" />
+कल मिलते हैं।
+<break time="0.8s" />
+See you tomorrow.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Bye! Take care.
+<break time="2.5s" />
+अलविदा! अपना ध्यान रखना।
+<break time="0.8s" />
+Bye! Take care.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

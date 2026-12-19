@@ -1,0 +1,85 @@
+पाठ 6। अपनी चीज़ें और पसंद।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+This is my bag.
+<break time="2.5s" />
+यह मेरा बैग है।
+<break time="0.8s" />
+This is my bag.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+That is my water bottle.
+<break time="2.5s" />
+वह मेरी पानी की बोतल है।
+<break time="0.8s" />
+That is my water bottle.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+I have two notebooks.
+<break time="2.5s" />
+मेरे पास दो कॉपियाँ हैं।
+<break time="0.8s" />
+I have two notebooks.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+I have a pencil box.
+<break time="2.5s" />
+मेरे पास एक पेंसिल बॉक्स है।
+<break time="0.8s" />
+I have a pencil box.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+My favourite colour is blue.
+<break time="2.5s" />
+मेरा पसंदीदा रंग नीला है।
+<break time="0.8s" />
+My favourite colour is blue.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+My favourite food is paratha.
+<break time="2.5s" />
+मेरा पसंदीदा खाना पराँठा है।
+<break time="0.8s" />
+My favourite food is paratha.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+I like cricket.
+<break time="2.5s" />
+मुझे क्रिकेट पसंद है।
+<break time="0.8s" />
+I like cricket.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+I do not like spinach.
+<break time="2.5s" />
+मुझे पालक पसंद नहीं है।
+<break time="0.8s" />
+I do not like spinach.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+My birthday is in March.
+<break time="2.5s" />
+मेरा जन्मदिन मार्च में है।
+<break time="0.8s" />
+My birthday is in March.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+I want to become a doctor.
+<break time="2.5s" />
+मैं डॉक्टर बनना चाहता हूँ।
+<break time="0.8s" />
+I want to become a doctor.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

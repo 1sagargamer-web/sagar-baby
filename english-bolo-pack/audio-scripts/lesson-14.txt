@@ -1,0 +1,85 @@
+पाठ 14। ताक़त और कमज़ोरी।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+My biggest strength is hard work.
+<break time="2.5s" />
+मेरी सबसे बड़ी ताक़त मेहनत है।
+<break time="0.8s" />
+My biggest strength is hard work.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+I stay calm under pressure.
+<break time="2.5s" />
+मैं दबाव में भी शांत रहता हूँ।
+<break time="0.8s" />
+I stay calm under pressure.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+I always reach on time.
+<break time="2.5s" />
+मैं हमेशा समय पर पहुँचता हूँ।
+<break time="0.8s" />
+I always reach on time.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+I learn from my mistakes.
+<break time="2.5s" />
+मैं अपनी ग़लतियों से सीखता हूँ।
+<break time="0.8s" />
+I learn from my mistakes.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+I never give up easily.
+<break time="2.5s" />
+मैं आसानी से हार नहीं मानता।
+<break time="0.8s" />
+I never give up easily.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+My weakness is that I get nervous while speaking.
+<break time="2.5s" />
+मेरी कमज़ोरी यह है कि बोलते समय मैं घबरा जाता हूँ।
+<break time="0.8s" />
+My weakness is that I get nervous while speaking.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+But I am working on it every day.
+<break time="2.5s" />
+पर मैं रोज़ इस पर काम कर रहा हूँ।
+<break time="0.8s" />
+But I am working on it every day.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+I practise English for thirty minutes daily.
+<break time="2.5s" />
+मैं रोज़ तीस मिनट अंग्रेज़ी का अभ्यास करता हूँ।
+<break time="0.8s" />
+I practise English for thirty minutes daily.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+I am improving step by step.
+<break time="2.5s" />
+मैं धीरे-धीरे सुधार कर रहा हूँ।
+<break time="0.8s" />
+I am improving step by step.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+I like to finish my work on time.
+<break time="2.5s" />
+मुझे अपना काम समय पर पूरा करना पसंद है।
+<break time="0.8s" />
+I like to finish my work on time.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

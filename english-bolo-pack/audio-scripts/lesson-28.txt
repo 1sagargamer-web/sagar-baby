@@ -1,0 +1,85 @@
+पाठ 28। फ़ोन और यूट्यूब से सीखना।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Let us watch a cartoon in English.
+<break time="2.5s" />
+चलो अंग्रेज़ी में कार्टून देखें।
+<break time="0.8s" />
+Let us watch a cartoon in English.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Turn on the subtitles.
+<break time="2.5s" />
+सबटाइटल चालू करो।
+<break time="0.8s" />
+Turn on the subtitles.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Pause the video here.
+<break time="2.5s" />
+वीडियो यहाँ रोको।
+<break time="0.8s" />
+Pause the video here.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+What did he say?
+<break time="2.5s" />
+उसने क्या कहा?
+<break time="0.8s" />
+What did he say?
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Listen again.
+<break time="2.5s" />
+फिर से सुनो।
+<break time="0.8s" />
+Listen again.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Say it after me.
+<break time="2.5s" />
+मेरे बाद बोलो।
+<break time="0.8s" />
+Say it after me.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Let us learn one song.
+<break time="2.5s" />
+चलो एक गाना सीखें।
+<break time="0.8s" />
+Let us learn one song.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Do not watch for too long.
+<break time="2.5s" />
+बहुत देर तक मत देखो।
+<break time="0.8s" />
+Do not watch for too long.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Screen time is over.
+<break time="2.5s" />
+स्क्रीन का समय ख़त्म।
+<break time="0.8s" />
+Screen time is over.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Let us read a book now.
+<break time="2.5s" />
+अब चलो किताब पढ़ें।
+<break time="0.8s" />
+Let us read a book now.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

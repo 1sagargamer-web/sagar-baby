@@ -1,0 +1,85 @@
+पाठ 4। क्लास के शब्द।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Open your book.
+<break time="2.5s" />
+अपनी किताब खोलो।
+<break time="0.8s" />
+Open your book.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Close your book.
+<break time="2.5s" />
+अपनी किताब बंद करो।
+<break time="0.8s" />
+Close your book.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Take out your pencil.
+<break time="2.5s" />
+अपनी पेंसिल निकालो।
+<break time="0.8s" />
+Take out your pencil.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Write your name.
+<break time="2.5s" />
+अपना नाम लिखो।
+<break time="0.8s" />
+Write your name.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Look at the board.
+<break time="2.5s" />
+बोर्ड की तरफ़ देखो।
+<break time="0.8s" />
+Look at the board.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Listen carefully.
+<break time="2.5s" />
+ध्यान से सुनो।
+<break time="0.8s" />
+Listen carefully.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Stand up.
+<break time="2.5s" />
+खड़े हो जाओ।
+<break time="0.8s" />
+Stand up.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Sit down.
+<break time="2.5s" />
+बैठ जाओ।
+<break time="0.8s" />
+Sit down.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Raise your hand.
+<break time="2.5s" />
+हाथ उठाओ।
+<break time="0.8s" />
+Raise your hand.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Silence, please.
+<break time="2.5s" />
+शांति रखिए।
+<break time="0.8s" />
+Silence, please.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

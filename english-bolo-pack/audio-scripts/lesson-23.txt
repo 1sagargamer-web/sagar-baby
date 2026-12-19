@@ -1,0 +1,85 @@
+पाठ 23। तारीफ़ के शब्द।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Well done!
+<break time="2.5s" />
+शाबाश!
+<break time="0.8s" />
+Well done!
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Very good!
+<break time="2.5s" />
+बहुत बढ़िया!
+<break time="0.8s" />
+Very good!
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+I am proud of you.
+<break time="2.5s" />
+मुझे तुम पर गर्व है।
+<break time="0.8s" />
+I am proud of you.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+You are a smart child.
+<break time="2.5s" />
+तुम होशियार बच्चे हो।
+<break time="0.8s" />
+You are a smart child.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Excellent work!
+<break time="2.5s" />
+बहुत उम्दा काम!
+<break time="0.8s" />
+Excellent work!
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Keep it up!
+<break time="2.5s" />
+ऐसे ही करते रहो!
+<break time="0.8s" />
+Keep it up!
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+You tried your best.
+<break time="2.5s" />
+तुमने पूरी कोशिश की।
+<break time="0.8s" />
+You tried your best.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+That was a great answer.
+<break time="2.5s" />
+यह बहुत अच्छा जवाब था।
+<break time="0.8s" />
+That was a great answer.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+You are getting better every day.
+<break time="2.5s" />
+तुम रोज़ बेहतर हो रहे हो।
+<break time="0.8s" />
+You are getting better every day.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+I love you.
+<break time="2.5s" />
+मैं तुमसे प्यार करता/करती हूँ।
+<break time="0.8s" />
+I love you.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

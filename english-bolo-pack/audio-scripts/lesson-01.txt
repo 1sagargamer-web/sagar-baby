@@ -1,0 +1,77 @@
+पाठ 1। अपना नाम और परिचय।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Good morning, Teacher.
+<break time="2.5s" />
+नमस्ते (सुप्रभात), टीचर।
+<break time="0.8s" />
+Good morning, Teacher.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+My name is Chintu.
+<break time="2.5s" />
+मेरा नाम चिंटू है।
+<break time="0.8s" />
+My name is Chintu.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+I am nine years old.
+<break time="2.5s" />
+मैं नौ साल का हूँ।
+<break time="0.8s" />
+I am nine years old.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+I study in class four.
+<break time="2.5s" />
+मैं चौथी कक्षा में पढ़ता हूँ।
+<break time="0.8s" />
+I study in class four.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+I live in Kanpur.
+<break time="2.5s" />
+मैं कानपुर में रहता हूँ।
+<break time="0.8s" />
+I live in Kanpur.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+This is my friend, Aman.
+<break time="2.5s" />
+यह मेरा दोस्त अमन है।
+<break time="0.8s" />
+This is my friend, Aman.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Nice to meet you.
+<break time="2.5s" />
+आपसे मिलकर अच्छा लगा।
+<break time="0.8s" />
+Nice to meet you.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+What is your name?
+<break time="2.5s" />
+आपका नाम क्या है?
+<break time="0.8s" />
+What is your name?
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Thank you, Teacher.
+<break time="2.5s" />
+धन्यवाद, टीचर।
+<break time="0.8s" />
+Thank you, Teacher.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

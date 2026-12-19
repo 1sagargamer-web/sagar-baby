@@ -1,0 +1,85 @@
+पाठ 16। सैलरी की बात।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+What is your expected salary?
+<break time="2.5s" />
+आपकी अपेक्षित सैलरी क्या है?
+<break time="0.8s" />
+What is your expected salary?
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+As a fresher, I am open to discussion.
+<break time="2.5s" />
+फ्रेशर होने के नाते मैं बात करने को तैयार हूँ।
+<break time="0.8s" />
+As a fresher, I am open to discussion.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+I expect a salary as per company norms.
+<break time="2.5s" />
+मैं कंपनी के नियम के अनुसार सैलरी चाहता हूँ।
+<break time="0.8s" />
+I expect a salary as per company norms.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+My expectation is around fifteen thousand rupees.
+<break time="2.5s" />
+मेरी अपेक्षा लगभग पंद्रह हज़ार रुपये की है।
+<break time="0.8s" />
+My expectation is around fifteen thousand rupees.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+What are the working hours?
+<break time="2.5s" />
+काम के घंटे क्या हैं?
+<break time="0.8s" />
+What are the working hours?
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Is there any training?
+<break time="2.5s" />
+क्या कोई ट्रेनिंग मिलेगी?
+<break time="0.8s" />
+Is there any training?
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+On which date is the salary paid?
+<break time="2.5s" />
+सैलरी किस तारीख़ को मिलती है?
+<break time="0.8s" />
+On which date is the salary paid?
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Is there a bonus or incentive?
+<break time="2.5s" />
+क्या बोनस या इंसेंटिव है?
+<break time="0.8s" />
+Is there a bonus or incentive?
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Is there a chance to grow?
+<break time="2.5s" />
+क्या आगे बढ़ने का मौक़ा है?
+<break time="0.8s" />
+Is there a chance to grow?
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+I am happy with this offer.
+<break time="2.5s" />
+मैं इस ऑफ़र से ख़ुश हूँ।
+<break time="0.8s" />
+I am happy with this offer.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

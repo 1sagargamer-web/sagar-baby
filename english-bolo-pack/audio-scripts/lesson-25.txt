@@ -1,0 +1,85 @@
+पाठ 25। ग़लती पर प्यार से सुधारना।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+It is okay. Try again.
+<break time="2.5s" />
+कोई बात नहीं। फिर से कोशिश करो।
+<break time="0.8s" />
+It is okay. Try again.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Mistakes help us learn.
+<break time="2.5s" />
+ग़लतियाँ हमें सिखाती हैं।
+<break time="0.8s" />
+Mistakes help us learn.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Do not be afraid.
+<break time="2.5s" />
+डरो मत।
+<break time="0.8s" />
+Do not be afraid.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Say it once more.
+<break time="2.5s" />
+एक बार और बोलो।
+<break time="0.8s" />
+Say it once more.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Almost correct!
+<break time="2.5s" />
+लगभग सही!
+<break time="0.8s" />
+Almost correct!
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Let us say it together.
+<break time="2.5s" />
+चलो साथ में बोलते हैं।
+<break time="0.8s" />
+Let us say it together.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Take your time.
+<break time="2.5s" />
+अपना समय लो।
+<break time="0.8s" />
+Take your time.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+No problem. We will learn it slowly.
+<break time="2.5s" />
+कोई बात नहीं। हम धीरे-धीरे सीखेंगे।
+<break time="0.8s" />
+No problem. We will learn it slowly.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Today you learned a new word.
+<break time="2.5s" />
+आज तुमने एक नया शब्द सीखा।
+<break time="0.8s" />
+Today you learned a new word.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+I am here to help you.
+<break time="2.5s" />
+मैं तुम्हारी मदद के लिए यहाँ हूँ।
+<break time="0.8s" />
+I am here to help you.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

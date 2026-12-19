@@ -1,0 +1,85 @@
+पाठ 9। मेरा परिवार, मेरा स्कूल।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+There are four people in my family.
+<break time="2.5s" />
+मेरे परिवार में चार लोग हैं।
+<break time="0.8s" />
+There are four people in my family.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+My father works in a shop.
+<break time="2.5s" />
+मेरे पिताजी दुकान पर काम करते हैं।
+<break time="0.8s" />
+My father works in a shop.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+My mother takes care of our home.
+<break time="2.5s" />
+मेरी माँ हमारे घर की देखभाल करती हैं।
+<break time="0.8s" />
+My mother takes care of our home.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+I have one younger sister.
+<break time="2.5s" />
+मेरी एक छोटी बहन है।
+<break time="0.8s" />
+I have one younger sister.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+I love my family very much.
+<break time="2.5s" />
+मैं अपने परिवार से बहुत प्यार करता हूँ।
+<break time="0.8s" />
+I love my family very much.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+My school is near my house.
+<break time="2.5s" />
+मेरा स्कूल मेरे घर के पास है।
+<break time="0.8s" />
+My school is near my house.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+My teacher is very kind.
+<break time="2.5s" />
+मेरी टीचर बहुत दयालु हैं।
+<break time="0.8s" />
+My teacher is very kind.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+I go to school by bicycle.
+<break time="2.5s" />
+मैं साइकिल से स्कूल जाता हूँ।
+<break time="0.8s" />
+I go to school by bicycle.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+I like to read and play.
+<break time="2.5s" />
+मुझे पढ़ना और खेलना पसंद है।
+<break time="0.8s" />
+I like to read and play.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+I love my school.
+<break time="2.5s" />
+मुझे अपना स्कूल बहुत पसंद है।
+<break time="0.8s" />
+I love my school.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

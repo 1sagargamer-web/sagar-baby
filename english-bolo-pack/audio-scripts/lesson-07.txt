@@ -1,0 +1,77 @@
+पाठ 7। पूरे वाक्य में जवाब।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Do you like school? Yes, I do.
+<break time="2.5s" />
+क्या तुम्हें स्कूल पसंद है? हाँ, पसंद है।
+<break time="0.8s" />
+Do you like school? Yes, I do.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Do you have a brother? No, I do not.
+<break time="2.5s" />
+क्या तुम्हारा कोई भाई है? नहीं, नहीं है।
+<break time="0.8s" />
+Do you have a brother? No, I do not.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Where do you live? I live in Kanpur.
+<break time="2.5s" />
+तुम कहाँ रहते हो? मैं कानपुर में रहता हूँ।
+<break time="0.8s" />
+Where do you live? I live in Kanpur.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+What is your favourite subject? My favourite subject is maths.
+<break time="2.5s" />
+तुम्हारा पसंदीदा विषय क्या है? मेरा पसंदीदा विषय गणित है।
+<break time="0.8s" />
+What is your favourite subject? My favourite subject is maths.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Is this your bag? Yes, it is my bag.
+<break time="2.5s" />
+क्या यह तुम्हारा बैग है? हाँ, यह मेरा बैग है।
+<break time="0.8s" />
+Is this your bag? Yes, it is my bag.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Are you hungry? No, I am not hungry.
+<break time="2.5s" />
+क्या तुम्हें भूख लगी है? नहीं, मुझे भूख नहीं है।
+<break time="0.8s" />
+Are you hungry? No, I am not hungry.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Can you swim? Yes, I can swim.
+<break time="2.5s" />
+क्या तुम तैर सकते हो? हाँ, मैं तैर सकता हूँ।
+<break time="0.8s" />
+Can you swim? Yes, I can swim.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+What do you want? I want some water.
+<break time="2.5s" />
+तुम्हें क्या चाहिए? मुझे थोड़ा पानी चाहिए।
+<break time="0.8s" />
+What do you want? I want some water.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Who is your best friend? Aman is my best friend.
+<break time="2.5s" />
+तुम्हारा सबसे अच्छा दोस्त कौन है? अमन मेरा सबसे अच्छा दोस्त है।
+<break time="0.8s" />
+Who is your best friend? Aman is my best friend.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

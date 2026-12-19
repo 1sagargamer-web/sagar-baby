@@ -1,0 +1,85 @@
+पाठ 11। अपने बारे में बताइए।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Good morning, Sir. Thank you for this opportunity.
+<break time="2.5s" />
+नमस्ते सर। इस मौक़े के लिए धन्यवाद।
+<break time="0.8s" />
+Good morning, Sir. Thank you for this opportunity.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+My name is Rohan Verma.
+<break time="2.5s" />
+मेरा नाम रोहन वर्मा है।
+<break time="0.8s" />
+My name is Rohan Verma.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+I have completed my graduation.
+<break time="2.5s" />
+मैंने अपनी ग्रेजुएशन पूरी की है।
+<break time="0.8s" />
+I have completed my graduation.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+I am a fresher, but I am a quick learner.
+<break time="2.5s" />
+मैं फ्रेशर हूँ, पर जल्दी सीखता हूँ।
+<break time="0.8s" />
+I am a fresher, but I am a quick learner.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+I am hardworking and honest.
+<break time="2.5s" />
+मैं मेहनती और ईमानदार हूँ।
+<break time="0.8s" />
+I am hardworking and honest.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+I enjoy working with people.
+<break time="2.5s" />
+मुझे लोगों के साथ काम करना पसंद है।
+<break time="0.8s" />
+I enjoy working with people.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+I know MS Word and Excel.
+<break time="2.5s" />
+मुझे एमएस वर्ड और एक्सेल आता है।
+<break time="0.8s" />
+I know MS Word and Excel.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+I live in Lucknow with my family.
+<break time="2.5s" />
+मैं अपने परिवार के साथ लखनऊ में रहता हूँ।
+<break time="0.8s" />
+I live in Lucknow with my family.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+I want a job where I can learn and grow.
+<break time="2.5s" />
+मुझे ऐसी नौकरी चाहिए जहाँ मैं सीख सकूँ और आगे बढ़ सकूँ।
+<break time="0.8s" />
+I want a job where I can learn and grow.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Thank you for listening, Sir.
+<break time="2.5s" />
+सुनने के लिए धन्यवाद, सर।
+<break time="0.8s" />
+Thank you for listening, Sir.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

@@ -1,0 +1,85 @@
+पाठ 29। अपनी English सुधारना।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+I want to learn English.
+<break time="2.5s" />
+मैं अंग्रेज़ी सीखना चाहती हूँ।
+<break time="0.8s" />
+I want to learn English.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+I am a little shy, but I will try.
+<break time="2.5s" />
+मैं थोड़ा झिझकती हूँ, पर कोशिश करूँगी।
+<break time="0.8s" />
+I am a little shy, but I will try.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Please teach me this word.
+<break time="2.5s" />
+कृपया मुझे यह शब्द सिखाइए।
+<break time="0.8s" />
+Please teach me this word.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+How do you say this in English?
+<break time="2.5s" />
+इसे English में कैसे कहते हैं?
+<break time="0.8s" />
+How do you say this in English?
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+I will practise every day.
+<break time="2.5s" />
+मैं रोज़ अभ्यास करूँगी।
+<break time="0.8s" />
+I will practise every day.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+My pronunciation is not perfect.
+<break time="2.5s" />
+मेरा उच्चारण अभी पूरी तरह सही नहीं है।
+<break time="0.8s" />
+My pronunciation is not perfect.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+But I will improve.
+<break time="2.5s" />
+पर मैं सुधार करूँगी।
+<break time="0.8s" />
+But I will improve.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+I can speak a few sentences now.
+<break time="2.5s" />
+अब मैं कुछ वाक्य बोल सकती हूँ।
+<break time="0.8s" />
+I can speak a few sentences now.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+It is never too late to learn.
+<break time="2.5s" />
+सीखने में कभी देर नहीं होती।
+<break time="0.8s" />
+It is never too late to learn.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+I am learning with my child.
+<break time="2.5s" />
+मैं अपने बच्चे के साथ सीख रही हूँ।
+<break time="0.8s" />
+I am learning with my child.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

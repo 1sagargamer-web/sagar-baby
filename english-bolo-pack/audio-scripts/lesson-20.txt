@@ -1,0 +1,85 @@
+पाठ 20। पूरा मॉक इंटरव्यू।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Please introduce yourself.
+<break time="2.5s" />
+कृपया अपना परिचय दीजिए।
+<break time="0.8s" />
+Please introduce yourself.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Why do you want this job?
+<break time="2.5s" />
+आपको यह नौकरी क्यों चाहिए?
+<break time="0.8s" />
+Why do you want this job?
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+I want to learn and build my career.
+<break time="2.5s" />
+मैं सीखना और अपना करियर बनाना चाहता हूँ।
+<break time="0.8s" />
+I want to learn and build my career.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Where do you see yourself in five years?
+<break time="2.5s" />
+पाँच साल बाद आप ख़ुद को कहाँ देखते हैं?
+<break time="0.8s" />
+Where do you see yourself in five years?
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+I see myself in a senior role here.
+<break time="2.5s" />
+मैं ख़ुद को यहाँ ऊँचे पद पर देखता हूँ।
+<break time="0.8s" />
+I see myself in a senior role here.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Do you have any questions for us?
+<break time="2.5s" />
+क्या आपका कोई सवाल है?
+<break time="0.8s" />
+Do you have any questions for us?
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+What will my first month look like?
+<break time="2.5s" />
+मेरा पहला महीना कैसा रहेगा?
+<break time="0.8s" />
+What will my first month look like?
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+When can you join?
+<break time="2.5s" />
+आप कब जॉइन कर सकते हैं?
+<break time="0.8s" />
+When can you join?
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+I can join from next Monday.
+<break time="2.5s" />
+मैं अगले सोमवार से जॉइन कर सकता हूँ।
+<break time="0.8s" />
+I can join from next Monday.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Thank you, Sir. It was nice meeting you.
+<break time="2.5s" />
+धन्यवाद सर। आपसे मिलकर अच्छा लगा।
+<break time="0.8s" />
+Thank you, Sir. It was nice meeting you.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

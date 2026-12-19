@@ -1,0 +1,77 @@
+पाठ 10। स्टेज पर भाषण।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Good morning to all.
+<break time="2.5s" />
+सभी को नमस्कार।
+<break time="0.8s" />
+Good morning to all.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+My name is Chintu and I study in class four.
+<break time="2.5s" />
+मेरा नाम चिंटू है और मैं चौथी कक्षा में पढ़ता हूँ।
+<break time="0.8s" />
+My name is Chintu and I study in class four.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Today I will speak about Diwali.
+<break time="2.5s" />
+आज मैं दिवाली के बारे में बोलूँगा।
+<break time="0.8s" />
+Today I will speak about Diwali.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Diwali is the festival of lights.
+<break time="2.5s" />
+दिवाली रोशनी का त्योहार है।
+<break time="0.8s" />
+Diwali is the festival of lights.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+We light diyas and eat sweets.
+<break time="2.5s" />
+हम दीये जलाते हैं और मिठाई खाते हैं।
+<break time="0.8s" />
+We light diyas and eat sweets.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+We wear new clothes and meet our family.
+<break time="2.5s" />
+हम नए कपड़े पहनते हैं और परिवार से मिलते हैं।
+<break time="0.8s" />
+We wear new clothes and meet our family.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Diwali teaches us that good wins over bad.
+<break time="2.5s" />
+दिवाली सिखाती है कि अच्छाई की बुराई पर जीत होती है।
+<break time="0.8s" />
+Diwali teaches us that good wins over bad.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Thank you for listening.
+<break time="2.5s" />
+सुनने के लिए धन्यवाद।
+<break time="0.8s" />
+Thank you for listening.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Jai Hind!
+<break time="2.5s" />
+जय हिंद!
+<break time="0.8s" />
+Jai Hind!
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

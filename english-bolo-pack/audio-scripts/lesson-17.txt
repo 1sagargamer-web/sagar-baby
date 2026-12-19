@@ -1,0 +1,85 @@
+पाठ 17। सवाल समझ न आए तो।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Sorry, could you repeat that, please?
+<break time="2.5s" />
+माफ़ कीजिए, क्या आप दोहरा सकते हैं?
+<break time="0.8s" />
+Sorry, could you repeat that, please?
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+I did not catch that.
+<break time="2.5s" />
+मैं यह सुन नहीं पाया।
+<break time="0.8s" />
+I did not catch that.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Could you speak a little slowly?
+<break time="2.5s" />
+क्या आप थोड़ा धीरे बोल सकते हैं?
+<break time="0.8s" />
+Could you speak a little slowly?
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Could you explain the question again?
+<break time="2.5s" />
+क्या आप सवाल फिर से समझा सकते हैं?
+<break time="0.8s" />
+Could you explain the question again?
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Do you mean my last course?
+<break time="2.5s" />
+क्या आपका मतलब मेरे पिछले कोर्स से है?
+<break time="0.8s" />
+Do you mean my last course?
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Let me think for a moment.
+<break time="2.5s" />
+मुझे एक पल सोचने दीजिए।
+<break time="0.8s" />
+Let me think for a moment.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+That is a good question.
+<break time="2.5s" />
+यह अच्छा सवाल है।
+<break time="0.8s" />
+That is a good question.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+I am not sure, but I can learn it.
+<break time="2.5s" />
+मुझे पक्का नहीं पता, पर मैं सीख सकता हूँ।
+<break time="0.8s" />
+I am not sure, but I can learn it.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+I understood. Let me answer.
+<break time="2.5s" />
+मैं समझ गया। मैं जवाब देता हूँ।
+<break time="0.8s" />
+I understood. Let me answer.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Thank you for explaining.
+<break time="2.5s" />
+समझाने के लिए धन्यवाद।
+<break time="0.8s" />
+Thank you for explaining.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

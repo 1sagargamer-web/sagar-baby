@@ -21,9 +21,20 @@ try { AUDIO = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'audio-links
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-const lessonFiles = fs.readdirSync(path.join(ROOT, 'content', 'lessons')).filter((f) => f.endsWith('.json')).sort();
-let lessons = lessonFiles.map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'lessons', f), 'utf8')));
-if (ONLY) lessons = lessons.filter((l) => ONLY.includes(l.id));
+let lessons = [];
+for (const f of fs.readdirSync(path.join(ROOT, 'content', 'lessons')).sort()) {
+  const full = path.join(ROOT, 'content', 'lessons', f);
+  if (f.endsWith('.json')) lessons.push(JSON.parse(fs.readFileSync(full, 'utf8')));
+  else if (f.endsWith('.js')) lessons.push(...require(full));
+}
+for (const l of lessons) {
+  if (l.s) l.sentences = l.s.map(([en, hi, say]) => ({ en, hi, say }));
+}
+lessons.sort((a, b) => a.id - b.id);
+const ALL = lessons.slice();
+
+const FRONT = 5; // cover, how-to, index x3
+const startPage = {};
 
 const fontCss = `
 @font-face{font-family:'Noto Deva';font-weight:400;src:url('file://${ROOT}/fonts/noto-sans-devanagari-devanagari-400-normal.woff2')}
@@ -67,6 +78,7 @@ h1{font-family:'Baloo 2','Noto Deva',sans-serif;font-weight:700;font-size:28px;l
 .listen{display:block;text-align:center;text-decoration:none;background:var(--c);color:#fff;border-radius:99px;padding:11px 14px;font-family:'Baloo 2','Noto Deva',sans-serif;font-weight:700;font-size:19px}
 .listen small{display:block;font-weight:600;font-size:12px;opacity:.9;font-family:'Noto Deva',sans-serif}
 .recap{background:#f7f8fc;border-radius:14px;padding:10px 14px;margin-bottom:12px;font-size:14px;line-height:1.6}.recap b{color:var(--c)}.done{margin-top:12px;border:2px dashed var(--c);border-radius:14px;padding:10px;text-align:center;font-weight:600;font-size:15px;color:var(--c)}
+.irow{display:flex;align-items:center;gap:8px;padding:4px 0;border-bottom:1px solid #f0f2f8;font-size:14px}.in{flex:0 0 22px;height:22px;border-radius:50%;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:'Poppins'}.it{flex:1}.ip{color:#8a93ad;font-size:12px}.ih{font-family:'Baloo 2','Noto Deva';font-weight:700;font-size:16px;margin:10px 0 4px}.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}.cell{border:1.5px solid;border-radius:6px;text-align:center;font-size:11px;font-weight:700;padding:5px 0;font-family:'Poppins'}
 .locked{background:#f1f2f7;color:#6b7390;border-radius:14px;padding:10px 14px;font-size:13px;line-height:1.5;text-align:center}
 .cover{background:linear-gradient(160deg,#fff7e8,#e8f0ff 60%,#e3f6ee)}
 .cover .big{font-family:'Baloo 2','Noto Deva',sans-serif;font-weight:700;font-size:44px;line-height:1.05;color:#1d2b53}
@@ -87,34 +99,57 @@ function listenBlock(l) {
   return `<a class="listen" href="https://example.com/audio-${l.id}">▶ सुनिए (Suno)<small>लिंक बाद में जोड़ा जाएगा</small></a>`;
 }
 
-function lessonPages(l, pageNo) {
+const AVAIL = 584; // usable content height per page (px)
+
+function blocksOf(l) {
+  const bl = [];
+  l.sentences.forEach((s, i) => bl.push({ kind: 'sent', n: i + 1, html: sentenceHtml(s, i) }));
+  bl.push({ kind: 'h2', html: '<div class="h2">अभ्यास (Practice)</div>' });
+  bl.push({ kind: 'blk', html: `<ul class="practice">${l.practice.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` });
+  if (l.tip_hi) bl.push({ kind: 'blk', html: `<div class="tip">💡 ${esc(l.tip_hi)}</div>` });
+  bl.push({ kind: 'blk', html: `<div class="recap"><b>आज की 3 बातें याद रखिए</b><br>${l.sentences.slice(0, 3).map((s) => esc(s.en)).join(' · ')}</div>` });
+  const lb = listenBlock(l);
+  if (lb) bl.push({ kind: 'blk', html: lb });
+  bl.push({ kind: 'blk', html: '<div class="done">☐ आज का पाठ पूरा हुआ — ✓ लगाइए</div>' });
+  return bl;
+}
+
+// Pack blocks into pages using measured heights (h[i] aligned with blocks)
+function pack(blocks, h, headH) {
+  const pages = [];
+  let cur = [], used = 0;
+  const flush = () => { if (cur.length) pages.push(cur); cur = []; used = 0; };
+  blocks.forEach((b, i) => {
+    const needsHead = b.kind === 'sent' && !cur.some((x) => x.kind === 'sent') ? headH : 0;
+    const keepWithNext = b.kind === 'h2' ? h[i + 1] || 0 : 0;
+    if (used + needsHead + h[i] + keepWithNext > AVAIL && cur.length) flush();
+    cur.push(b);
+    used += (b.kind === 'sent' && !cur.slice(0, -1).some((x) => x.kind === 'sent') ? headH : 0) + h[i];
+  });
+  flush();
+  return pages;
+}
+
+function introPage(l, pageNo) {
   const S = SECTIONS[l.section];
-  const style = `--c:${S.color};--s:${S.soft}`;
-  const first = l.sentences.slice(0, 5);
-  const rest = l.sentences.slice(5);
-  const p1 = `<section class="page" style="${style}"><div class="bar"></div><div class="inner">
+  return `<section class="page" style="--c:${S.color};--s:${S.soft}"><div class="bar"></div><div class="inner">
     <span class="tag">${S.icon} ${esc(S.name)} · पाठ ${l.id}</span>
     <h1>${esc(l.title_hi)}</h1><div class="en-title">${esc(l.title_en)}</div>
     <div class="scene">${scene(l.scene)}</div>
     <div class="intro">${esc(l.intro_hi)}</div>
   </div>${foot(S, pageNo)}</section>`;
-  const p2 = `<section class="page" style="${style}"><div class="bar"></div><div class="inner">
-    <div class="h2">आज के वाक्य (1–${first.length})</div>
-    ${first.map((s, i) => sentenceHtml(s, i)).join('')}
-  </div>${foot(S, pageNo + 1)}</section>`;
-  const p3 = rest.length ? `<section class="page" style="${style}"><div class="bar"></div><div class="inner">
-    <div class="h2">आज के वाक्य (${first.length + 1}–${l.sentences.length})</div>
-    ${rest.map((s, i) => sentenceHtml(s, i + first.length)).join('')}
-  </div>${foot(S, pageNo + 2)}</section>` : '';
-  const p4 = `<section class="page" style="${style}"><div class="bar"></div><div class="inner">
-    <div class="h2">अभ्यास (Practice)</div>
-    <ul class="practice">${l.practice.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
-    ${l.tip_hi ? `<div class="tip">💡 ${esc(l.tip_hi)}</div>` : ''}
-    <div class="recap"><b>आज की 3 बातें याद रखिए</b><br>${l.sentences.slice(0, 3).map((s) => esc(s.en)).join(' · ')}</div>
-    ${listenBlock(l)}
-    <div class="done">☐ आज का पाठ पूरा हुआ — ✓ लगाइए</div>
-  </div>${foot(S, pageNo + (rest.length ? 3 : 2))}</section>`;
-  return p1 + p2 + p3 + p4;
+}
+
+function lessonPages(l, pageNo) {
+  const S = SECTIONS[l.section];
+  const style = `--c:${S.color};--s:${S.soft}`;
+  let out = introPage(l, pageNo);
+  l.packed.forEach((pg, k) => {
+    const nums = pg.filter((b) => b.kind === 'sent').map((b) => b.n);
+    const head = nums.length ? `<div class="h2">आज के वाक्य (${nums[0]}–${nums[nums.length - 1]})</div>` : '';
+    out += `<section class="page" style="${style}"><div class="bar"></div><div class="inner">${head}${pg.map((b) => b.html).join('')}</div>${foot(S, pageNo + 1 + k)}</section>`;
+  });
+  return out;
 }
 
 function cover() {
@@ -128,10 +163,43 @@ function cover() {
   </div></section>`;
 }
 
+
+function howTo() {
+  const steps = [
+    ['1', 'रोज़ एक पाठ', 'हर दिन सिर्फ़ एक पाठ। 15–20 मिनट काफ़ी हैं।'],
+    ['2', 'पहले देखिए', 'तस्वीर देखिए, फिर हिंदी में सार पढ़िए।'],
+    ['3', 'फिर बोलिए', 'हर वाक्य ज़ोर से 3 बार बोलिए। "बोलिए" वाली लाइन से उच्चारण समझिए।'],
+    ['4', 'अभ्यास कीजिए', 'पाठ के आख़िर में अभ्यास ज़रूर कीजिए। यहीं असली सीख होती है।'],
+    ['5', 'परिवार के साथ', 'एक किताब, पूरा घर। बच्चे, माँ-बाप और नौकरी ढूँढने वाले सब साथ सीखिए।'],
+  ];
+  return `<section class="page" style="--c:#2f6fd0;--s:#e6f0ff"><div class="bar"></div><div class="inner">
+    <span class="tag">शुरू करने से पहले</span><h1>इस किताब का इस्तेमाल</h1>
+    <div style="margin-top:12px">${steps.map(([n, t, d]) => `<div class="sent"><div class="num">${n}</div><div><div class="en" style="font-family:'Baloo 2','Noto Deva';font-size:18px">${t}</div><div class="hi">${d}</div></div></div>`).join('')}</div>
+    ${EDITION === 'audio' ? '<div class="tip">🔊 हर पाठ के आख़िर में "▶ सुनिए" बटन है। उसे दबाइए, आवाज़ सुनिए और दोहराइए।</div>' : ''}
+  </div>${foot(null, 2)}</section>`;
+}
+
+function indexPages() {
+  const row = (l) => `<div class="irow"><span class="in" style="background:${SECTIONS[l.section].color}">${l.id}</span><span class="it">${esc(l.title_hi)}</span><span class="ip">${startPage[l.id]}</span></div>`;
+  const sec = (k) => `<div class="ih" style="color:${SECTIONS[k].color}">${SECTIONS[k].icon} ${SECTIONS[k].name}</div>${ALL.filter((l) => l.section === k).map(row).join('')}`;
+  const tracker = `<div class="ih" style="color:#1d2b53;margin-top:18px">✅ 30 दिन का ट्रैकर</div><div class="grid">${ALL.map((l) => `<div class="cell" style="border-color:${SECTIONS[l.section].color};color:${SECTIONS[l.section].color}">${l.id}</div>`).join('')}</div><div style="font-size:12px;color:#6b7390;margin-top:6px">पाठ पूरा होने पर नंबर पर गोला / ✓ लगाइए।</div>`;
+  const wrap = (body, n, title) => `<section class="page" style="--c:#2f6fd0;--s:#e6f0ff"><div class="bar"></div><div class="inner">${title ? '<h1 style="margin-top:0">विषय-सूची</h1>' : ''}${body}</div>${foot(null, n)}</section>`;
+  return wrap(sec('bachche'), 3, true) + wrap(sec('interview'), 4, false) + wrap(sec('parents') + tracker, 5, false);
+}
+
+function closing(n) {
+  return `<section class="page cover" style="--c:#23966a;--s:#e3f6ee"><div class="bar"></div><div class="inner" style="padding-top:60px;text-align:center">
+    <div style="font-size:64px">🎉</div>
+    <div class="big" style="font-size:34px;margin-top:10px">शाबाश!</div>
+    <div style="font-size:17px;line-height:1.7;margin-top:14px">आपने 30 पाठ पूरे किए।<br>अब रोज़ थोड़ा-थोड़ा बोलते रहिए।<br>सबसे बड़ी बात: बोलना शुरू कीजिए, ग़लती से मत डरिए।</div>
+    <div style="font-size:13px;color:#6b7390;margin-top:28px;line-height:1.6">यह किताब सीखने में मदद करती है। नतीजे आपकी रोज़ की प्रैक्टिस पर निर्भर करते हैं।<br>© English Bolo Pack. सिर्फ़ ख़रीदार के परिवार के लिए।</div>
+  </div></section>`;
+}
+
 function build() {
-  let pages = cover();
-  let n = 2;
-  for (const l of lessons) { pages += lessonPages(l, n); n += l.sentences.length > 5 ? 4 : 3; }
+  let pages = cover() + howTo() + indexPages();
+  for (const l of ALL) pages += lessonPages(l, startPage[l.id]);
+  pages += closing();
   return `<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8"><title>English Bolo Pack</title><style>${css}</style></head><body>${pages}</body></html>`;
 }
 
@@ -139,16 +207,38 @@ function build() {
   const { chromium } = require('playwright');
   const outDir = path.join(ROOT, 'out');
   fs.mkdirSync(outDir, { recursive: true });
-  const htmlPath = path.join(outDir, `book-${EDITION}.html`);
-  fs.writeFileSync(htmlPath, build());
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 360, height: 640 }, deviceScaleFactor: args.png ? 2 : 1 });
+
+  // 1) measure blocks of every lesson, then pack them into pages
+  const measurePath = path.join(outDir, 'measure.html');
+  fs.writeFileSync(measurePath, `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${css}</style></head><body><div class="inner" id="m" style="--c:#000;--s:#eee"></div></body></html>`);
+  await page.goto('file://' + measurePath);
+  await page.evaluate(() => document.fonts.ready);
+  for (const l of ALL) {
+    const blocks = blocksOf(l);
+    const hs = await page.evaluate(async (htmls) => {
+      const m = document.getElementById('m');
+      m.innerHTML = htmls.map((h) => `<div class="blk">${h}</div>`).join('');
+      await document.fonts.ready; await new Promise((r) => setTimeout(r, 50)); await document.fonts.ready;
+      return [...m.children].map((el) => {
+        const r = el.getBoundingClientRect();
+        const cs = getComputedStyle(el.firstElementChild);
+        return r.height + parseFloat(cs.marginTop) + parseFloat(cs.marginBottom);
+      });
+    }, blocks.map((b) => b.html));
+    l.packed = pack(blocks, hs, 40);
+  }
+  { let n = FRONT + 1; for (const l of ALL) { startPage[l.id] = n; n += 1 + l.packed.length; } }
+
+  // 2) build and render
+  const htmlPath = path.join(outDir, `book-${EDITION}.html`);
+  fs.writeFileSync(htmlPath, build());
   await page.goto('file://' + htmlPath);
   await page.evaluate(() => document.fonts.ready);
-  // overflow check
   const problems = await page.evaluate(() => [...document.querySelectorAll('.page')].map((p, i) => {
     const inner = p.querySelector('.inner');
-    const need = inner ? inner.scrollHeight + 30 : 0;
+    const need = inner ? inner.scrollHeight + 8 + 30 - 40 : 0;
     return need > 640 ? `page ${i + 1}: content ${need}px > 640px` : null;
   }).filter(Boolean));
   if (problems.length) console.log('OVERFLOW:\n' + problems.join('\n')); else console.log('No overflow.');
@@ -158,5 +248,5 @@ function build() {
   }
   await page.pdf({ path: path.join(outDir, `English-Bolo-Pack-${EDITION}.pdf`), width: '360px', height: '640px', printBackground: true });
   await browser.close();
-  console.log('Built', EDITION, lessons.length, 'lessons');
+  console.log('Built', EDITION, ALL.length, 'lessons,', Object.values(startPage).length ? (FRONT + 1 + ALL.reduce((a, l) => a + 1 + l.packed.length, 0)) : 0, 'pages');
 })();

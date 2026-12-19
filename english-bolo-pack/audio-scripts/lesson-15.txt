@@ -1,0 +1,85 @@
+पाठ 15। हम आपको क्यों चुनें?।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+I am a fast learner.
+<break time="2.5s" />
+मैं जल्दी सीखता हूँ।
+<break time="0.8s" />
+I am a fast learner.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+I will give my best every day.
+<break time="2.5s" />
+मैं रोज़ अपना सर्वश्रेष्ठ दूँगा।
+<break time="0.8s" />
+I will give my best every day.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+I am honest and I follow rules.
+<break time="2.5s" />
+मैं ईमानदार हूँ और नियमों का पालन करता हूँ।
+<break time="0.8s" />
+I am honest and I follow rules.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+I am ready to learn new skills.
+<break time="2.5s" />
+मैं नई स्किल्स सीखने को तैयार हूँ।
+<break time="0.8s" />
+I am ready to learn new skills.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+I can work extra hours when needed.
+<break time="2.5s" />
+ज़रूरत पड़ने पर मैं ज़्यादा घंटे काम कर सकता हूँ।
+<break time="0.8s" />
+I can work extra hours when needed.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+I am a good team player.
+<break time="2.5s" />
+मैं टीम के साथ अच्छा काम करता हूँ।
+<break time="0.8s" />
+I am a good team player.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+I will be loyal to your company.
+<break time="2.5s" />
+मैं आपकी कंपनी के प्रति वफ़ादार रहूँगा।
+<break time="0.8s" />
+I will be loyal to your company.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+I will not let you down.
+<break time="2.5s" />
+मैं आपको निराश नहीं करूँगा।
+<break time="0.8s" />
+I will not let you down.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+I want to grow with this company.
+<break time="2.5s" />
+मैं इस कंपनी के साथ आगे बढ़ना चाहता हूँ।
+<break time="0.8s" />
+I want to grow with this company.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Thank you for this opportunity.
+<break time="2.5s" />
+इस मौक़े के लिए धन्यवाद।
+<break time="0.8s" />
+Thank you for this opportunity.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

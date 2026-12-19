@@ -1,0 +1,85 @@
+पाठ 12। अंदर आना और बैठना।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Good morning, Sir. May I come in?
+<break time="2.5s" />
+नमस्ते सर। क्या मैं अंदर आ सकता हूँ?
+<break time="0.8s" />
+Good morning, Sir. May I come in?
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Yes, please have a seat.
+<break time="2.5s" />
+जी, बैठिए।
+<break time="0.8s" />
+Yes, please have a seat.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Thank you, Sir.
+<break time="2.5s" />
+धन्यवाद, सर।
+<break time="0.8s" />
+Thank you, Sir.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+It is a pleasure to meet you.
+<break time="2.5s" />
+आपसे मिलकर ख़ुशी हुई।
+<break time="0.8s" />
+It is a pleasure to meet you.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Thank you for calling me today.
+<break time="2.5s" />
+आज बुलाने के लिए धन्यवाद।
+<break time="0.8s" />
+Thank you for calling me today.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+I reached ten minutes early.
+<break time="2.5s" />
+मैं दस मिनट पहले पहुँच गया।
+<break time="0.8s" />
+I reached ten minutes early.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Here is my resume, Sir.
+<break time="2.5s" />
+यह मेरा बायोडाटा (रिज़्यूमे) है, सर।
+<break time="0.8s" />
+Here is my resume, Sir.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Sorry, I am a little nervous.
+<break time="2.5s" />
+माफ़ कीजिए, मैं थोड़ा घबराया हुआ हूँ।
+<break time="0.8s" />
+Sorry, I am a little nervous.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Yes, I am ready.
+<break time="2.5s" />
+जी, मैं तैयार हूँ।
+<break time="0.8s" />
+Yes, I am ready.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Thank you, Sir. Have a nice day.
+<break time="2.5s" />
+धन्यवाद सर। आपका दिन शुभ हो।
+<break time="0.8s" />
+Thank you, Sir. Have a nice day.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

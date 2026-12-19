@@ -1,0 +1,85 @@
+पाठ 3। टीचर से पूछना।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Madam, I have a doubt.
+<break time="2.5s" />
+मैडम, मुझे एक सवाल (शंका) है।
+<break time="0.8s" />
+Madam, I have a doubt.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+I do not understand.
+<break time="2.5s" />
+मुझे समझ नहीं आया।
+<break time="0.8s" />
+I do not understand.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Please say it again.
+<break time="2.5s" />
+कृपया फिर से बोलिए।
+<break time="0.8s" />
+Please say it again.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Please speak slowly.
+<break time="2.5s" />
+कृपया धीरे बोलिए।
+<break time="0.8s" />
+Please speak slowly.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+What does this word mean?
+<break time="2.5s" />
+इस शब्द का मतलब क्या है?
+<break time="0.8s" />
+What does this word mean?
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+How do you spell it?
+<break time="2.5s" />
+इसकी स्पेलिंग कैसे लिखते हैं?
+<break time="0.8s" />
+How do you spell it?
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Can you help me, please?
+<break time="2.5s" />
+क्या आप मेरी मदद कर सकती हैं?
+<break time="0.8s" />
+Can you help me, please?
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Which page, Madam?
+<break time="2.5s" />
+कौन-सा पेज, मैडम?
+<break time="0.8s" />
+Which page, Madam?
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+I understand now.
+<break time="2.5s" />
+अब मुझे समझ आ गया।
+<break time="0.8s" />
+I understand now.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Thank you for helping me.
+<break time="2.5s" />
+मदद के लिए धन्यवाद।
+<break time="0.8s" />
+Thank you for helping me.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

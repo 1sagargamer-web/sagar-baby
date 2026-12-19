@@ -1,0 +1,85 @@
+पाठ 18। HR का फ़ोन कॉल।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Hello, this is Rohan speaking.
+<break time="2.5s" />
+हेलो, मैं रोहन बोल रहा हूँ।
+<break time="0.8s" />
+Hello, this is Rohan speaking.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Yes, I can hear you clearly.
+<break time="2.5s" />
+जी, मुझे आपकी आवाज़ साफ़ आ रही है।
+<break time="0.8s" />
+Yes, I can hear you clearly.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Yes, I applied for the sales job.
+<break time="2.5s" />
+जी, मैंने सेल्स की नौकरी के लिए अप्लाई किया था।
+<break time="0.8s" />
+Yes, I applied for the sales job.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Could you please call me after some time?
+<break time="2.5s" />
+क्या आप थोड़ी देर बाद फ़ोन कर सकते हैं?
+<break time="0.8s" />
+Could you please call me after some time?
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Could you send the details on WhatsApp?
+<break time="2.5s" />
+क्या आप डिटेल्स व्हाट्सएप पर भेज सकते हैं?
+<break time="0.8s" />
+Could you send the details on WhatsApp?
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+What is the company address?
+<break time="2.5s" />
+कंपनी का पता क्या है?
+<break time="0.8s" />
+What is the company address?
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+What time should I come?
+<break time="2.5s" />
+मुझे कितने बजे आना चाहिए?
+<break time="0.8s" />
+What time should I come?
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Whom should I meet?
+<break time="2.5s" />
+मुझे किससे मिलना है?
+<break time="0.8s" />
+Whom should I meet?
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+I will be there on time.
+<break time="2.5s" />
+मैं समय पर पहुँच जाऊँगा।
+<break time="0.8s" />
+I will be there on time.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Thank you for calling.
+<break time="2.5s" />
+फ़ोन करने के लिए धन्यवाद।
+<break time="0.8s" />
+Thank you for calling.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

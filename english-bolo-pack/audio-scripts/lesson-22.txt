@@ -1,0 +1,85 @@
+पाठ 22। रोज़ के 10 वाक्य।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Wake up. It is morning.
+<break time="2.5s" />
+उठो। सुबह हो गई।
+<break time="0.8s" />
+Wake up. It is morning.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Brush your teeth.
+<break time="2.5s" />
+दाँत साफ़ करो।
+<break time="0.8s" />
+Brush your teeth.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Take a bath.
+<break time="2.5s" />
+नहा लो।
+<break time="0.8s" />
+Take a bath.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Wear your uniform.
+<break time="2.5s" />
+अपनी यूनिफ़ॉर्म पहनो।
+<break time="0.8s" />
+Wear your uniform.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Have your breakfast.
+<break time="2.5s" />
+नाश्ता कर लो।
+<break time="0.8s" />
+Have your breakfast.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Take your lunch box.
+<break time="2.5s" />
+अपना टिफ़िन ले लो।
+<break time="0.8s" />
+Take your lunch box.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+The bus is here. Let us go.
+<break time="2.5s" />
+बस आ गई। चलो चलें।
+<break time="0.8s" />
+The bus is here. Let us go.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Wash your hands before eating.
+<break time="2.5s" />
+खाने से पहले हाथ धोओ।
+<break time="0.8s" />
+Wash your hands before eating.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+It is time to sleep.
+<break time="2.5s" />
+सोने का समय हो गया।
+<break time="0.8s" />
+It is time to sleep.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Good night. Sleep well.
+<break time="2.5s" />
+शुभ रात्रि। अच्छे से सोना।
+<break time="0.8s" />
+Good night. Sleep well.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

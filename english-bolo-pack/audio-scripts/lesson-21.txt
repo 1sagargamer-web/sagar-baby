@@ -1,0 +1,85 @@
+पाठ 21। बच्चे का होमवर्क।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Have you done your homework?
+<break time="2.5s" />
+क्या तुमने होमवर्क कर लिया?
+<break time="0.8s" />
+Have you done your homework?
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Show me your notebook.
+<break time="2.5s" />
+मुझे अपनी कॉपी दिखाओ।
+<break time="0.8s" />
+Show me your notebook.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Read this page aloud.
+<break time="2.5s" />
+यह पेज ज़ोर से पढ़ो।
+<break time="0.8s" />
+Read this page aloud.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Write five lines about your day.
+<break time="2.5s" />
+अपने दिन के बारे में पाँच लाइन लिखो।
+<break time="0.8s" />
+Write five lines about your day.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+What is the answer?
+<break time="2.5s" />
+जवाब क्या है?
+<break time="0.8s" />
+What is the answer?
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Good try. Try once more.
+<break time="2.5s" />
+अच्छी कोशिश। एक बार और करो।
+<break time="0.8s" />
+Good try. Try once more.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Do not copy. Think yourself.
+<break time="2.5s" />
+नक़ल मत करो। ख़ुद सोचो।
+<break time="0.8s" />
+Do not copy. Think yourself.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Finish your homework first, then play.
+<break time="2.5s" />
+पहले होमवर्क ख़त्म करो, फिर खेलो।
+<break time="0.8s" />
+Finish your homework first, then play.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Do you need any help?
+<break time="2.5s" />
+क्या तुम्हें मदद चाहिए?
+<break time="0.8s" />
+Do you need any help?
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Pack your bag for tomorrow.
+<break time="2.5s" />
+कल के लिए अपना बैग लगा लो।
+<break time="0.8s" />
+Pack your bag for tomorrow.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

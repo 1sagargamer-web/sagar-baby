@@ -1,0 +1,85 @@
+पाठ 24। पेरेंट-टीचर मीटिंग।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Good morning, Madam. I am Chintu's mother.
+<break time="2.5s" />
+नमस्ते मैडम। मैं चिंटू की माँ हूँ।
+<break time="0.8s" />
+Good morning, Madam. I am Chintu's mother.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+How is my child doing in class?
+<break time="2.5s" />
+क्लास में मेरा बच्चा कैसा कर रहा है?
+<break time="0.8s" />
+How is my child doing in class?
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Is he attentive in class?
+<break time="2.5s" />
+क्या वह क्लास में ध्यान देता है?
+<break time="0.8s" />
+Is he attentive in class?
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Is he weak in any subject?
+<break time="2.5s" />
+क्या वह किसी विषय में कमज़ोर है?
+<break time="0.8s" />
+Is he weak in any subject?
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+How can I help him at home?
+<break time="2.5s" />
+मैं घर पर उसकी कैसे मदद करूँ?
+<break time="0.8s" />
+How can I help him at home?
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Does he talk to other children?
+<break time="2.5s" />
+क्या वह दूसरे बच्चों से बात करता है?
+<break time="0.8s" />
+Does he talk to other children?
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Does he do his homework regularly?
+<break time="2.5s" />
+क्या वह नियमित रूप से होमवर्क करता है?
+<break time="0.8s" />
+Does he do his homework regularly?
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Please tell me honestly.
+<break time="2.5s" />
+कृपया मुझे सच-सच बताइए।
+<break time="0.8s" />
+Please tell me honestly.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+We will work on it at home.
+<break time="2.5s" />
+हम घर पर इस पर काम करेंगे।
+<break time="0.8s" />
+We will work on it at home.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Thank you for your time, Madam.
+<break time="2.5s" />
+आपके समय के लिए धन्यवाद, मैडम।
+<break time="0.8s" />
+Thank you for your time, Madam.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

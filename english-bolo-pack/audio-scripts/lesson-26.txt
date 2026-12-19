@@ -1,0 +1,85 @@
+पाठ 26। घर में English का माहौल।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Let us speak English for ten minutes.
+<break time="2.5s" />
+चलो दस मिनट अंग्रेज़ी में बात करते हैं।
+<break time="0.8s" />
+Let us speak English for ten minutes.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Today is English time.
+<break time="2.5s" />
+आज अंग्रेज़ी का समय है।
+<break time="0.8s" />
+Today is English time.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+What did you eat at school today?
+<break time="2.5s" />
+आज स्कूल में तुमने क्या खाया?
+<break time="0.8s" />
+What did you eat at school today?
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Tell me one new word today.
+<break time="2.5s" />
+आज मुझे एक नया शब्द बताओ।
+<break time="0.8s" />
+Tell me one new word today.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Name five things in the kitchen.
+<break time="2.5s" />
+रसोई की पाँच चीज़ों के नाम बताओ।
+<break time="0.8s" />
+Name five things in the kitchen.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+What colour is this?
+<break time="2.5s" />
+यह किस रंग का है?
+<break time="0.8s" />
+What colour is this?
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Where is your bag?
+<break time="2.5s" />
+तुम्हारा बैग कहाँ है?
+<break time="0.8s" />
+Where is your bag?
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+This is a spoon.
+<break time="2.5s" />
+यह एक चम्मच है।
+<break time="0.8s" />
+This is a spoon.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Let us play a word game.
+<break time="2.5s" />
+चलो शब्दों का खेल खेलें।
+<break time="0.8s" />
+Let us play a word game.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+One new word every day, okay?
+<break time="2.5s" />
+रोज़ एक नया शब्द, ठीक है?
+<break time="0.8s" />
+One new word every day, okay?
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

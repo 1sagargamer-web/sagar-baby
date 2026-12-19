@@ -1,0 +1,85 @@
+पाठ 2। इजाज़त माँगना।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+May I come in, Madam?
+<break time="2.5s" />
+मैडम, क्या मैं अंदर आ सकता हूँ?
+<break time="0.8s" />
+May I come in, Madam?
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Yes, come in.
+<break time="2.5s" />
+हाँ, अंदर आ जाओ।
+<break time="0.8s" />
+Yes, come in.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+May I sit down?
+<break time="2.5s" />
+क्या मैं बैठ सकता हूँ?
+<break time="0.8s" />
+May I sit down?
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+May I drink water?
+<break time="2.5s" />
+क्या मैं पानी पी सकता हूँ?
+<break time="0.8s" />
+May I drink water?
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+May I go to the washroom?
+<break time="2.5s" />
+क्या मैं बाथरूम जा सकता हूँ?
+<break time="0.8s" />
+May I go to the washroom?
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+May I go out, please?
+<break time="2.5s" />
+क्या मैं बाहर जा सकता हूँ, प्लीज़?
+<break time="0.8s" />
+May I go out, please?
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Sorry, I am late.
+<break time="2.5s" />
+माफ़ कीजिए, मुझे देर हो गई।
+<break time="0.8s" />
+Sorry, I am late.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+May I open the window?
+<break time="2.5s" />
+क्या मैं खिड़की खोल दूँ?
+<break time="0.8s" />
+May I open the window?
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Yes, you may.
+<break time="2.5s" />
+हाँ, तुम कर सकते हो।
+<break time="0.8s" />
+Yes, you may.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+No, please wait.
+<break time="2.5s" />
+नहीं, कृपया रुको।
+<break time="0.8s" />
+No, please wait.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

@@ -1,0 +1,85 @@
+पाठ 19। ईमेल और व्हाट्सएप जवाब।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Dear Sir/Madam,
+<break time="2.5s" />
+आदरणीय महोदय/महोदया,
+<break time="0.8s" />
+Dear Sir/Madam,
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+Thank you for your email.
+<break time="2.5s" />
+आपके ईमेल के लिए धन्यवाद।
+<break time="0.8s" />
+Thank you for your email.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+I am interested in this job.
+<break time="2.5s" />
+मैं इस नौकरी में दिलचस्पी रखता हूँ।
+<break time="0.8s" />
+I am interested in this job.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Please find my resume attached.
+<break time="2.5s" />
+कृपया संलग्न मेरा रिज़्यूमे देखिए।
+<break time="0.8s" />
+Please find my resume attached.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+I am available for an interview any day this week.
+<break time="2.5s" />
+मैं इस हफ़्ते किसी भी दिन इंटरव्यू के लिए उपलब्ध हूँ।
+<break time="0.8s" />
+I am available for an interview any day this week.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+I can join immediately.
+<break time="2.5s" />
+मैं तुरंत जॉइन कर सकता हूँ।
+<break time="0.8s" />
+I can join immediately.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Kindly confirm the interview time.
+<break time="2.5s" />
+कृपया इंटरव्यू का समय बता दीजिए।
+<break time="0.8s" />
+Kindly confirm the interview time.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+Please let me know if you need any other document.
+<break time="2.5s" />
+कोई और दस्तावेज़ चाहिए तो बताइए।
+<break time="0.8s" />
+Please let me know if you need any other document.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+Looking forward to hearing from you.
+<break time="2.5s" />
+आपके जवाब की प्रतीक्षा रहेगी।
+<break time="0.8s" />
+Looking forward to hearing from you.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Thanks and regards, Rohan Verma
+<break time="2.5s" />
+धन्यवाद सहित, रोहन वर्मा
+<break time="0.8s" />
+Thanks and regards, Rohan Verma
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

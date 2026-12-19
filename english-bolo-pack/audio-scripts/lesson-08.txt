@@ -1,0 +1,85 @@
+पाठ 8। Sorry, Thank you, Please।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+Thank you very much.
+<break time="2.5s" />
+बहुत-बहुत धन्यवाद।
+<break time="0.8s" />
+Thank you very much.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+You are welcome.
+<break time="2.5s" />
+कोई बात नहीं / आपका स्वागत है।
+<break time="0.8s" />
+You are welcome.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+Sorry, I made a mistake.
+<break time="2.5s" />
+माफ़ कीजिए, मुझसे ग़लती हो गई।
+<break time="0.8s" />
+Sorry, I made a mistake.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+Excuse me, please.
+<break time="2.5s" />
+माफ़ कीजिए, ज़रा रास्ता दीजिए।
+<break time="0.8s" />
+Excuse me, please.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+Please give me a pen.
+<break time="2.5s" />
+कृपया मुझे एक पेन दीजिए।
+<break time="0.8s" />
+Please give me a pen.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+Pardon? Say it again, please.
+<break time="2.5s" />
+क्या कहा? फिर से बोलिए।
+<break time="0.8s" />
+Pardon? Say it again, please.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+Never mind.
+<break time="2.5s" />
+कोई बात नहीं।
+<break time="0.8s" />
+Never mind.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+It is okay.
+<break time="2.5s" />
+ठीक है, चलेगा।
+<break time="0.8s" />
+It is okay.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+That is very kind of you.
+<break time="2.5s" />
+आप बहुत दयालु हैं।
+<break time="0.8s" />
+That is very kind of you.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+Good night. Sleep well.
+<break time="2.5s" />
+शुभ रात्रि। अच्छे से सोना।
+<break time="0.8s" />
+Good night. Sleep well.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

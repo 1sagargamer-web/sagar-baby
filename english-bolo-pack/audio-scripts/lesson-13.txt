@@ -1,0 +1,85 @@
+पाठ 13। पढ़ाई और स्किल्स।
+<break time="1s" />
+हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
+<break time="1.5s" />
+वाक्य 1।
+<break time="0.6s" />
+I have completed my graduation in 2024.
+<break time="2.5s" />
+मैंने 2024 में ग्रेजुएशन पूरी की।
+<break time="0.8s" />
+I have completed my graduation in 2024.
+<break time="2.5s" />
+वाक्य 2।
+<break time="0.6s" />
+My strong skill is communication.
+<break time="2.5s" />
+मेरी मज़बूत ख़ूबी बातचीत करना है।
+<break time="0.8s" />
+My strong skill is communication.
+<break time="2.5s" />
+वाक्य 3।
+<break time="0.6s" />
+I can use MS Word and Excel.
+<break time="2.5s" />
+मैं एमएस वर्ड और एक्सेल चला सकता हूँ।
+<break time="0.8s" />
+I can use MS Word and Excel.
+<break time="2.5s" />
+वाक्य 4।
+<break time="0.6s" />
+I can type fast in Hindi and English.
+<break time="2.5s" />
+मैं हिंदी और अंग्रेज़ी में तेज़ टाइप कर सकता हूँ।
+<break time="0.8s" />
+I can type fast in Hindi and English.
+<break time="2.5s" />
+वाक्य 5।
+<break time="0.6s" />
+I did a computer course last year.
+<break time="2.5s" />
+मैंने पिछले साल कंप्यूटर कोर्स किया था।
+<break time="0.8s" />
+I did a computer course last year.
+<break time="2.5s" />
+वाक्य 6।
+<break time="0.6s" />
+I can work in a team.
+<break time="2.5s" />
+मैं टीम में काम कर सकता हूँ।
+<break time="0.8s" />
+I can work in a team.
+<break time="2.5s" />
+वाक्य 7।
+<break time="0.6s" />
+I learn new things quickly.
+<break time="2.5s" />
+मैं नई चीज़ें जल्दी सीखता हूँ।
+<break time="0.8s" />
+I learn new things quickly.
+<break time="2.5s" />
+वाक्य 8।
+<break time="0.6s" />
+I am learning English every day.
+<break time="2.5s" />
+मैं रोज़ अंग्रेज़ी सीख रहा हूँ।
+<break time="0.8s" />
+I am learning English every day.
+<break time="2.5s" />
+वाक्य 9।
+<break time="0.6s" />
+I do not have experience, but I will work hard.
+<break time="2.5s" />
+मेरे पास अनुभव नहीं है, पर मैं मेहनत करूँगा।
+<break time="0.8s" />
+I do not have experience, but I will work hard.
+<break time="2.5s" />
+वाक्य 10।
+<break time="0.6s" />
+I did an internship for two months.
+<break time="2.5s" />
+मैंने दो महीने इंटर्नशिप की थी।
+<break time="0.8s" />
+I did an internship for two months.
+<break time="2.5s" />
+शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।
