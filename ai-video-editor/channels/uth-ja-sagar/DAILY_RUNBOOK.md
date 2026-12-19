@@ -231,3 +231,6 @@ Sagar gets confused by long text. His rules:
    - then our own last videos in one line each: EP, views (links via yt_report_card.py card).
 2. RESEARCH = all day, many creators, NEVER the same creator every time. Use `scripts/yt_channel_scan.py --channel uth-ja-sagar` (about 2 quota units per channel, remembers scanned channels in research/scanned.json and skips those scanned in the last 7 days) plus `yt_viral_research.py` once a day with CHANGED queries to find new channels. Scan new channels in several passes during the day (morning, noon, evening).
 3. Report uses the newest channels-*.json only (20-day window). Do not mention research details Sagar did not ask for.
+
+## 19 Dec 08:20Z: PENDING UPLOADS DONE
+EP58 saw 3RLaohLFVdg (21 Dec 11:00 IST), EP59 moire MXXc-Hmwky0 (21 Dec 18:00), EP60 domino 9bbRCe7sUXE (22 Dec 11:00), EP61 squares l0aIIE6Bt8w (22 Dec 18:00). Thumbnails set ok. NEXT FREE SLOT: 23 Dec 11:00 IST (2026-12-23T05:30:00Z). Note: thumb paths are under channels/uth-ja-sagar/assets/brand/thumbs/ (yt_upload with a wrong thumb path uploads the video but fails the thumbnail; fix by thumbnails/set only).
