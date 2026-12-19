@@ -77,7 +77,7 @@ def main():
             d.text((400, y + 18), f'{r["ep"]}   {status}', font=fnt(BOLD, 30), fill=col)
             title = (v["snippet"]["title"] if v else r["title"]).split(" #")[0]
             title = "".join(ch for ch in title if ord(ch) < 0x2000 or 0x2010 <= ord(ch) < 0x2100).strip()
-            d.text((400, y + 62), title[:46] + ("..." if len(title) > 46 else ""), font=fnt(BOLD, 26), fill=(255, 255, 255))
+            d.text((400, y + 62), title[:36] + ("..." if len(title) > 36 else ""), font=fnt(BOLD, 26), fill=(255, 255, 255))
             d.text((400, y + 108), f'{int(s.get("viewCount", 0)):,} views', font=fnt(BOLD, 44), fill=(255, 214, 120))
             d.text((400, y + 170), f'likes {int(s.get("likeCount", 0)):,}    comments {int(s.get("commentCount", 0)):,}', font=fnt(REG, 26), fill=(200, 200, 210))
             d.text((50, y + 218), f'youtube.com/shorts/{r["youtube_id"]}', font=fnt(REG, 26), fill=(120, 180, 255))
