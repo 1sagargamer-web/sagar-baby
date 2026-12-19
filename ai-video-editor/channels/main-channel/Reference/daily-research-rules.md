@@ -1,13 +1,22 @@
 # Daily viral research: rules (Sagar, Dec 2026)
 
-Routine: roz subah ~8:44 IST (scheduled task "THE REAL SAGAR daily viral research"). Report in Hinglish.
+Routine: roz subah report, **8:00 baje tak ready** (scheduled task "THE REAL SAGAR daily viral research", research ~4:30 IST se shuru). Hinglish.
 
-## Proof rule (Sagar, 19 Dec 2026)
-- Har idea ke saath **screenshot** do jahan se numbers uthaye (YouTube pe views / kitne din pehle / channel dikhe).
-- Har idea ke saath **exact video ka link** (https://www.youtube.com/watch?v=<id>) do, taaki Sagar khud kholke dekh sake.
-- Screenshot kaise: YouTube *watch* page captcha deta hai, isliye search results page screenshot lo
-  (`https://www.youtube.com/results?search_query=<exact title + channel>`, Playwright chromium, viewport 1280x560,
-  `NODE_PATH=$(npm root -g)`). Captcha ko bypass mat karo.
-- Screenshots ko `Reference/daily-research/YYYY-MM-DD-shots/` me save karo aur Sagar ko bhejo (SendUserFile ya report me).
-- Jo number screenshot me nahi dikha, wo report me mat likho. Instagram login-wall: agar screenshot nahi bana to saaf likho.
-- Views kabhi ghadna nahi. "Kyun viral hua" / "kaise banao" = guess, aisa likho.
+## Report ka format (SHORT aur CLEAR, faltu kuch nahi)
+- Sirf **videos ki table**: Video title | Channel | Subscribers | Views | Channel ke average views | Kitne din pehle | Link.
+- Sirf **last 15-20 din** ke videos (zyada se zyada 1 mahina). 1-2 saal purane kabhi nahi.
+- Table ke baad sirf **"Kya banao"**: 1-2 line me clear type (jaise "Is type ka Short banao: ..."), Short ya Long.
+- Lambi explanation, guess, "kyun viral hua" ki kahani, warnings: nahi. Maximum ek chhoti line agar zaroori ho.
+- Har video ka **screenshot** (YouTube search results page se, jisme views/date dikhe) aur exact link.
+- Jo number screenshot ya page me nahi dikha wo mat likho; views kabhi ghadna nahi.
+
+## Research kaise
+- **Har din alag creators.** Pichle dino ke creators `Reference/daily-research/creators-used.txt` me likho; aaj wahi mat repeat karo (naye creators dhundo).
+- Ek search par mat ruko: kai channels ke /videos page dekho, chhote aur bade dono, reaction / meme / vlog reaction / triggered-fukra style comedy. Channel ke average views = uske last ~10 videos ke views ka average (jo page par dikhe).
+- "Outlier" pakdo: jis video ke views channel ke average se bahut zyada hain.
+- Instagram login-wall: nahi khula to ek line me likho "Instagram: data nahi mila".
+
+## Screenshot kaise
+- YouTube *watch* page captcha deta hai (bypass mat karo). `https://www.youtube.com/results?search_query=<exact title + channel>` ka screenshot lo
+  (Playwright chromium, `NODE_PATH=$(npm root -g)`, `--no-sandbox`, viewport 1280x560, locale en-IN, 5 s wait).
+- Save: `Reference/daily-research/YYYY-MM-DD-shots/`.
