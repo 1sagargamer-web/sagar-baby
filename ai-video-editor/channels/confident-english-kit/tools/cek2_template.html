@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"MuktaB";src:url("assets/fonts/Mukta-Bold.ttf")}
+@font-face{font-family:"MuktaX";src:url("assets/fonts/Mukta-ExtraBold.ttf")}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05070f}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Poppins","MuktaB",sans-serif;color:#fff;
+  --gold:#ffc83d;--green:#22e27a;--red:#ff3b4e;--navy:#0e1738;--orange:#ff8a1f}
+.hi{font-family:"MuktaB","Poppins",sans-serif}.hx{font-family:"MuktaX","Poppins",sans-serif}
+.disp{font-family:"Archivo Black","Poppins",sans-serif}
+#bg{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 26%,#1a2f6a 0%,#0a1230 46%,#03050c 100%)}
+#grid{position:absolute;left:-250px;top:1000px;width:1580px;height:1500px;
+  background:repeating-linear-gradient(90deg,rgba(255,200,61,.26) 0 2px,transparent 2px 110px),repeating-linear-gradient(0deg,rgba(255,200,61,.26) 0 2px,transparent 2px 110px);
+  transform-origin:50% 0%;transform:perspective(700px) rotateX(62deg);opacity:.5}
+#glow1{position:absolute;left:-200px;top:200px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(255,200,61,.30),transparent 65%)}
+#glow2{position:absolute;right:-250px;top:900px;width:860px;height:860px;border-radius:50%;background:radial-gradient(circle,rgba(34,226,122,.20),transparent 65%)}
+.spark{position:absolute;width:14px;height:14px;background:var(--gold);border-radius:50%;box-shadow:0 0 18px 6px rgba(255,200,61,.6);opacity:0}
+#warnbg{position:absolute;inset:0;background:radial-gradient(100% 60% at 50% 35%,rgba(255,60,30,.5),rgba(120,10,10,.55) 60%,rgba(20,0,0,.7));opacity:0}
+#vig{position:absolute;inset:0;z-index:0;pointer-events:none;box-shadow:inset 0 0 260px 40px rgba(0,0,0,.7)}
+#redvig{position:absolute;inset:0;z-index:35;pointer-events:none;box-shadow:inset 0 0 280px 60px rgba(255,30,30,.85);opacity:0}
+.scene{position:absolute;inset:0;opacity:0}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:40;pointer-events:none}
+#streak{position:absolute;left:-600px;top:-200px;width:420px;height:2400px;background:linear-gradient(90deg,transparent,rgba(255,225,130,.75),transparent);transform:rotate(18deg);opacity:0;z-index:38;pointer-events:none}
+.ppl{display:block;width:100%;height:auto}
+.wallb{position:absolute;left:0;top:0;width:1080px;height:1140px;background:linear-gradient(180deg,#1c2b57,#101a3a)}
+.bokeh{position:absolute;border-radius:50%;filter:blur(18px)}
+#shaft{position:absolute;left:-100px;top:0;width:560px;height:1100px;background:linear-gradient(100deg,rgba(255,220,140,.12),transparent 70%);transform:skewX(-12deg)}
+#desk{position:absolute;left:-20px;top:1130px;width:1120px;height:800px;border-radius:30px 30px 0 0;background:linear-gradient(180deg,#8a5a2e,#4a2d14);border-top:10px solid #c28a4e;z-index:3}
+.big{position:absolute;left:30px;width:1020px;text-align:center;line-height:1.05;-webkit-text-stroke:10px #000;paint-order:stroke fill;font-weight:800}
+.gtxt{filter:drop-shadow(0 0 28px rgba(255,200,61,.65)) drop-shadow(0 10px 0 rgba(0,0,0,.6))}
+.bub{position:absolute;background:#fff;color:#1a1a2a;border-radius:46px;border:6px solid #cfd6ff;box-shadow:0 10px 0 rgba(0,0,0,.3)}
+.card{position:absolute;left:70px;width:940px;border-radius:44px;background:linear-gradient(180deg,#1d2f68,#0e1738);border:5px solid rgba(255,200,61,.75);box-shadow:0 16px 0 rgba(0,0,0,.35),0 0 70px rgba(255,200,61,.30)}
+.pill{display:inline-block;padding:10px 30px;border-radius:40px;background:linear-gradient(180deg,#ffe27a,#ffb300);color:#1a1100;font-weight:800;letter-spacing:.06em;box-shadow:0 0 36px rgba(255,190,0,.6)}
+.lab{font-size:32px;letter-spacing:.14em;font-weight:800;color:#8fa4ff}
+.row{position:absolute;left:90px;width:900px;height:195px;border-radius:40px;background:linear-gradient(180deg,#1d2f68,#0e1738);border:4px solid rgba(255,200,61,.7);display:flex;align-items:center;gap:34px;padding:0 40px;box-shadow:0 14px 0 rgba(0,0,0,.35),0 0 60px rgba(255,200,61,.30)}
+.row .n{width:120px;height:120px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:74px;background:linear-gradient(180deg,#ffe27a,#ffb300);color:#1a1100;box-shadow:0 0 36px rgba(255,190,0,.8)}
+.row .tx{font-size:64px;line-height:1.05}.row .tx small{display:block;font-size:38px;color:#9fb2ff;margin-top:6px}
+.chip{position:absolute;left:90px;width:900px;height:190px;border-radius:40px;background:linear-gradient(180deg,#14452f,#0a2018);border:4px solid rgba(34,226,122,.9);display:flex;align-items:center;gap:30px;padding:0 36px;box-shadow:0 12px 0 rgba(0,0,0,.35),0 0 50px rgba(34,226,122,.4);font-weight:800;font-size:54px;line-height:1.1}
+.chip .ck{width:90px;height:90px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;flex:none}
+.rc{position:absolute;left:70px;width:940px;height:270px;border-radius:40px;background:linear-gradient(180deg,#1d2f68,#0e1738);border:5px solid rgba(255,200,61,.75);padding:26px 40px;box-shadow:0 14px 0 rgba(0,0,0,.35),0 0 50px rgba(255,200,61,.25);display:flex;flex-direction:column;justify-content:center}
+.rc .h{font-size:40px;color:#9fb2ff;margin-bottom:6px}.rc .q{font-size:68px;font-weight:800;line-height:1.08}
+.warn{position:absolute;left:70px;width:940px;border-radius:44px;background:linear-gradient(180deg,#3d1409,#1a0603);border:6px solid var(--orange);box-shadow:0 0 90px rgba(255,120,30,.7),0 16px 0 rgba(0,0,0,.4)}
+.wr{position:absolute;left:130px;width:820px;height:112px;border-radius:30px;background:rgba(0,0,0,.5);border:4px solid rgba(255,138,31,.85);display:flex;align-items:center;gap:26px;padding:0 30px;font-weight:800;font-size:56px}
+.wr .x{width:76px;height:76px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 0 30px rgba(255,59,78,.8)}
+.tape{position:absolute;left:-40px;width:1160px;height:56px;background:repeating-linear-gradient(-45deg,#ffd000 0 40px,#111 40px 80px);box-shadow:0 0 40px rgba(255,200,0,.5)}
+#stop{position:absolute;left:330px;top:640px;width:420px;height:420px;opacity:0;z-index:20}
+#phone{position:absolute;left:170px;top:285px;width:740px;height:880px;border-radius:70px;background:#06080f;border:12px solid #1b2340;box-shadow:0 0 0 6px rgba(255,200,61,.85),0 0 90px rgba(255,200,61,.5),0 30px 60px rgba(0,0,0,.6);overflow:hidden}
+#phone .notch{position:absolute;left:50%;top:14px;width:170px;height:34px;margin-left:-85px;border-radius:20px;background:#000;z-index:5}
+#screen{position:absolute;inset:0;background:linear-gradient(180deg,#14214d,#0b1330)}
+#rays{position:absolute;left:50%;top:700px;margin:-900px 0 0 -900px;width:1800px;height:1800px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,200,61,.22) 0 6deg,transparent 6deg 18deg);-webkit-mask-image:radial-gradient(circle,#000 8%,transparent 62%);mask-image:radial-gradient(circle,#000 8%,transparent 62%)}
+.cover{position:absolute;border-radius:18px;overflow:hidden;box-shadow:0 18px 0 rgba(0,0,0,.4),0 0 60px rgba(0,0,0,.5);border:6px solid rgba(255,255,255,.85)}
+.cover .ct{position:absolute;left:0;width:100%;text-align:center;font-weight:800}
+.free{position:absolute;right:-8px;bottom:16px;background:var(--red);padding:6px 24px;font-weight:800;font-size:34px;transform:rotate(8deg);box-shadow:0 6px 0 rgba(0,0,0,.35)}
+#ribbon{position:absolute;left:100px;top:930px;width:880px;height:84px;border-radius:14px;background:linear-gradient(180deg,#34f08a,#12b560);color:#04210f;text-align:center;font-weight:800;font-size:56px;line-height:84px;letter-spacing:.06em;box-shadow:0 8px 0 rgba(0,0,0,.35),0 0 40px rgba(34,226,122,.6)}
+#coin{position:absolute;left:455px;top:1018px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3b0,#ffc83d 55%,#c98200);border:8px solid #fff1b8;box-shadow:0 0 70px rgba(255,190,0,.9);display:flex;align-items:center;justify-content:center;font-size:62px;color:#3a2500;font-family:"Archivo Black"}
+#brand{position:absolute;left:0;top:295px;width:1080px;text-align:center;font-size:66px;font-weight:800;color:var(--gold);-webkit-text-stroke:8px #000;paint-order:stroke fill}
+#price{position:absolute;left:0;top:470px;width:1080px;text-align:center;font-size:360px;line-height:1;background:linear-gradient(180deg,#fff7c0,#ffc83d 55%,#d98a00);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 12px 0 rgba(0,0,0,.75)) drop-shadow(0 0 40px rgba(255,190,0,.6))}
+#dlbtn{position:absolute;left:150px;top:1340px;width:780px;height:170px;border-radius:90px;background:linear-gradient(180deg,#34f08a,#12b560);border:8px solid #fff;box-shadow:0 0 90px rgba(34,226,122,.9),0 14px 0 rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;gap:26px;font-weight:800;font-size:76px;color:#04210f}
+#ring{position:absolute;left:150px;top:1340px;width:780px;height:170px;border-radius:90px;border:6px solid #fff;opacity:0}
+#hand{position:absolute;left:640px;top:1400px;width:170px;height:200px;opacity:0;z-index:22}
+.cap{position:absolute;left:0;top:1170px;width:1080px;text-align:center;white-space:nowrap;opacity:0;font-weight:800;font-size:84px;line-height:1.1;z-index:30}
+.cap .w{display:inline-block;margin:0 16px;-webkit-text-stroke:12px #000;paint-order:stroke fill;filter:drop-shadow(0 6px 0 rgba(0,0,0,.55))}
+.cap .w.g{color:var(--gold);filter:drop-shadow(0 6px 0 rgba(0,0,0,.55)) drop-shadow(0 0 22px rgba(255,200,61,.7))}
+.mic{display:flex;align-items:flex-end;gap:8px;height:56px}.mic i{display:block;width:10px;background:var(--green);border-radius:5px;height:14px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="%%D%%" data-width="1080" data-height="1920">
+<div id="bg"></div><div id="vig"></div><div id="grid"></div><div id="glow1"></div><div id="glow2"></div><div id="warnbg"></div>
+%%SPARKS%%
+%%AUDIO%%
+
+<!-- 1 HOOK -->
+<div class="scene" id="s1">
+ <div class="wallb"></div>
+ <div class="bokeh" style="left:700px;top:320px;width:180px;height:180px;background:rgba(255,200,80,.30)"></div>
+ <div class="bokeh" style="left:880px;top:520px;width:120px;height:120px;background:rgba(120,180,255,.30)"></div>
+ <div class="bokeh" style="left:80px;top:640px;width:150px;height:150px;background:rgba(255,160,90,.25)"></div>
+ <svg id="clock" style="position:absolute;left:470px;top:640px" width="140" height="140" viewBox="0 0 140 140"><circle cx="70" cy="70" r="62" fill="#fff" stroke="#c99a3a" stroke-width="10"/><line id="clkhand" x1="70" y1="70" x2="70" y2="26" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/><circle cx="70" cy="70" r="7" fill="#222"/></svg>
+ <div id="cam1" style="position:absolute;inset:0">
+  <div style="position:absolute;left:-10px;top:575px;width:570px;height:700px">%%HR1%%</div>
+  <div id="rohan1" style="position:absolute;left:520px;top:590px;width:570px;height:700px">%%RO1%%</div>
+ </div>
+ <div id="desk"></div>
+ <div id="badge1" style="position:absolute;left:0;top:290px;width:1080px;text-align:center"><span class="pill hx" style="font-size:44px;padding:8px 34px">HR का पहला सवाल</span></div>
+ <div class="big disp gtxt" id="t1" style="top:380px;font-size:118px;color:var(--gold)">Tell me<br>about yourself?</div>
+ <div class="big hx" id="t1b" style="top:360px;font-size:190px;color:#ff4a3a;opacity:0;-webkit-text-stroke:12px #000">BLANK?</div>
+ <div class="bub" id="dots" style="left:700px;top:700px;width:260px;height:100px;opacity:0"><svg width="260" height="100"><circle id="d1" cx="70" cy="50" r="13" fill="#1a1a2a"/><circle id="d2" cx="130" cy="50" r="13" fill="#1a1a2a"/><circle id="d3" cx="190" cy="50" r="13" fill="#1a1a2a"/></svg></div>
+</div>
+
+<!-- 2 PAIN -->
+<div class="scene" id="s2">
+ <div class="wallb" style="opacity:.6"></div>
+ <div class="bub hi" id="cloud" style="left:50px;top:300px;width:980px;height:330px;padding:46px 56px;font-size:60px;line-height:1.3;font-weight:700">
+   <span class="w1">मेरा</span> <span class="w1">नाम</span> <span class="w1">रोहन</span> <span class="w1">है।</span> <span class="w1">मैंने</span> <span class="w1">पढ़ाई</span> <span class="w1">पूरी</span> <span class="w1">की</span> <span class="w1">है,</span> <span class="w1">और</span> <span class="w1">मुझे</span> <span class="w1">ये</span> <span class="w1">काम</span> <span class="w1">आता</span> <span class="w1">है।</span>
+ </div>
+ <div id="ro2" style="position:absolute;left:280px;top:650px;width:520px;height:520px;overflow:hidden">%%RO2%%</div>
+ <div class="bub hx" id="umm" style="left:610px;top:640px;width:430px;height:130px;font-size:68px;line-height:130px;text-align:center;color:#c0392b;opacity:0">umm... uhh...</div>
+ <div class="bub hx" id="umm2" style="left:30px;top:700px;width:300px;height:110px;font-size:56px;line-height:110px;text-align:center;color:#c0392b;opacity:0">uhh...</div>
+ <div id="vs" style="position:absolute;left:0;top:0;width:1080px;height:1200px;opacity:0">
+  <div class="card" id="vsl" style="left:50px;top:420px;width:450px;height:430px;text-align:center;padding-top:60px"><svg width="170" height="150" viewBox="0 0 170 150"><path d="M85 30C60 14 30 14 8 24V132C30 122 60 122 85 138C110 122 140 122 162 132V24C140 14 110 14 85 30Z" fill="#ffc83d"/><path d="M85 30V138" stroke="#7a4a00" stroke-width="6"/></svg><div class="hx" style="font-size:100px;margin-top:14px;color:#fff">पढ़ना</div></div>
+  <div class="card" id="vsr" style="left:580px;top:420px;width:450px;height:430px;text-align:center;padding-top:60px"><svg width="170" height="150" viewBox="0 0 170 150"><rect x="60" y="8" width="50" height="86" rx="25" fill="#22e27a"/><path d="M36 76C36 112 134 112 134 76M85 112V138" stroke="#22e27a" stroke-width="10" fill="none" stroke-linecap="round"/></svg><div class="hx" style="font-size:100px;margin-top:14px;color:#fff">बोलना</div></div>
+  <div class="disp" id="neq" style="position:absolute;left:0;top:540px;width:1080px;text-align:center;font-size:190px;color:var(--red);-webkit-text-stroke:8px #000;paint-order:stroke fill;filter:drop-shadow(0 0 30px rgba(255,59,78,.8))">≠</div>
+ </div>
+</div>
+
+<!-- 3 PROMISE -->
+<div class="scene" id="s3">
+ <div id="rays3" style="position:absolute;left:50%;top:620px;margin:-900px 0 0 -900px;width:1800px;height:1800px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,200,61,.16) 0 6deg,transparent 6deg 18deg);-webkit-mask-image:radial-gradient(circle,#000 8%,transparent 60%);mask-image:radial-gradient(circle,#000 8%,transparent 60%)"></div>
+ <div class="big hx gtxt" id="p3t" style="top:330px;font-size:120px;color:#fff">3 चीज़ें</div>
+ <div class="row" id="pr1" style="top:480px"><div class="n disp">1</div><div class="tx hx">एक line<small>जो अभी सीखोगे</small></div></div>
+ <div class="row" id="pr2" style="top:705px"><div class="n disp">2</div><div class="tx hx">Salary का जवाब<small>जो HR को पसंद आए</small></div></div>
+ <div class="row" id="pr3" style="top:930px;border-color:#8fa4ff"><div class="n disp" style="background:linear-gradient(180deg,#c7d2ff,#8fa4ff)">?</div><div class="tx hx">एक ज़रूरी बात<small>सबसे end में</small></div>
+   <svg id="lock" style="position:absolute;right:40px;top:50px" width="90" height="100" viewBox="0 0 90 100"><rect x="8" y="42" width="74" height="54" rx="12" fill="#8fa4ff"/><path d="M24 44V30C24 4 66 4 66 30V44" stroke="#8fa4ff" stroke-width="10" fill="none"/><circle cx="45" cy="68" r="8" fill="#0e1738"/></svg></div>
+</div>
+
+<!-- 4 DEMO (phone) -->
+<div class="scene" id="s4">
+ <div id="rays4" style="position:absolute;left:50%;top:700px;margin:-900px 0 0 -900px;width:1800px;height:1800px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,200,61,.18) 0 6deg,transparent 6deg 18deg);-webkit-mask-image:radial-gradient(circle,#000 8%,transparent 60%);mask-image:radial-gradient(circle,#000 8%,transparent 60%)"></div>
+ <div id="phone"><div class="notch"></div>
+  <div id="screen">
+   <div style="text-align:center;margin-top:72px"><span class="pill" style="font-size:30px;padding:8px 26px">LESSON 1 · Tell me about yourself</span></div>
+   <div id="e1" style="position:absolute;left:0;top:150px;width:100%;text-align:center;font-size:62px;line-height:1.1;white-space:nowrap;font-weight:800">I am a fresher,</div>
+   <div id="e2" style="position:absolute;left:0;top:240px;width:100%;text-align:center;font-size:52px;line-height:1.1;white-space:nowrap;font-weight:800;color:var(--green)">but I am a quick learner.</div>
+   <div style="position:absolute;left:50px;top:325px;width:600px;height:3px;background:rgba(255,200,61,.5)"></div>
+   <div id="m1" style="position:absolute;left:0;top:345px;width:100%;text-align:center;padding:0 24px"><div class="lab hi" style="font-size:26px">मतलब</div><div class="hx" style="font-size:44px;color:var(--gold);line-height:1.2;margin-top:2px">मैं फ्रेशर हूँ, पर जल्दी सीखता हूँ।</div></div>
+   <div id="m2" style="position:absolute;left:0;top:490px;width:100%;text-align:center;padding:0 24px"><div class="lab hi" style="font-size:26px">बोलने का तरीका</div><div class="hx" style="font-size:38px;color:#fff;line-height:1.25;margin-top:2px">आई एम अ फ्रेशर, बट आई एम अ क्विक लर्नर।</div></div>
+   <div id="say" style="position:absolute;left:90px;top:650px;width:520px;height:84px;border-radius:44px;background:rgba(34,226,122,.16);border:4px solid var(--green);overflow:hidden;opacity:0">
+     <i id="sayfill" style="position:absolute;left:0;top:0;height:100%;width:0;background:rgba(34,226,122,.5)"></i>
+     <div style="position:relative;display:flex;align-items:center;justify-content:center;gap:16px;height:76px"><svg width="34" height="44" viewBox="0 0 34 44"><rect x="10" y="2" width="14" height="26" rx="7" fill="#22e27a"/><path d="M4 22C4 36 30 36 30 22M17 34V42" stroke="#22e27a" stroke-width="4" fill="none" stroke-linecap="round"/></svg><span class="hx" style="font-size:46px">आप बोलिए</span></div></div>
+   <div id="tick" style="position:absolute;left:285px;top:640px;width:110px;height:110px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;box-shadow:0 0 70px rgba(34,226,122,.95);opacity:0">%%CK1%%</div>
+  </div>
+ </div>
+</div>
+
+<!-- 5 MORE -->
+<div class="scene" id="s5">
+ <div id="g1">
+  <div style="position:absolute;left:0;top:285px;width:1080px;text-align:center"><span class="pill" style="font-size:38px">SALARY KA JAWAB</span></div>
+  <div class="bub" id="sq" style="left:60px;top:370px;width:800px;padding:30px 40px;background:#fff;border-radius:46px 46px 46px 12px"><div class="lab hi" style="color:#5b6bd6;font-size:28px">HR</div><div style="font-size:60px;font-weight:800;line-height:1.1;margin-top:4px">What is your expected salary?</div><div class="hi" style="font-size:40px;color:#5b6bd6;margin-top:8px">आपकी अपेक्षित सैलरी क्या है?</div></div>
+  <div class="bub" id="sa" style="left:150px;top:690px;width:870px;padding:30px 40px;background:#1ccf6f;border-color:#b6ffd8;color:#04210f;border-radius:46px 46px 12px 46px"><div class="lab hi" style="color:#04532a;font-size:28px">आप</div><div style="font-size:58px;font-weight:800;line-height:1.1;margin-top:4px">As a fresher, I am open to discussion.</div><div class="hi" style="font-size:40px;color:#04321b;margin-top:8px">फ्रेशर होने के नाते मैं बात करने को तैयार हूँ।</div><div class="hi" style="font-size:36px;color:#04321b;margin-top:4px;opacity:.85">एज़ अ फ्रेशर, आई एम ओपन टू डिस्कशन।</div></div>
+ </div>
+ <div id="g2" style="opacity:0">
+  <div style="position:absolute;left:0;top:285px;width:1080px;text-align:center"><span class="pill hx" style="font-size:52px">आपको खुद पूछने हैं</span></div>
+  <div class="chip" id="qc1" style="top:410px"><div class="ck">%%CK2%%</div><div>What are the<br>working hours?</div></div>
+  <div class="chip" id="qc2" style="top:640px"><div class="ck">%%CK2%%</div><div>Is there any training?</div></div>
+  <div class="chip" id="qc3" style="top:870px"><div class="ck">%%CK2%%</div><div>On which date is the<br>salary paid?</div></div>
+ </div>
+ <div id="g3" style="opacity:0">
+  <div class="rc" id="rc1" style="top:300px"><div class="q">Why should we hire you?</div></div>
+  <div class="rc" id="rc2" style="top:600px"><div class="h hi">सवाल समझ न आए तो?</div><div class="q" style="font-size:60px">Sorry, could you repeat that, please?</div></div>
+  <div class="rc" id="rc3" style="top:900px;height:230px"><div class="q">HR ka phone call</div>
+    <div style="display:flex;gap:26px;margin-top:10px;align-items:center">
+     <svg width="64" height="64" viewBox="0 0 64 64"><path d="M14 8H26L30 22L22 28C26 38 32 44 40 48L46 40L58 44V54C58 58 54 60 50 60C26 58 6 38 6 14C6 10 10 8 14 8Z" fill="#22e27a"/></svg>
+     <svg width="72" height="56" viewBox="0 0 72 56"><rect x="4" y="6" width="64" height="44" rx="8" fill="#8fa4ff"/><path d="M6 10L36 34L66 10" stroke="#0e1738" stroke-width="5" fill="none"/></svg>
+     <svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 10H56V44H30L16 56V44H8Z" fill="#ffc83d"/></svg>
+     <span class="hi" style="font-size:40px;color:#9fb2ff">Email · WhatsApp reply</span></div></div>
+ </div>
+</div>
+
+<!-- 6 WARNING -->
+<div class="scene" id="s6">
+ <div class="tape" id="tape1" style="top:262px"></div>
+ <div class="warn" style="top:330px;height:700px">
+  <svg id="tri" style="position:absolute;left:50%;margin-left:-60px;top:24px" width="120" height="108" viewBox="0 0 120 108"><path d="M60 6L114 100H6Z" fill="#ffb000" stroke="#fff" stroke-width="6" stroke-linejoin="round"/><rect x="54" y="38" width="12" height="34" rx="6" fill="#3a1208"/><circle cx="60" cy="84" r="7" fill="#3a1208"/></svg>
+  <div class="big disp" id="wt" style="top:135px;left:0;width:940px;font-size:64px;color:#ffb000;-webkit-text-stroke:8px #000;line-height:1.1">Naukri ke liye<br>paise?</div>
+ </div>
+ <div class="wr" id="w1" style="top:650px"><div class="x">%%X%%</div>Registration fee</div>
+ <div class="wr" id="w2" style="top:785px"><div class="x">%%X%%</div>Security deposit</div>
+ <div class="wr" id="w3" style="top:920px"><div class="x">%%X%%</div>Training fee</div>
+ <div id="idpill" style="position:absolute;left:60px;top:1062px;width:960px;text-align:center;opacity:0"><span class="pill" style="background:linear-gradient(180deg,#34f08a,#12b560);color:#04210f;font-size:36px;padding:12px 28px">Interview book: naqli job offer ki pehchaan</span></div>
+ <svg id="stop" viewBox="0 0 200 200"><polygon points="60,6 140,6 194,60 194,140 140,194 60,194 6,140 6,60" fill="#e0182b" stroke="#fff" stroke-width="8"/><text x="100" y="118" text-anchor="middle" font-family="Archivo Black" font-size="56" fill="#fff">STOP</text></svg>
+</div>
+
+<!-- 7 OFFER -->
+<div class="scene" id="s7">
+ <div id="rays" style="top:760px"></div>
+ <div id="brand7" class="big gtxt" style="top:290px;font-size:62px;color:var(--gold);-webkit-text-stroke:8px #000">Confident English Kit</div>
+ <div class="cover" id="cvL" style="left:40px;top:480px;width:270px;height:380px;background:linear-gradient(180deg,#1f9d63,#0b5a38)"><div class="ct hx" style="top:34px;font-size:46px;line-height:1">बच्चों की<br>Book</div><div class="ct" style="top:250px;font-size:30px;color:#caffdf">English Kit</div><div class="free">FREE</div></div>
+ <div class="cover" id="cvR" style="left:770px;top:480px;width:270px;height:380px;background:linear-gradient(180deg,#e8811f,#8f4208)"><div class="ct hx" style="top:34px;font-size:46px;line-height:1">माँ-बाप की<br>Book</div><div class="ct" style="top:250px;font-size:30px;color:#ffe3c2">English Kit</div><div class="free">FREE</div></div>
+ <div class="cover" id="cvC" style="left:350px;top:395px;width:380px;height:510px;background:linear-gradient(180deg,#2a4fb0,#0e1c4f);border-color:var(--gold);box-shadow:0 18px 0 rgba(0,0,0,.4),0 0 90px rgba(255,200,61,.7)"><div class="ct hx" style="top:34px;font-size:58px;line-height:1;color:var(--gold)">Interview के<br>Sawal-Jawab</div>
+   <svg style="position:absolute;left:105px;top:210px" width="170" height="150" viewBox="0 0 170 150"><rect x="10" y="40" width="150" height="100" rx="14" fill="#ffc83d"/><path d="M58 40V24C58 14 66 8 76 8H94C104 8 112 14 112 24V40" stroke="#ffc83d" stroke-width="12" fill="none"/><rect x="10" y="82" width="150" height="10" fill="#7a4a00"/></svg>
+   <div class="ct" style="top:400px;font-size:30px;color:#cfd8ff">10 lessons</div></div>
+ <div id="ribbon" class="disp">2 BOOKS FREE</div>
+ <div id="coin">₹99</div>
+ <div class="hx" id="once" style="position:absolute;left:60px;top:1070px;width:370px;text-align:right;font-size:50px">Ek baar ka</div>
+ <div class="hx" id="three" style="position:absolute;left:650px;top:1070px;width:370px;text-align:left;font-size:50px;color:var(--gold)">3 Books</div>
+</div>
+
+<!-- 8 CTA -->
+<div class="scene" id="s8">
+ <div id="rays8" style="position:absolute;left:50%;top:620px;margin:-900px 0 0 -900px;width:1800px;height:1800px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,200,61,.20) 0 6deg,transparent 6deg 18deg);-webkit-mask-image:radial-gradient(circle,#000 8%,transparent 62%);mask-image:radial-gradient(circle,#000 8%,transparent 62%)"></div>
+ <div id="brand8" style="position:absolute;left:0;top:295px;width:1080px;text-align:center;font-size:66px;font-weight:800;color:var(--gold);-webkit-text-stroke:8px #000;paint-order:stroke fill;filter:drop-shadow(0 0 26px rgba(255,200,61,.6))">Confident English Kit</div>
+ <div id="sub" style="position:absolute;left:0;top:385px;width:1080px;text-align:center"><span class="pill" style="font-size:50px;background:linear-gradient(180deg,#34f08a,#12b560);color:#04210f">3 Books · 2 FREE</span></div>
+ <div id="price" class="disp">₹99</div>
+ <div class="hx" id="once8" style="position:absolute;left:0;top:830px;width:1080px;text-align:center;font-size:52px;color:#cfd8ff">Ek baar ka</div>
+ <svg id="arrow" style="position:absolute;left:470px;top:930px" width="140" height="190" viewBox="0 0 140 190"><path d="M70 10V130M20 90L70 160L120 90" stroke="#22e27a" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div id="dlbtn"><svg width="84" height="84" viewBox="0 0 84 84"><path d="M42 8V52M22 34L42 56L62 34M14 74H70" stroke="#04210f" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Download Now</div>
+ <div id="ring"></div>
+ <svg id="hand" viewBox="0 0 170 200"><path d="M62 10C62 0 80 0 80 10V90L96 84C104 80 112 86 108 96L112 92C118 88 126 94 122 102L126 100C132 98 140 104 136 112L132 168C130 186 118 196 100 196H78C62 196 52 188 46 176L22 126C16 114 30 106 38 116L62 148Z" fill="#fff" stroke="#111" stroke-width="7" stroke-linejoin="round"/></svg>
+ <div class="hi" id="mail" style="position:absolute;left:0;top:1525px;width:1080px;text-align:center;font-size:36px;color:#9fb2ff">खरीदने के बाद PDF का link email पर आएगा</div>
+</div>
+
+%%CAPS%%
+<div data-layout-allow-occlusion id="redvig"></div><div data-layout-allow-occlusion id="streak"></div>
+<div data-layout-allow-occlusion id="flash"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const D = %%D%%, ST = %%ST%%, EN = %%EN%%;
+const CAPS = %%CAPJS%%;
+const P = %%P%%; const R3 = P.R3, GAPS = P.gaps;
+// scenes: whip + flash + light streak at every cut
+for (let i = 0; i < 8; i++) {
+  const s = "#s" + (i + 1);
+  tl.set(s, { opacity: 1 }, ST[i]);
+  if (i < 7) tl.set(s, { opacity: 0 }, EN[i] + 0.12);
+  if (i > 0) {
+    tl.fromTo(s, { x: 140, scale: 1.08 }, { x: 0, scale: 1, duration: 0.32, ease: "power4.out" }, ST[i]);
+    tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.22, immediateRender: false }, ST[i]);
+    tl.fromTo("#streak", { x: 0, opacity: 0.9 }, { x: 2000, opacity: 0, duration: 0.45, ease: "power2.in", immediateRender: false }, ST[i] - 0.1);
+  }
+}
+tl.fromTo("#grid", { y: 0 }, { y: 110, duration: D, ease: "none" }, 0);
+tl.fromTo("#glow1", { x: 0, y: 0 }, { x: 140, y: 90, duration: D, ease: "sine.inOut" }, 0);
+tl.fromTo("#glow2", { x: 0 }, { x: -160, duration: D, ease: "sine.inOut" }, 0);
+document.querySelectorAll(".spark").forEach((el, i) => {
+  const t0 = (i * 5.3) % (D - 3);
+  for (let k = 0; k < 3; k++) {
+    tl.fromTo(el, { opacity: 0, y: 60 }, { opacity: 0.9, y: -80, duration: 1.1, ease: "sine.out", immediateRender: false }, t0 + k * 28);
+    tl.to(el, { opacity: 0, y: -170, duration: 1.1, ease: "sine.in" }, t0 + k * 28 + 1.1);
+  }
+});
+const shake = (sel, t, a) => (a || [16, -14, 10, -6, 3, 0]).forEach((x, i) => tl.to(sel, { x, duration: 0.04, ease: "none" }, t + i * 0.04));
+const blink = (id, t) => { tl.to(id, { scaleY: 0.1, svgOrigin: "200 238", duration: 0.07 }, t); tl.to(id, { scaleY: 1, svgOrigin: "200 238", duration: 0.09 }, t + 0.09); };
+
+// ---------- S1 hook: slam + camera push
+tl.fromTo("#badge1", { y: -60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.05);
+tl.fromTo("#t1", { scale: 2.1, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.out" }, 0);
+shake("#t1", 0.2, [22, -18, 12, -8, 4, 0]);
+tl.fromTo("#cam1", { scale: 1, transformOrigin: "50% 60%" }, { scale: 1.12, duration: P.u2 - 0.0, ease: "power1.inOut" }, 0);
+tl.fromTo("#clkhand", { rotation: 0, svgOrigin: "70 70" }, { rotation: 360, svgOrigin: "70 70", duration: P.u2 + 1.5, ease: "none" }, 0);
+tl.to(".ro1m-n", { opacity: 0, duration: 0.01 }, P.u2);
+tl.to(".ro1m-w", { opacity: 1, duration: 0.01 }, P.u2);
+tl.to("#ro1sweat", { opacity: 1, duration: 0.3 }, P.u2);
+tl.to(["#t1", "#badge1"], { opacity: 0, scale: 0.7, duration: 0.15 }, P.u2 - 0.02);
+tl.fromTo("#t1b", { opacity: 0, scale: 2.6, rotation: -6 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.25, ease: "power4.out" }, P.u2);
+shake("#t1b", P.u2 + 0.2, [24, -20, 14, -10, 6, 0]);
+tl.fromTo("#redvig", { opacity: 0 }, { opacity: 0.9, duration: 0.15, yoyo: true, repeat: 3, ease: "sine.inOut" }, P.u2);
+tl.fromTo("#dots", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, P.u2 + 0.4);
+["#d1", "#d2", "#d3"].forEach((d, i) => tl.fromTo(d, { scale: 0.4, svgOrigin: (70 + i * 60) + " 50" }, { scale: 1.2, svgOrigin: (70 + i * 60) + " 50", duration: 0.3, yoyo: true, repeat: 5, ease: "sine.inOut" }, P.u2 + 0.5 + i * 0.15));
+tl.to("#t1b", { x: 6, duration: 0.05, yoyo: true, repeat: 15 }, P.u2 + 0.7);
+blink("#ro1eyes", 1.2); blink("#hr1eyes", 2.4);
+
+// ---------- S2 pain
+tl.fromTo("#cloud", { scale: 0.4, opacity: 0, y: 60 }, { scale: 1, opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.8)" }, ST[1]);
+tl.fromTo(".w1", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, stagger: (P.u3e - P.u3 - 0.3) / 15 }, P.u3 + 0.1);
+tl.fromTo("#ro2", { y: 240, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, ST[1]);
+tl.to(".ro2m-n", { opacity: 0, duration: 0.01 }, P.u4);
+tl.to(".ro2m-o", { opacity: 1, duration: 0.01 }, P.u4);
+tl.to("#ro2sweat", { opacity: 1, duration: 0.3 }, P.u4);
+for (let k = 0; k < 6; k++) { tl.to(".ro2m-o", { opacity: 0, duration: 0.01 }, P.u4 + 0.3 + k * 0.5); tl.to(".ro2m-w", { opacity: 1, duration: 0.01 }, P.u4 + 0.3 + k * 0.5); tl.to(".ro2m-w", { opacity: 0, duration: 0.01 }, P.u4 + 0.55 + k * 0.5); tl.to(".ro2m-o", { opacity: 1, duration: 0.01 }, P.u4 + 0.55 + k * 0.5); }
+tl.fromTo("#umm", { scale: 0.3, opacity: 0, rotation: -10 }, { scale: 1, opacity: 1, rotation: 4, duration: 0.3, ease: "back.out(2.4)" }, P.u4 + 0.4);
+tl.fromTo("#umm2", { scale: 0.3, opacity: 0, rotation: 10 }, { scale: 1, opacity: 1, rotation: -5, duration: 0.3, ease: "back.out(2.4)" }, P.u4 + 1.4);
+tl.to(["#umm", "#umm2"], { x: 8, duration: 0.08, yoyo: true, repeat: 9 }, P.u4 + 1.0);
+tl.to(["#cloud", "#ro2", "#umm", "#umm2"], { opacity: 0, scale: 0.8, duration: 0.2 }, P.u5 - 0.05);
+tl.set("#vs", { opacity: 1 }, P.u5 - 0.05);
+tl.fromTo("#vsl", { x: -700 }, { x: 0, duration: 0.35, ease: "back.out(1.5)" }, P.u5 - 0.05);
+tl.fromTo("#vsr", { x: 700 }, { x: 0, duration: 0.35, ease: "back.out(1.5)" }, P.u6 - 0.05);
+tl.fromTo("#neq", { scale: 4, opacity: 0, rotation: -40 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.3, ease: "power4.out" }, P.u6 + 0.1);
+shake("#vs", P.u6 + 0.35, [20, -16, 12, -8, 4, 0]);
+blink("#ro2eyes", ST[1] + 1.4); blink("#ro2eyes", ST[1] + 3.6);
+
+// ---------- S3 promise
+tl.fromTo("#p3t", { scale: 2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, ST[2]);
+tl.fromTo("#rays3", { rotation: 0 }, { rotation: 60, duration: EN[2] - ST[2] + 0.4, ease: "none" }, ST[2]);
+R3.forEach((t, i) => { tl.fromTo("#pr" + (i + 1), { x: -1100, rotation: -6 }, { x: 0, rotation: 0, duration: 0.35, ease: "back.out(1.6)" }, t); shake("#pr" + (i + 1), t + 0.35, [10, -8, 5, -3, 0]); });
+tl.fromTo("#lock", { rotation: -14, svgOrigin: "45 60" }, { rotation: 14, svgOrigin: "45 60", duration: 0.35, yoyo: true, repeat: 7, ease: "sine.inOut" }, R3[2] + 0.3);
+
+// ---------- S4 demo phone
+tl.fromTo("#phone", { y: 900, rotation: 8, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.5, ease: "back.out(1.4)" }, ST[3]);
+tl.to("#phone", { y: -12, duration: 1.6, yoyo: true, repeat: 11, ease: "sine.inOut" }, ST[3] + 0.6);
+tl.fromTo("#rays4", { rotation: 0 }, { rotation: 70, duration: EN[3] - ST[3] + 0.4, ease: "none" }, ST[3]);
+tl.fromTo("#e1", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.4)" }, P.u11a);
+tl.fromTo("#e2", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.4)" }, P.u11b);
+tl.fromTo("#m1", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, P.u12);
+tl.fromTo("#m2", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, P.u13);
+GAPS.forEach(([a, g]) => {
+  tl.set("#say", { opacity: 1 }, a + 0.1);
+  tl.fromTo("#sayfill", { width: "0%" }, { width: "100%", duration: g - 0.15, ease: "none" }, a + 0.1);
+  tl.fromTo("#say", { scale: 0.9 }, { scale: 1.04, duration: 0.3, yoyo: true, repeat: Math.max(1, Math.floor(g / 0.3) - 1) }, a + 0.1);
+  tl.set("#say", { opacity: 0 }, a + g);
+});
+tl.fromTo("#tick", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(3)" }, P.u15);
+tl.to("#tick", { scale: 1.14, duration: 0.3, yoyo: true, repeat: 5, ease: "sine.inOut" }, P.u15 + 0.5);
+tl.fromTo("#flash", { opacity: 0.45 }, { opacity: 0, duration: 0.25, immediateRender: false }, P.u15);
+
+// ---------- S5 more
+tl.fromTo("#sq", { x: -900, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "back.out(1.5)" }, P.u17 - 0.1);
+tl.fromTo("#sa", { x: 900, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "back.out(1.5)" }, P.u18 - 0.1);
+tl.set("#sq", { opacity: 0 }, 0); tl.set("#sa", { opacity: 0 }, 0);
+tl.to("#g1", { x: -1100, duration: 0.3, ease: "power2.in" }, P.u19 - 0.05);
+tl.set("#g2", { opacity: 1 }, P.u19 - 0.05);
+tl.fromTo("#g2", { x: 900 }, { x: 0, duration: 0.35, ease: "back.out(1.4)" }, P.u19 - 0.05);
+["#qc1", "#qc2", "#qc3"].forEach((id, i) => { const t = [P.u20, P.u21, P.u22][i]; tl.fromTo(id, { scale: 0.4, opacity: 0, x: 200 }, { scale: 1, opacity: 1, x: 0, duration: 0.3, ease: "back.out(2.4)" }, t); tl.fromTo(id + " .ck", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.2); });
+tl.to("#g2", { x: -1100, duration: 0.3, ease: "power2.in" }, P.u23 - 0.05);
+tl.set("#g3", { opacity: 1 }, P.u23 - 0.05);
+["#rc1", "#rc2", "#rc3"].forEach((id, i) => { const t = [P.u23 - 0.05, P.u24 - 0.05, P.u26 - 0.05][i]; tl.fromTo(id, { x: 1100, rotation: 5 }, { x: 0, rotation: 0, duration: 0.3, ease: "back.out(1.5)" }, t); shake(id, t + 0.3, [10, -8, 5, -3, 0]); });
+tl.to("#rc2", { scale: 1.04, duration: 0.25, yoyo: true, repeat: 1 }, P.u25);
+
+// ---------- S6 warning
+tl.to("#warnbg", { opacity: 1, duration: 0.3 }, ST[5]);
+tl.to("#warnbg", { opacity: 0, duration: 0.4 }, EN[5] + 0.05);
+tl.fromTo("#redvig", { opacity: 0 }, { opacity: 0.8, duration: 0.3, yoyo: true, repeat: 7, ease: "sine.inOut" }, ST[5]);
+tl.fromTo("#tape1", { x: -300 }, { x: 0, duration: 0.4, ease: "power3.out" }, ST[5]);
+tl.fromTo("#s6 .warn", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.8)" }, ST[5]);
+shake("#s6 .warn", ST[5] + 0.35, [18, -14, 10, -6, 3, 0]);
+tl.fromTo("#tri", { scale: 0.5, svgOrigin: "60 60" }, { scale: 1.2, svgOrigin: "60 60", duration: 0.35, yoyo: true, repeat: 9, ease: "sine.inOut" }, ST[5] + 0.2);
+P.reg.forEach((t, i) => { tl.fromTo("#w" + (i + 1), { x: -900, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, t - 0.05); tl.fromTo("#w" + (i + 1) + " .x", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(3)" }, t + 0.15); shake("#w" + (i + 1), t + 0.3, [10, -8, 5, -3, 0]); });
+tl.fromTo("#stop", { opacity: 0, scale: 3, rotation: -20 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.25, ease: "power4.out" }, P.stop);
+tl.to("#stop", { opacity: 0, scale: 1.3, duration: 0.25 }, P.stop + 1.1);
+shake("#s6", P.stop + 0.25, [22, -18, 12, -8, 4, 0]);
+tl.fromTo("#idpill", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "back.out(1.6)" }, P.u30);
+
+// ---------- S7 offer
+tl.fromTo("#rays", { rotation: 0 }, { rotation: 60, duration: EN[6] - ST[6] + 0.4, ease: "none" }, ST[6]);
+tl.fromTo("#brand7", { y: -40, opacity: 0, scale: 1.4 }, { y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "power4.out" }, ST[6]);
+tl.fromTo("#cvC", { scale: 0.3, y: 500, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.5)" }, P.u31);
+tl.to("#cvC", { y: -10, duration: 1.2, yoyo: true, repeat: 7, ease: "sine.inOut" }, P.u31 + 0.6);
+tl.fromTo("#cvL", { x: -600, opacity: 0, rotation: -12 }, { x: 0, opacity: 1, rotation: -5, duration: 0.45, ease: "back.out(1.4)" }, P.u32);
+tl.fromTo("#cvR", { x: 600, opacity: 0, rotation: 12 }, { x: 0, opacity: 1, rotation: 5, duration: 0.45, ease: "back.out(1.4)" }, P.u32 + 0.15);
+tl.fromTo("#ribbon", { x: 1200 }, { x: 0, duration: 0.4, ease: "power3.out" }, P.u32 + 0.5);
+tl.fromTo("#coin", { scale: 4, opacity: 0, rotation: -180 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.4, ease: "power4.out" }, P.u33);
+shake("#s7", P.u33 + 0.35, [20, -16, 12, -8, 4, 0]);
+tl.fromTo("#flash", { opacity: 0.5 }, { opacity: 0, duration: 0.25, immediateRender: false }, P.u33);
+tl.fromTo("#once", { x: -80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3 }, P.u33 + 0.4);
+tl.fromTo("#three", { x: 80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3 }, P.u33 + 0.4);
+tl.to("#coin", { scale: 1.1, duration: 0.35, yoyo: true, repeat: 7, ease: "sine.inOut" }, P.u33 + 0.6);
+
+// ---------- S8 CTA
+tl.fromTo("#rays8", { rotation: 0 }, { rotation: 70, duration: D - ST[7], ease: "none" }, ST[7]);
+tl.fromTo("#brand8", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, ST[7]);
+tl.fromTo("#sub", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, ST[7] + 0.15);
+tl.fromTo("#price", { scale: 2.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, ST[7] + 0.3);
+shake("#s8", ST[7] + 0.55, [18, -14, 10, -6, 3, 0]);
+tl.to("#price", { scale: 1.04, duration: 0.4, yoyo: true, repeat: 9, ease: "sine.inOut" }, ST[7] + 1.0);
+tl.fromTo("#once8", { opacity: 0 }, { opacity: 1, duration: 0.3 }, ST[7] + 0.7);
+tl.fromTo("#arrow", { opacity: 0, y: -20 }, { opacity: 1, y: 30, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: Math.max(1, Math.floor((D - P.u35) / 0.9) - 1) }, P.u35 - 0.3);
+tl.fromTo("#dlbtn", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(2.2)" }, P.btn);
+tl.to("#dlbtn", { scale: 1.04, duration: 0.35, yoyo: true, repeat: 5, ease: "sine.inOut" }, P.btn + 0.55);
+tl.fromTo("#mail", { opacity: 0 }, { opacity: 1, duration: 0.4 }, P.btn + 0.5);
+// hand cursor taps the button on the word "Download"
+tl.fromTo("#hand", { x: 260, y: 360, opacity: 0, scale: 1 }, { x: 0, y: 0, opacity: 1, duration: Math.max(0.4, P.tap - P.btn - 0.9), ease: "power2.inOut" }, P.btn + 0.6);
+tl.to("#hand", { scale: 0.85, duration: 0.09, ease: "power1.in" }, P.tap - 0.04);
+tl.to("#dlbtn", { scale: 0.95, duration: 0.09 }, P.tap - 0.04);
+tl.to("#dlbtn", { scale: 1.08, duration: 0.2, ease: "back.out(3)" }, P.tap + 0.05);
+tl.to("#hand", { scale: 1, duration: 0.12 }, P.tap + 0.08);
+tl.fromTo("#ring", { scale: 1, opacity: 0.9 }, { scale: 1.3, opacity: 0, duration: 0.6, ease: "power2.out", immediateRender: false }, P.tap);
+tl.fromTo("#ring", { scale: 1, opacity: 0.9 }, { scale: 1.45, opacity: 0, duration: 0.7, ease: "power2.out", immediateRender: false }, P.tap + 0.6);
+tl.fromTo("#flash", { opacity: 0.35 }, { opacity: 0, duration: 0.2, immediateRender: false }, P.tap);
+tl.to("#hand", { x: 120, y: 120, opacity: 0, duration: 0.45, ease: "power2.in" }, P.tap + 0.5);
+
+// captions
+CAPS.forEach((words, ci) => {
+  const a = words[0].s, b = words[words.length - 1].e - 0.01;
+  tl.set("#cap" + ci, { opacity: 1 }, a); tl.set("#cap" + ci, { opacity: 0 }, b);
+  words.forEach((w, wi) => {
+    const id = "#w" + ci + "_" + wi;
+    tl.fromTo(id, { scale: 1, y: 0 }, { scale: 1.08, y: -3, duration: 0.1, ease: "back.out(2.5)" }, w.s);
+    tl.to(id, { scale: 1, y: 0, duration: 0.12 }, Math.min(w.s + 0.16, w.e));
+  });
+});
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>
