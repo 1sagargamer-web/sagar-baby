@@ -1,0 +1,35 @@
+{
+  "id": 1,
+  "section": "bachche",
+  "title_hi": "अपना नाम और परिचय",
+  "title_en": "My name is Chintu",
+  "scene": {
+    "bg": "classroom",
+    "chars": [
+      { "who": "chintu", "x": 105, "mood": "smile", "wave": true },
+      { "who": "priya", "x": 250, "mood": "smile", "flip": true }
+    ],
+    "bubbles": [
+      { "text": "Good morning, Teacher!", "x": 14, "y": 8, "w": 150, "tail": "left" },
+      { "text": "Good morning, Chintu!", "x": 176, "y": 8, "w": 150, "tail": "right" }
+    ]
+  },
+  "intro_hi": "आज स्कूल का पहला दिन है। चिंटू थोड़ा घबरा रहा है, पर टीचर के सामने सबसे पहले अपना नाम बताना बहुत आसान है। आज हम यही सीखेंगे।",
+  "sentences": [
+    { "en": "Good morning, Teacher.", "hi": "नमस्ते (सुप्रभात), टीचर।", "say": "गुड मॉर्निंग, टीचर।" },
+    { "en": "My name is Chintu.", "hi": "मेरा नाम चिंटू है।", "say": "माय नेम इज़ चिंटू।" },
+    { "en": "I am nine years old.", "hi": "मैं नौ साल का हूँ।", "say": "आई एम नाइन इयर्स ओल्ड।" },
+    { "en": "I study in class four.", "hi": "मैं चौथी कक्षा में पढ़ता हूँ।", "say": "आई स्टडी इन क्लास फोर।" },
+    { "en": "I live in Kanpur.", "hi": "मैं कानपुर में रहता हूँ।", "say": "आई लिव इन कानपुर।" },
+    { "en": "This is my friend, Aman.", "hi": "यह मेरा दोस्त अमन है।", "say": "दिस इज़ माय फ्रेंड, अमन।" },
+    { "en": "Nice to meet you.", "hi": "आपसे मिलकर अच्छा लगा।", "say": "नाइस टू मीट यू।" },
+    { "en": "What is your name?", "hi": "आपका नाम क्या है?", "say": "व्हाट इज़ योर नेम?" },
+    { "en": "Thank you, Teacher.", "hi": "धन्यवाद, टीचर।", "say": "थैंक यू, टीचर।" }
+  ],
+  "practice": [
+    "अपना नाम English में बोलिए: \"My name is ___.\"",
+    "अपनी उम्र और कक्षा बताइए: \"I am ___ years old. I study in class ___.\"",
+    "किसी दोस्त का परिचय कराइए: \"This is my friend, ___.\""
+  ],
+  "tip_hi": "लड़की हो तो भी यही वाक्य बोलें। \"I am\" में लड़का-लड़की का फ़र्क़ नहीं होता।"
+}
