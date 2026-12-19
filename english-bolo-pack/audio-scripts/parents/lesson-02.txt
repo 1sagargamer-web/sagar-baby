@@ -1,85 +1,85 @@
-पाठ 12। अंदर आना और बैठना।
+पाठ 2। रोज़ के 10 वाक्य।
 <break time="1s" />
 हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
 <break time="1.5s" />
 वाक्य 1।
 <break time="0.6s" />
-Good morning, Sir. May I come in?
+Wake up. It is morning.
 <break time="2.5s" />
-नमस्ते सर। क्या मैं अंदर आ सकता हूँ?
+उठो। सुबह हो गई।
 <break time="0.8s" />
-Good morning, Sir. May I come in?
+Wake up. It is morning.
 <break time="2.5s" />
 वाक्य 2।
 <break time="0.6s" />
-Yes, please have a seat.
+Brush your teeth.
 <break time="2.5s" />
-जी, बैठिए।
+दाँत साफ़ करो।
 <break time="0.8s" />
-Yes, please have a seat.
+Brush your teeth.
 <break time="2.5s" />
 वाक्य 3।
 <break time="0.6s" />
-Thank you, Sir.
+Take a bath.
 <break time="2.5s" />
-धन्यवाद, सर।
+नहा लो।
 <break time="0.8s" />
-Thank you, Sir.
+Take a bath.
 <break time="2.5s" />
 वाक्य 4।
 <break time="0.6s" />
-It is a pleasure to meet you.
+Wear your uniform.
 <break time="2.5s" />
-आपसे मिलकर ख़ुशी हुई।
+अपनी यूनिफ़ॉर्म पहनो।
 <break time="0.8s" />
-It is a pleasure to meet you.
+Wear your uniform.
 <break time="2.5s" />
 वाक्य 5।
 <break time="0.6s" />
-Thank you for calling me today.
+Have your breakfast.
 <break time="2.5s" />
-आज बुलाने के लिए धन्यवाद।
+नाश्ता कर लो।
 <break time="0.8s" />
-Thank you for calling me today.
+Have your breakfast.
 <break time="2.5s" />
 वाक्य 6।
 <break time="0.6s" />
-I reached ten minutes early.
+Take your lunch box.
 <break time="2.5s" />
-मैं दस मिनट पहले पहुँच गया।
+अपना टिफ़िन ले लो।
 <break time="0.8s" />
-I reached ten minutes early.
+Take your lunch box.
 <break time="2.5s" />
 वाक्य 7।
 <break time="0.6s" />
-Here is my resume, Sir.
+The bus is here. Let us go.
 <break time="2.5s" />
-यह मेरा बायोडाटा (रिज़्यूमे) है, सर।
+बस आ गई। चलो चलें।
 <break time="0.8s" />
-Here is my resume, Sir.
+The bus is here. Let us go.
 <break time="2.5s" />
 वाक्य 8।
 <break time="0.6s" />
-Sorry, I am a little nervous.
+Wash your hands before eating.
 <break time="2.5s" />
-माफ़ कीजिए, मैं थोड़ा घबराया हुआ हूँ।
+खाने से पहले हाथ धोओ।
 <break time="0.8s" />
-Sorry, I am a little nervous.
+Wash your hands before eating.
 <break time="2.5s" />
 वाक्य 9।
 <break time="0.6s" />
-Yes, I am ready.
+It is time to sleep.
 <break time="2.5s" />
-जी, मैं तैयार हूँ।
+सोने का समय हो गया।
 <break time="0.8s" />
-Yes, I am ready.
+It is time to sleep.
 <break time="2.5s" />
 वाक्य 10।
 <break time="0.6s" />
-Thank you, Sir. Have a nice day.
+Good night. Sleep well.
 <break time="2.5s" />
-धन्यवाद सर। आपका दिन शुभ हो।
+शुभ रात्रि। अच्छे से सोना।
 <break time="0.8s" />
-Thank you, Sir. Have a nice day.
+Good night. Sleep well.
 <break time="2.5s" />
 शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

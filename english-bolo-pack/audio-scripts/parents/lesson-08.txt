@@ -1,85 +1,85 @@
-पाठ 22। रोज़ के 10 वाक्य।
+पाठ 8। फ़ोन और यूट्यूब से सीखना।
 <break time="1s" />
 हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
 <break time="1.5s" />
 वाक्य 1।
 <break time="0.6s" />
-Wake up. It is morning.
+Let us watch a cartoon in English.
 <break time="2.5s" />
-उठो। सुबह हो गई।
+चलो अंग्रेज़ी में कार्टून देखें।
 <break time="0.8s" />
-Wake up. It is morning.
+Let us watch a cartoon in English.
 <break time="2.5s" />
 वाक्य 2।
 <break time="0.6s" />
-Brush your teeth.
+Turn on the subtitles.
 <break time="2.5s" />
-दाँत साफ़ करो।
+सबटाइटल चालू करो।
 <break time="0.8s" />
-Brush your teeth.
+Turn on the subtitles.
 <break time="2.5s" />
 वाक्य 3।
 <break time="0.6s" />
-Take a bath.
+Pause the video here.
 <break time="2.5s" />
-नहा लो।
+वीडियो यहाँ रोको।
 <break time="0.8s" />
-Take a bath.
+Pause the video here.
 <break time="2.5s" />
 वाक्य 4।
 <break time="0.6s" />
-Wear your uniform.
+What did he say?
 <break time="2.5s" />
-अपनी यूनिफ़ॉर्म पहनो।
+उसने क्या कहा?
 <break time="0.8s" />
-Wear your uniform.
+What did he say?
 <break time="2.5s" />
 वाक्य 5।
 <break time="0.6s" />
-Have your breakfast.
+Listen again.
 <break time="2.5s" />
-नाश्ता कर लो।
+फिर से सुनो।
 <break time="0.8s" />
-Have your breakfast.
+Listen again.
 <break time="2.5s" />
 वाक्य 6।
 <break time="0.6s" />
-Take your lunch box.
+Say it after me.
 <break time="2.5s" />
-अपना टिफ़िन ले लो।
+मेरे बाद बोलो।
 <break time="0.8s" />
-Take your lunch box.
+Say it after me.
 <break time="2.5s" />
 वाक्य 7।
 <break time="0.6s" />
-The bus is here. Let us go.
+Let us learn one song.
 <break time="2.5s" />
-बस आ गई। चलो चलें।
+चलो एक गाना सीखें।
 <break time="0.8s" />
-The bus is here. Let us go.
+Let us learn one song.
 <break time="2.5s" />
 वाक्य 8।
 <break time="0.6s" />
-Wash your hands before eating.
+Do not watch for too long.
 <break time="2.5s" />
-खाने से पहले हाथ धोओ।
+बहुत देर तक मत देखो।
 <break time="0.8s" />
-Wash your hands before eating.
+Do not watch for too long.
 <break time="2.5s" />
 वाक्य 9।
 <break time="0.6s" />
-It is time to sleep.
+Screen time is over.
 <break time="2.5s" />
-सोने का समय हो गया।
+स्क्रीन का समय ख़त्म।
 <break time="0.8s" />
-It is time to sleep.
+Screen time is over.
 <break time="2.5s" />
 वाक्य 10।
 <break time="0.6s" />
-Good night. Sleep well.
+Let us read a book now.
 <break time="2.5s" />
-शुभ रात्रि। अच्छे से सोना।
+अब चलो किताब पढ़ें।
 <break time="0.8s" />
-Good night. Sleep well.
+Let us read a book now.
 <break time="2.5s" />
 शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

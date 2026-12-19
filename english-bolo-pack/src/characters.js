@@ -12,7 +12,7 @@ const MOUTH = {
 
 function eyes(mood) {
   const brow = mood === 'worried'
-    ? '<path d="M-17,-174 L-6,-169 M17,-174 L6,-169" stroke="#3a2418" stroke-width="3" stroke-linecap="round"/>'
+    ? '<path d="M-17,-168 L-6,-173 M17,-168 L6,-173" stroke="#3a2418" stroke-width="3" stroke-linecap="round"/>'
     : '<path d="M-17,-171 L-6,-172 M17,-171 L6,-172" stroke="#3a2418" stroke-width="3" stroke-linecap="round"/>';
   return `<circle cx="-11" cy="-160" r="3.6" fill="#2b1a12"/><circle cx="11" cy="-160" r="3.6" fill="#2b1a12"/>${brow}`;
 }

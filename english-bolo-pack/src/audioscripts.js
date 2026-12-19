@@ -11,12 +11,14 @@ for (const f of fs.readdirSync(path.join(ROOT, 'content', 'lessons')).sort()) {
 }
 for (const l of lessons) if (l.s) l.sentences = l.s.map(([en, hi, say]) => ({ en, hi, say }));
 lessons.sort((a, b) => a.id - b.id);
+const cnt = {};
+for (const l of lessons) { cnt[l.section] = (cnt[l.section] || 0) + 1; l.no = cnt[l.section]; }
 const out = path.join(ROOT, 'audio-scripts');
-fs.mkdirSync(out, { recursive: true });
+fs.rmSync(out, { recursive: true, force: true });
 const BR = (s) => `<break time="${s}s" />`;
 for (const l of lessons) {
   const lines = [];
-  lines.push(`पाठ ${l.id}। ${l.title_hi}।`);
+  lines.push(`पाठ ${l.no}। ${l.title_hi}।`);
   lines.push(BR(1));
   lines.push('हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।');
   lines.push(BR(1.5));
@@ -31,6 +33,7 @@ for (const l of lessons) {
     lines.push(BR(2.5));
   });
   lines.push('शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।');
-  fs.writeFileSync(path.join(out, `lesson-${String(l.id).padStart(2, '0')}.txt`), lines.join('\n') + '\n');
+  fs.mkdirSync(path.join(out, l.section), { recursive: true });
+  fs.writeFileSync(path.join(out, l.section, `lesson-${String(l.no).padStart(2, '0')}.txt`), lines.join('\n') + '\n');
 }
 console.log('Wrote', lessons.length, 'audio scripts to', out);

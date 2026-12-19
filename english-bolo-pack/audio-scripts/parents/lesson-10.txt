@@ -1,85 +1,85 @@
-पाठ 28। फ़ोन और यूट्यूब से सीखना।
+पाठ 10। बच्चे का डर दूर करना।
 <break time="1s" />
 हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
 <break time="1.5s" />
 वाक्य 1।
 <break time="0.6s" />
-Let us watch a cartoon in English.
+Do not be shy.
 <break time="2.5s" />
-चलो अंग्रेज़ी में कार्टून देखें।
+शर्माओ मत।
 <break time="0.8s" />
-Let us watch a cartoon in English.
+Do not be shy.
 <break time="2.5s" />
 वाक्य 2।
 <break time="0.6s" />
-Turn on the subtitles.
+Everyone makes mistakes.
 <break time="2.5s" />
-सबटाइटल चालू करो।
+ग़लती सब करते हैं।
 <break time="0.8s" />
-Turn on the subtitles.
+Everyone makes mistakes.
 <break time="2.5s" />
 वाक्य 3।
 <break time="0.6s" />
-Pause the video here.
+It is okay if you are wrong.
 <break time="2.5s" />
-वीडियो यहाँ रोको।
+ग़लत होने पर भी कोई बात नहीं।
 <break time="0.8s" />
-Pause the video here.
+It is okay if you are wrong.
 <break time="2.5s" />
 वाक्य 4।
 <break time="0.6s" />
-What did he say?
+Speak in English, even a little.
 <break time="2.5s" />
-उसने क्या कहा?
+थोड़ा सा ही सही, अंग्रेज़ी में बोलो।
 <break time="0.8s" />
-What did he say?
+Speak in English, even a little.
 <break time="2.5s" />
 वाक्य 5।
 <break time="0.6s" />
-Listen again.
+Be brave.
 <break time="2.5s" />
-फिर से सुनो।
+हिम्मत रखो।
 <break time="0.8s" />
-Listen again.
+Be brave.
 <break time="2.5s" />
 वाक्य 6।
 <break time="0.6s" />
-Say it after me.
+You can do it.
 <break time="2.5s" />
-मेरे बाद बोलो।
+तुम यह कर सकते हो।
 <break time="0.8s" />
-Say it after me.
+You can do it.
 <break time="2.5s" />
 वाक्य 7।
 <break time="0.6s" />
-Let us learn one song.
+I am with you.
 <break time="2.5s" />
-चलो एक गाना सीखें।
+मैं तुम्हारे साथ हूँ।
 <break time="0.8s" />
-Let us learn one song.
+I am with you.
 <break time="2.5s" />
 वाक्य 8।
 <break time="0.6s" />
-Do not watch for too long.
+Take a deep breath and speak.
 <break time="2.5s" />
-बहुत देर तक मत देखो।
+गहरी साँस लो और बोलो।
 <break time="0.8s" />
-Do not watch for too long.
+Take a deep breath and speak.
 <break time="2.5s" />
 वाक्य 9।
 <break time="0.6s" />
-Screen time is over.
+Today you spoke very well.
 <break time="2.5s" />
-स्क्रीन का समय ख़त्म।
+आज तुमने बहुत अच्छा बोला।
 <break time="0.8s" />
-Screen time is over.
+Today you spoke very well.
 <break time="2.5s" />
 वाक्य 10।
 <break time="0.6s" />
-Let us read a book now.
+Tomorrow we will try again.
 <break time="2.5s" />
-अब चलो किताब पढ़ें।
+कल हम फिर कोशिश करेंगे।
 <break time="0.8s" />
-Let us read a book now.
+Tomorrow we will try again.
 <break time="2.5s" />
 शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

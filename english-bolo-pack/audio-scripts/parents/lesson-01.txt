@@ -1,85 +1,85 @@
-पाठ 27। कहानी सुनाना।
+पाठ 1। बच्चे का होमवर्क।
 <break time="1s" />
 हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
 <break time="1.5s" />
 वाक्य 1।
 <break time="0.6s" />
-Once upon a time, there was a king.
+Have you done your homework?
 <break time="2.5s" />
-एक बार की बात है, एक राजा था।
+क्या तुमने होमवर्क कर लिया?
 <break time="0.8s" />
-Once upon a time, there was a king.
+Have you done your homework?
 <break time="2.5s" />
 वाक्य 2।
 <break time="0.6s" />
-He lived in a big palace.
+Show me your notebook.
 <break time="2.5s" />
-वह एक बड़े महल में रहता था।
+मुझे अपनी कॉपी दिखाओ।
 <break time="0.8s" />
-He lived in a big palace.
+Show me your notebook.
 <break time="2.5s" />
 वाक्य 3।
 <break time="0.6s" />
-One day, a little bird came.
+Read this page aloud.
 <break time="2.5s" />
-एक दिन एक छोटी चिड़िया आई।
+यह पेज ज़ोर से पढ़ो।
 <break time="0.8s" />
-One day, a little bird came.
+Read this page aloud.
 <break time="2.5s" />
 वाक्य 4।
 <break time="0.6s" />
-The bird said, "Hello, king!"
+Write five lines about your day.
 <break time="2.5s" />
-चिड़िया ने कहा, "नमस्ते राजा!"
+अपने दिन के बारे में पाँच लाइन लिखो।
 <break time="0.8s" />
-The bird said, "Hello, king!"
+Write five lines about your day.
 <break time="2.5s" />
 वाक्य 5।
 <break time="0.6s" />
-The king was surprised.
+What is the answer?
 <break time="2.5s" />
-राजा हैरान हो गया।
+जवाब क्या है?
 <break time="0.8s" />
-The king was surprised.
+What is the answer?
 <break time="2.5s" />
 वाक्य 6।
 <break time="0.6s" />
-They became good friends.
+Good try. Try once more.
 <break time="2.5s" />
-वे अच्छे दोस्त बन गए।
+अच्छी कोशिश। एक बार और करो।
 <break time="0.8s" />
-They became good friends.
+Good try. Try once more.
 <break time="2.5s" />
 वाक्य 7।
 <break time="0.6s" />
-The bird sang a song every morning.
+Do not copy. Think yourself.
 <break time="2.5s" />
-चिड़िया रोज़ सुबह गाना गाती थी।
+नक़ल मत करो। ख़ुद सोचो।
 <break time="0.8s" />
-The bird sang a song every morning.
+Do not copy. Think yourself.
 <break time="2.5s" />
 वाक्य 8।
 <break time="0.6s" />
-The king was very happy.
+Finish your homework first, then play.
 <break time="2.5s" />
-राजा बहुत ख़ुश था।
+पहले होमवर्क ख़त्म करो, फिर खेलो।
 <break time="0.8s" />
-The king was very happy.
+Finish your homework first, then play.
 <break time="2.5s" />
 वाक्य 9।
 <break time="0.6s" />
-They lived happily ever after.
+Do you need any help?
 <break time="2.5s" />
-वे हमेशा ख़ुशी से रहे।
+क्या तुम्हें मदद चाहिए?
 <break time="0.8s" />
-They lived happily ever after.
+Do you need any help?
 <break time="2.5s" />
 वाक्य 10।
 <break time="0.6s" />
-The end. What did you like?
+Pack your bag for tomorrow.
 <break time="2.5s" />
-कहानी ख़त्म। तुम्हें क्या अच्छा लगा?
+कल के लिए अपना बैग लगा लो।
 <break time="0.8s" />
-The end. What did you like?
+Pack your bag for tomorrow.
 <break time="2.5s" />
 शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।

@@ -1,85 +1,85 @@
-पाठ 25। ग़लती पर प्यार से सुधारना।
+पाठ 7। कहानी सुनाना।
 <break time="1s" />
 हर वाक्य पहले English में, फिर हिंदी में। रुकिए और दोहराइए।
 <break time="1.5s" />
 वाक्य 1।
 <break time="0.6s" />
-It is okay. Try again.
+Once upon a time, there was a king.
 <break time="2.5s" />
-कोई बात नहीं। फिर से कोशिश करो।
+एक बार की बात है, एक राजा था।
 <break time="0.8s" />
-It is okay. Try again.
+Once upon a time, there was a king.
 <break time="2.5s" />
 वाक्य 2।
 <break time="0.6s" />
-Mistakes help us learn.
+He lived in a big palace.
 <break time="2.5s" />
-ग़लतियाँ हमें सिखाती हैं।
+वह एक बड़े महल में रहता था।
 <break time="0.8s" />
-Mistakes help us learn.
+He lived in a big palace.
 <break time="2.5s" />
 वाक्य 3।
 <break time="0.6s" />
-Do not be afraid.
+One day, a little bird came.
 <break time="2.5s" />
-डरो मत।
+एक दिन एक छोटी चिड़िया आई।
 <break time="0.8s" />
-Do not be afraid.
+One day, a little bird came.
 <break time="2.5s" />
 वाक्य 4।
 <break time="0.6s" />
-Say it once more.
+The bird said, "Hello, king!"
 <break time="2.5s" />
-एक बार और बोलो।
+चिड़िया ने कहा, "नमस्ते राजा!"
 <break time="0.8s" />
-Say it once more.
+The bird said, "Hello, king!"
 <break time="2.5s" />
 वाक्य 5।
 <break time="0.6s" />
-Almost correct!
+The king was surprised.
 <break time="2.5s" />
-लगभग सही!
+राजा हैरान हो गया।
 <break time="0.8s" />
-Almost correct!
+The king was surprised.
 <break time="2.5s" />
 वाक्य 6।
 <break time="0.6s" />
-Let us say it together.
+They became good friends.
 <break time="2.5s" />
-चलो साथ में बोलते हैं।
+वे अच्छे दोस्त बन गए।
 <break time="0.8s" />
-Let us say it together.
+They became good friends.
 <break time="2.5s" />
 वाक्य 7।
 <break time="0.6s" />
-Take your time.
+The bird sang a song every morning.
 <break time="2.5s" />
-अपना समय लो।
+चिड़िया रोज़ सुबह गाना गाती थी।
 <break time="0.8s" />
-Take your time.
+The bird sang a song every morning.
 <break time="2.5s" />
 वाक्य 8।
 <break time="0.6s" />
-No problem. We will learn it slowly.
+The king was very happy.
 <break time="2.5s" />
-कोई बात नहीं। हम धीरे-धीरे सीखेंगे।
+राजा बहुत ख़ुश था।
 <break time="0.8s" />
-No problem. We will learn it slowly.
+The king was very happy.
 <break time="2.5s" />
 वाक्य 9।
 <break time="0.6s" />
-Today you learned a new word.
+They lived happily ever after.
 <break time="2.5s" />
-आज तुमने एक नया शब्द सीखा।
+वे हमेशा ख़ुशी से रहे।
 <break time="0.8s" />
-Today you learned a new word.
+They lived happily ever after.
 <break time="2.5s" />
 वाक्य 10।
 <break time="0.6s" />
-I am here to help you.
+The end. What did you like?
 <break time="2.5s" />
-मैं तुम्हारी मदद के लिए यहाँ हूँ।
+कहानी ख़त्म। तुम्हें क्या अच्छा लगा?
 <break time="0.8s" />
-I am here to help you.
+The end. What did you like?
 <break time="2.5s" />
 शाबाश! आज का पाठ पूरा हुआ। कल फिर मिलते हैं।
