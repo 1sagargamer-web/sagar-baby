@@ -104,6 +104,20 @@ const L = {
     <div style="position:absolute;left:920px;top:420px;z-index:9;width:56px;height:56px;border-radius:50%;background:#f0c36a;color:#0b1630;font-weight:700;font-size:44px;line-height:52px;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.5)">+</div>
     <div class="card" style="left:700px;top:462px;width:252px;height:226px;transform:rotate(-3deg);z-index:2;border-color:#f0c36a"><img src="${P('kids')}" style="object-position:50% 25%"><div class="free">🎁 FREE</div>${cap('BACCHE BOOK', 'Class mein ab<br>haath uthao!')}</div>
     <div class="card" style="left:985px;top:462px;width:262px;height:226px;transform:rotate(3deg);z-index:2;border-color:#f0c36a"><img src="${P('parents')}" style="object-position:50% 38%"><div class="free">🎁 FREE</div>${cap('MAA-BAAP BOOK', 'Ghar par sikhao,<br>bina tuition')}</div>`,
+  7: `<div style="position:absolute;left:48px;top:36px;width:640px">
+      <span class="k" style="font-size:24px;padding:9px 20px">🔥 INTERVIEW SPECIAL</span>
+      <div class="h" style="font-size:62px;margin-top:16px;line-height:1.1">Interview ke<br><u>Sawal-Jawab</u></div>
+      <div class="h" style="font-size:96px;margin-top:0;line-height:1;color:#fff;letter-spacing:1px">READY<span style="color:#f0c36a">.</span></div>
+      <div style="margin-top:12px;font-size:25px;font-weight:700;line-height:1.35;color:#f0c36a">Hinglish mein · Ratna nahi, samajh ke bolo</div>
+      <div style="margin-top:18px;display:inline-flex;align-items:center;gap:14px;background:linear-gradient(90deg,#f0c36a,#ffd98a);color:#0b1630;border-radius:14px;padding:12px 20px;font-weight:700;font-size:26px;line-height:1.2"><span style="font-size:38px">🎁</span><span>SAATH MEIN 2 BOOKS<br><span style="font-size:30px">BILKUL FREE!</span></span></div>
+    </div>
+    <div style="position:absolute;left:48px;bottom:30px;display:flex;align-items:center;gap:20px">
+      <div style="width:176px;height:176px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe3a0,#f0c36a 60%,#d9a83f);color:#0b1630;text-align:center;box-shadow:0 0 0 6px rgba(240,195,106,.3),0 10px 30px rgba(0,0,0,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;border:4px solid #fff;transform:rotate(-6deg)"><div style="font-size:20px;font-weight:700;letter-spacing:3px">SIRF</div><div style="font-size:78px;font-weight:700;line-height:1">₹99</div><div style="font-size:15px;font-weight:700;letter-spacing:1px">EK BAAR KA</div></div>
+      <div style="font-size:25px;font-weight:700;line-height:1.5;color:#fff"><div><span style="font-size:27px">📚</span> <span style="color:#f0c36a">30 Paath</span> · Hindi + English</div><div><span style="font-size:27px">📲</span> Mobile par <span style="color:#f0c36a">turant</span> download</div><div><span style="font-size:27px">🎁</span> <span style="color:#f0c36a">3 Books</span> · ek hi price mein</div></div></div>
+    <div class="card" style="left:716px;top:26px;width:528px;height:410px;transform:rotate(-2deg);z-index:3;border:5px solid #f0c36a;box-shadow:0 0 0 6px rgba(240,195,106,.25),0 0 60px rgba(240,195,106,.55),0 18px 40px rgba(0,0,0,.5)"><img src="${P('interview')}" style="object-position:50% 35%">${cap('INTERVIEW BOOK', 'Har sawal ka jawab, ready')}</div>
+    <div style="position:absolute;left:920px;top:420px;z-index:9;width:56px;height:56px;border-radius:50%;background:#f0c36a;color:#0b1630;font-weight:700;font-size:44px;line-height:52px;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.5)">+</div>
+    <div class="card" style="left:700px;top:462px;width:252px;height:226px;transform:rotate(-3deg);z-index:2;border-color:#f0c36a"><img src="${P('kids')}" style="object-position:50% 25%"><div class="free">🎁 FREE</div>${cap('BACCHE BOOK', 'Class mein sabse<br>tez bano!')}</div>
+    <div class="card" style="left:985px;top:462px;width:262px;height:226px;transform:rotate(3deg);z-index:2;border-color:#f0c36a"><img src="${P('parents')}" style="object-position:50% 38%"><div class="free">🎁 FREE</div>${cap('MAA-BAAP BOOK', 'Bina tuition,<br>khud padhao')}</div>`,
 };
 
 (async () => {
