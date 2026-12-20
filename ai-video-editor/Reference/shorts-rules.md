@@ -8,3 +8,5 @@
 6. **Thumbnail = same style as the viral ones in the day's research** (look at the actual thumbnails of the top videos via https://i.ytimg.com/vi/<id>/hqdefault.jpg): huge 2-3 word Hindi hook, yellow/white text with thick black outline, high contrast, one big picture, number badge. Make our own art/text; never copy faces, logos or exact graphics.
 7. **Title, category, tags, upload time = what the top videos of that niche use** (check with the API: categoryId, title pattern, length, hour). Science: Education(27), "N हैरान कर देने वाले प्रयोग 😱", 17:30-18:00 IST. Psychology: 27, "5 ... Tricks 💀/🔥", 17:00 IST. Re-check each day.
 8. Improve a little every day: longer science Shorts (1:40-3:00, 6-8 experiments), richer art, new effects only real and accurate.
+
+9. **UPLOAD TIMES (Sagar's order, 20 Dec, FIXED forever):** video 1 (psychology) public at **11:05 IST** (05:35Z); video 2 (science) public at **18:20 IST** (12:50Z). Always these two times, never both in the evening. Schedule for the next free day (a video made after 11:05 IST goes to the next day's slots; each day has exactly one video per slot).

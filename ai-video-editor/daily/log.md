@@ -184,3 +184,4 @@ Psychology (cat 27 or 22/24): short 37-60 s, title "N ... Psychology Tricks 🧠
 Built day-2: science-d2 (6 new experiments: lava lamp, milk+soap, elephant toothpaste, invisible ink, capillary, dancing raisins) and psych-d2 (6 effects: bystander, Dunning-Kruger, halo, mere exposure, foot-in-the-door, anchoring), new SUBSCRIBE end card ("subscribe" art) + like/comment bait.
 - Day-2 uploaded: psych-d2 = PirWVpmRtsk (public 21 Dec 17:00 IST), science-d2 = hTlFcJlvwDM (public 21 Dec 18:00 IST). Both 81-83 s. Day-1 still scheduled for 20 Dec 17:00/18:00 IST.
 - Notes: do not use `pgrep -f` in a waiter whose own command line contains the pattern (it waits forever). Run renders in the foreground (background renders die when the shell exits).
+- 20 Dec: Sagar fixed upload times: 11:05 IST (psych) and 18:20 IST (science), every day. Rescheduled K9U4Msgnv1g 20 Dec 11:05, 8jwub-yeEEc 20 Dec 18:20, PirWVpmRtsk 21 Dec 11:05, hTlFcJlvwDM 21 Dec 18:20.
