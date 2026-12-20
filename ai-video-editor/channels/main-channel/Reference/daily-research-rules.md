@@ -17,7 +17,8 @@ Report **isi chat me**, roz subah **8:00 baje tak**. Sagar report nahi maangega;
 - Creator repeat: ek hafte tak naya creator pehle, **lekin** agar purane creator ka koi video uske average se bahut zyada (3x+) chala to wo bhi batao. Sirf average views wala video repeat mat karo.
 - Har video ka screenshot (search page se, wahi video + views dikhna chahiye). Jo screenshot me nahi dikha wo mat likho.
 
-## Final suggestion (zaroori)
-- Table ke neeche **"Final suggestion:"**: aaj ke data ke hisaab se kis TYPE ka video banao (Short ya Long), kyun (ek line: kitne guna views), aur ek hook line. 1-2 options max.
-- Goal: Sagar ke subscribers bahut fast badhane hain, isliye wahi type jo sach me chal raha hai.
+## Final suggestion (zaroori, lekin sirf trend)
+- Table ke neeche **"Final suggestion:"**: aaj kis TOPIC/TYPE ka content chal raha hai, data ke saath (kitne guna views), 1-2 options.
+- Sagar khud tay karta hai ki kya banana hai, react kaise karna hai, Short ya Long. Claude **order/faisla nahi deta** ("ye banao", Short/Long tay karna, react kaise karo): sirf batata hai kya chal raha hai.
+- Sagar jitna bole sirf utna karo, apne se kuch add mat karo.
 - Faltu kuch nahi: lambi explanation, guess, warnings nahi. Subs/avg pata na ho to "pata nahi", kabhi ghadna nahi.
