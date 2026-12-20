@@ -241,3 +241,11 @@ EP63 `Export/loop-bubbles-v1.mp4` (thumb loop-bubbles.jpg, meta m-bubbles.json) 
 Thumb path: channels/uth-ja-sagar/assets/brand/thumbs/. Next free slot after: 24 Dec 11:00 IST (2026-12-24T05:30:00Z).
 
 ## 20 Dec 08:20Z: EP62 slide Am-Bn4exAM4 (23 Dec 11:00 IST), EP63 bubbles j1b8f52m7Ec (23 Dec 18:00 IST) UPLOADED. NEXT FREE SLOT: 24 Dec 11:00 IST (2026-12-24T05:30:00Z).
+
+## 20 Dec NEW RULE (Sagar, strict): MAKE THE SAME TYPE AS THE TOP COMPETITORS, NOT RANDOM IDEAS
+Research is useless if we then build something different. Every day:
+1. Take the TOP videos of the TOP creators from the newest research/channels-*.json (last 20 days, highest avg views). Pick the 2 best-performing FORMATS (the mechanism seen in their best videos: e.g. 3D cube rolls and fits, tables/objects glide in, spin and hop into place, dice rise into colour, iPhone/domino stacks in an endless spiral, 'dark square smaller or deeper', 'star becomes saw', infinite bubble/square layers, wheel climbs stairs).
+2. Build THOSE formats (same mechanism, same length 7-20 s, same kind of title hook), with our own look (never copy titles, pictures, clips). No own random inventions. If we already built a format, build the next-best top format, or a better version of it. Repeat formats that the top creators repeat (they post the same mechanism with new colours/objects).
+3. The daily report must say per video: 'copied format from <creator name, youtube link>' so Sagar can verify.
+4. 3D formats are allowed and wanted: use isometric / pseudo-3D drawing with numpy+cv2 (see loop_tunnel.py), shading + shadows, objects that glide, spin, drop, bounce and fit.
+Already built from top formats: saw, tunnel (smaller/deeper), tusi, domino spiral, squares zoom, bubbles zoom (Loop Cab), tiles glide/fit (Grid Loops). NEXT (top formats not built yet): cube roll and fit (Purr Physics), objects stacking in endless spiral (SimOrbit 3D / Xreder: iPhone-like blocks), dice rise into colour (Loop Pop), wheel climbs stairs (Sine Garden), shapes that grow too big then reset (PokeTest3D), 3D table/block glide-hop-fit (Grid Loops, make it 3D isometric with shadows).
