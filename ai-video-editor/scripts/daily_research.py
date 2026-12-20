@@ -53,7 +53,7 @@ def chan(c):
     subs=None
     for x in walk(d,'metadataRows'): pass
     h=json.dumps(d)
-    m=re.search(r'([\d.,]+\s*(?:K|M|lakh|crore)?)\s*subscribers',h)
+    m=re.search(r'(?<![\d.,])([\d]+(?:[.,]\d+)?\s?(?:K|M|B|lakh|crore)?)\s*subscribers',h)
     if m: subs=m.group(1)
     vs=[v for v in vs if v][:12]
     return c,dict(subs=subs,avg=int(sum(vs)/len(vs)) if vs else None,n=len(vs))
@@ -66,5 +66,6 @@ for v in vids.values():
     if v['views'] and v['age'] is not None and v['age']<=20 and i.get('avg'):
         v.update(subs=i['subs'],avg=i['avg'],ratio=v['views']/max(i['avg'],1)); rows.append(v)
 rows.sort(key=lambda r:-r['ratio'])
-json.dump(rows,open('r/rows.json','w'))
+import os
+json.dump(rows,open(os.environ.get('OUT','/tmp/rows.json'),'w'))
 for r in rows[:40]: print(f"{r['ratio']:.1f}x | {r['title'][:55]} | {r['channel']} | subs {r['subs']} | {r['views']} | avg {r['avg']} | {r['agetxt']} | {r['dur']} | {r['id']}")
