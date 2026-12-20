@@ -59,7 +59,7 @@ def main():
             up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
             pl = api(tok, f"playlistItems?part=contentDetails&maxResults=30&playlistId={up}")
             vids = [x["contentDetails"]["videoId"] for x in pl.get("items", [])
-                    if datetime.fromisoformat(x["contentDetails"]["videoPublishedAt"].replace("Z", "+00:00")) >= since]
+                    if datetime.fromisoformat(x["contentDetails"].get("videoPublishedAt", "1970-01-01T00:00:00Z").replace("Z", "+00:00")) >= since]
             rows = []
             if vids:
                 vd = api(tok, "videos?part=snippet,statistics,contentDetails&id=" + ",".join(vids[:50]))
