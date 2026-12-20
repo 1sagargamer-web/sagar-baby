@@ -160,6 +160,11 @@ const T3 = { css: `body{background:radial-gradient(circle at 50% 22%,#2f56a8 0,#
  <div class="cd"><div class="l">BOOK MEIN YE JAWAB HAI</div><div class="e">I am a fast learner.</div><div class="hi">मैं जल्दी सीखता हूँ।</div>
   <div class="bl">I will give my best every day.</div><div class="bl">I am honest and I follow rules.</div>
   <div class="abs" style="left:50%;top:66%;transform:translate(-50%,-50%);background:#0a1224;color:#f0c36a;font-weight:700;font-size:32px;padding:14px 28px;border-radius:99px;border:2px solid #f0c36a;white-space:nowrap">🔒 Aise 99+ jawab aur andar</div></div>
+ <div class="abs" style="left:300px;top:340px;width:480px;text-align:center;font-family:PF;font-weight:700;font-size:360px;line-height:1;color:#f0c36a;opacity:.18;z-index:1">?</div>
+ <div class="abs" style="left:320px;top:385px;width:440px;height:270px;border-radius:50%;background:radial-gradient(circle,rgba(240,195,106,.28),rgba(240,195,106,0) 70%);z-index:1"></div>
+ <div class="abs" style="left:300px;top:385px;width:480px;text-align:center;font-weight:700;font-size:22px;letter-spacing:4px;color:#f0c36a;z-index:3">✦ AISE HI MUSHKIL SAWAL ✦</div>
+ ${[['What is your expected salary?', 428, -1, 0], ['Tell me about yourself.', 506, 1, 0], ['Why do you want this job?', 584, -1, 0]].map(a => `<div class="abs" style="left:${312 + a[3]}px;top:${a[1]}px;width:470px;transform:rotate(${a[2]}deg);z-index:3;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.12);border:2px solid rgba(240,195,106,.8);border-radius:18px;padding:11px 14px;white-space:nowrap;box-shadow:0 10px 26px rgba(0,0,0,.4);backdrop-filter:blur(4px)"><span style="width:34px;height:34px;border-radius:50%;background:#f0c36a;color:#0a1224;font-weight:700;font-size:24px;text-align:center;line-height:34px;flex:none">?</span><span style="font-weight:700;font-size:25px;color:#fff;line-height:1.15">${a[0]}</span></div>`).join('')}
+ <div class="abs" style="left:292px;top:690px;width:500px;text-align:center;font-weight:700;font-size:26px;color:#cdd9ff;z-index:3;display:none">Sab ke jawab andar</div>
  ${burst(955, 690, 95)}
  ${band(1130, '#080f22')}${foot3(1150)}` };
 
