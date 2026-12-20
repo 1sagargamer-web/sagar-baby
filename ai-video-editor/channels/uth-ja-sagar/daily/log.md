@@ -227,3 +227,4 @@ Research loops (research/2026-12-19-loops.json): short 7-20 s loops win. New sea
 - 19 Dec: EP48-51 sims unscheduled (private). EP56 spiral (9nUs1wbDWpQ) 20 Dec 11:00 IST, EP57 hexagons (2CgS7itavk4) 20 Dec 18:00 IST. EP58 saw + EP59 moire pending upload after quota reset (08:00Z) to 21 Dec 11:00/18:00 IST.
 - 19 Dec 03Z: built loop-domino + loop-squares; EP58-EP61 uploads PENDING until 08:10Z (see runbook). Run 2 should only upload these, not build new ones.
 - 19 Dec 08:20Z: uploaded EP58-EP61 (scheduled 21-22 Dec), thumbnails ok.
+- 20 Dec: uploaded EP62-63 (23 Dec).
