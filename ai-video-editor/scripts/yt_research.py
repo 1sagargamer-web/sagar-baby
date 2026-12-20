@@ -62,8 +62,8 @@ def fetch_videos(ids):
 
 
 def rec(v):
-    s, st = v["snippet"], v["statistics"]
-    secs = dur(v["contentDetails"]["duration"])
+    s, st = v["snippet"], v.get("statistics", {})
+    secs = dur(v.get("contentDetails", {}).get("duration") or "PT0S")
     return dict(id=v["id"], title=re.split(r"\s*#", s["title"])[0].strip() or s["title"], cid=s["channelId"], ch=s["channelTitle"].replace("|", "/"), cat=s.get("categoryId"),
                 pub=s["publishedAt"], views=int(st.get("viewCount", 0)), secs=secs, short=secs <= SHORT_MAX)
 
