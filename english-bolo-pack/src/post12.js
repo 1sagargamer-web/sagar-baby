@@ -102,7 +102,7 @@ const note = (en, hi, l, t, rot, col) => `<div class="abs" style="left:${l}px;to
 const th = (t, l, tp, w, rot = 0) => `<div class="abs" style="left:${l}px;top:${tp}px;width:${w}px;transform:rotate(${rot}deg);background:#fff;color:#2b1b4a;border-radius:40px;padding:16px 20px;font-family:'Baloo 2',PP;font-weight:700;font-size:36px;line-height:1.15;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.4)">${t}</div>`;
 const bubC = (t, l, tp, w, bg, col, extra = '') => `<div class="abs" style="left:${l}px;top:${tp}px;width:${w}px;background:${bg};color:${col};border-radius:26px;padding:20px 26px;font-weight:700;font-size:40px;line-height:1.2;box-shadow:0 8px 20px rgba(0,0,0,.3);${extra}">${t}</div>`;
 
-const burst = (cx, cy, r, rot = -8, big = '250+', l1 = 'SENTENCES', l2 = '3 books mein') => {
+const burst = (cx, cy, r, rot = -8, big = '250+', l1 = 'SAWAL-JAWAB', l2 = '3 books mein') => {
   const n = 16, pts = []; for (let i = 0; i < n * 2; i++) { const a = Math.PI * i / n, rr = i % 2 ? r * 0.84 : r; pts.push((r + rr * Math.cos(a)).toFixed(1) + ',' + (r + rr * Math.sin(a)).toFixed(1)); }
   return `<div class="abs" style="left:${cx - r}px;top:${cy - r}px;width:${2 * r}px;height:${2 * r}px;transform:rotate(${rot}deg);z-index:30;filter:drop-shadow(0 8px 14px rgba(0,0,0,.45))"><svg width="${2 * r}" height="${2 * r}"><polygon points="${pts.join(' ')}" fill="#e11d2e" stroke="#fff" stroke-width="5"/></svg><div class="abs" style="left:0;top:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-weight:700;line-height:1"><span style="font-size:${r * 0.56}px">${big}</span><span style="font-size:${r * 0.16}px;letter-spacing:0;margin-top:2px">${l1}</span><span style="font-size:${r * 0.17}px;color:#ffe58a;margin-top:3px">${l2}</span></div></div>`;
 };
@@ -111,7 +111,7 @@ const foot3 = (y, { txt = '#fff', hi = '#ffd23f', pillBg = '#ffd23f', pillTx = '
   <div class="rib" style="left:116px;top:${y + 125}px;font-size:18px;padding:2px 10px">2 FREE</div>
   <div class="abs" style="left:262px;top:${y - 12}px;width:780px;display:flex;align-items:baseline;gap:16px;color:${txt}">
     <span style="font-weight:700;font-size:72px;line-height:1;color:${hi}">250+</span>
-    <span style="font-weight:700;font-size:30px;letter-spacing:3px">ENGLISH SENTENCES</span></div>
+    <span style="font-weight:700;font-size:30px;letter-spacing:2px;white-space:nowrap">QUESTIONS &amp; ANSWERS</span></div>
   <div class="abs" style="left:262px;top:${y + 66}px;width:790px;white-space:nowrap">${chip('Interview ke 10 lessons', hi)}${chip('Hindi matlab', hi)}</div>
   <div class="pill" style="left:262px;top:${y + 110}px;width:780px;height:64px;font-size:36px;background:${pillBg};color:${pillTx}">Sirf ₹99 · Link neeche 👇</div>`;
 const band = (y, c) => `<div class="abs" style="left:0;top:${y}px;width:1080px;height:${1350 - y}px;background:${c}"></div>`;
@@ -123,7 +123,7 @@ T1.css = `body{background:radial-gradient(circle at 50% 40%,#1b3f8f 0,#0b1f4a 60
  .h{position:absolute;left:54px;top:40px;font-family:PF;font-weight:700;font-size:84px;line-height:1.04}.h span{color:#ffd23f}
  .ph{position:absolute;left:300px;top:300px;width:470px;height:800px;border-radius:50px;border:10px solid #fff;overflow:hidden;transform:rotate(3deg);box-shadow:0 30px 70px rgba(0,0,0,.6);background:#fff}.ph img{width:100%;height:100%;display:block}`;
 T1.body = `<div class="h">Interview mein <span>English nahi aati?</span> 👀</div>
- <div class="abs" style="left:54px;top:225px;font-weight:600;font-size:38px;color:#cfe0ff">Andar kya hai? Kit mein <b style="color:#ffd23f">250+ lines</b> 👇</div>
+ <div class="abs" style="left:54px;top:225px;font-weight:600;font-size:38px;color:#cfe0ff">Andar kya hai? Kit mein <b style="color:#ffd23f">250+ sawal-jawab</b> 👇</div>
  <div class="ph"><img src="file://${O}/png-interview-pdf/p05.png"></div>
  ${lab('English line', 40, 470)}${lab('Hindi matlab', 40, 610)}${lab('Bolne ka tareeka', 40, 750)}
  ${burst(905, 470, 130)}
@@ -204,14 +204,14 @@ const T6 = { css: `body{background:linear-gradient(#075e54 0,#075e54 170px,#e9df
  ${tg('SOLUTION', '#0a8f4d', 54, 640)}
  ${bubC('I am a fresher, but I am a quick learner. ✓✓', 150, 700, 876, '#d9fdd3', '#111', 'font-size:44px;border:4px solid #0a8f4d')}
  <div class="abs" style="left:150px;top:890px;font-family:ND;font-size:28px;color:#444">मैं फ्रेशर हूँ, पर जल्दी सीखता हूँ।</div>
- ${bubC('Ye to sirf 1 sawal tha! 😄<br>Kit mein aise <b style="color:#e11d2e">250+ sentences</b> hain 💪', 54, 950, 960, '#fff', '#111', 'font-size:36px;border:3px solid #e11d2e')}
+ ${bubC('Ye to sirf 1 sawal tha! 😄<br>Kit mein aise <b style="color:#e11d2e">250+ sawal-jawab</b> hain 💪', 54, 950, 960, '#fff', '#111', 'font-size:36px;border:3px solid #e11d2e')}
  ${band(1130, '#075e54')}${foot3(1160, { pillBg: '#ffd23f' })}` };
 
 // 7: W-mix meme
 const T7 = { css: `body{background:#ffd23f}`,
  body: `${pn(30, '#e5484d', `<svg class="abs" width="1000" height="520" viewBox="0 0 1000 520">${ch('rohan', 'worried', 500, 600, 2.4)}${drop(330, 300, 1.8)}${drop(690, 320, 1.5)}</svg>${cap('Interview se pehle 😰')}`).replace('height:520px', 'height:470px')}
  ${pn(530, '#2fbf71', `<svg class="abs" width="1000" height="520" viewBox="0 0 1000 520">${ch('rohan', 'proud', 300, 600, 2.4)}${shades(300, 600, 2.4)}</svg>${cap('Ek line yaad hai 😎')}<div class="bub r" style="left:480px;top:190px;width:480px;font-size:42px;border-width:4px">I am a fresher, but I am a quick learner.</div>`).replace('height:520px', 'height:470px')}
- <div class="abs" style="left:40px;top:1010px;width:1000px;background:#111;color:#ffd23f;border-radius:18px;padding:14px 20px;text-align:center;font-weight:700;font-size:40px;line-height:1.15">Ye to sirf 1 line thi! Kit mein aisi <span style="color:#fff;background:#e11d2e;padding:0 10px;border-radius:8px">250+</span> hain 👇</div>
+ <div class="abs" style="left:40px;top:1010px;width:1000px;background:#111;color:#ffd23f;border-radius:18px;padding:14px 20px;text-align:center;font-weight:700;font-size:40px;line-height:1.15">Ye to sirf 1 line thi! Kit mein aise <span style="color:#fff;background:#e11d2e;padding:0 10px;border-radius:8px">250+</span> hain 👇</div>
  ${band(1110, '#111')}${foot3(1150)}` };
 
 // 8: poster
@@ -220,7 +220,7 @@ const T8 = { css: Y.css, body: `<div class="cone"></div>${L_(`<ellipse cx="540" 
  <div class="t" style="top:90px">INTERVIEW</div>
  <div class="tl" style="top:960px;color:#ffd23f">AUR EK LINE JO SAB BADAL DE 🎬</div>
  <div class="abs" style="left:40px;top:1010px;width:1000px;text-align:center;font-family:PF;font-weight:700;font-size:44px;line-height:1.2;color:#fff">"I am a fresher, but I am a quick learner."</div>
- <div class="abs" style="left:40px;top:1090px;width:1000px;text-align:center;font-weight:700;font-size:29px;letter-spacing:2px;color:#fff;border-top:2px solid #f0c36a;border-bottom:2px solid #f0c36a;padding:8px 0"><span style="color:#f0c36a">250+ SENTENCES</span> · 10 INTERVIEW LESSONS · 2 BOOKS FREE</div>
+ <div class="abs" style="left:40px;top:1090px;width:1000px;text-align:center;font-weight:700;font-size:29px;letter-spacing:2px;color:#fff;border-top:2px solid #f0c36a;border-bottom:2px solid #f0c36a;padding:8px 0"><span style="color:#f0c36a">250+ SAWAL-JAWAB</span> · 10 INTERVIEW LESSONS · 2 BOOKS FREE</div>
  ${band(1190, '#14141f')}
  ${covers(54, 1198, 0.5)}<div class="abs" style="left:230px;top:1205px;width:800px;font-weight:700;font-size:34px;color:#fff;line-height:1.15">Confident English Kit · Interview Edition</div>
  <div class="pill" style="left:230px;top:1258px;width:800px;height:70px;font-size:36px">Sirf ₹99 · Link neeche 👇</div>` };
@@ -237,12 +237,12 @@ const T9 = { css: AC.css, body: `<div class="h">Interview ki <span style="color:
  ${band(1160, '#3b2412')}${foot3(1172)}` };
 
 // 10: offer poster
-const T10 = { css: AD.css, body: `<div class="h" style="font-size:68px;white-space:nowrap">Interview ki <span style="color:#fff">poori tayari</span></div><div class="sub" style="top:150px">250+ sentences · Hindi matlab · Bolne ka tareeka</div>
+const T10 = { css: AD.css, body: `<div class="h" style="font-size:68px;white-space:nowrap">Interview ki <span style="color:#fff">poori tayari</span></div><div class="sub" style="top:150px">250+ sawal-jawab · Hindi matlab · Bolne ka tareeka</div>
  <div class="cvr" style="left:560px;top:300px;width:300px;height:533px;transform:rotate(12deg);z-index:1"><img src="${cv('parents')}"></div>
  <div class="cvr" style="left:430px;top:320px;width:300px;height:533px;transform:rotate(6deg);z-index:2"><img src="${cv('bachche')}"></div>
  <div class="cvr" style="left:210px;top:270px;width:420px;height:747px;transform:rotate(-4deg);z-index:3"><img src="${cv('interview')}"></div>
  <div class="rib" style="left:700px;top:420px;font-size:34px;z-index:10;transform:rotate(12deg)">FREE</div>
- <div class="ck" style="top:1050px;font-size:31px;color:#9fe6b8;width:990px;white-space:nowrap">✔ 250+ sentences ✔ 30 lessons ✔ 2 Books FREE</div>
+ <div class="ck" style="top:1050px;font-size:31px;color:#9fe6b8;width:990px;white-space:nowrap">✔ 250+ sawal-jawab ✔ 30 lessons ✔ 2 Books FREE</div>
  <div class="coin"><s>SIRF</s><big>₹99</big><small>ek baar ka</small></div>
  <div class="pill" style="left:54px;top:1160px;width:972px;height:130px;font-size:56px">Link neeche 👇 Abhi dekho</div>` };
 
