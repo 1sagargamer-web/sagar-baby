@@ -177,3 +177,10 @@ yt_research.py rewritten (collect/report, channel average views, 7-day creator r
 
 ## 20 Dec - Sagar: start making 2 faceless Shorts DAILY (science experiments + psychology), publish public, copy proven format (not content)
 Built scripts/short_art.py + make_short.py + short_tts.py (Chatterbox, synthetic ref voices voices/bhagwan-options). Day 1: science-d1 (68 s, YouTube 8jwub-yeEEc, public 20 Dec 18:00 IST) and psych-d1 (74 s, see upload, public 20 Dec 17:00 IST). Daily production trigger trig_01SotCJUTzwoyH5xDixCqdJ6 at 09:03 IST. Notes: Reference/science-psych-style.md. Ideas to improve: longer science Shorts (1:40-3:00 like Vortex/Science Lab), more experiments per video, richer art.
+
+## 20 Dec (production run) - day-2 research of top Shorts (API, last 15 days)
+Science (Hindi, category 27): top = "विज्ञान के N हैरान कर देने वाले ... प्रयोग/ट्रिक्स 😱🔥 | Amazing Science Experiments", length 1:47-3:00, views 20-60 lakh, upload 12:00-12:30 UTC (17:30-18:00 IST). Thumbnails: collage of 5-6 experiments, big number + "हैरान कर देने वाले प्रयोग" yellow/white on deep blue, shocked kid, tagline "जादू नहीं ये है विज्ञान!".
+Psychology (cat 27 or 22/24): short 37-60 s, title "N ... Psychology Tricks 🧠🔥 #shorts", uploads 12:30 UTC; thumbnail = one big bold word/phrase.
+Built day-2: science-d2 (6 new experiments: lava lamp, milk+soap, elephant toothpaste, invisible ink, capillary, dancing raisins) and psych-d2 (6 effects: bystander, Dunning-Kruger, halo, mere exposure, foot-in-the-door, anchoring), new SUBSCRIBE end card ("subscribe" art) + like/comment bait.
+- Day-2 uploaded: psych-d2 = PirWVpmRtsk (public 21 Dec 17:00 IST), science-d2 = hTlFcJlvwDM (public 21 Dec 18:00 IST). Both 81-83 s. Day-1 still scheduled for 20 Dec 17:00/18:00 IST.
+- Notes: do not use `pgrep -f` in a waiter whose own command line contains the pattern (it waits forever). Run renders in the foreground (background renders die when the shell exits).

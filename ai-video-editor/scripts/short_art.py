@@ -163,3 +163,176 @@ ART["follow"] = ("""
 <rect x="190" y="560" width="320" height="84" rx="42" fill="#fff"/><text x="350" y="618" text-anchor="middle" font-size="44" font-weight="800" fill="#d90429">FOLLOW</text>""",
 """
 tl.fromTo(q('.c'),{scale:0,transformOrigin:'350px 320px'},{scale:1,duration:.6,ease:'back.out(2)'},T);tl.to(q('.ar'),{y:16,duration:.5,yoyo:true,repeat:9,ease:'sine.inOut'},T+.7);""")
+
+
+# ================================================================ DAY 2 ART (21 Dec) ================================================
+# ---------------------------------------------------------------- science: lava lamp (oil + water + fizz tablet)
+ART["lava"] = ("""
+<defs><clipPath id="jc"><rect x="200" y="120" width="300" height="470" rx="40"/></clipPath></defs>
+<g clip-path="url(#jc)"><rect x="200" y="120" width="300" height="470" fill="#3d8bff"/><rect x="200" y="120" width="300" height="190" fill="#ffd34d"/>
+<g class="bl"></g></g>
+<rect x="200" y="120" width="300" height="470" rx="40" fill="none" stroke="#fff" stroke-width="12"/>
+<text x="350" y="200" text-anchor="middle" font-size="40" font-weight="800" fill="#7a4a00">तेल</text><text x="350" y="660" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">तेल + पानी + फिज़ टैबलेट</text>""",
+"""
+const g=q('.bl');const ns='http://www.w3.org/2000/svg';
+for(let i=0;i<9;i++){const c=document.createElementNS(ns,'ellipse');const r=26+rng()*22;c.setAttribute('rx',r);c.setAttribute('ry',r*1.25);c.setAttribute('cx',250+rng()*200);c.setAttribute('cy',560);c.setAttribute('fill',i%2?'#ff5b3b':'#ff9f1c');g.appendChild(c);
+const up=-(230+rng()*80);tl.fromTo(c,{y:0,opacity:0},{y:up,opacity:1,duration:2.2+rng(),ease:'sine.inOut',repeat:Math.ceil(D/3.2),yoyo:true},T+.5+i*.45);}
+""")
+
+# ---------------------------------------------------------------- science: milk + colours + soap
+ART["milk"] = ("""
+<circle cx="350" cy="330" r="270" fill="#fff" stroke="#ccd" stroke-width="12"/><circle cx="350" cy="330" r="240" fill="#fdfdf6"/>
+<g class="dots"></g><text x="350" y="680" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">दूध + रंग + साबुन की एक बूँद</text>""",
+"""
+const g=q('.dots');const ns='http://www.w3.org/2000/svg';const cols=['#ff3b5c','#2f7bff','#2ecc71','#ffc107'];
+const pos=[[290,270],[410,270],[290,390],[410,390]];
+pos.forEach(([x,y],i)=>{const c=document.createElementNS(ns,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',26);c.setAttribute('fill',cols[i]);g.appendChild(c);
+tl.fromTo(c,{scale:0,transformOrigin:x+'px '+y+'px'},{scale:1,duration:.4,ease:'back.out(3)'},T+.3+i*.2);
+const dx=(x-350)*1.7,dy=(y-330)*1.7;
+tl.to(c,{x:dx,y:dy,attr:{r:62},duration:2.2,ease:'power2.out'},T+2.0);
+for(let k=0;k<4;k++){const s=document.createElementNS(ns,'circle');s.setAttribute('cx',x);s.setAttribute('cy',y);s.setAttribute('r',10+rng()*14);s.setAttribute('fill',cols[i]);s.setAttribute('opacity','.0');g.appendChild(s);
+tl.fromTo(s,{x:0,y:0,opacity:0},{x:(rng()-.5)*220+dx*.9,y:(rng()-.5)*220+dy*.9,opacity:.8,duration:2.4,ease:'power2.out'},T+2.0+k*.15);}});
+const dr=document.createElementNS(ns,'circle');dr.setAttribute('cx',350);dr.setAttribute('cy',60);dr.setAttribute('r',22);dr.setAttribute('fill','#7fd4ff');g.appendChild(dr);
+tl.fromTo(dr,{y:0,opacity:0},{y:270,opacity:1,duration:.7,ease:'power2.in'},T+1.2);tl.to(dr,{opacity:0,duration:.2},T+1.95);
+""")
+
+# ---------------------------------------------------------------- science: elephant toothpaste foam
+ART["foam"] = ("""
+<path d="M270 330 L270 600 Q270 630 300 630 L400 630 Q430 630 430 600 L430 330 L400 250 L300 250Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+<g class="fm"></g><text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">एलीफेंट टूथपेस्ट: झाग का सैलाब</text>""",
+"""
+const g=q('.fm');const ns='http://www.w3.org/2000/svg';
+for(let i=0;i<46;i++){const c=document.createElementNS(ns,'circle');const r=24+rng()*22;c.setAttribute('r',r);c.setAttribute('cx',350+(rng()-.5)*70);c.setAttribute('cy',280);c.setAttribute('fill',['#ff4d6d','#ffffff','#7ad7ff'][i%3]);g.appendChild(c);
+const hgt=-(20+i*3+rng()*30);const dx=(rng()-.5)*160+(i%2?60:-60)*(i/46);
+tl.fromTo(c,{x:0,y:0,scale:0,opacity:0},{x:dx,y:hgt,scale:1,opacity:1,duration:.7,ease:'power2.out'},T+.9+i*.06);}
+""")
+
+# ---------------------------------------------------------------- science: invisible ink (lemon juice + heat)
+ART["ink"] = ("""
+<rect x="110" y="240" width="480" height="340" rx="14" fill="#f4e7c5" stroke="#d2bb85" stroke-width="8"/>
+<text class="sec" x="350" y="430" text-anchor="middle" font-size="68" font-weight="800" fill="#7a3e00" opacity="0">विज्ञान जादू है!</text>
+<g class="bulb"><circle cx="350" cy="110" r="52" fill="#ffd34d"/><rect x="326" y="158" width="48" height="34" rx="8" fill="#888"/></g>
+<g class="lem"><ellipse cx="560" cy="120" rx="62" ry="46" fill="#ffe14d"/><path d="M620 120 q20 -8 18 -22" stroke="#7bc043" stroke-width="10" fill="none"/></g>
+<text x="350" y="650" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">नींबू का रस + गर्मी = गुप्त संदेश</text>""",
+"""
+tl.fromTo(q('.bulb'),{opacity:.3},{opacity:1,duration:.6},T+.8);
+tl.to(q('.bulb circle'),{attr:{r:62},duration:.5,yoyo:true,repeat:5,ease:'sine.inOut'},T+1);
+tl.fromTo(q('.sec'),{opacity:0},{opacity:1,duration:2.2,ease:'power1.in'},T+1.6);
+tl.fromTo(q('.lem'),{rotation:-12,transformOrigin:'560px 120px'},{rotation:12,duration:.6,yoyo:true,repeat:3},T+.2);""")
+
+# ---------------------------------------------------------------- science: water walks through paper towels
+ART["capillary"] = ("""
+<g stroke="#fff" stroke-width="10" fill="rgba(255,255,255,.1)"><rect x="40" y="380" width="170" height="220" rx="16"/><rect x="265" y="380" width="170" height="220" rx="16"/><rect x="490" y="380" width="170" height="220" rx="16"/></g>
+<rect class="w1" x="46" y="440" width="158" height="154" fill="#ff3b5c"/><rect class="w3" x="496" y="440" width="158" height="154" fill="#2f7bff"/><rect class="w2" x="271" y="594" width="158" height="0" fill="#a56bff"/>
+<path class="p1" d="M125 470 L125 340 Q125 300 165 300 L350 300 Q390 300 390 340 L390 420" stroke="#f1ead2" stroke-width="22" fill="none" stroke-linecap="round"/>
+<path class="p2" d="M575 470 L575 340 Q575 300 535 300 L350 300 Q310 300 310 340 L310 420" stroke="#f1ead2" stroke-width="22" fill="none" stroke-linecap="round"/>
+<text x="350" y="680" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">पानी कागज़ पर चढ़ता है! (कैपिलरी एक्शन)</text>""",
+"""
+tl.fromTo(q('.p1'),{opacity:0},{opacity:1,duration:.5},T+.3);tl.fromTo(q('.p2'),{opacity:0},{opacity:1,duration:.5},T+.5);
+tl.to(q('.w1'),{attr:{y:500,height:94},duration:3,ease:'none'},T+1.5);tl.to(q('.w3'),{attr:{y:500,height:94},duration:3,ease:'none'},T+1.5);
+tl.to(q('.w2'),{attr:{y:480,height:114},duration:3,ease:'none'},T+2.5);""")
+
+# ---------------------------------------------------------------- science: dancing raisins in fizzy water
+ART["raisins"] = ("""
+<defs><clipPath id="rc"><rect x="220" y="120" width="260" height="480" rx="30"/></clipPath></defs>
+<rect x="220" y="120" width="260" height="480" rx="30" fill="#7ad7ff" opacity=".55"/>
+<g clip-path="url(#rc)"><g class="rz"></g></g>
+<rect x="220" y="120" width="260" height="480" rx="30" fill="none" stroke="#fff" stroke-width="12"/>
+<text x="350" y="670" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">गैस के बुलबुले किशमिश को ऊपर उठाते हैं</text>""",
+"""
+const g=q('.rz');const ns='http://www.w3.org/2000/svg';
+for(let i=0;i<22;i++){const c=document.createElementNS(ns,'circle');c.setAttribute('r',5+rng()*6);c.setAttribute('cx',240+rng()*220);c.setAttribute('cy',590);c.setAttribute('fill','rgba(255,255,255,.85)');g.appendChild(c);
+tl.fromTo(c,{y:0,opacity:0},{y:-(300+rng()*200),opacity:1,duration:1.6+rng(),ease:'none',repeat:Math.ceil(D/2),},T+rng()*1.5);}
+[[290,560],[350,570],[410,555],[320,580]].forEach(([x,y],i)=>{const r=document.createElementNS(ns,'ellipse');r.setAttribute('cx',x);r.setAttribute('cy',y);r.setAttribute('rx',22);r.setAttribute('ry',15);r.setAttribute('fill','#5a2d0c');g.appendChild(r);
+tl.to(r,{y:-(250+i*40),duration:1.6,ease:'sine.inOut',yoyo:true,repeat:Math.ceil(D/3),repeatDelay:.3},T+.8+i*.4);
+tl.to(r,{rotation:25,transformOrigin:x+'px '+y+'px',duration:.7,yoyo:true,repeat:6},T+.8+i*.4);});
+""")
+
+# ---------------------------------------------------------------- psychology: bystander effect
+ART["bystander"] = ("""
+<rect x="150" y="610" width="400" height="26" rx="10" fill="#33333a"/>
+<g class="fall"><rect x="260" y="560" width="170" height="44" rx="22" fill="#4fb8ff"/><circle cx="445" cy="580" r="30" fill="#4fb8ff"/></g>
+<g class="ppl" fill="#8d8d97"></g><g class="hl" opacity="0"><text x="350" y="120" text-anchor="middle" font-size="76" font-weight="800" fill="#ff5b5b">तुम! मदद करो!</text></g>""",
+"""
+const g=q('.ppl');const ns='http://www.w3.org/2000/svg';
+[[130,520],[250,500],[350,490],[450,500],[570,520]].forEach(([x,y],i)=>{const gg=document.createElementNS(ns,'g');
+gg.innerHTML='<circle cx="'+x+'" cy="'+(y-90)+'" r="34"/><rect x="'+(x-36)+'" y="'+(y-48)+'" width="72" height="120" rx="26"/><text x="'+(x+44)+'" y="'+(y-120)+'" font-size="40" fill="#ffd34d">?</text>';g.appendChild(gg);
+tl.fromTo(gg,{opacity:0,y:30},{opacity:1,y:0,duration:.4},T+.2+i*.15);gg.setAttribute('class','pp'+i);});
+tl.to(q('.pp2'),{x:0,fill:'#ff5b5b',duration:.3},T+3.0);tl.to(q('.pp2 circle,.pp2 rect'),{fill:'#ff5b5b',duration:.3},T+3.0);
+tl.to(q('.pp2'),{y:0,scale:1.15,transformOrigin:'350px 560px',duration:.6,ease:'back.out(2)'},T+3.2);
+tl.fromTo(q('.hl'),{opacity:0,scale:.6,transformOrigin:'350px 100px'},{opacity:1,scale:1,duration:.5,ease:'back.out(3)'},T+3.0);""")
+
+# ---------------------------------------------------------------- psychology: Dunning-Kruger curve
+ART["dunning"] = ("""
+<path d="M70 610 L640 610 M70 610 L70 120" stroke="#666" stroke-width="8" fill="none"/>
+<path class="ln" d="M80 560 C120 300 150 170 190 170 C240 170 260 470 330 520 C420 570 520 330 630 190" fill="none" stroke="#ff3b3b" stroke-width="12" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+<circle class="pk" cx="190" cy="170" r="0" fill="#ffd34d"/>
+<g font-size="38" font-weight="800" fill="#ffd34d"><text class="t1" x="215" y="150" opacity="0">मुझे सब पता है! 😎</text><text class="t2" x="340" y="580" opacity="0">अरे, मुझे कुछ नहीं पता 😰</text></g>
+<text x="355" y="665" text-anchor="middle" font-size="36" font-weight="700" fill="#fff">जानकारी →</text>""",
+"""
+tl.to(q('.ln'),{attr:{'stroke-dashoffset':0},duration:3.4,ease:'none'},T+.4);
+tl.fromTo(q('.pk'),{attr:{r:0}},{attr:{r:20},duration:.4,ease:'back.out(3)'},T+1.1);tl.to(q('.t1'),{opacity:1,duration:.3},T+1.2);
+tl.to(q('.t2'),{opacity:1,duration:.3},T+2.4);""")
+
+# ---------------------------------------------------------------- psychology: halo effect
+ART["halo"] = ("""
+<defs><radialGradient id="hg"><stop offset="0" stop-color="#ffd34d" stop-opacity=".8"/><stop offset="1" stop-color="#ffd34d" stop-opacity="0"/></radialGradient></defs>
+<circle class="gw" cx="350" cy="300" r="260" fill="url(#hg)" opacity="0"/>
+<g class="pr"><circle cx="350" cy="300" r="78" fill="#ffb27a"/><rect x="270" y="385" width="160" height="200" rx="50" fill="#ff9f43"/><circle cx="325" cy="290" r="9" fill="#222"/><circle cx="375" cy="290" r="9" fill="#222"/><path d="M320 330 Q350 355 380 330" stroke="#222" stroke-width="8" fill="none" stroke-linecap="round"/></g>
+<ellipse class="hl" cx="350" cy="190" rx="86" ry="20" fill="none" stroke="#ffd34d" stroke-width="14" opacity="0"/>
+<g font-size="44" font-weight="800" fill="#fff"><text class="a1" x="30" y="300" opacity="0">✔ होशियार</text><text class="a2" x="470" y="360" opacity="0">✔ ईमानदार</text><text class="a3" x="30" y="460" opacity="0">✔ भरोसेमंद</text></g>""",
+"""
+tl.fromTo(q('.pr'),{y:50,opacity:0},{y:0,opacity:1,duration:.5,ease:'back.out(2)'},T+.2);
+tl.to(q('.gw'),{opacity:1,duration:.7},T+1);tl.to(q('.hl'),{opacity:1,duration:.4},T+1.1);tl.to(q('.hl'),{y:-10,duration:.6,yoyo:true,repeat:8,ease:'sine.inOut'},T+1.5);
+['a1','a2','a3'].forEach((k,i)=>tl.fromTo(q('.'+k),{opacity:0,x:i%2?30:-30},{opacity:1,x:0,duration:.4},T+1.8+i*.7));""")
+
+# ---------------------------------------------------------------- psychology: mere exposure effect
+ART["exposure"] = ("""
+<g class="fc"></g>
+<rect x="110" y="480" width="480" height="40" rx="20" fill="#2a2a30"/><rect class="bar" x="110" y="480" width="0" height="40" rx="20" fill="#ff3b5c"/>
+<path class="hr" d="M350 640 c-70 -45 -30 -95 0 -62 c30 -33 70 17 0 62z" fill="#ff3b5c" opacity="0"/>
+<text x="350" y="450" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">जितनी बार देखा, उतना ज़्यादा पसंद</text>""",
+"""
+const g=q('.fc');const ns='http://www.w3.org/2000/svg';
+for(let i=0;i<4;i++){const x=95+i*140;const gg=document.createElementNS(ns,'g');
+gg.innerHTML='<rect x="'+x+'" y="150" width="120" height="150" rx="22" fill="#2a2a30" stroke="#ff5b5b" stroke-width="6"/><circle cx="'+(x+60)+'" cy="210" r="30" fill="#ffb27a"/><rect x="'+(x+25)+'" y="248" width="70" height="40" rx="16" fill="#ff9f43"/><text x="'+(x+60)+'" y="140" text-anchor="middle" font-size="34" fill="#fff" font-weight="800">x'+(i+1)+'</text>';g.appendChild(gg);
+tl.fromTo(gg,{opacity:0,y:-40},{opacity:1,y:0,duration:.4,ease:'back.out(2)'},T+.4+i*.9);}
+tl.to(q('.bar'),{attr:{width:480},duration:3.6,ease:'none'},T+.4);
+tl.fromTo(q('.hr'),{opacity:0,scale:0,transformOrigin:'350px 610px'},{opacity:1,scale:1,duration:.5,ease:'back.out(3)'},T+3.4);
+tl.to(q('.hr'),{scale:1.2,duration:.4,yoyo:true,repeat:6,transformOrigin:'350px 610px'},T+4);""")
+
+# ---------------------------------------------------------------- psychology: foot-in-the-door (stairs)
+ART["stairs"] = ("""
+<g class="st" fill="#2a2a30" stroke="#ff5b5b" stroke-width="6"><rect x="70" y="520" width="110" height="100"/><rect x="180" y="440" width="110" height="180"/><rect x="290" y="340" width="110" height="280"/><rect x="400" y="220" width="110" height="400"/><rect x="510" y="90" width="110" height="530"/></g>
+<g class="hm"><circle cx="0" cy="-60" r="30" fill="#4fb8ff"/><rect x="-26" y="-28" width="52" height="86" rx="20" fill="#4fb8ff"/></g>
+<g font-size="40" font-weight="800" fill="#ffd34d"><text x="125" y="660" text-anchor="middle">छोटी हाँ</text><text x="565" y="660" text-anchor="middle">बड़ी हाँ</text></g>""",
+"""
+const h=q('.hm');gsap.set(h,{x:125,y:515});
+[[235,435],[345,335],[455,215],[565,85]].forEach(([x,y],i)=>{tl.to(h,{x:x,y:y,duration:.55,ease:'power2.out'},T+1+i*1.0);
+tl.to(h,{scaleY:.9,transformOrigin:'center bottom',duration:.12,yoyo:true,repeat:1},T+1+i*1.0+.5);});""")
+
+# ---------------------------------------------------------------- psychology: anchoring (price tags)
+ART["anchor"] = ("""
+<g class="t1"><rect x="90" y="150" width="300" height="190" rx="26" fill="#2a2a30" stroke="#888" stroke-width="8"/><text x="240" y="270" text-anchor="middle" font-size="76" font-weight="800" fill="#bbb">₹9,999</text><path class="cut" d="M110 320 L370 170" stroke="#ff3b3b" stroke-width="14" stroke-linecap="round" opacity="0"/></g>
+<g class="t2" opacity="0"><rect x="300" y="330" width="320" height="210" rx="26" fill="#ff3b3b"/><text x="460" y="460" text-anchor="middle" font-size="84" font-weight="800" fill="#fff">₹4,999</text><text x="460" y="510" text-anchor="middle" font-size="36" font-weight="700" fill="#ffe27a">सस्ता लगा ना? 🤔</text></g>
+<text x="350" y="640" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">पहला आँकड़ा दिमाग को पकड़ लेता है</text>""",
+"""
+tl.fromTo(q('.t1'),{opacity:0,x:-80},{opacity:1,x:0,duration:.5,ease:'back.out(2)'},T+.3);
+tl.to(q('.cut'),{opacity:1,duration:.3},T+1.8);
+tl.fromTo(q('.t2'),{opacity:0,scale:.5,transformOrigin:'460px 430px'},{opacity:1,scale:1,duration:.5,ease:'back.out(3)'},T+2.4);
+tl.to(q('.t2'),{scale:1.06,duration:.5,yoyo:true,repeat:5,transformOrigin:'460px 430px'},T+3.1);""")
+
+# ---------------------------------------------------------------- outro: SUBSCRIBE + LIKE + COMMENT card
+ART["subscribe"] = ("""
+<g class="sb"><rect x="70" y="120" width="560" height="170" rx="85" fill="#ff0033"/><path d="M120 175 L120 235 L168 205Z" fill="#fff"/><text x="395" y="226" text-anchor="middle" font-size="66" font-weight="800" fill="#fff">SUBSCRIBE</text></g>
+<g class="bell"><g transform="translate(87 90) scale(.75)"><path d="M350 360 c-60 0 -80 50 -80 100 l0 40 -26 26 h212 l-26 -26 l0 -40 c0 -50 -20 -100 -80 -100z" fill="#ffd34d"/><circle cx="350" cy="560" r="20" fill="#ffd34d"/></g></g>
+<g class="lk"><g transform="translate(-70 60) scale(.8)"><path d="M120 470 h60 v130 h-60z M190 600 v-130 l50 -90 c30 0 40 25 30 55 h90 c25 0 35 25 25 50 l-30 100 c-5 15 -20 15 -30 15z" fill="#4fb8ff" transform="translate(-10 0)"/></g></g>
+<g class="cm"><rect x="470" y="440" width="170" height="130" rx="30" fill="#2ecc71"/><path d="M520 570 L500 620 L560 570Z" fill="#2ecc71"/><circle cx="520" cy="505" r="9" fill="#fff"/><circle cx="555" cy="505" r="9" fill="#fff"/><circle cx="590" cy="505" r="9" fill="#fff"/></g>
+<text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#fff">LIKE   •   SUBSCRIBE   •   COMMENT</text>""",
+"""
+tl.fromTo(q('.sb'),{scale:0,transformOrigin:'350px 205px'},{scale:1,duration:.6,ease:'back.out(2)'},T);
+tl.to(q('.sb'),{scale:1.05,duration:.45,yoyo:true,repeat:12,transformOrigin:'350px 205px',ease:'sine.inOut'},T+.8);
+tl.fromTo(q('.bell'),{opacity:0,scale:0,transformOrigin:'350px 450px'},{opacity:1,scale:1,duration:.5,ease:'back.out(3)'},T+.5);
+tl.to(q('.bell'),{rotation:14,transformOrigin:'350px 360px',duration:.18,yoyo:true,repeat:11},T+1.2);
+tl.fromTo(q('.lk'),{opacity:0,y:60},{opacity:1,y:0,duration:.5,ease:'back.out(2)'},T+.9);tl.to(q('.lk'),{y:-16,duration:.4,yoyo:true,repeat:9,ease:'sine.inOut'},T+1.5);
+tl.fromTo(q('.cm'),{opacity:0,scale:0,transformOrigin:'555px 500px'},{opacity:1,scale:1,duration:.5,ease:'back.out(3)'},T+1.3);""")
