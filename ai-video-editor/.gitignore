@@ -43,3 +43,6 @@ channels/*/projects/*/.hyperframes/
 channels/*/voices/ad*/
 channels/*/voices/options/
 channels/*/assets/audio/*.wav
+
+# Sagar's own photos for CEK ads (private, never commit)
+channels/confident-english-kit/assets/img/
