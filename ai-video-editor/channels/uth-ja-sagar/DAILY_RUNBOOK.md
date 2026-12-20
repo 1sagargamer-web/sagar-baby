@@ -234,3 +234,8 @@ Sagar gets confused by long text. His rules:
 
 ## 19 Dec 08:20Z: PENDING UPLOADS DONE
 EP58 saw 3RLaohLFVdg (21 Dec 11:00 IST), EP59 moire MXXc-Hmwky0 (21 Dec 18:00), EP60 domino 9bbRCe7sUXE (22 Dec 11:00), EP61 squares l0aIIE6Bt8w (22 Dec 18:00). Thumbnails set ok. NEXT FREE SLOT: 23 Dec 11:00 IST (2026-12-23T05:30:00Z). Note: thumb paths are under channels/uth-ja-sagar/assets/brand/thumbs/ (yt_upload with a wrong thumb path uploads the video but fails the thumbnail; fix by thumbnails/set only).
+
+## 20 Dec 07:00Z: PENDING UPLOADS (quota resets 08:00Z, do not upload before 08:10Z)
+EP62 `Export/loop-slide-v1.mp4` (thumb loop-slide.jpg, meta m-slide.json) -> 2026-12-23T05:30:00Z
+EP63 `Export/loop-bubbles-v1.mp4` (thumb loop-bubbles.jpg, meta m-bubbles.json) -> 2026-12-23T12:30:00Z
+Thumb path: channels/uth-ja-sagar/assets/brand/thumbs/. Next free slot after: 24 Dec 11:00 IST (2026-12-24T05:30:00Z).
