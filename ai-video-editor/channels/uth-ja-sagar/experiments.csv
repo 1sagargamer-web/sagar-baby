@@ -23,40 +23,42 @@ Ep22,2026-12-06,B,light-horror,Raat 2 Baje Kaun Tha,CdJmOqIlzIM,0,0,14.8,0.0
 Ep23,2026-12-07,A,krishna-kahani,Sudama Ki Dosti,V2Q2gCqylbo,0,0,14.2,0.0
 Ep25,2026-12-07,B,facts-mystery,Mehrangarh Ka Raaz,a4i2GvYClmY,15,0,13.8,1.1
 Ep24,2026-12-08,A,moral-animal,Pyaasa Kauwa Aur Ghada,FPXZmEiECU0,1,0,13.2,0.1
-EP28,2026-12-08,A,horror-niyam,Lift Mein Extra Button,9Bx6kDlgfj0,709,2,12.8,55.6
+EP28,2026-12-08,A,horror-niyam,Lift Mein Extra Button,9Bx6kDlgfj0,709,2,12.8,55.3
 EP26,2026-12-08,A,facts-mystery,Hawa Mahal 953 Khidki,ZeN5cDvdhfA,15,0,12.2,1.2
-EP29,2026-12-09,A,horror-niyam,Hostel Mein 3 Baje Khatkhata,0pONCdaduhk,1020,10,11.8,86.7
-EP30,2026-12-09,B,horror-niyam,Train Mein Koi Hai,7MbEmEAUyKQ,204,3,11.2,18.2
-EP31,2026-12-10,B,horror-niyam,Hospital Mein Raat 2 Baje,CY4M7j_E29U,729,17,10.8,67.7
+EP29,2026-12-09,A,horror-niyam,Hostel Mein 3 Baje Khatkhata,0pONCdaduhk,1020,10,11.8,86.3
+EP30,2026-12-09,B,horror-niyam,Train Mein Koi Hai,7MbEmEAUyKQ,204,3,11.2,18.1
+EP31,2026-12-10,B,horror-niyam,Hospital Mein Raat 2 Baje,CY4M7j_E29U,729,17,10.8,67.4
 EP32,2026-12-10,A,horror-niyam,Raat 2 Baje Anjaan Message,jvjovMfNarU,21,0,10.2,2.1
 EP33,2026-12-11,B,horror-niyam,School Ki Aakhri Bench,5BVmcOUjVlQ,57,0,9.8,5.8
-EP34,2026-12-11,A,horror-niyam,Sheeshe Mein Koi Hai,tyuic5_fjC4,137,0,9.1,15.1
-EP35,2026-12-11,B,satisfying-sim,1 Bounce = +1 Ball,LHJmb8GE-Qw,1061,10,8.8,121.1
-EP36,2026-12-11,B,satisfying-sim,Every Bounce = Ball Grows,H7uF7PQo7rc,1131,4,8.1,140.4
-EP37,2026-12-11,A,satisfying-sim,Every Bounce = Ring Shrinks,41HhaJHXBUk,1138,7,7.8,146.6
-EP38,2026-12-12,A,satisfying-sim,Will The Water Find The Exit,nxm8N5HWStc,1224,8,7.1,173.5
-EP39,2026-12-12,B,satisfying-sim,Cut It In Half 30 Times,3qP9pD0qFjs,367,5,6.8,54.3
-EP40,2026-12-13,A,satisfying-sim,Each Domino Is 17% Bigger,wwk4QraK5LE,405,3,6.1,66.9
-EP41,2026-12-13,B,satisfying-sim,Find The Ball Cup Shuffle,EZvJ3RnQddo,315,2,5.8,54.7
-EP42,2026-12-14,A,satisfying-sim,4 Armies 1 Board,M5JOhPnNA0M,713,3,5.1,141.1
-EP43,2026-12-14,B,satisfying-sim,Drop 1500 Balls Plinko,v8r1OfE6YcU,367,3,4.8,77.1
-EP44,2026-12-15,A,satisfying-sim,120 Bars Sort Themselves,zaG4dQIJJAg,57,0,4.1,14.1
-EP45,2026-12-15,B,satisfying-sim,Only One Angle Golden Angle,fuyHQ64IKxU,517,4,3.8,137.4
-EP46,2026-12-18,A,satisfying-sim,70 Perfect Floors Zero Mistakes,cqV8UpGKpQM,41,1,3.1,13.4
-EP47,2026-12-18,B,satisfying-sim,"3,000 Tiles Flip In One Wave",q75z7_T1Zzc,1166,4,2.8,422.0
-EP48,2026-12-20,A,replaced-private-unscheduled,Will It Hit The Corner,CWVZ16_SjJY,0,0,4.1,0.0
-EP49,2026-12-20,B,replaced-private-unscheduled,Can The Snake Fill The Board,6t2pqVnHBp4,0,0,4.1,0.0
-EP50,2026-12-21,A,replaced-private-unscheduled,Sand vs 3 Rocks Who Wins,A22VH2Rh8c0,0,0,3.1,0.0
-EP51,2026-12-21,B,replaced-private-unscheduled,40 Pieces Zero Gaps,EoQnLstU2o4,0,0,3.1,0.0
-EP52,2026-12-19,A,replaced-private-unscheduled,Is It Getting Smaller or Deeper (3D tunnel),-3JrEnbLxm0,0,0,2.4,0.0
-EP53,2026-12-19,B,replaced-private-unscheduled,Straight Lines Why A Circle (Tusi),qfPJtDsWE30,0,0,2.4,0.0
-EP54,2026-12-19,A,optical-illusion,"Smaller or Deeper 3D Loop (seamless, popup)",rcJbIknKQvk,1102,4,2.1,536.4
-EP55,2026-12-19,B,optical-illusion,"Straight Lines Why A Circle Loop (seamless, popup)",H0GXZpCIoCs,886,2,1.8,502.6
-EP56,2026-12-20,A,optical-illusion,Don't Blink Hypnotic Spiral Loop,9nUs1wbDWpQ,658,0,1.1,623.9
-EP57,2026-12-20,B,optical-illusion,Infinite Hexagons Loop,2CgS7itavk4,840,4,0.8,1101.1
-EP58,2026-12-21,A,optical-illusion,Is It A Star Or A Saw? Satisfying Loop,3RLaohLFVdg,49,1,0.5,98.0
-EP59,2026-12-21,B,optical-illusion,Only Straight Lines So Who Made The Waves? Moire Illusion Loop,MXXc-Hmwky0,0,0,1.9,0.0
-EP60,2026-12-22,A,optical-illusion,Domino Spiral That Never Stops Satisfying Loop,9bbRCe7sUXE,0,0,1.9,0.0
-EP61,2026-12-22,B,optical-illusion,Squares Inside Squares How Deep Does It Go? Infinite Zoom Loop,l0aIIE6Bt8w,0,0,1.9,0.0
-EP62,2026-12-23,A,optical-illusion,Every Tile Fits Perfectly Every Time Satisfying Loop,Am-Bn4exAM4,0,0,0.9,0.0
-EP63,2026-12-23,B,optical-illusion,Bubbles Inside Bubbles Where Does It End? Infinite Zoom Loop,j1b8f52m7Ec,0,0,0.9,0.0
+EP34,2026-12-11,A,horror-niyam,Sheeshe Mein Koi Hai,tyuic5_fjC4,137,0,9.1,15.0
+EP35,2026-12-11,B,satisfying-sim,1 Bounce = +1 Ball,LHJmb8GE-Qw,1061,10,8.8,120.2
+EP36,2026-12-11,B,satisfying-sim,Every Bounce = Ball Grows,H7uF7PQo7rc,1131,4,8.1,139.4
+EP37,2026-12-11,A,satisfying-sim,Every Bounce = Ring Shrinks,41HhaJHXBUk,1138,7,7.8,145.5
+EP38,2026-12-12,A,satisfying-sim,Will The Water Find The Exit,nxm8N5HWStc,1224,8,7.1,172.0
+EP39,2026-12-12,B,satisfying-sim,Cut It In Half 30 Times,3qP9pD0qFjs,367,5,6.8,53.8
+EP40,2026-12-13,A,satisfying-sim,Each Domino Is 17% Bigger,wwk4QraK5LE,405,3,6.1,66.2
+EP41,2026-12-13,B,satisfying-sim,Find The Ball Cup Shuffle,EZvJ3RnQddo,315,2,5.8,54.1
+EP42,2026-12-14,A,satisfying-sim,4 Armies 1 Board,M5JOhPnNA0M,713,3,5.1,139.4
+EP43,2026-12-14,B,satisfying-sim,Drop 1500 Balls Plinko,v8r1OfE6YcU,367,3,4.8,76.1
+EP44,2026-12-15,A,satisfying-sim,120 Bars Sort Themselves,zaG4dQIJJAg,57,0,4.1,13.9
+EP45,2026-12-15,B,satisfying-sim,Only One Angle Golden Angle,fuyHQ64IKxU,517,4,3.8,135.2
+EP46,2026-12-18,A,satisfying-sim,70 Perfect Floors Zero Mistakes,cqV8UpGKpQM,41,1,3.1,13.2
+EP47,2026-12-18,B,satisfying-sim,"3,000 Tiles Flip In One Wave",q75z7_T1Zzc,1166,4,2.8,413.0
+EP48,2026-12-20,A,replaced-private-unscheduled,Will It Hit The Corner,CWVZ16_SjJY,0,0,4.2,0.0
+EP49,2026-12-20,B,replaced-private-unscheduled,Can The Snake Fill The Board,6t2pqVnHBp4,0,0,4.2,0.0
+EP50,2026-12-21,A,replaced-private-unscheduled,Sand vs 3 Rocks Who Wins,A22VH2Rh8c0,0,0,3.2,0.0
+EP51,2026-12-21,B,replaced-private-unscheduled,40 Pieces Zero Gaps,EoQnLstU2o4,0,0,3.2,0.0
+EP52,2026-12-19,A,replaced-private-unscheduled,Is It Getting Smaller or Deeper (3D tunnel),-3JrEnbLxm0,0,0,2.5,0.0
+EP53,2026-12-19,B,replaced-private-unscheduled,Straight Lines Why A Circle (Tusi),qfPJtDsWE30,0,0,2.5,0.0
+EP54,2026-12-19,A,optical-illusion,"Smaller or Deeper 3D Loop (seamless, popup)",rcJbIknKQvk,1102,4,2.1,521.1
+EP55,2026-12-19,B,optical-illusion,"Straight Lines Why A Circle Loop (seamless, popup)",H0GXZpCIoCs,890,2,1.8,488.2
+EP56,2026-12-20,A,optical-illusion,Don't Blink Hypnotic Spiral Loop,9nUs1wbDWpQ,670,1,1.1,601.0
+EP57,2026-12-20,B,optical-illusion,Infinite Hexagons Loop,2CgS7itavk4,840,4,0.8,1020.5
+EP58,2026-12-21,A,optical-illusion,Is It A Star Or A Saw? Satisfying Loop,3RLaohLFVdg,119,1,0.5,238.0
+EP59,2026-12-21,B,optical-illusion,Only Straight Lines So Who Made The Waves? Moire Illusion Loop,MXXc-Hmwky0,0,0,2.0,0.0
+EP60,2026-12-22,A,optical-illusion,Domino Spiral That Never Stops Satisfying Loop,9bbRCe7sUXE,0,0,2.0,0.0
+EP61,2026-12-22,B,optical-illusion,Squares Inside Squares How Deep Does It Go? Infinite Zoom Loop,l0aIIE6Bt8w,0,0,2.0,0.0
+EP62,2026-12-23,A,optical-illusion,Every Tile Fits Perfectly Every Time Satisfying Loop,Am-Bn4exAM4,0,0,1.0,0.0
+EP63,2026-12-23,B,optical-illusion,Bubbles Inside Bubbles Where Does It End? Infinite Zoom Loop,j1b8f52m7Ec,0,0,1.0,0.0
+EP64,2026-12-24,A,optical-illusion,Tiles Shuffle Into The Hole Satisfying Loop (treetail format),hg56lLeFI5w,0,0,0.5,0.0
+EP65,2026-12-24,B,optical-illusion,Beads Go Forward Then Backward ASMR Loop (Marble Run Samurai format),T4C0a-q9awQ,0,0,0.5,0.0
