@@ -254,3 +254,12 @@ Already built from top formats: saw, tunnel (smaller/deeper), tusi, domino spira
 EP64 `Export/loop-shuffle-v1.mp4` (14 s; format of treetail youtube.com/shorts/Eepd4kVCQgc 'tiles shuffle into a hole'), thumb loop-shuffle.jpg, meta m-shuffle.json -> 2026-12-24T05:30:00Z
 EP65 `Export/loop-beads-v1.mp4` (16 s; format of Marble Run Samurai youtube.com/shorts/SFg0Z4zcRfc 'reverse beads'), thumb loop-beads.jpg, meta m-beads.json -> 2026-12-24T12:30:00Z
 Next free slot after: 25 Dec 11:00 IST (2026-12-25T05:30:00Z). NEXT top formats still unbuilt: cube roll-and-fit, endless block stack spiral, dice rise, wheel climbs stairs, 1x1 piece locking in (Tinkerie).
+
+## 21 Dec NEW RULE (Sagar, latest, REPLACES the strict 'same type as competitors' rule): THINK LIKE A HUMAN VIEWER
+Sagar gave full freedom: videos can come from research OR from my own idea. The ONLY test before building (and again after rendering, looking at real frames):
+"Would a normal person who sees this video be satisfied and watch it to the END (and replay)?" Ask honestly: is the first second a hook, does something interesting keep happening, is it pretty/smooth/surprising, does it feel premium, not boring or cheap?
+- Research shows a good video but it is 3D and a 2D version would look worse: do NOT build it. Build it only if I can make a real 3D/isometric version that looks as good (shading, shadows, depth), or skip it and pick another idea.
+- If the 2D version is as good or better: build it in 2D.
+- If I do not believe people will watch to the end: do not upload it; try another idea (research, or my own) until I am satisfied. Quality over quantity; 2 videos a day, but never upload a video I would not watch myself.
+- Still: seamless loop, no end card, one mid-video subscribe pop-up, hook-only thumbnail, 7-20 s, upload slots as before.
+- In the report/caption, say in one line why a human will watch it to the end, and whether the idea came from research (creator + link) or is my own.
