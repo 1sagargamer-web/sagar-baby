@@ -22,3 +22,10 @@ Report **isi chat me**, roz subah **8:00 baje tak**. Sagar report nahi maangega;
 - Sagar khud tay karta hai ki kya banana hai, react kaise karna hai, Short ya Long. Claude **order/faisla nahi deta** ("ye banao", Short/Long tay karna, react kaise karo): sirf batata hai kya chal raha hai.
 - Sagar jitna bole sirf utna karo, apne se kuch add mat karo.
 - Faltu kuch nahi: lambi explanation, guess, warnings nahi. Subs/avg pata na ho to "pata nahi", kabhi ghadna nahi.
+
+## Naya rule (22 Dec, Sagar ne bola): sirf reaction nahi, har tarah ka topic
+- Sirf "reaction" pe focus nahi. Jo bhi cheez pe ache views aa rahe hain use dekho, khaas kar **Sagar jaise creators**: room/PC/setup me baithke video banane wale (face-cam + screen), jaise Triggered Insaan, Fukra Insaan aur unke jaise baaki (commentary, roast, gaming-news, funny talk, explainer, meme/clip videos).
+- **Vlog nahi** (Sagar vlog nahi bana sakta) — vlog wale videos report me mat do.
+- **Har topic search karo + trending (YouTube trending / jo abhi chal raha) dekho**: news-gossip, gaming, movies/trailers, cricket, YouTuber drama, funny/meme, roast, facts, challenges etc.
+- Dono type pakdo: (1) **kam subscribers me bahut zyada views**, (2) **achhe/bade subscribers me bhi bahut zyada views** (channel average se kitne guna). Har video ke saath channel ka average dikhao.
+- Baaki sab rules (last 15-20 din, screenshot proof, link, creator repeat rule, "Final suggestion" = sirf trend, Sagar ko order nahi) same.
