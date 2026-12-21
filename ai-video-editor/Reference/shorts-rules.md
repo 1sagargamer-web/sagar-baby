@@ -10,3 +10,6 @@
 8. Improve a little every day: longer science Shorts (1:40-3:00, 6-8 experiments), richer art, new effects only real and accurate.
 
 9. **UPLOAD TIMES (Sagar's order, 20 Dec, FIXED forever):** video 1 (psychology) public at **11:05 IST** (05:35Z); video 2 (science) public at **18:20 IST** (12:50Z). Always these two times, never both in the evening. Schedule for the next free day (a video made after 11:05 IST goes to the next day's slots; each day has exactly one video per slot).
+
+10. **TITLES = ENGLISH, viral style, NEVER Hindi (Sagar's order, 21 Dec).** Pattern from the day's research of top Shorts, e.g. `6 Amazing Science Experiments You Can Try at Home 😱🔥 | Science Tricks #shorts`, `5 Shocking Psychology Facts Your Brain Hides From You 😱🧠 #shorts`, `7 Crazy Science Tricks ... 🤯🔬`. Power words: Shocking, Crazy, Mind-Blowing, Amazing, Everyone Must Know, Hides From You. Number first, 1-2 emoji, <=100 chars, ends with #shorts. Description starts with an English line, then the list; tags in English (+ a few Hindi). Thumbnail text may stay Hindi.
+11. yt_update.py replaces the status: always pass `--publish-at <same time>` for still-scheduled videos or `--public` for already-public ones (never neither: it would make the video unlisted); ids starting with '-' need `--id=-xxxx`.
