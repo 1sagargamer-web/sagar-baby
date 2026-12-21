@@ -265,3 +265,6 @@ Sagar gave full freedom: videos can come from research OR from my own idea. The 
 - In the report/caption, say in one line why a human will watch it to the end, and whether the idea came from research (creator + link) or is my own.
 
 ## 21 Dec 08:20Z: EP64 shuffle hg56lLeFI5w (24 Dec 11:00 IST) and EP65 beads T4C0a-q9awQ (24 Dec 18:00 IST) UPLOADED. NEXT FREE SLOT: 25 Dec 11:00 IST (2026-12-25T05:30:00Z).
+
+## 22 Dec NEW RULE (Sagar, credits low): ONE DAILY RUN ONLY
+Only trig_01UUPAtWhoKXKv9oHu51ZtC5 (08:00 IST) is active. Run 2 (12:10) and the evening research run are DISABLED. In that single run: research ONCE, send the short report, build 2 videos (human-viewer test), upload both, commit/push, send. No second check during the day, no repeated research, no extra reminders.
