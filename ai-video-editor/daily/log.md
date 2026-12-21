@@ -185,3 +185,6 @@ Built day-2: science-d2 (6 new experiments: lava lamp, milk+soap, elephant tooth
 - Day-2 uploaded: psych-d2 = PirWVpmRtsk (public 21 Dec 17:00 IST), science-d2 = hTlFcJlvwDM (public 21 Dec 18:00 IST). Both 81-83 s. Day-1 still scheduled for 20 Dec 17:00/18:00 IST.
 - Notes: do not use `pgrep -f` in a waiter whose own command line contains the pattern (it waits forever). Run renders in the foreground (background renders die when the shell exits).
 - 20 Dec: Sagar fixed upload times: 11:05 IST (psych) and 18:20 IST (science), every day. Rescheduled K9U4Msgnv1g 20 Dec 11:05, 8jwub-yeEEc 20 Dec 18:20, PirWVpmRtsk 21 Dec 11:05, hTlFcJlvwDM 21 Dec 18:20.
+
+## 21 Dec (production run, day-3) - research same pattern as 20 Dec (science top: "विज्ञान के N हैरान..." 1:47-3:00 cat 27; psychology top: 37-60 s). Day-1 public: psych 66 views, science 102 views (first hours). Building science-d3 (7 tricks: paper clip, bottle vortex, yeast balloon, cereal iron, rainbow, ice+salt thread, spoon bell) and psych-d3 (barnum, placebo, serial position, cocktail party, sunk cost). Slots 22 Dec 11:05 / 18:20 IST.
+- Day-3 uploaded: psych-d3 = da85XxMWy8M (22 Dec 11:05 IST), science-d3 = -3TvKmvnwjk (22 Dec 18:20 IST). 76 s / 95 s. Day-1 public (66 / 102 views at check).
