@@ -249,3 +249,8 @@ Research is useless if we then build something different. Every day:
 3. The daily report must say per video: 'copied format from <creator name, youtube link>' so Sagar can verify.
 4. 3D formats are allowed and wanted: use isometric / pseudo-3D drawing with numpy+cv2 (see loop_tunnel.py), shading + shadows, objects that glide, spin, drop, bounce and fit.
 Already built from top formats: saw, tunnel (smaller/deeper), tusi, domino spiral, squares zoom, bubbles zoom (Loop Cab), tiles glide/fit (Grid Loops). NEXT (top formats not built yet): cube roll and fit (Purr Physics), objects stacking in endless spiral (SimOrbit 3D / Xreder: iPhone-like blocks), dice rise into colour (Loop Pop), wheel climbs stairs (Sine Garden), shapes that grow too big then reset (PokeTest3D), 3D table/block glide-hop-fit (Grid Loops, make it 3D isometric with shadows).
+
+## 21 Dec 03:00Z: PENDING UPLOADS (quota resets 08:00Z; upload after 08:10Z)
+EP64 `Export/loop-shuffle-v1.mp4` (14 s; format of treetail youtube.com/shorts/Eepd4kVCQgc 'tiles shuffle into a hole'), thumb loop-shuffle.jpg, meta m-shuffle.json -> 2026-12-24T05:30:00Z
+EP65 `Export/loop-beads-v1.mp4` (16 s; format of Marble Run Samurai youtube.com/shorts/SFg0Z4zcRfc 'reverse beads'), thumb loop-beads.jpg, meta m-beads.json -> 2026-12-24T12:30:00Z
+Next free slot after: 25 Dec 11:00 IST (2026-12-25T05:30:00Z). NEXT top formats still unbuilt: cube roll-and-fit, endless block stack spiral, dice rise, wheel climbs stairs, 1x1 piece locking in (Tinkerie).
