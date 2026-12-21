@@ -189,3 +189,6 @@ Built day-2: science-d2 (6 new experiments: lava lamp, milk+soap, elephant tooth
 ## 21 Dec (production run, day-3) - research same pattern as 20 Dec (science top: "विज्ञान के N हैरान..." 1:47-3:00 cat 27; psychology top: 37-60 s). Day-1 public: psych 66 views, science 102 views (first hours). Building science-d3 (7 tricks: paper clip, bottle vortex, yeast balloon, cereal iron, rainbow, ice+salt thread, spoon bell) and psych-d3 (barnum, placebo, serial position, cocktail party, sunk cost). Slots 22 Dec 11:05 / 18:20 IST.
 - Day-3 uploaded: psych-d3 = da85XxMWy8M (22 Dec 11:05 IST), science-d3 = -3TvKmvnwjk (22 Dec 18:20 IST). 76 s / 95 s. Day-1 public (66 / 102 views at check).
 - 21 Dec: Sagar ordered ENGLISH viral titles (no Hindi). All 6 videos retitled via API; rule 10/11 added.
+
+## 21 Dec (night) - Sagar: only 2 checks a day to save his credit (11 AM and ~6 PM IST)
+The 5 research collectors (A-E) are DISABLED. Only two scheduled runs remain: production 11:12 IST (trig_01SotCJUTzwoyH5xDixCqdJ6) and evening check+report 18:07 IST (trig_01FK3qVbL3YeSWKAXFNbU7os: collects all 5 sets, report, proof sheet, our Shorts' views). Upload slots unchanged: 11:05 IST psychology, 18:20 IST science.
