@@ -62,3 +62,4 @@ Talk to Sagar in simple Hinglish. Everything for this channel lives in `channels
 ## GRAPH + CLICKABLE LINK FORMAT (Sagar's order, 22 Dec) - ab se har report aise
 Report ab GRAPH jaisi banegi: ek bar chart (average se kitne guna views) + table: thumbnail, title, channel, subs, views, channel avg, guna, din, aur HAR video ka clickable link. Sab ek hi page me.
 Kaise: data.json banao (format scripts/research/make_report.py ke docstring me), `python3 scripts/research/make_report.py data.json index.html`, phir artifact ke roop me publish karo (mcp__claude-artifacts publish_files/publish_version; thumbnails embedded hote hain), link Sagar ko do. research/YYYY-MM-DD.md me bhi save karo. Sirf PNG mat bhejo (PNG me link click nahi hota).
+LINK KAHAN DENA (Sagar, 22 Dec): report ka link SIRF isi chat me message me likh kar do (aur har video ka link graph/table me bhi). Kisi aur jagah (alag page/card ke bharose) link mat chhodo; chat message me artifact ka URL zaroor likho.
