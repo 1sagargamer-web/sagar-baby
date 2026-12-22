@@ -472,3 +472,129 @@ const g=q('.cn');const ns='http://www.w3.org/2000/svg';
 for(let i=0;i<7;i++){const c=document.createElementNS(ns,'circle');c.setAttribute('r',30);c.setAttribute('cx',350+(rng()-.5)*140);c.setAttribute('cy',60);c.setAttribute('fill','#ffd34d');c.setAttribute('stroke','#c79b00');c.setAttribute('stroke-width','6');g.appendChild(c);
 tl.fromTo(c,{y:0,opacity:0},{y:380+rng()*60,opacity:1,duration:.7,ease:'power2.in'},T+.4+i*.5);}
 tl.to(q('.q'),{opacity:1,duration:.4},T+3.6);""")
+
+
+# ================================================================ DAY 4 ART (23 Dec) ================================================
+ART["bag"] = ("""
+<path d="M170 230 L170 600 Q170 630 200 630 L500 630 Q530 630 530 600 L530 230 Z" fill="rgba(120,190,255,.4)" stroke="#fff" stroke-width="10"/>
+<rect class="wt" x="176" y="330" width="348" height="294" fill="#3d8bff" opacity=".7"/>
+<g class="pn"></g><text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">प्लास्टिक पेंसिल के चारों ओर सिकुड़ जाता है</text>""",
+"""
+const g=q('.pn');const ns='http://www.w3.org/2000/svg';
+[240,350,460].forEach((x,i)=>{const r=document.createElementNS(ns,'rect');r.setAttribute('x',x-9);r.setAttribute('width',18);r.setAttribute('rx',6);r.setAttribute('fill',['#ffd34d','#ff6b6b','#7bd88f'][i]);r.setAttribute('y',60);r.setAttribute('height',230);g.appendChild(r);
+tl.to(r,{attr:{height:520},duration:.8,ease:'power2.in'},T+.8+i*.9);});
+for(let i=0;i<6;i++){const c=document.createElementNS(ns,'circle');c.setAttribute('r',6);c.setAttribute('cx',215+rng()*270);c.setAttribute('cy',500+rng()*100);c.setAttribute('fill','rgba(255,255,255,.8)');g.appendChild(c);
+tl.to(c,{y:-30,duration:1.2,yoyo:true,repeat:5,ease:'sine.inOut'},T+rng());}
+""")
+
+ART["orange"] = ("""
+<rect x="110" y="280" width="480" height="330" rx="26" fill="rgba(120,190,255,.4)" stroke="#fff" stroke-width="10"/>
+<g class="o1"><circle cx="230" cy="130" r="70" fill="#ff9f1c"/><path d="M230 60 q10 -22 32 -20" stroke="#4caf50" stroke-width="10" fill="none"/></g>
+<g class="o2"><circle cx="470" cy="130" r="64" fill="#ffd9a0"/><path d="M430 130 q40 30 80 0" stroke="#e8b878" stroke-width="6" fill="none"/></g>
+<text x="350" y="648" text-anchor="middle" font-size="36" font-weight="800" fill="#ffd34d">छिलके के साथ: तैरता है</text><text x="350" y="690" text-anchor="middle" font-size="36" font-weight="800" fill="#fff">छिलके के बिना: डूबता है</text>""",
+"""
+tl.fromTo(q('.o1'),{y:0},{y:215,duration:.9,ease:'power2.in'},T+.6);tl.to(q('.o1'),{y:226,duration:.7,yoyo:true,repeat:4,ease:'sine.inOut'},T+1.5);
+tl.fromTo(q('.o2'),{y:0},{y:395,duration:1.1,ease:'power2.in'},T+1.2);""")
+
+ART["cabbage"] = ("""
+<g><rect x="90" y="260" width="140" height="300" rx="20" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="8"/><rect class="g1" x="96" y="320" width="128" height="234" fill="#8a4fff"/>
+<rect x="280" y="260" width="140" height="300" rx="20" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="8"/><rect class="g2" x="286" y="320" width="128" height="234" fill="#8a4fff"/>
+<rect x="470" y="260" width="140" height="300" rx="20" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="8"/><rect class="g3" x="476" y="320" width="128" height="234" fill="#8a4fff"/></g>
+<g font-size="38" font-weight="800" fill="#fff" text-anchor="middle"><text x="160" y="620">नींबू 🍋</text><text x="350" y="620">पानी 💧</text><text x="540" y="620">साबुन 🧼</text></g>
+<circle class="dr" cx="160" cy="130" r="18" fill="#ffe14d"/>""",
+"""
+tl.to(q('.g1'),{attr:{fill:'#ff3b7a'},duration:1.2},T+1.5);tl.to(q('.g3'),{attr:{fill:'#2ecc71'},duration:1.2},T+2.6);
+tl.fromTo(q('.dr'),{y:0,opacity:1},{y:150,opacity:0,duration:.7,ease:'power2.in'},T+.8);""")
+
+ART["cans"] = ("""
+<rect x="110" y="250" width="480" height="360" rx="26" fill="rgba(120,190,255,.4)" stroke="#fff" stroke-width="10"/>
+<g class="c1"><rect x="190" y="100" width="90" height="140" rx="14" fill="#ff3b3b"/><text x="235" y="190" text-anchor="middle" font-size="34" font-weight="800" fill="#fff">REG</text></g>
+<g class="c2"><rect x="420" y="100" width="90" height="140" rx="14" fill="#aab4c0"/><text x="465" y="190" text-anchor="middle" font-size="34" font-weight="800" fill="#223">DIET</text></g>
+<text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">चीनी वाला कैन भारी, डाइट वाला हल्का</text>""",
+"""
+tl.fromTo(q('.c1'),{y:0},{y:330,duration:1.2,ease:'power2.in'},T+.8);
+tl.fromTo(q('.c2'),{y:0},{y:140,duration:1,ease:'power2.in'},T+.8);tl.to(q('.c2'),{y:150,duration:.7,yoyo:true,repeat:4,ease:'sine.inOut'},T+1.9);""")
+
+ART["comb"] = ("""
+<g class="pp"></g><g class="cm"><rect x="-120" y="-24" width="240" height="48" rx="12" fill="#ff7bd0"/><g fill="#ff7bd0"><rect x="-110" y="20" width="10" height="40"/><rect x="-80" y="20" width="10" height="40"/><rect x="-50" y="20" width="10" height="40"/><rect x="-20" y="20" width="10" height="40"/><rect x="10" y="20" width="10" height="40"/><rect x="40" y="20" width="10" height="40"/><rect x="70" y="20" width="10" height="40"/><rect x="100" y="20" width="10" height="40"/></g></g>
+<text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">स्टैटिक बिजली कागज़ को खींचती है</text>""",
+"""
+const g=q('.pp');const ns='http://www.w3.org/2000/svg';gsap.set(q('.cm'),{x:350,y:120});
+for(let i=0;i<14;i++){const r=document.createElementNS(ns,'rect');const x=170+rng()*360;r.setAttribute('x',x);r.setAttribute('y',590);r.setAttribute('width',16);r.setAttribute('height',10);r.setAttribute('fill','#fff');g.appendChild(r);
+tl.to(r,{y:-(250+rng()*60),x:(350-x)*.5,rotation:rng()*180,duration:.7,ease:'power2.out'},T+2.5+i*.08);}
+tl.to(q('.cm'),{y:300,duration:1,ease:'power2.inOut'},T+1.6);""")
+
+ART["skewer"] = ("""
+<g class="bl"><ellipse cx="350" cy="350" rx="150" ry="190" fill="#4fb8ff"/><path d="M335 535 L365 535 L350 560Z" fill="#4fb8ff"/><ellipse cx="300" cy="280" rx="26" ry="50" fill="rgba(255,255,255,.4)"/></g>
+<path class="sk" d="M350 40 L350 580" stroke="#c9d3de" stroke-width="10" stroke-linecap="round"/>
+<text x="350" y="680" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">मोटी जगह से घुसाओ, गुब्बारा नहीं फटता</text>""",
+"""
+tl.fromTo(q('.bl'),{scale:.8,transformOrigin:'350px 350px'},{scale:1,duration:.7,ease:'back.out(2)'},T+.2);
+tl.fromTo(q('.sk'),{attr:{y1:-300,y2:240}},{attr:{y1:40,y2:580},duration:1.4,ease:'power2.inOut'},T+1.6);""")
+
+ART["straw"] = ("""
+<rect x="200" y="330" width="300" height="290" rx="26" fill="rgba(120,190,255,.4)" stroke="#fff" stroke-width="10"/>
+<rect class="wt" x="206" y="400" width="288" height="214" fill="#3d8bff" opacity=".7"/>
+<g class="sw"><rect x="332" y="100" width="22" height="430" rx="8" fill="rgba(255,255,255,.35)" stroke="#fff" stroke-width="5"/><rect class="in" x="337" y="520" width="12" height="0" fill="#3d8bff"/></g>
+<circle class="fg" cx="343" cy="80" r="0" fill="#ffb27a"/><text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">ऊपर से उँगली = हवा रुकी, पानी रुका</text>""",
+"""
+tl.to(q('.in'),{attr:{y:420,height:110},duration:.8},T+.6);
+tl.to(q('.fg'),{attr:{r:30},duration:.3},T+1.7);
+tl.to(q('.sw'),{y:-150,duration:1,ease:'power2.inOut'},T+2.2);tl.to(q('.fg'),{y:-150,duration:1,ease:'power2.inOut'},T+2.2);""")
+
+ART["baader"] = ("""
+<g class="cars"></g><text class="tx" x="350" y="130" text-anchor="middle" font-size="60" font-weight="800" fill="#ffd34d" opacity="0">नई कार सीखी… 🚗</text>
+<text class="tx2" x="350" y="672" text-anchor="middle" font-size="54" font-weight="800" fill="#ff5b5b" opacity="0">अब हर जगह वही कार!</text>""",
+"""
+const g=q('.cars');const ns='http://www.w3.org/2000/svg';
+const pos=[[120,300],[360,260],[560,330],[200,430],[470,470],[330,380],[120,520],[570,540]];
+pos.forEach(([x,y],i)=>{const c=document.createElementNS(ns,'g');c.innerHTML='<rect x="'+(x-50)+'" y="'+y+'" width="100" height="36" rx="12" fill="'+(i==5?'#ff3b3b':'#8d8d97')+'"/><circle cx="'+(x-26)+'" cy="'+(y+38)+'" r="11" fill="#222"/><circle cx="'+(x+26)+'" cy="'+(y+38)+'" r="11" fill="#222"/>';g.appendChild(c);
+tl.fromTo(c,{opacity:0,x:-60},{opacity:1,x:0,duration:.4},T+.8+i*.15);if(i!=5)tl.to(c,{fill:'#ff3b3b',opacity:1,duration:.1},T+2.8);});
+g.querySelectorAll('rect').forEach((r,i)=>{tl.to(r,{attr:{fill:'#ff3b3b'},duration:.4},T+2.8+i*.15);});
+tl.to(q('.tx'),{opacity:1,duration:.4},T+.3);tl.to(q('.tx2'),{opacity:1,duration:.4},T+3.4);""")
+
+ART["confirm"] = ("""
+<g class="pr"><rect x="110" y="150" width="200" height="300" rx="24" fill="#2a2a30" stroke="#4fb8ff" stroke-width="6"/><text x="210" y="220" text-anchor="middle" font-size="40" font-weight="800" fill="#4fb8ff">मेरे हक़ में</text></g>
+<g class="co"><rect x="390" y="150" width="200" height="300" rx="24" fill="#2a2a30" stroke="#ff5b5b" stroke-width="6"/><text x="490" y="220" text-anchor="middle" font-size="40" font-weight="800" fill="#ff5b5b">मेरे खिलाफ़</text></g>
+<g class="ch"></g><text class="tx" x="350" y="600" text-anchor="middle" font-size="46" font-weight="800" fill="#ffd34d" opacity="0">सिर्फ़ वही देखते हैं जो पसंद है 👀</text>""",
+"""
+const g=q('.ch');const ns='http://www.w3.org/2000/svg';
+for(let i=0;i<7;i++){const c=document.createElementNS(ns,'circle');c.setAttribute('r',16);c.setAttribute('cx',350);c.setAttribute('cy',60);c.setAttribute('fill',i<5?'#4fb8ff':'#ff5b5b');g.appendChild(c);
+const tx=i<5?150+(i%3)*50:450+(i%2)*50,ty=280+Math.floor(i/3)*70;
+tl.fromTo(c,{opacity:0,x:0,y:0},{opacity:1,x:tx-350,y:ty-60,duration:.7,ease:'power2.out'},T+.6+i*.35);
+if(i>=5)tl.to(c,{opacity:.12,duration:.5},T+3.2);}
+tl.to(q('.tx'),{opacity:1,duration:.4},T+3.3);""")
+
+ART["decoy"] = ("""
+<g font-size="34" font-weight="800" fill="#fff" text-anchor="middle">
+<g class="d1"><rect x="60" y="180" width="170" height="260" rx="22" fill="#2a2a30" stroke="#888" stroke-width="6"/><text x="145" y="260">छोटा</text><text x="145" y="330" font-size="46" fill="#ffd34d">₹100</text></g>
+<g class="d2"><rect x="265" y="180" width="170" height="260" rx="22" fill="#2a2a30" stroke="#ff5b5b" stroke-width="6" stroke-dasharray="12 8"/><text x="350" y="260">मीडियम</text><text x="350" y="330" font-size="46" fill="#ffd34d">₹180</text></g>
+<g class="d3"><rect class="big" x="470" y="180" width="170" height="260" rx="22" fill="#2a2a30" stroke="#888" stroke-width="6"/><text x="555" y="260">बड़ा</text><text x="555" y="330" font-size="46" fill="#ffd34d">₹190</text></g></g>
+<text class="tx" x="350" y="560" text-anchor="middle" font-size="46" font-weight="800" fill="#ff5b5b" opacity="0">बड़ा वाला सस्ता लगा ना? 🤔</text>""",
+"""
+['.d1','.d2','.d3'].forEach((k,i)=>tl.fromTo(q(k),{opacity:0,y:50},{opacity:1,y:0,duration:.4,ease:'back.out(2)'},T+.4+i*.5));
+tl.to(q('.d2'),{opacity:.3,duration:.5},T+2.4);tl.to(q('.big'),{attr:{stroke:'#38e07b','stroke-width':12},duration:.5},T+3);
+tl.to(q('.tx'),{opacity:1,duration:.4},T+3.2);""")
+
+ART["ikea"] = ("""
+<g class="bx"><rect x="210" y="260" width="280" height="260" rx="14" fill="#c99a5b"/><rect x="210" y="260" width="280" height="40" fill="#b58648"/></g>
+<g class="pl"></g><g class="hr" opacity="0"><path d="M350 200c-70-60-12-120 0-80 12-40 70 20 0 80z" fill="#ff3b5c"/></g>
+<text x="350" y="640" text-anchor="middle" font-size="44" font-weight="800" fill="#ffd34d">खुद बनाओ, तो ज़्यादा प्यारा लगे 💛</text>""",
+"""
+const g=q('.pl');const ns='http://www.w3.org/2000/svg';
+const parts=[[230,300,40,220],[430,300,40,220],[270,320,160,30],[270,420,160,30]];
+parts.forEach(([x,y,w,h],i)=>{const r=document.createElementNS(ns,'rect');r.setAttribute('x',x);r.setAttribute('y',y);r.setAttribute('width',w);r.setAttribute('height',h);r.setAttribute('fill','#e8c58c');r.setAttribute('opacity',0);g.appendChild(r);
+tl.fromTo(r,{opacity:0,x:(i%2?200:-200),y:-80},{opacity:1,x:0,y:0,duration:.6,ease:'power2.out'},T+1+i*.8);});
+tl.to(q('.bx'),{opacity:0,y:60,duration:.5},T+.6);
+tl.fromTo(q('.hr'),{opacity:0,scale:0,transformOrigin:'350px 160px'},{opacity:1,scale:1.3,duration:.5,ease:'back.out(3)'},T+4.4);""")
+
+ART["reactance"] = ("""
+<g class="dr"><rect x="150" y="130" width="400" height="120" rx="28" fill="#ff3b3b"/><text x="350" y="210" text-anchor="middle" font-size="64" font-weight="800" fill="#fff">मत छूना! 🚫</text></g>
+<g class="bt"><circle cx="350" cy="430" r="90" fill="#ffd34d"/><text x="350" y="450" text-anchor="middle" font-size="40" font-weight="800" fill="#7a4a00">बटन</text></g>
+<g class="hd" opacity="0"><circle cx="560" cy="430" r="30" fill="#ffb27a"/><rect x="560" y="410" width="120" height="40" rx="18" fill="#ffb27a"/></g>
+<text class="tx" x="350" y="640" text-anchor="middle" font-size="42" font-weight="800" fill="#ffd34d" opacity="0">मना करो, तो और मन करता है 😅</text>""",
+"""
+tl.fromTo(q('.dr'),{opacity:0,y:-60},{opacity:1,y:0,duration:.5,ease:'back.out(2)'},T+.3);
+tl.to(q('.hd'),{opacity:1,duration:.2},T+1.6);tl.to(q('.hd'),{x:-170,duration:1.1,ease:'power2.inOut'},T+1.8);
+tl.to(q('.bt'),{scale:.9,duration:.2,yoyo:true,repeat:1,transformOrigin:'350px 430px'},T+3.1);
+tl.to(q('.tx'),{opacity:1,duration:.4},T+3.5);""")

@@ -192,3 +192,6 @@ Built day-2: science-d2 (6 new experiments: lava lamp, milk+soap, elephant tooth
 
 ## 21 Dec (night) - Sagar: only 2 checks a day to save his credit (11 AM and ~6 PM IST)
 The 5 research collectors (A-E) are DISABLED. Only two scheduled runs remain: production 11:12 IST (trig_01SotCJUTzwoyH5xDixCqdJ6) and evening check+report 18:07 IST (trig_01FK3qVbL3YeSWKAXFNbU7os: collects all 5 sets, report, proof sheet, our Shorts' views). Upload slots unchanged: 11:05 IST psychology, 18:20 IST science.
+
+## 22 Dec (production run, day-4) - research: top science English title "12 Mind-Blowing Science Experiments That Feel Like MAGIC! 🤯 #shorts" (2:14, cat 27); psychology tops are 22-60 s curiosity Shorts. Our views so far (22 Dec ~11:12 IST): psych-d1 94, sci-d1 326, psych-d2 165, sci-d2 154. Building science-d4 (bag, orange, cabbage, cans, comb, skewer, straw) and psych-d4 (Baader-Meinhof, confirmation bias, decoy, IKEA, reactance). Slots 23 Dec 11:05/18:20 IST.
+Day-4 uploaded (scheduled): psych-d4 VbfHtaOAc44 (23 Dec 05:35Z, 72.9 s, "5 Dark Psychology Tricks Used On You Every Day 😈🧠 #shorts"), science-d4 awhKiZv7bIQ (23 Dec 12:50Z, 88.9 s, "7 Mind-Blowing Science Experiments That Feel Like MAGIC! 🤯🔬 #shorts"). New ART: bag, orange, cabbage, cans, comb, skewer, straw, baader, confirm, decoy, ikea, reactance.
