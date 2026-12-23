@@ -270,3 +270,5 @@ Sagar gave full freedom: videos can come from research OR from my own idea. The 
 Only trig_01UUPAtWhoKXKv9oHu51ZtC5 (08:00 IST) is active. Run 2 (12:10) and the evening research run are DISABLED. In that single run: research ONCE, send the short report, build 2 videos (human-viewer test), upload both, commit/push, send. No second check during the day, no repeated research, no extra reminders.
 
 ## 22 Dec: EP66 monster 3J-yhnxnnEE (25 Dec 11:00 IST) and EP67 puzzle UfnTRVv45Wk (25 Dec 18:00 IST) UPLOADED. NEXT FREE SLOT: 26 Dec 11:00 IST (2026-12-26T05:30:00Z). Unbuilt top formats: cube roll-and-fit, dice rise, wheel climbs stairs, endless block-stack spiral (SimOrbit 3D), domino restart (SatisfyMotion3D).
+
+## 23 Dec: NEW FORMAT FOUND: PIXEL ART mini-stories (Fixel, Warp Dive, Tiny Pixel Tales, Pixel Tonk, Bit Teardown: 14-16 s, avg 0.5-1.8M views, question titles). EP68 doll PUpGzAk1aqM (26 Dec 11:00 IST), EP69 jack-in-box qUKNKoYkkOU (26 Dec 18:00 IST) UPLOADED. NEXT FREE SLOT: 27 Dec 11:00 IST (2026-12-27T05:30:00Z). Script ideas: loop_doll.py/loop_jack.py are the pixel-art pattern (low-res draw + INTER_NEAREST upscale).
