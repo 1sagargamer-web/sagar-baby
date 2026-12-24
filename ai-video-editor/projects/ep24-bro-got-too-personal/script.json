@@ -1,0 +1,74 @@
+{
+  "title": "Ep 24 - Bro got too personal",
+  "scene": "night",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "Bro got too personal 💀",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "krishna",
+      "hi": "वत्स, तेरी फेवरेट एक्ट्रेस कौन है?",
+      "caption": "Vatsa, teri favourite actress kaun hai?",
+      "face": {
+        "eyes": "open"
+      },
+      "sagar_face": {
+        "eyes": "open",
+        "brows": "normal",
+        "mouth": "smirk"
+      }
+    },
+    {
+      "who": "sagar",
+      "hi": "प्रभु, मेरी तो मेरी एक्स है... क्या एक्टिंग करके गई थी!",
+      "caption": "Prabhu, meri toh meri ex hai... kya acting karke gayi thi!",
+      "face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "smirk"
+      },
+      "krishna_face": {
+        "eyes": "open"
+      },
+      "pause_before": 0.2
+    },
+    {
+      "who": "sagar",
+      "hi": "'तू ही मेरी जान है' बोलके छोड़ गई, और रोना मुझे पड़ा।",
+      "caption": "'Tu hi meri jaan hai' bolke chhod gayi, aur rona mujhe pada.",
+      "face": {
+        "eyes": "closed",
+        "brows": "sad",
+        "mouth": "sad",
+        "tears": true
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "अरे वत्स... तू तो बहुत पर्सनल हो गया।",
+      "caption": "Are Vatsa... tu toh bahut personal ho gaya.",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "shock",
+        "brows": "normal",
+        "mouth": "o",
+        "sweat": true
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "हे हे हा हा",
+      "caption": "😂",
+      "face": {
+        "eyes": "closed"
+      },
+      "audio": "sfx/laugh-bhagwan.wav",
+      "vc": false
+    }
+  ]
+}

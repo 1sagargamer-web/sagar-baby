@@ -1,0 +1,164 @@
+{
+ "title": "Main tere se nahi darta",
+ "source": "/home/user/sagar-private/reels/duo-q11-latiyannn.mp4",
+ "start": 0,
+ "end": 15.4,
+ "scene": "ghar",
+ "left": "radha",
+ "watermark": "Made By Sagar Mishra",
+ "top_caption": "<b>Pati</b>: main <b>bilkul nahi</b> darta!",
+ "moves": [],
+ "fx": [
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 1.7,
+   "dur": 0.3
+  },
+  {
+   "type": "lunge",
+   "who": "krishna",
+   "at": 4.7,
+   "dur": 0.5,
+   "dx": -30
+  },
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 9.9,
+   "dur": 0.3
+  },
+  {
+   "type": "recoil",
+   "who": "krishna",
+   "at": 11.8,
+   "dx": 60,
+   "dur": 0.9
+  },
+  {
+   "type": "shake",
+   "who": "krishna",
+   "at": 12.9,
+   "dur": 1.4
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "sleep",
+    "krishna": "angry"
+   },
+   "caption": "Tujhe kya lagta hai main tere se darta hoon?",
+   "arms": {
+    "krishna": "wave"
+   }
+  },
+  {
+   "start": 1.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "sleep",
+    "krishna": "angry"
+   },
+   "caption": "Ek baat kaan khol ke sun le, ek percent nahi darta main tere se!",
+   "arms": {
+    "krishna": "wave"
+   }
+  },
+  {
+   "start": 4.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "sleep",
+    "krishna": "angry"
+   },
+   "caption": "Doston ke saath tu mujhe bahar nahi jaane deti,",
+   "arms": {
+    "krishna": "wave"
+   }
+  },
+  {
+   "start": 6.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "sleep",
+    "krishna": "angry"
+   },
+   "caption": "...khelne bhi nahi deti,"
+  },
+  {
+   "start": 8.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "sleep",
+    "krishna": "angry"
+   },
+   "caption": "Gym late jaaun to tujhe dikkat hoti hai,",
+   "arms": {
+    "krishna": "wave"
+   }
+  },
+  {
+   "start": 9.8,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "sleep",
+    "krishna": "angry"
+   },
+   "caption": "Khana bhi dhang se nahi deti!"
+  },
+  {
+   "start": 11.6,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 12.9,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   }
+  },
+  {
+   "start": 14.4,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   }
+  }
+ ]
+}

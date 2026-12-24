@@ -1,0 +1,65 @@
+{
+  "title": "Ep 33 - Rishtedaar kab karega",
+  "scene": "temple",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "Shaadi mein rishtedaar 😬",
+  "meme": "memes/meme-ref6.mp4",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, शादी में हर रिश्तेदार पूछता है, बेटा तू कब करेगा?",
+      "caption": "Prabhu, shaadi mein har rishtedaar poochta hai, beta tu kab karega?",
+      "face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "closed",
+        "sweat": true
+      },
+      "krishna_face": {
+        "eyes": "open"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "तू क्या जवाब देता है, वत्स?",
+      "caption": "Tu kya jawab deta hai, Vatsa?",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "closed"
+      },
+      "pause_before": 0.25
+    },
+    {
+      "who": "sagar",
+      "hi": "प्रभु, बस मुस्कुरा देता हूँ...",
+      "caption": "Prabhu, bas muskura deta hoon...",
+      "face": {
+        "eyes": "side",
+        "brows": "sad",
+        "mouth": "smirk"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "मुस्कुरा मत, बोल दे: चाची जी, पहले आप अपने बेटे की नौकरी बताओ!",
+      "caption": "Muskura mat, bol de: Chachi ji, pehle aap apne bete ki naukri batao!",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      }
+    }
+  ]
+}

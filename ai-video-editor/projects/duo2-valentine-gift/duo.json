@@ -1,0 +1,564 @@
+{
+ "title": "Date with ghar ka chhota beta",
+ "source": "/root/.claude/uploads/ab0f2ed2-ddd6-567f-8063-3c1079e3de33/f4bafea6-Video_by___amisha17.mp4",
+ "start": 0,
+ "end": 52.4,
+ "scene": "meadow",
+ "left": "radha",
+ "watermark": "Made By Sagar Mishra",
+ "top_caption": "<b>Valentine Day</b> pe gift maangi… toh mila <b>Doraemon ka toy</b>!",
+ "moves": [
+  {
+   "who": "krishna",
+   "at": 0.0,
+   "dur": 0.4,
+   "dx": -190,
+   "hold": true,
+   "back": 1.6
+  },
+  {
+   "who": "krishna",
+   "at": 18.9,
+   "dur": 0.9,
+   "dx": 700
+  },
+  {
+   "who": "radha",
+   "at": 21.0,
+   "dur": 1.3,
+   "dx": 700
+  },
+  {
+   "who": "radha",
+   "at": 35.5,
+   "dur": 1.2,
+   "dx": 700
+  },
+  {
+   "who": "krishna",
+   "at": 49.0,
+   "dur": 0.8,
+   "dx": 700
+  },
+  {
+   "who": "radha",
+   "at": 51.3,
+   "dur": 1.0,
+   "dx": 700
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 0.1,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "shock",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 1.3,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 1.7,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Badhiya badhiya!",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 2.6,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Babu, aaj toh Valentine Day hai na?",
+   "mood": {
+    "radha": "happy",
+    "krishna": "neutral"
+   }
+  },
+  {
+   "start": 3.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Haan... toh?",
+   "mood": {
+    "radha": "happy",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 4.3,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Toh mere liye kya leke aaye?",
+   "mood": {
+    "radha": "happy",
+    "krishna": "neutral"
+   }
+  },
+  {
+   "start": 5.8,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 6.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Kya leke aata main?",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 7.9,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "neutral"
+   }
+  },
+  {
+   "start": 9.4,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "neutral"
+   }
+  },
+  {
+   "start": 10.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   }
+  },
+  {
+   "start": 10.6,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Wo toh tum laane wale the na?",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   }
+  },
+  {
+   "start": 11.4,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Toh tum nahi leke aa sakte kya?",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   }
+  },
+  {
+   "start": 12.3,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   }
+  },
+  {
+   "start": 13.8,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "sad",
+    "krishna": "neutral"
+   }
+  },
+  {
+   "start": 14.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "sad",
+    "krishna": "neutral"
+   }
+  },
+  {
+   "start": 15.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "sad",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 16.7,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Chalo, aapko Doraemon wala toy dilwa dunga!",
+   "mood": {
+    "radha": "shock",
+    "krishna": "happy"
+   },
+   "arms": {
+    "krishna": "wave"
+   }
+  },
+  {
+   "start": 19.1,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "shock",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 19.7,
+   "who": "krishna",
+   "shot": "radha",
+   "left": "radha",
+   "scene": "meadow",
+   "caption": "Chalo, roz roz kya karu?",
+   "mood": {
+    "radha": "shock",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 22.5,
+   "who": "none",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "forest",
+   "mood": {
+    "radha": "sad",
+    "krishna": "smug"
+   },
+   "arms": {
+    "krishna": "pray"
+   },
+   "prop": {
+    "krishna": "phone"
+   }
+  },
+  {
+   "start": 25.4,
+   "who": "radha",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "forest",
+   "caption": "Babu, shake order aa gaya, jao leke aao",
+   "mood": {
+    "radha": "happy",
+    "krishna": "smug"
+   },
+   "arms": {
+    "krishna": "pray"
+   },
+   "prop": {
+    "krishna": "phone"
+   }
+  },
+  {
+   "start": 27.9,
+   "who": "krishna",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "forest",
+   "caption": "Jao tum leke aao, main game khel raha hu... jao jao",
+   "mood": {
+    "radha": "shock",
+    "krishna": "smug"
+   },
+   "arms": {
+    "krishna": "pray"
+   },
+   "prop": {
+    "krishna": "phone"
+   }
+  },
+  {
+   "start": 29.8,
+   "who": "none",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "forest",
+   "mood": {
+    "radha": "sad",
+    "krishna": "smug"
+   },
+   "arms": {
+    "krishna": "pray"
+   },
+   "prop": {
+    "krishna": "phone"
+   }
+  },
+  {
+   "start": 32.9,
+   "who": "none",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "forest",
+   "mood": {
+    "radha": "sad",
+    "krishna": "shock"
+   },
+   "arms": {
+    "krishna": "pray"
+   },
+   "prop": {
+    "krishna": "phone"
+   }
+  },
+  {
+   "start": 33.9,
+   "who": "none",
+   "shot": "both",
+   "left": "krishna",
+   "scene": "forest",
+   "mood": {
+    "radha": "sad",
+    "krishna": "smug"
+   },
+   "arms": {
+    "krishna": "pray"
+   },
+   "prop": {
+    "krishna": "phone"
+   }
+  },
+  {
+   "start": 36.9,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "pond",
+   "mood": {
+    "radha": "sad",
+    "krishna": "neutral"
+   },
+   "tears": {
+    "radha": true
+   }
+  },
+  {
+   "start": 37.4,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "pond",
+   "mood": {
+    "radha": "sad",
+    "krishna": "neutral"
+   },
+   "tears": {
+    "radha": true
+   }
+  },
+  {
+   "start": 39.2,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "pond",
+   "mood": {
+    "radha": "sad",
+    "krishna": "neutral"
+   }
+  },
+  {
+   "start": 39.7,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "pond",
+   "mood": {
+    "radha": "sad",
+    "krishna": "sad"
+   }
+  },
+  {
+   "start": 40.0,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "pond",
+   "caption": "Mujhe manana nahi aata...",
+   "mood": {
+    "radha": "sad",
+    "krishna": "sad"
+   },
+   "tears": {
+    "krishna": true
+   }
+  },
+  {
+   "start": 40.7,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "pond",
+   "mood": {
+    "radha": "sad",
+    "krishna": "sad"
+   },
+   "tears": {
+    "krishna": true
+   }
+  },
+  {
+   "start": 41.7,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "pond",
+   "caption": "Accha chalo, chup ho jao",
+   "mood": {
+    "radha": "sad",
+    "krishna": "sad"
+   },
+   "tears": {
+    "krishna": true
+   }
+  },
+  {
+   "start": 43.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "pond",
+   "mood": {
+    "radha": "shock",
+    "krishna": "sad"
+   },
+   "arms": {
+    "krishna": "pray"
+   },
+   "tears": {
+    "krishna": true
+   }
+  },
+  {
+   "start": 45.8,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "pond",
+   "caption": "Chup ho jao... koi baat nahi",
+   "mood": {
+    "radha": "happy",
+    "krishna": "sad"
+   },
+   "arms": {
+    "radha": "wave"
+   },
+   "tears": {
+    "krishna": true
+   }
+  },
+  {
+   "start": 47.9,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "pond",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   },
+   "arms": {
+    "radha": "wave"
+   }
+  },
+  {
+   "start": 49.5,
+   "who": "krishna",
+   "shot": "radha",
+   "left": "radha",
+   "scene": "pond",
+   "mood": {
+    "radha": "shock",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 51.5,
+   "who": "none",
+   "shot": "radha",
+   "left": "radha",
+   "scene": "pond",
+   "mood": {
+    "radha": "shock",
+    "krishna": "happy"
+   }
+  }
+ ]
+}
