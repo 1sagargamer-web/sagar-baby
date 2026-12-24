@@ -3,8 +3,8 @@
  "voice": "voices/reel1/eleven.mp3",
  "whisper": "voices/reel1/t.json",
  "template": "tools/reel1_template.html",
- "music": "music.wav",
- "music_gain": 0.5,
+ "music": "music_emotional.wav",
+ "music_gain": 0.55,
  "images": [
   "mother.jpg",
   "kid.jpg"
