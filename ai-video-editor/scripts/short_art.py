@@ -832,3 +832,117 @@ ART["mandela"] = ("""
 <text class="tx" x="350" y="610" text-anchor="middle" font-size="42" font-weight="800" fill="#ffd34d" opacity="0">कई लोग एक ही गलत बात याद रखते हैं 🤯</text>""",
 """
 tl.to(q('.q'),{opacity:1,duration:.3},T+1);tl.to(q('.ta'),{x:6,duration:.1,yoyo:true,repeat:10},T+1.2);tl.to(q('.tx'),{opacity:1,duration:.4},T+3);""")
+
+
+# ================================================================ DAY 7 ART (26 Dec) ================================================
+ART["rainjar"] = ("""
+<rect x="190" y="230" width="320" height="380" rx="30" fill="rgba(120,190,255,.35)" stroke="#fff" stroke-width="10"/><rect x="196" y="330" width="308" height="274" fill="#4fa8ff" opacity=".55"/>
+<g class="cl"><ellipse cx="260" cy="320" rx="80" ry="40" fill="#fff"/><ellipse cx="350" cy="290" rx="90" ry="50" fill="#fff"/><ellipse cx="440" cy="320" rx="80" ry="40" fill="#fff"/></g><g class="rn"></g>
+<text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">बादल भारी हुआ, तो बारिश!</text>""",
+"""
+const g=q('.rn');const ns='http://www.w3.org/2000/svg';
+for(let i=0;i<10;i++){const c=document.createElementNS(ns,'ellipse');c.setAttribute('cx',240+rng()*220);c.setAttribute('cy',350);c.setAttribute('rx',7);c.setAttribute('ry',12);c.setAttribute('fill','#ff5b8a');g.appendChild(c);
+tl.fromTo(c,{y:0,opacity:0},{y:230,opacity:1,duration:1,ease:'power1.in'},T+1+i*.3);}""")
+
+ART["lemonbat"] = ("""
+<g class="lm"></g><path class="wr" d="M170 470 L530 470" stroke="#c9d3de" stroke-width="6"/>
+<g class="bu" opacity=".25"><circle cx="350" cy="200" r="60" fill="#ffe14d"/><rect x="325" y="255" width="50" height="40" rx="8" fill="#aab4c0"/></g>
+<text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">नींबू के रस से छोटी बिजली बनती है ⚡</text>""",
+"""
+const g=q('.lm');const ns='http://www.w3.org/2000/svg';
+for(let i=0;i<3;i++){const e=document.createElementNS(ns,'ellipse');e.setAttribute('cx',190+i*160);e.setAttribute('cy',500);e.setAttribute('rx',60);e.setAttribute('ry',42);e.setAttribute('fill','#ffe14d');g.appendChild(e);
+tl.fromTo(e,{opacity:0,y:-40},{opacity:1,y:0,duration:.4},T+.5+i*.3);}
+tl.to(q('.bu'),{opacity:1,duration:.5},T+2.2);tl.to(q('.bu'),{scale:1.1,transformOrigin:'350px 200px',duration:.25,yoyo:true,repeat:5},T+2.7);""")
+
+ART["rulerpitch"] = ("""
+<rect x="60" y="480" width="260" height="70" fill="#6b4a2b"/>
+<g class="rl"><rect x="80" y="440" width="520" height="22" rx="4" fill="#ffd34d"/></g><g class="nt"></g>
+<text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">छोटा हिस्सा = ऊँची आवाज़ 🎵</text>""",
+"""
+const g=q('.nt');const ns='http://www.w3.org/2000/svg';
+tl.to(q('.rl'),{rotation:6,transformOrigin:'300px 451px',duration:.08,yoyo:true,repeat:20},T+.8);
+tl.to(q('.rl'),{x:-150,duration:.8},T+2.4);tl.to(q('.rl'),{rotation:14,transformOrigin:'300px 451px',duration:.04,yoyo:true,repeat:40},T+3.3);
+for(let i=0;i<4;i++){const t=document.createElementNS(ns,'text');t.textContent='♪';t.setAttribute('font-size',60);t.setAttribute('fill','#7ee0ff');t.setAttribute('x',380+i*55);t.setAttribute('y',340);g.appendChild(t);tl.fromTo(t,{opacity:0,y:0},{opacity:1,y:-60,duration:.6},T+.9+i*.25);}""")
+
+ART["spinegg"] = ("""
+<g class="e1"><ellipse cx="210" cy="460" rx="70" ry="90" fill="#fff6dd"/></g><g class="e2"><ellipse cx="490" cy="460" rx="70" ry="90" fill="#f0c98a"/></g>
+<text x="210" y="620" text-anchor="middle" font-size="36" font-weight="800" fill="#7ee0ff">उबला: सीधा घूमे</text><text x="490" y="620" text-anchor="middle" font-size="36" font-weight="800" fill="#ff8a8a">कच्चा: लड़खड़ाए</text>""",
+"""
+tl.to(q('.e1'),{scaleX:.25,duration:.4,transformOrigin:'210px 460px'},T+1);tl.to(q('.e1'),{scaleX:1,duration:.15,yoyo:true,repeat:30,ease:'none',transformOrigin:'210px 460px'},T+1.4);
+tl.to(q('.e2'),{rotation:18,transformOrigin:'490px 540px',duration:.4,yoyo:true,repeat:6,ease:'sine.inOut'},T+1);tl.to(q('.e2'),{scaleX:.3,duration:.4,transformOrigin:'490px 460px'},T+3.6);""")
+
+ART["pinhole"] = ("""
+<rect x="130" y="260" width="300" height="260" rx="14" fill="#2a2a30" stroke="#fff" stroke-width="8"/><circle cx="130" cy="390" r="8" fill="#fff"/><rect x="430" y="260" width="12" height="260" fill="#aab4c0" opacity=".35"/>
+<g class="rs"><line x1="40" y1="170" x2="130" y2="390" stroke="#ffd34d" stroke-width="5"/><line x1="40" y1="610" x2="130" y2="390" stroke="#ffd34d" stroke-width="5"/><line x1="130" y1="390" x2="430" y2="530" stroke="#ffd34d" stroke-width="5"/><line x1="130" y1="390" x2="430" y2="250" stroke="#ffd34d" stroke-width="5"/></g>
+<text class="im" x="330" y="450" text-anchor="middle" font-size="90" transform="rotate(180 330 450)" opacity="0">🌳</text>
+<text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">छोटे छेद से उल्टी तस्वीर बनती है</text>""",
+"""
+tl.fromTo(q('.rs'),{opacity:0},{opacity:1,duration:.8},T+.8);tl.to(q('.im'),{opacity:1,duration:.6},T+2);""")
+
+ART["balrocket"] = ("""
+<line x1="60" y1="400" x2="640" y2="400" stroke="#fff" stroke-width="4"/>
+<g class="rk"><ellipse cx="170" cy="430" rx="70" ry="40" fill="#ff5b8a"/><path d="M100 430 L70 410 L70 450Z" fill="#ff5b8a"/></g><g class="ar" opacity="0"><path d="M60 430 L10 430" stroke="#7ee0ff" stroke-width="8"/></g>
+<text x="350" y="640" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">हवा पीछे, गुब्बारा आगे! 🚀</text>""",
+"""
+tl.to(q('.ar'),{opacity:1,duration:.2},T+1.2);tl.to(q('.rk'),{x:380,duration:1.8,ease:'power2.in'},T+1.4);tl.to(q('.ar'),{x:380,duration:1.8,ease:'power2.in'},T+1.4);""")
+
+ART["ricelift"] = ("""
+<g><rect x="250" y="370" width="200" height="250" rx="30" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="8"/><rect x="256" y="440" width="188" height="174" fill="#f4eed8"/></g>
+<g class="bt"><rect x="320" y="180" width="60" height="150" rx="16" fill="rgba(120,190,255,.55)" stroke="#fff" stroke-width="5"/></g><rect class="st" x="345" y="330" width="10" height="260" fill="#c99a5b"/>
+<text x="350" y="690" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">दबाए चावल बनी पकड़, बोतल हवा में!</text>""",
+"""
+tl.fromTo(q('.st'),{y:-160},{y:0,duration:.8},T+.6);tl.to(q('.bt'),{y:-90,duration:.9,ease:'power2.out'},T+2.2);tl.to(q('.st'),{y:-90,duration:.9,ease:'power2.out'},T+2.2);""")
+
+ART["coinfunnel"] = ("""
+<path d="M180 220 L520 220 L380 450 L320 450Z" fill="rgba(120,190,255,.35)" stroke="#fff" stroke-width="8"/><rect x="320" y="450" width="60" height="70" fill="rgba(120,190,255,.35)" stroke="#fff" stroke-width="6"/>
+<ellipse class="cn" cx="300" cy="260" rx="32" ry="14" fill="#ffd34d" stroke="#b8860b" stroke-width="4"/>
+<text x="350" y="640" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d">सिक्का गोल घूमते हुए देर तक नहीं गिरता</text>""",
+"""
+for(let i=0;i<14;i++){const a=i*.9;tl.to(q('.cn'),{x:Math.cos(a)*80*(1-i/16),y:i*10+Math.sin(a)*14,duration:.3,ease:'none'},T+.8+i*.22);}
+tl.to(q('.cn'),{x:0,y:230,duration:.5,ease:'power2.in'},T+4);""")
+
+ART["fae"] = ("""
+<g class="tw"><circle cx="190" cy="250" r="55" fill="#ffb27a"/><rect x="155" y="305" width="70" height="170" rx="26" fill="#4f7cff"/></g>
+<g class="bg"><text x="480" y="220" text-anchor="middle" font-size="44" font-weight="800" fill="#ff5b5b" opacity="0">लेट हो गया! 😤</text></g>
+<g class="me"><circle cx="500" cy="380" r="46" fill="#ffd9a0"/><rect x="465" y="430" width="70" height="140" rx="24" fill="#8a4fff"/></g>
+<text class="tx" x="350" y="650" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d" opacity="0">दूसरे की गलती इरादा, अपनी मजबूरी 😅</text>""",
+"""
+tl.to(q('.bg text'),{opacity:1,duration:.4},T+.8);tl.to(q('.tx'),{opacity:1,duration:.4},T+3);tl.to(q('.me'),{y:-20,duration:.2,yoyo:true,repeat:3},T+2);""")
+
+ART["selfserv"] = ("""
+<g><rect x="60" y="190" width="260" height="280" rx="26" fill="#2a2a30" stroke="#38e07b" stroke-width="7"/><text x="190" y="290" text-anchor="middle" font-size="42" font-weight="800" fill="#38e07b">पास हुआ</text><text x="190" y="390" text-anchor="middle" font-size="46" font-weight="800" fill="#fff">मेरी मेहनत!</text></g>
+<g><rect x="380" y="190" width="260" height="280" rx="26" fill="#2a2a30" stroke="#ff5b5b" stroke-width="7"/><text x="510" y="290" text-anchor="middle" font-size="42" font-weight="800" fill="#ff5b5b">फेल हुआ</text><text x="510" y="390" text-anchor="middle" font-size="46" font-weight="800" fill="#fff">टीचर बुरा!</text></g>
+<text class="tx" x="350" y="580" text-anchor="middle" font-size="42" font-weight="800" fill="#ffd34d" opacity="0">जीत अपनी, हार दूसरों की 🙃</text>""",
+"""
+tl.to(q('.tx'),{opacity:1,duration:.4},T+2.8);""")
+
+ART["contrast"] = ("""
+<rect x="70" y="240" width="270" height="270" fill="#555"/><rect x="360" y="240" width="270" height="270" fill="#ddd"/>
+<rect class="g1" x="170" y="340" width="70" height="70" fill="#999"/><rect class="g2" x="460" y="340" width="70" height="70" fill="#999"/>
+<text class="tx" x="350" y="620" text-anchor="middle" font-size="42" font-weight="800" fill="#ffd34d" opacity="0">दोनों वर्ग एक रंग के हैं! 🤯</text>""",
+"""
+tl.fromTo(q('.g1'),{opacity:0},{opacity:1,duration:.4},T+.8);tl.fromTo(q('.g2'),{opacity:0},{opacity:1,duration:.4},T+1.2);tl.to(q('.tx'),{opacity:1,duration:.4},T+2.8);""")
+
+ART["illusory"] = ("""
+<g class="sy"></g><text class="tx" x="350" y="640" text-anchor="middle" font-size="42" font-weight="800" fill="#ffd34d" opacity="0">बार बार सुनी बात सच लगती है 🔁</text>""",
+"""
+const g=q('.sy');const ns='http://www.w3.org/2000/svg';
+for(let i=0;i<8;i++){const t=document.createElementNS(ns,'text');t.textContent='"सच है!"';t.setAttribute('font-size',44);t.setAttribute('font-weight',800);t.setAttribute('fill',i==7?'#38e07b':'#9aa');t.setAttribute('x',350);t.setAttribute('y',200+i*55);t.setAttribute('text-anchor','middle');g.appendChild(t);
+tl.fromTo(t,{opacity:0,x:i%2?-80:80},{opacity:1,x:0,duration:.3},T+.4+i*.3);}
+tl.to(q('.tx'),{opacity:1,duration:.4},T+3.2);""")
+
+ART["optimism"] = ("""
+<g><circle cx="350" cy="320" r="130" fill="#ffd34d"/><circle cx="310" cy="290" r="14" fill="#333"/><circle cx="390" cy="290" r="14" fill="#333"/><path class="sm" d="M290 350 Q350 410 410 350" stroke="#333" stroke-width="12" fill="none"/></g>
+<text class="b1" x="350" y="560" text-anchor="middle" font-size="44" font-weight="800" fill="#fff" opacity="0">"मेरे साथ बुरा नहीं होगा"</text>
+<text class="tx" x="350" y="640" text-anchor="middle" font-size="40" font-weight="800" fill="#ffd34d" opacity="0">हम सोचते हैं हमें ही कम खतरा है 😎</text>""",
+"""
+tl.to(q('.b1'),{opacity:1,duration:.4},T+1);tl.to(q('.tx'),{opacity:1,duration:.4},T+3);tl.fromTo(q('.sm'),{scale:1,transformOrigin:'350px 380px'},{scale:1.2,duration:.5,yoyo:true,repeat:3},T+1.3);""")
+
+ART["spacing"] = ("""
+<g class="bx"></g><text x="190" y="190" text-anchor="middle" font-size="36" font-weight="800" fill="#ff8a8a">एक रात में रटा</text><text x="510" y="190" text-anchor="middle" font-size="36" font-weight="800" fill="#7ee0ff">रोज़ थोड़ा थोड़ा</text>
+<text class="tx" x="350" y="650" text-anchor="middle" font-size="42" font-weight="800" fill="#ffd34d" opacity="0">थोड़ा थोड़ा दोहराओ, ज़्यादा याद रहे 📚</text>""",
+"""
+const g=q('.bx');const ns='http://www.w3.org/2000/svg';
+for(let k=0;k<2;k++)for(let i=0;i<5;i++){const r=document.createElementNS(ns,'rect');const x=k?400+i*45:100+i*45,h=k?60+i*50:300-i*60;r.setAttribute('x',x);r.setAttribute('y',560-h);r.setAttribute('width',32);r.setAttribute('height',h);r.setAttribute('fill',k?'#38e07b':'#ff5b5b');g.appendChild(r);
+tl.fromTo(r,{scaleY:0,transformOrigin:x+'px 560px'},{scaleY:1,duration:.4},T+.6+i*.3+(k?.15:0));}
+tl.to(q('.tx'),{opacity:1,duration:.4},T+3);""")
