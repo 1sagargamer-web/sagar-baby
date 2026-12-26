@@ -29,3 +29,11 @@ Report **isi chat me**, roz subah **8:00 baje tak**. Sagar report nahi maangega;
 - **Har topic search karo + trending (YouTube trending / jo abhi chal raha) dekho**: news-gossip, gaming, movies/trailers, cricket, YouTuber drama, funny/meme, roast, facts, challenges etc.
 - Dono type pakdo: (1) **kam subscribers me bahut zyada views**, (2) **achhe/bade subscribers me bhi bahut zyada views** (channel average se kitne guna). Har video ke saath channel ka average dikhao.
 - Baaki sab rules (last 15-20 din, screenshot proof, link, creator repeat rule, "Final suggestion" = sirf trend, Sagar ko order nahi) same.
+
+## Naya rule (27 Dec, Sagar ne bola): SIRF YouTuber-type creators, news/cricket/tutorial nahi
+Sagar khud ek YouTuber hai, wo wahi bana sakta hai jo dusre YouTubers banate hain: CarryMinati, Triggered Insaan jaise creators (gaming, roasting, reaction, commentary, funny talk, meme/clip videos).
+- SIRF aise creators ke videos lo. Subscriber koi bhi (0 se 8-10 million tak) chalega; bas normal creator ke kisi bhi video pe average se bahut zyada views aaye to batao.
+- Doosre countries ke creators bhi lo (YouTube auto-translate karta hai), par wahi type: gaming / roast / reaction / commentary / funny.
+- BILKUL mat lo: news channel / reporter-type, cricket ya sports analysis, tutorial-guide (Free Fire custom, AI tool how-to), movie public-review (street), quiz/puzzle, official/label/TV channels, Shorts-only, vlog.
+- Jo type nahi chal raha use ignore karo. Report me bhi sirf wahi type chalta hua dikhao: kis type ki YouTuber videos chal rahi hain.
+- Pehle ke notes me jo cricket/news/tutorial wale the wo report me mat daalo.
