@@ -1,0 +1,70 @@
+{
+  "title": "Ep 25 - Gyani baba",
+  "scene": "temple",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "Gyani Baba 🔮",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, ज़रा बताओ, मेरी शादी कब होगी?",
+      "caption": "Prabhu, zara batao, meri shaadi kab hogi?",
+      "face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "closed"
+      },
+      "krishna_face": {
+        "eyes": "open"
+      },
+      "keep_audio": true
+    },
+    {
+      "who": "krishna",
+      "hi": "वत्स, तू पाँच साल सिंगल रहेगा... बस पाँच साल।",
+      "caption": "Vatsa, tu paanch saal single rahega... bas paanch saal.",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "open",
+        "brows": "normal",
+        "mouth": "smirk",
+        "pose": "thumb"
+      },
+      "pause_before": 0.25,
+      "keep_audio": true
+    },
+    {
+      "who": "sagar",
+      "hi": "उसके बाद, प्रभु?",
+      "caption": "Uske baad, Prabhu?",
+      "face": {
+        "eyes": "heart",
+        "brows": "normal",
+        "mouth": "smirk"
+      },
+      "keep_audio": true
+    },
+    {
+      "who": "krishna",
+      "hi": "उसके बाद... आदत पड़ जाएगी।",
+      "caption": "Uske baad... aadat pad jaayegi.",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      },
+      "keep_audio": true
+    }
+  ],
+  "meme": "memes/meme-laugh-boy.mp4",
+  "keep_audio": true
+}

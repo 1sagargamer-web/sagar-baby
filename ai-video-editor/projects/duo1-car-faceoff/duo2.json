@@ -1,0 +1,17 @@
+{
+  "title": "duo1-car-faceoff",
+  "source": "/root/.claude/uploads/ab0f2ed2-ddd6-567f-8063-3c1079e3de33/95f6bafd-6095688079228543166.mp4",
+  "start": 0, "end": 30,
+  "top_caption": "Chat par badhi badhi baatein krne k baad",
+  "bottom_caption": "Faceoff hogya 🙂",
+  "segments": [
+    {"start": 0.0,  "who": "none",    "caption": "", "clips": [{"shot": 47, "off": 2.0}]},
+    {"start": 2.3,  "who": "radha",   "caption": "Karo na, karo na...", "clips": [{"shot": 51, "off": 0.2}]},
+    {"start": 4.1,  "who": "radha",   "caption": "Chat mein to bahut bol liye, ab vocal karo na", "clips": [{"shot": 43, "off": 0.3}]},
+    {"start": 9.6,  "who": "krishna", "caption": "Hello?", "clips": [{"shot": 53, "off": 0.4}]},
+    {"start": 10.8, "who": "krishna", "caption": "Kya? Haan mummy", "clips": [{"shot": 31, "off": 0.3}]},
+    {"start": 12.5, "who": "krishna", "caption": "Haan mummy, pyaaz le raha hu mummy", "clips": [{"shot": 28, "off": 3.0}]},
+    {"start": 18.0, "who": "krishna", "caption": "Lauki bhi le raha hu mummy", "clips": [{"shot": 38, "off": 5.0}]},
+    {"start": 22.0, "who": "radha",   "caption": "Mummy ne saaman mangaya... mummy laya, mummy laya", "clips": [{"shot": 45, "off": 0.3}, {"shot": 32, "off": 0.2}]}
+  ]
+}

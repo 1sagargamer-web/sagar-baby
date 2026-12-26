@@ -1,0 +1,65 @@
+{
+  "title": "Ep 28 - Subah ka alarm",
+  "scene": "vrindavan",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "Subah ka alarm ⏰",
+  "meme": "memes/meme-laugh-boy.mp4",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, अलार्म बजता है, मैं स्नूज़ कर देता हूँ, और फिर लेट हो जाता हूँ।",
+      "caption": "Prabhu, alarm bajta hai, main snooze kar deta hoon, aur phir late ho jaata hoon.",
+      "face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "closed"
+      },
+      "krishna_face": {
+        "eyes": "open"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "वत्स, रात को जल्दी सो जाया कर।",
+      "caption": "Vatsa, raat ko jaldi so jaaya kar.",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "open",
+        "brows": "normal",
+        "mouth": "closed"
+      },
+      "pause_before": 0.25
+    },
+    {
+      "who": "sagar",
+      "hi": "प्रभु, रात को तो रील देख रहा था...",
+      "caption": "Prabhu, raat ko toh reel dekh raha tha...",
+      "face": {
+        "eyes": "side",
+        "brows": "sad",
+        "mouth": "smirk",
+        "sweat": true
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "पाँच हज़ार साल से जाग रहा हूँ, एक बार भी स्नूज़ नहीं किया!",
+      "caption": "Paanch hazaar saal se jaag raha hoon, ek baar bhi snooze nahi kiya!",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      }
+    }
+  ]
+}

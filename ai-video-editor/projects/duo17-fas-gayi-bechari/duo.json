@@ -1,0 +1,90 @@
+{
+ "title": "Fas gayi bechari",
+ "source": "/home/user/sagar-private/reels/duo-q15-nav_yoshita.mp4",
+ "start": 0,
+ "end": 11.4,
+ "scene": "meadow",
+ "left": "radha",
+ "watermark": "Made By Sagar Mishra",
+ "burst_text": "THAAP!",
+ "top_caption": "Fas gayi <b>bechari</b>",
+ "moves": [],
+ "fx": [
+  {
+   "type": "shake",
+   "who": "radha",
+   "at": 2.7,
+   "dur": 1.5
+  },
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 5.3,
+   "dur": 0.3
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "sad",
+    "krishna": "angry"
+   },
+   "caption": "Maine socha tha relationship me aaungi, mere nakhre jhelenge..."
+  },
+  {
+   "start": 2.7,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Yahan toh ulta main hi jhel rahi hoon, ab bata kya chahiye?",
+   "arms": {
+    "radha": "wave"
+   }
+  },
+  {
+   "start": 5.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "shock",
+    "krishna": "happy"
+   },
+   "caption": "Kinder Joy chahiye?"
+  },
+  {
+   "start": 6.4,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "angry",
+    "krishna": "happy"
+   },
+   "caption": "Chal!"
+  },
+  {
+   "start": 7.3,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "meadow",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  }
+ ]
+}
