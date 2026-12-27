@@ -278,3 +278,5 @@ Only trig_01UUPAtWhoKXKv9oHu51ZtC5 (08:00 IST) is active. Run 2 (12:10) and the 
 ## 25 Dec: EP72 pencil cd1IsHYhLhE (28 Dec 11:00 IST), EP73 highlighters eGvlYV-moUY (28 Dec 18:00 IST) UPLOADED. NEXT FREE SLOT: 29 Dec 11:00 IST (2026-12-29T05:30:00Z). Ideas left: nutcracker (Warp Dive), who took Green's cap (Tiny Pixel Tales), NeoKlick (new top creator, check).
 
 ## 26 Dec: EP74 sheep Qr4DBZgqodk (29 Dec 11:00 IST), EP75 piping bag E1zev7n82Kk (29 Dec 18:00 IST) UPLOADED. NEXT FREE SLOT: 30 Dec 11:00 IST (2026-12-30T05:30:00Z). EP67 puzzle did best of the newer ones (504 views in 1 day). Ideas left: nutcracker (Warp Dive), who took Green's cap (Tiny Pixel Tales).
+
+## 27 Dec: EP76 cloud s78hSwqSNjY (30 Dec 11:00 IST), EP77 rainbow bW5DLhvJmuw (30 Dec 18:00 IST) UPLOADED. NEXT FREE SLOT: 31 Dec 11:00 IST (2026-12-31T05:30:00Z). Top new idea: 'Who turned the yellow marker black' (Blot Did It, avg 4.5M), 'Octopus that only goes Doink' (Flat Note Arcade), 'Who stole Santa's beard' (Rossnator). EP69 jack 231 views day 1, EP67 puzzle 758.
