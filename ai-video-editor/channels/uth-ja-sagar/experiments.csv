@@ -1,76 +1,78 @@
 ep,date,slot,category,title,youtube_id,views_now,likes_now,age_days,views_per_day
-Ep02,2026-11-27,A,emotional-human,Aunty Ka Sawal,AQ7IxqJPdBw,3,0,30.0,0.1
-Ep03,2026-11-26,B,emotional-human,Last Bench Wala,T_etu-tH-3w,2,0,30.6,0.1
-Ep04,2026-11-27,B,emotional-human,Maa Ki Parchi,sVh7yCpM-Ts,2,0,29.6,0.1
-Ep05,2026-11-28,A,motivation-quote,Tulna Ka Rule,zLrrCH9ZgrA,4,0,29.0,0.1
-Ep06,2026-11-28,B,emotional-human,Papa Ki Cycle,BNuHV322Emw,31,0,28.6,1.1
-Ep07,2026-11-29,A,emotional-human,Reject Mail,THTr1VS3EVs,3,0,28.0,0.1
-Ep08,2026-11-29,B,emotional-human,Sunday Shaam Ka Dar,tToW0aKKRDY,0,0,27.6,0.0
-Ep09,2026-11-30,A,motivation-quote,Topper Ka Raaz,lGAIIISou4k,5,0,27.0,0.2
-Ep10,2026-11-30,B,emotional-human,Dadi Ka Message,9_g3kAxpXxw,0,0,26.6,0.0
-Ep11,2026-12-01,A,motivation-quote,Chhota Shehar Bada Sapna,LpjIu_5kTvU,1,0,26.0,0.0
-Ep12,2026-12-01,B,emotional-human,Papa Ka Note,1iUR54rkJF0,15,0,25.6,0.6
-Ep13,2026-12-02,A,motivation-quote,Phone Ka Rang,pEtE16UPfQ0,0,0,25.0,0.0
-Ep14,2026-12-02,B,emotional-human,Bhaiya Ki Scooter,tybIZO9Cmsk,3,0,24.6,0.1
-Ep15,2026-12-03,A,emotional-human,Band Lifafa,Svo37m1fcyQ,0,0,24.0,0.0
-Ep16,2026-12-03,B,emotional-human,Mummy Ka Khana,mj3zbxgaFBc,52,0,23.6,2.2
-Ep17,2026-12-04,A,motivation-quote,Ek Galti Ka Fal,K3ojFw_cBK0,9,0,23.0,0.4
-Ep18,2026-12-04,B,emotional-human,Purana Dost,wlSkfQfHHY8,2,0,22.6,0.1
-Ep19,2026-12-05,A,emotional-human,Fail Ki Mithai,NYJ_bHEoaT8,0,0,22.0,0.0
-Ep20,2026-12-05,B,moral-animal,Sher Aur Khargosh Ki Kahani,469e8jDI6hw,0,0,21.6,0.0
-Ep21,2026-12-06,A,facts-mystery,Khaali Gaon Ka Raaz,Mbz9-jGooKg,16,1,21.0,0.8
-Ep22,2026-12-06,B,light-horror,Raat 2 Baje Kaun Tha,CdJmOqIlzIM,1,0,20.6,0.0
-Ep23,2026-12-07,A,krishna-kahani,Sudama Ki Dosti,V2Q2gCqylbo,1,0,20.0,0.0
-Ep25,2026-12-07,B,facts-mystery,Mehrangarh Ka Raaz,a4i2GvYClmY,16,0,19.6,0.8
-Ep24,2026-12-08,A,moral-animal,Pyaasa Kauwa Aur Ghada,FPXZmEiECU0,2,0,19.0,0.1
-EP28,2026-12-08,A,horror-niyam,Lift Mein Extra Button,9Bx6kDlgfj0,709,2,18.6,38.1
-EP26,2026-12-08,A,facts-mystery,Hawa Mahal 953 Khidki,ZeN5cDvdhfA,15,0,18.0,0.8
-EP29,2026-12-09,A,horror-niyam,Hostel Mein 3 Baje Khatkhata,0pONCdaduhk,1022,10,17.6,58.1
-EP30,2026-12-09,B,horror-niyam,Train Mein Koi Hai,7MbEmEAUyKQ,206,3,17.0,12.1
-EP31,2026-12-10,B,horror-niyam,Hospital Mein Raat 2 Baje,CY4M7j_E29U,729,17,16.6,44.0
-EP32,2026-12-10,A,horror-niyam,Raat 2 Baje Anjaan Message,jvjovMfNarU,21,0,16.0,1.3
-EP33,2026-12-11,B,horror-niyam,School Ki Aakhri Bench,5BVmcOUjVlQ,57,0,15.6,3.7
-EP34,2026-12-11,A,horror-niyam,Sheeshe Mein Koi Hai,tyuic5_fjC4,137,0,14.9,9.2
-EP35,2026-12-11,B,satisfying-sim,1 Bounce = +1 Ball,LHJmb8GE-Qw,1061,10,14.6,72.7
-EP36,2026-12-11,B,satisfying-sim,Every Bounce = Ball Grows,H7uF7PQo7rc,1131,4,13.9,81.5
-EP37,2026-12-11,A,satisfying-sim,Every Bounce = Ring Shrinks,41HhaJHXBUk,1138,7,13.6,83.8
-EP38,2026-12-12,A,satisfying-sim,Will The Water Find The Exit,nxm8N5HWStc,1226,8,12.9,95.2
-EP39,2026-12-12,B,satisfying-sim,Cut It In Half 30 Times,3qP9pD0qFjs,367,5,12.6,29.2
-EP40,2026-12-13,A,satisfying-sim,Each Domino Is 17% Bigger,wwk4QraK5LE,405,3,11.9,34.1
-EP41,2026-12-13,B,satisfying-sim,Find The Ball Cup Shuffle,EZvJ3RnQddo,315,2,11.6,27.2
-EP42,2026-12-14,A,satisfying-sim,4 Armies 1 Board,M5JOhPnNA0M,713,3,10.9,65.6
-EP43,2026-12-14,B,satisfying-sim,Drop 1500 Balls Plinko,v8r1OfE6YcU,367,3,10.6,34.7
-EP44,2026-12-15,A,satisfying-sim,120 Bars Sort Themselves,zaG4dQIJJAg,57,0,9.9,5.8
-EP45,2026-12-15,B,satisfying-sim,Only One Angle Golden Angle,fuyHQ64IKxU,517,4,9.6,53.9
-EP46,2026-12-18,A,satisfying-sim,70 Perfect Floors Zero Mistakes,cqV8UpGKpQM,41,1,8.9,4.6
-EP47,2026-12-18,B,satisfying-sim,"3,000 Tiles Flip In One Wave",q75z7_T1Zzc,1166,4,8.6,135.8
-EP48,2026-12-20,A,replaced-private-unscheduled,Will It Hit The Corner,CWVZ16_SjJY,0,0,10.0,0.0
-EP49,2026-12-20,B,replaced-private-unscheduled,Can The Snake Fill The Board,6t2pqVnHBp4,0,0,10.0,0.0
-EP50,2026-12-21,A,replaced-private-unscheduled,Sand vs 3 Rocks Who Wins,A22VH2Rh8c0,0,0,9.0,0.0
-EP51,2026-12-21,B,replaced-private-unscheduled,40 Pieces Zero Gaps,EoQnLstU2o4,0,0,9.0,0.0
-EP52,2026-12-19,A,replaced-private-unscheduled,Is It Getting Smaller or Deeper (3D tunnel),-3JrEnbLxm0,0,0,8.3,0.0
-EP53,2026-12-19,B,replaced-private-unscheduled,Straight Lines Why A Circle (Tusi),qfPJtDsWE30,0,0,8.3,0.0
-EP54,2026-12-19,A,optical-illusion,"Smaller or Deeper 3D Loop (seamless, popup)",rcJbIknKQvk,1098,4,7.9,139.4
-EP55,2026-12-19,B,optical-illusion,"Straight Lines Why A Circle Loop (seamless, popup)",H0GXZpCIoCs,973,2,7.6,128.3
-EP56,2026-12-20,A,optical-illusion,Don't Blink Hypnotic Spiral Loop,9nUs1wbDWpQ,806,1,6.9,117.2
-EP57,2026-12-20,B,optical-illusion,Infinite Hexagons Loop,2CgS7itavk4,870,4,6.6,132.1
-EP58,2026-12-21,A,optical-illusion,Is It A Star Or A Saw? Satisfying Loop,3RLaohLFVdg,211,2,5.9,35.9
-EP59,2026-12-21,B,optical-illusion,Only Straight Lines So Who Made The Waves? Moire Illusion Loop,MXXc-Hmwky0,701,4,5.6,125.5
-EP60,2026-12-22,A,optical-illusion,Domino Spiral That Never Stops Satisfying Loop,9bbRCe7sUXE,444,1,4.9,91.0
-EP61,2026-12-22,B,optical-illusion,Squares Inside Squares How Deep Does It Go? Infinite Zoom Loop,l0aIIE6Bt8w,683,0,4.6,149.0
-EP62,2026-12-23,A,optical-illusion,Every Tile Fits Perfectly Every Time Satisfying Loop,Am-Bn4exAM4,89,0,3.9,23.0
-EP63,2026-12-23,B,optical-illusion,Bubbles Inside Bubbles Where Does It End? Infinite Zoom Loop,j1b8f52m7Ec,342,2,3.6,95.4
-EP64,2026-12-24,A,optical-illusion,Tiles Shuffle Into The Hole Satisfying Loop (treetail format),hg56lLeFI5w,527,1,2.9,183.2
-EP65,2026-12-24,B,optical-illusion,Beads Go Forward Then Backward ASMR Loop (Marble Run Samurai format),T4C0a-q9awQ,274,1,2.6,106.0
-EP66,2026-12-25,A,optical-illusion,How Many Hits Until This Star Becomes A Monster Loop (Blendix3D/MrExplore format),3J-yhnxnnEE,57,0,1.9,30.4
-EP67,2026-12-25,B,optical-illusion,The Last Tiny Gold Piece Locks It All Puzzle Loop (Tinkerie format),UfnTRVv45Wk,758,3,1.6,478.2
-EP68,2026-12-26,A,pixel-art,What's Inside The Smallest Doll Pixel Art Loop (Pixel Tonk format),PUpGzAk1aqM,42,0,0.9,47.9
-EP69,2026-12-26,B,pixel-art,Jack-In-The-Box Won't Stay Closed Pixel Art Loop (Bit Teardown format),qUKNKoYkkOU,231,2,0.6,394.9
-EP70,2026-12-27,A,pixel-art,The Paint Bottle That Always Drips Pixel Art Loop (Thimble Saga format),MHERee5eOB8,0,0,3.0,0.0
-EP71,2026-12-27,B,pixel-art,This Piano Key Only Says Thunk Pixel Art Loop (Fixel format),qmm498BMik0,0,0,3.0,0.0
-EP72,2026-12-28,A,pixel-art,The Pencil That Lost Its Point Pixel Art Loop (Pixel Nudge format),cd1IsHYhLhE,0,0,2.0,0.0
-EP73,2026-12-28,B,pixel-art,Each Highlighter Has A Colour Except One Pixel Art Loop (Pixel Pals format),eGvlYV-moUY,0,0,2.0,0.0
-EP74,2026-12-29,A,pixel-art,One Of These Sheep Said BOO Pixel Art Loop (The Bacon Guy format),Qr4DBZgqodk,0,0,1.0,0.0
-EP75,2026-12-29,B,pixel-art,The Piping Bag That Only Makes Squiggles Pixel Art Loop (Wonky Bits format),E1zev7n82Kk,0,0,1.0,0.0
-EP76,2026-12-30,A,pixel-art,One Of These Clouds Is Not A Cloud Pixel Art Loop (Peekabyte format),s78hSwqSNjY,0,0,0.5,0.0
-EP77,2026-12-30,B,pixel-art,A Rainbow That Won't Bend Pixel Art Loop (Wonky Row format),bW5DLhvJmuw,0,0,0.5,0.0
+Ep02,2026-11-27,A,emotional-human,Aunty Ka Sawal,AQ7IxqJPdBw,3,0,31.0,0.1
+Ep03,2026-11-26,B,emotional-human,Last Bench Wala,T_etu-tH-3w,2,0,31.6,0.1
+Ep04,2026-11-27,B,emotional-human,Maa Ki Parchi,sVh7yCpM-Ts,2,0,30.6,0.1
+Ep05,2026-11-28,A,motivation-quote,Tulna Ka Rule,zLrrCH9ZgrA,4,0,30.0,0.1
+Ep06,2026-11-28,B,emotional-human,Papa Ki Cycle,BNuHV322Emw,31,0,29.6,1.0
+Ep07,2026-11-29,A,emotional-human,Reject Mail,THTr1VS3EVs,3,0,29.0,0.1
+Ep08,2026-11-29,B,emotional-human,Sunday Shaam Ka Dar,tToW0aKKRDY,0,0,28.6,0.0
+Ep09,2026-11-30,A,motivation-quote,Topper Ka Raaz,lGAIIISou4k,5,0,28.0,0.2
+Ep10,2026-11-30,B,emotional-human,Dadi Ka Message,9_g3kAxpXxw,0,0,27.6,0.0
+Ep11,2026-12-01,A,motivation-quote,Chhota Shehar Bada Sapna,LpjIu_5kTvU,1,0,27.0,0.0
+Ep12,2026-12-01,B,emotional-human,Papa Ka Note,1iUR54rkJF0,15,0,26.6,0.6
+Ep13,2026-12-02,A,motivation-quote,Phone Ka Rang,pEtE16UPfQ0,0,0,26.0,0.0
+Ep14,2026-12-02,B,emotional-human,Bhaiya Ki Scooter,tybIZO9Cmsk,3,0,25.6,0.1
+Ep15,2026-12-03,A,emotional-human,Band Lifafa,Svo37m1fcyQ,0,0,25.0,0.0
+Ep16,2026-12-03,B,emotional-human,Mummy Ka Khana,mj3zbxgaFBc,52,0,24.6,2.1
+Ep17,2026-12-04,A,motivation-quote,Ek Galti Ka Fal,K3ojFw_cBK0,9,0,24.0,0.4
+Ep18,2026-12-04,B,emotional-human,Purana Dost,wlSkfQfHHY8,2,0,23.6,0.1
+Ep19,2026-12-05,A,emotional-human,Fail Ki Mithai,NYJ_bHEoaT8,0,0,23.0,0.0
+Ep20,2026-12-05,B,moral-animal,Sher Aur Khargosh Ki Kahani,469e8jDI6hw,0,0,22.6,0.0
+Ep21,2026-12-06,A,facts-mystery,Khaali Gaon Ka Raaz,Mbz9-jGooKg,16,1,22.0,0.7
+Ep22,2026-12-06,B,light-horror,Raat 2 Baje Kaun Tha,CdJmOqIlzIM,1,0,21.6,0.0
+Ep23,2026-12-07,A,krishna-kahani,Sudama Ki Dosti,V2Q2gCqylbo,1,0,21.0,0.0
+Ep25,2026-12-07,B,facts-mystery,Mehrangarh Ka Raaz,a4i2GvYClmY,16,0,20.6,0.8
+Ep24,2026-12-08,A,moral-animal,Pyaasa Kauwa Aur Ghada,FPXZmEiECU0,2,0,20.0,0.1
+EP28,2026-12-08,A,horror-niyam,Lift Mein Extra Button,9Bx6kDlgfj0,709,2,19.6,36.2
+EP26,2026-12-08,A,facts-mystery,Hawa Mahal 953 Khidki,ZeN5cDvdhfA,15,0,19.0,0.8
+EP29,2026-12-09,A,horror-niyam,Hostel Mein 3 Baje Khatkhata,0pONCdaduhk,1022,10,18.6,55.0
+EP30,2026-12-09,B,horror-niyam,Train Mein Koi Hai,7MbEmEAUyKQ,206,3,18.0,11.4
+EP31,2026-12-10,B,horror-niyam,Hospital Mein Raat 2 Baje,CY4M7j_E29U,729,17,17.6,41.5
+EP32,2026-12-10,A,horror-niyam,Raat 2 Baje Anjaan Message,jvjovMfNarU,21,0,17.0,1.2
+EP33,2026-12-11,B,horror-niyam,School Ki Aakhri Bench,5BVmcOUjVlQ,57,0,16.6,3.4
+EP34,2026-12-11,A,horror-niyam,Sheeshe Mein Koi Hai,tyuic5_fjC4,137,0,15.9,8.6
+EP35,2026-12-11,B,satisfying-sim,1 Bounce = +1 Ball,LHJmb8GE-Qw,1061,10,15.6,68.1
+EP36,2026-12-11,B,satisfying-sim,Every Bounce = Ball Grows,H7uF7PQo7rc,1131,4,14.9,76.0
+EP37,2026-12-11,A,satisfying-sim,Every Bounce = Ring Shrinks,41HhaJHXBUk,1138,7,14.6,78.0
+EP38,2026-12-12,A,satisfying-sim,Will The Water Find The Exit,nxm8N5HWStc,1226,8,13.9,88.3
+EP39,2026-12-12,B,satisfying-sim,Cut It In Half 30 Times,3qP9pD0qFjs,367,5,13.6,27.0
+EP40,2026-12-13,A,satisfying-sim,Each Domino Is 17% Bigger,wwk4QraK5LE,405,3,12.9,31.5
+EP41,2026-12-13,B,satisfying-sim,Find The Ball Cup Shuffle,EZvJ3RnQddo,315,2,12.6,25.0
+EP42,2026-12-14,A,satisfying-sim,4 Armies 1 Board,M5JOhPnNA0M,713,3,11.9,60.0
+EP43,2026-12-14,B,satisfying-sim,Drop 1500 Balls Plinko,v8r1OfE6YcU,367,3,11.6,31.7
+EP44,2026-12-15,A,satisfying-sim,120 Bars Sort Themselves,zaG4dQIJJAg,57,0,10.9,5.2
+EP45,2026-12-15,B,satisfying-sim,Only One Angle Golden Angle,fuyHQ64IKxU,517,4,10.6,48.8
+EP46,2026-12-18,A,satisfying-sim,70 Perfect Floors Zero Mistakes,cqV8UpGKpQM,41,1,9.9,4.2
+EP47,2026-12-18,B,satisfying-sim,"3,000 Tiles Flip In One Wave",q75z7_T1Zzc,1166,4,9.6,121.6
+EP48,2026-12-20,A,replaced-private-unscheduled,Will It Hit The Corner,CWVZ16_SjJY,0,0,11.0,0.0
+EP49,2026-12-20,B,replaced-private-unscheduled,Can The Snake Fill The Board,6t2pqVnHBp4,0,0,11.0,0.0
+EP50,2026-12-21,A,replaced-private-unscheduled,Sand vs 3 Rocks Who Wins,A22VH2Rh8c0,0,0,10.0,0.0
+EP51,2026-12-21,B,replaced-private-unscheduled,40 Pieces Zero Gaps,EoQnLstU2o4,0,0,10.0,0.0
+EP52,2026-12-19,A,replaced-private-unscheduled,Is It Getting Smaller or Deeper (3D tunnel),-3JrEnbLxm0,0,0,9.3,0.0
+EP53,2026-12-19,B,replaced-private-unscheduled,Straight Lines Why A Circle (Tusi),qfPJtDsWE30,0,0,9.3,0.0
+EP54,2026-12-19,A,optical-illusion,"Smaller or Deeper 3D Loop (seamless, popup)",rcJbIknKQvk,1098,4,8.9,123.7
+EP55,2026-12-19,B,optical-illusion,"Straight Lines Why A Circle Loop (seamless, popup)",H0GXZpCIoCs,973,2,8.6,113.3
+EP56,2026-12-20,A,optical-illusion,Don't Blink Hypnotic Spiral Loop,9nUs1wbDWpQ,806,1,7.9,102.3
+EP57,2026-12-20,B,optical-illusion,Infinite Hexagons Loop,2CgS7itavk4,871,4,7.6,114.8
+EP58,2026-12-21,A,optical-illusion,Is It A Star Or A Saw? Satisfying Loop,3RLaohLFVdg,211,2,6.9,30.7
+EP59,2026-12-21,B,optical-illusion,Only Straight Lines So Who Made The Waves? Moire Illusion Loop,MXXc-Hmwky0,701,4,6.6,106.4
+EP60,2026-12-22,A,optical-illusion,Domino Spiral That Never Stops Satisfying Loop,9bbRCe7sUXE,444,1,5.9,75.5
+EP61,2026-12-22,B,optical-illusion,Squares Inside Squares How Deep Does It Go? Infinite Zoom Loop,l0aIIE6Bt8w,683,0,5.6,122.3
+EP62,2026-12-23,A,optical-illusion,Every Tile Fits Perfectly Every Time Satisfying Loop,Am-Bn4exAM4,89,0,4.9,18.2
+EP63,2026-12-23,B,optical-illusion,Bubbles Inside Bubbles Where Does It End? Infinite Zoom Loop,j1b8f52m7Ec,342,2,4.6,74.6
+EP64,2026-12-24,A,optical-illusion,Tiles Shuffle Into The Hole Satisfying Loop (treetail format),hg56lLeFI5w,527,1,3.9,135.9
+EP65,2026-12-24,B,optical-illusion,Beads Go Forward Then Backward ASMR Loop (Marble Run Samurai format),T4C0a-q9awQ,274,1,3.6,76.4
+EP66,2026-12-25,A,optical-illusion,How Many Hits Until This Star Becomes A Monster Loop (Blendix3D/MrExplore format),3J-yhnxnnEE,57,0,2.9,19.8
+EP67,2026-12-25,B,optical-illusion,The Last Tiny Gold Piece Locks It All Puzzle Loop (Tinkerie format),UfnTRVv45Wk,940,4,2.6,363.6
+EP68,2026-12-26,A,pixel-art,What's Inside The Smallest Doll Pixel Art Loop (Pixel Tonk format),PUpGzAk1aqM,48,0,1.9,25.6
+EP69,2026-12-26,B,pixel-art,Jack-In-The-Box Won't Stay Closed Pixel Art Loop (Bit Teardown format),qUKNKoYkkOU,234,2,1.6,147.6
+EP70,2026-12-27,A,pixel-art,The Paint Bottle That Always Drips Pixel Art Loop (Thimble Saga format),MHERee5eOB8,829,0,0.9,945.4
+EP71,2026-12-27,B,pixel-art,This Piano Key Only Says Thunk Pixel Art Loop (Fixel format),qmm498BMik0,659,0,0.6,1126.1
+EP72,2026-12-28,A,pixel-art,The Pencil That Lost Its Point Pixel Art Loop (Pixel Nudge format),cd1IsHYhLhE,0,0,3.0,0.0
+EP73,2026-12-28,B,pixel-art,Each Highlighter Has A Colour Except One Pixel Art Loop (Pixel Pals format),eGvlYV-moUY,0,0,3.0,0.0
+EP74,2026-12-29,A,pixel-art,One Of These Sheep Said BOO Pixel Art Loop (The Bacon Guy format),Qr4DBZgqodk,0,0,2.0,0.0
+EP75,2026-12-29,B,pixel-art,The Piping Bag That Only Makes Squiggles Pixel Art Loop (Wonky Bits format),E1zev7n82Kk,0,0,2.0,0.0
+EP76,2026-12-30,A,pixel-art,One Of These Clouds Is Not A Cloud Pixel Art Loop (Peekabyte format),s78hSwqSNjY,0,0,1.0,0.0
+EP77,2026-12-30,B,pixel-art,A Rainbow That Won't Bend Pixel Art Loop (Wonky Row format),bW5DLhvJmuw,0,0,1.0,0.0
+EP78,2026-12-31,A,pixel-art,The Chalk That Can Only Draw Circles Pixel Art Loop (Pixel Deskmates format),zBAfGy9r2B4,0,0,0.5,0.0
+EP79,2026-12-31,B,pixel-art,Green Called In Sick Pixel Art Loop (Odd Crayon Out format),IKmpGFezqOI,0,0,0.5,0.0
