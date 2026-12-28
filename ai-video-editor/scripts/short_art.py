@@ -1151,3 +1151,118 @@ ART["rosy"] = ("""
 <text class="tx" x="350" y="610" text-anchor="middle" font-size="42" font-weight="800" fill="#ffd34d" opacity="0">पुराने दिन ज़्यादा सुनहरे याद आते हैं ✨</text>""",
 """
 tl.fromTo(q('.rs'),{opacity:0,x:60},{opacity:1,x:0,duration:.5},T+1.3);tl.to(q('.tx'),{opacity:1,duration:.4},T+3);""")
+
+
+# ================================================================ DAY 10 ART (29 Dec) ===============================================
+_TX = lambda s, y=690, c="#ffd34d", fs=40: f'<text x="350" y="{y}" text-anchor="middle" font-size="{fs}" font-weight="800" fill="{c}">{s}</text>'
+
+ART["airseal"] = ("""
+<g class="g0"><rect x="240" y="260" width="220" height="280" rx="20" fill="rgba(120,190,255,.35)" stroke="#fff" stroke-width="8"/><rect x="248" y="330" width="204" height="204" fill="#4f9bff" opacity=".8"/></g>
+<rect class="cd" x="226" y="548" width="248" height="12" fill="#f4f1e8"/>
+""" + _TX("हवा का दबाव कार्ड को रोके रखता है 💧"),
+"""
+tl.from(q('.g0'),{y:-80,opacity:0,duration:.5},T+.2);tl.to(q('.g0'),{rotation:180,svgOrigin:'350px 400px',duration:1,ease:'power2.inOut'},T+1.2);tl.to(q('.cd'),{y:-0,duration:.1},T+2.3);""")
+
+ART["bridge"] = ("""
+<rect x="100" y="400" width="130" height="160" fill="#8a6a45"/><rect x="470" y="400" width="130" height="160" fill="#8a6a45"/>
+<g class="br"><rect x="220" y="392" width="260" height="10" fill="#f4f1e8"/></g>
+<g class="br2" opacity="0"><path d="M220 400 l20 -30 l20 30 l20 -30 l20 30 l20 -30 l20 30 l20 -30 l20 30 l20 -30 l20 30 l20 -30 l20 30" stroke="#f4f1e8" stroke-width="6" fill="#f4f1e8"/></g>
+<g class="co"></g>""" + _TX("मोड़ने से कागज़ मज़बूत हो जाता है 🌉"),
+"""
+const g=q('.co');const ns='http://www.w3.org/2000/svg';
+tl.to(q('.br'),{y:30,duration:1,ease:'power2.in'},T+1);tl.to(q('.br'),{opacity:0,duration:.2},T+2);tl.to(q('.br2'),{opacity:1,duration:.3},T+2.3);
+for(let i=0;i<4;i++){const c=document.createElementNS(ns,'circle');c.setAttribute('cx',290+i*40);c.setAttribute('cy',350);c.setAttribute('r',16);c.setAttribute('fill','#ffd34d');g.appendChild(c);tl.from(c,{y:-200,opacity:0,duration:.3},T+3+i*.25);}""")
+
+ART["rbguitar"] = ("""
+<rect x="200" y="260" width="300" height="300" rx="14" fill="#8a6a45"/><circle cx="350" cy="410" r="60" fill="#2a1a0c"/>
+<line class="s1" x1="230" y1="300" x2="470" y2="300" stroke="#ffd34d" stroke-width="6"/><line class="s2" x1="230" y1="340" x2="470" y2="340" stroke="#ffd34d" stroke-width="3"/>
+""" + _TX("पतला रबर बैंड ऊँची आवाज़ देता है 🎸"),
+"""
+tl.to(q('.s1'),{attr:{y1:285,y2:285},duration:.06,yoyo:true,repeat:9,ease:'none'},T+1);tl.to(q('.s2'),{attr:{y1:328,y2:328},duration:.03,yoyo:true,repeat:19,ease:'none'},T+2);""")
+
+ART["eggarch"] = ("""
+<g class="hd"><ellipse cx="350" cy="400" rx="80" ry="105" fill="#fff6dd" stroke="#d9c99a" stroke-width="4"/></g>
+<g class="hd2"><path d="M330 330 v140 M370 330 v140" stroke="rgba(255,255,255,0)" /></g>
+<path d="M350 170 l0 70" stroke="#ff5b8a" stroke-width="10" stroke-linecap="round"/><path d="M350 170 l-30 30 M350 170 l30 30" stroke="#ff5b8a" stroke-width="10" stroke-linecap="round"/>
+<path d="M350 640 l0 -70" stroke="#ff5b8a" stroke-width="10" stroke-linecap="round"/><path d="M350 570 l-30 -30 M350 570 l30 -30" stroke="#ff5b8a" stroke-width="10" stroke-linecap="round"/>
+""" + _TX("अंडे के सिरों पर दबाव, फिर भी नहीं टूटता 🥚", 700, fs=36),
+"""
+tl.to(q('.hd'),{scale:1.04,svgOrigin:'350px 400px',duration:.2,yoyo:true,repeat:5},T+1.4);""")
+
+ART["tablecloth"] = ("""
+<rect x="100" y="480" width="500" height="20" fill="#8a6a45"/><rect class="tc" x="130" y="472" width="440" height="10" fill="#e84b6a"/>
+<rect class="pl" x="330" y="420" width="40" height="52" rx="8" fill="rgba(255,255,255,.7)"/>
+""" + _TX("जड़ता: कपड़ा खिंचा, बर्तन वहीं रहे 🍽️"),
+"""
+tl.to(q('.tc'),{x:520,opacity:0,duration:.25,ease:'power4.in'},T+1.6);tl.to(q('.pl'),{y:2,duration:.15,yoyo:true,repeat:1},T+1.7);""")
+
+ART["doublecone"] = ("""
+<path d="M120 560 L350 470 L580 560" stroke="#8a6a45" stroke-width="12" fill="none"/><path d="M120 560 L350 520 L580 560" stroke="#8a6a45" stroke-width="12" fill="none" opacity="0"/>
+<path d="M90 580 L350 430" stroke="#c9d3de" stroke-width="10" stroke-linecap="round"/><path d="M610 580 L350 430" stroke="#c9d3de" stroke-width="10" stroke-linecap="round"/>
+<g class="cn"><path d="M300 470 L350 520 L400 470 L350 420Z" fill="#ffd34d" stroke="#b8860b" stroke-width="4"/></g>
+""" + _TX("शंकु ऊपर चढ़ता दिखता है, पर असल में नीचे जाता है 🔺"),
+"""
+tl.fromTo(q('.cn'),{x:-130,y:100},{x:150,y:50,duration:3,ease:'none'},T+1);""")
+
+ART["sugar"] = ("""
+<rect x="110" y="320" width="200" height="240" rx="20" fill="rgba(255,100,60,.35)" stroke="#fff" stroke-width="8"/><rect x="390" y="320" width="200" height="240" rx="20" fill="rgba(80,170,255,.35)" stroke="#fff" stroke-width="8"/>
+<rect class="c1" x="170" y="520" width="80" height="30" fill="#fff"/><rect class="c2" x="450" y="520" width="80" height="30" fill="#fff"/>
+<text x="210" y="610" text-anchor="middle" font-size="34" font-weight="800" fill="#fff">गर्म पानी</text><text x="490" y="610" text-anchor="middle" font-size="34" font-weight="800" fill="#fff">ठंडा पानी</text>
+""" + _TX("गर्म पानी में चीनी जल्दी घुलती है ☕"),
+"""
+tl.to(q('.c1'),{attr:{height:0},y:30,duration:1.2},T+1);tl.to(q('.c2'),{attr:{height:20},y:10,duration:3},T+1);""")
+
+ART["rbheat"] = ("""
+<g class="rb"><ellipse cx="350" cy="400" rx="150" ry="40" fill="none" stroke="#ff7a5a" stroke-width="16"/></g>
+<circle class="th" cx="350" cy="250" r="30" fill="#4f9bff"/><rect x="340" y="160" width="20" height="90" fill="#fff"/>
+""" + _TX("रबर खींचने पर थोड़ा गर्म होता है 🌡️"),
+"""
+tl.to(q('.rb'),{scaleX:1.5,svgOrigin:'350px 400px',duration:1.2},T+1);tl.to(q('.th'),{attr:{fill:'#ff5a3a'},duration:1.5},T+1.4);""")
+
+ART["sundial"] = ("""
+<circle class="sn" cx="140" cy="150" r="42" fill="#ffd34d"/><rect x="330" y="360" width="16" height="140" fill="#8a6a45"/>
+<polygon class="sh" points="338,500 338,500 338,500" fill="rgba(0,0,0,.45)"/><rect x="100" y="500" width="500" height="14" fill="#4a7a4a"/>
+""" + _TX("सूरज की ऊँचाई से परछाई छोटी-बड़ी होती है ☀️", fs=36),
+"""
+tl.to(q('.sn'),{x:420,y:-30,duration:3.5,ease:'none'},T+.8);
+const sh=q('.sh');const o={v:0};tl.to(o,{v:1,duration:3.5,ease:'none',onUpdate:()=>{const x=338-250*(1-o.v)+ (o.v*0);const L=260-Math.abs(o.v-.5)*420;const dir=o.v<.5?-1:1;sh.setAttribute('points','338,500 338,512 '+(338+dir*L)+',512 '+(338+dir*L)+',506');}},T+.8);""")
+
+ART["dissonance"] = ("""
+<g><rect x="100" y="230" width="230" height="170" rx="22" fill="#2a2a30" stroke="#888" stroke-width="6"/><text x="215" y="330" text-anchor="middle" font-size="40" font-weight="800" fill="#fff">"मैं फ़िट हूँ"</text></g>
+<g class="b"><rect x="370" y="230" width="230" height="170" rx="22" fill="#2a2a30" stroke="#ff5a6e" stroke-width="6"/><text x="485" y="330" text-anchor="middle" font-size="40" font-weight="800" fill="#ff5a6e">पर जिम छोड़ा</text></g>
+<text class="x" x="350" y="500" text-anchor="middle" font-size="110" opacity="0">🤯</text>
+""" + _TX("दो उल्टी बातें, तो दिमाग बहाना बना देता है", 640, fs=38),
+"""
+tl.from(q('.b'),{opacity:0,x:40,duration:.4},T+1.2);tl.to(q('.x'),{opacity:1,duration:.3},T+2.2);tl.to(q('.x'),{rotation:10,svgOrigin:'350px 470px',duration:.1,yoyo:true,repeat:5},T+2.3);""")
+
+ART["negbias"] = ("""
+<line x1="130" y1="400" x2="570" y2="400" stroke="#c99a5b" stroke-width="10"/><rect x="342" y="400" width="16" height="140" fill="#c99a5b"/>
+<g class="bd"><circle cx="190" cy="340" r="50" fill="#ff5a6e"/><text x="190" y="355" text-anchor="middle" font-size="46">😡</text></g>
+<g class="gd"><circle cx="510" cy="360" r="20" fill="#5ad07a"/><circle cx="470" cy="360" r="20" fill="#5ad07a"/><circle cx="550" cy="360" r="20" fill="#5ad07a"/><text x="510" y="300" text-anchor="middle" font-size="46">😊</text></g>
+""" + _TX("एक बुरी बात, कई अच्छी बातों पर भारी 😞", 640, fs=38),
+"""
+tl.to(q('.bd'),{y:55,duration:.6,ease:'bounce.out'},T+1.2);tl.to(q('.gd'),{y:-55,duration:.6},T+1.2);""")
+
+ART["ostrich"] = ("""
+<ellipse cx="350" cy="440" rx="80" ry="55" fill="#b78a5a"/><rect x="330" y="300" width="24" height="130" fill="#b78a5a"/><circle class="hdd" cx="342" cy="290" r="28" fill="#b78a5a"/>
+<path d="M0 560 H700" stroke="#8a6a45" stroke-width="10"/><rect x="0" y="560" width="700" height="50" fill="#6b4a2a"/>
+<text class="bills" x="350" y="170" text-anchor="middle" font-size="100">📩</text>
+""" + _TX("परेशानी देखने से बचो, तो वो और बढ़ती है 🙈", 665, fs=36),
+"""
+tl.to(q('.hdd'),{y:230,x:-5,duration:.8,ease:'power2.in'},T+1.4);tl.to(q('.bills'),{scale:1.5,svgOrigin:'350px 140px',duration:2,yoyo:true,repeat:1},T+2.2);""")
+
+ART["overjust"] = ("""
+<g><rect x="120" y="230" width="190" height="200" rx="22" fill="#2a2a30" stroke="#888" stroke-width="6"/><text x="215" y="305" text-anchor="middle" font-size="64">🎨</text><text x="215" y="380" text-anchor="middle" font-size="34" font-weight="800" fill="#fff">शौक से</text></g>
+<g class="b" ><rect x="390" y="230" width="190" height="200" rx="22" fill="#2a2a30" stroke="#ffd34d" stroke-width="6"/><text x="485" y="305" text-anchor="middle" font-size="64">💰</text><text x="485" y="380" text-anchor="middle" font-size="34" font-weight="800" fill="#ffd34d">इनाम से</text></g>
+<text class="x" x="485" y="520" text-anchor="middle" font-size="90" opacity="0">😐</text>
+""" + _TX("इनाम मिलने लगे, तो शौक का मज़ा कम हो सकता है", 650, fs=34),
+"""
+tl.from(q('.b'),{scale:.5,opacity:0,svgOrigin:'485px 330px',duration:.5},T+1.2);tl.to(q('.x'),{opacity:1,y:-20,duration:.4},T+2.4);""")
+
+ART["freshstart"] = ("""
+<rect x="150" y="190" width="400" height="360" rx="22" fill="#f4f1e8"/><rect x="150" y="190" width="400" height="70" rx="22" fill="#e84b6a"/>
+<text class="dd" x="350" y="400" text-anchor="middle" font-size="150" font-weight="800" fill="#222">1</text><text x="350" y="245" text-anchor="middle" font-size="40" font-weight="800" fill="#fff">नई शुरुआत</text>
+<text class="st" x="350" y="130" text-anchor="middle" font-size="80" opacity="0">✨</text>
+""" + _TX("नई तारीख़ से नया शुरू करना आसान लगता है 📅", 650, fs=36),
+"""
+tl.from(q('.dd'),{scale:0,svgOrigin:'350px 380px',duration:.5,ease:'back.out(3)'},T+1);tl.to(q('.st'),{opacity:1,y:20,duration:.5},T+1.8);""")
