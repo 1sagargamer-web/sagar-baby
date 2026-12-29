@@ -282,3 +282,5 @@ Only trig_01UUPAtWhoKXKv9oHu51ZtC5 (08:00 IST) is active. Run 2 (12:10) and the 
 ## 27 Dec: EP76 cloud s78hSwqSNjY (30 Dec 11:00 IST), EP77 rainbow bW5DLhvJmuw (30 Dec 18:00 IST) UPLOADED. NEXT FREE SLOT: 31 Dec 11:00 IST (2026-12-31T05:30:00Z). Top new idea: 'Who turned the yellow marker black' (Blot Did It, avg 4.5M), 'Octopus that only goes Doink' (Flat Note Arcade), 'Who stole Santa's beard' (Rossnator). EP69 jack 231 views day 1, EP67 puzzle 758.
 
 ## 28 Dec: EP78 chalk zBAfGy9r2B4 (31 Dec 11:00 IST), EP79 crayon IKmpGFezqOI (31 Dec 18:00 IST) UPLOADED. NEXT FREE SLOT: 1 Jan 11:00 IST (2027-01-01T05:30:00Z). Pixel art works: EP70 drip 829, EP71 piano 659 in ~1 day. Ideas left: yellow marker black (Blot Did It), octopus doink, Santa's beard, compass draws eggs, four rulers boat.
+
+## 29 Dec: EP80 compass P3o8oSxeR78 (1 Jan 11:00 IST), EP81 umbrella 7IbrygxoM9o (1 Jan 18:00 IST) UPLOADED. NEXT FREE SLOT: 2 Jan 11:00 IST (2027-01-02T05:30:00Z). EP73 highlighters 1059 views day 1 (best). Ideas left: yellow marker black, octopus doink, Santa's beard, four rulers boat, eraser smudges, nutcracker.
