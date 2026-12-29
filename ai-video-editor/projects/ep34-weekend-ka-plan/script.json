@@ -1,0 +1,66 @@
+{
+  "title": "Ep 34 - Weekend ka plan",
+  "scene": "beach",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "Weekend ka plan 📅",
+  "meme": "memes/meme-laugh-boy.mp4",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, वीकेंड का प्लान: सुबह जिम, दोपहर पढ़ाई, शाम को घूमना!",
+      "caption": "Prabhu, weekend ka plan: subah gym, dopahar padhai, shaam ko ghoomna!",
+      "face": {
+        "eyes": "open",
+        "brows": "normal",
+        "mouth": "smirk",
+        "pose": "thumb"
+      },
+      "krishna_face": {
+        "eyes": "open"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "और असली प्लान क्या है, वत्स?",
+      "caption": "Aur asli plan kya hai, Vatsa?",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "side",
+        "brows": "sad",
+        "mouth": "closed",
+        "sweat": true
+      },
+      "pause_before": 0.25
+    },
+    {
+      "who": "sagar",
+      "hi": "प्रभु... रविवार शाम छह बजे उठना।",
+      "caption": "Prabhu... Sunday shaam chhah baje uthna.",
+      "face": {
+        "eyes": "closed",
+        "brows": "sad",
+        "mouth": "smirk"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "वत्स, तेरा रविवार का अलार्म सबसे बड़ा झूठा है!",
+      "caption": "Vatsa, tera Sunday ka alarm sabse bada jhootha hai!",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      }
+    }
+  ]
+}

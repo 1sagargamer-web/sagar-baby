@@ -1,0 +1,449 @@
+{
+ "name": "reel6",
+ "voice": "voices/reel6/eleven.mp3",
+ "whisper": "voices/reel6/tm.json",
+ "template": "tools/reel6_template.html",
+ "music": "music_emotional.wav",
+ "music_gain": 0.5,
+ "images": [
+  "c_rahul.jpg",
+  "c_night.jpg",
+  "c_dark.jpg",
+  "c_hr.jpg",
+  "c_library.jpg",
+  "c_field.jpg",
+  "c_smile.jpg",
+  "c_phone.jpg",
+  "c_free.png"
+ ],
+ "ST": [
+  0,
+  9.24,
+  13.76,
+  16.44,
+  23.72,
+  29.16,
+  30.9,
+  35.2,
+  40.45,
+  44.14,
+  45.74,
+  49.2,
+  51.64,
+  56.86,
+  59.56,
+  63.08,
+  66.8,
+  68.7
+ ],
+ "sentences": [
+  [
+   0,
+   2.9,
+   "Ye hai Rahul, kal uska pehla interview hai"
+  ],
+  [
+   3.1,
+   4.8,
+   "Aur use kuch nahi pata"
+  ],
+  [
+   4.9,
+   6.05,
+   "Kya poochhenge"
+  ],
+  [
+   6.1,
+   7.25,
+   "Kya bolna hai"
+  ],
+  [
+   7.3,
+   9.1,
+   "English mein kaise bolna hai"
+  ],
+  [
+   9.24,
+   11.5,
+   "Raat bhar wo sochta raha"
+  ],
+  [
+   11.8,
+   13.7,
+   "Darr badhta gaya"
+  ],
+  [
+   13.76,
+   16.4,
+   "Phir use Confident English Kit mili"
+  ],
+  [
+   16.44,
+   20.3,
+   "Usme interview ke sabse zyada poochhe jaane wale sawal the"
+  ],
+  [
+   20.4,
+   22.0,
+   "Tell me about yourself"
+  ],
+  [
+   22.1,
+   23.65,
+   "Why should we hire you"
+  ],
+  [
+   23.7,
+   26.4,
+   "Har sawal ka English jawab, Hindi mein matlab"
+  ],
+  [
+   26.42,
+   29.12,
+   "Aur bolne ka tareeka Hindi mein likha hua"
+  ],
+  [
+   29.16,
+   30.85,
+   "Rahul ne padha"
+  ],
+  [
+   30.9,
+   32.5,
+   "Bolkar practice ki"
+  ],
+  [
+   32.6,
+   35.15,
+   "Ek baar, do baar, baar baar"
+  ],
+  [
+   35.2,
+   37.3,
+   "Agle din interview mein"
+  ],
+  [
+   37.35,
+   38.75,
+   "Jab HR ne poochha"
+  ],
+  [
+   38.8,
+   40.4,
+   "Tell me about yourself"
+  ],
+  [
+   40.45,
+   41.85,
+   "Rahul muskuraya"
+  ],
+  [
+   41.9,
+   43.8,
+   "Aur aaram se jawab diya"
+  ],
+  [
+   43.82,
+   45.3,
+   "Interview achha gaya"
+  ],
+  [
+   45.32,
+   47.4,
+   "Aur kuch din baad phone aaya"
+  ],
+  [
+   47.42,
+   48.9,
+   "Selection ho gaya"
+  ],
+  [
+   48.92,
+   51.6,
+   "Rahul ki aankhon mein khushi ke aansoo the"
+  ],
+  [
+   51.64,
+   54.8,
+   "Agar aap bhi apni taiyari behtar karna chahte hain"
+  ],
+  [
+   54.84,
+   56.8,
+   "To ye kit aapke liye hai"
+  ],
+  [
+   56.86,
+   59.5,
+   "Teen books aur do bilkul FREE"
+  ],
+  [
+   59.56,
+   63.0,
+   "399 rupaye ki jagah sirf 99 rupaye"
+  ],
+  [
+   63.06,
+   66.4,
+   "Ek click mein download aur 24 ghante support"
+  ],
+  [
+   66.44,
+   68.7,
+   "Apni taiyari aaj hi shuru kijiye"
+  ],
+  [
+   68.7,
+   71.5,
+   "Neeche Download Now dabaiye"
+  ]
+ ],
+ "sfx": [
+  [
+   "impact",
+   0.05,
+   0.6
+  ],
+  [
+   "click",
+   4.92,
+   0.5
+  ],
+  [
+   "click",
+   6.12,
+   0.5
+  ],
+  [
+   "click",
+   7.36,
+   0.5
+  ],
+  [
+   "impact",
+   11.82,
+   0.8
+  ],
+  [
+   "ting",
+   14.6,
+   0.7
+  ],
+  [
+   "impact",
+   14.6,
+   0.5
+  ],
+  [
+   "click",
+   15.2,
+   0.5
+  ],
+  [
+   "click",
+   20.44,
+   0.5
+  ],
+  [
+   "click",
+   22.1,
+   0.5
+  ],
+  [
+   "click",
+   23.8,
+   0.5
+  ],
+  [
+   "click",
+   24.18,
+   0.5
+  ],
+  [
+   "click",
+   25.7,
+   0.5
+  ],
+  [
+   "click",
+   26.88,
+   0.5
+  ],
+  [
+   "impact",
+   29.6,
+   0.5
+  ],
+  [
+   "impact",
+   31.2,
+   0.4
+  ],
+  [
+   "click",
+   32.62,
+   0.5
+  ],
+  [
+   "click",
+   33.22,
+   0.5
+  ],
+  [
+   "impact",
+   34.18,
+   0.6
+  ],
+  [
+   "click",
+   35.66,
+   0.5
+  ],
+  [
+   "click",
+   38.84,
+   0.5
+  ],
+  [
+   "impact",
+   40.74,
+   0.4
+  ],
+  [
+   "click",
+   42.22,
+   0.5
+  ],
+  [
+   "ting",
+   44.16,
+   0.8
+  ],
+  [
+   "impact",
+   44.4,
+   0.5
+  ],
+  [
+   "click",
+   45.8,
+   0.5
+  ],
+  [
+   "impact",
+   47.66,
+   0.7
+  ],
+  [
+   "ting",
+   47.66,
+   0.9
+  ],
+  [
+   "impact",
+   49.5,
+   0.4
+  ],
+  [
+   "click",
+   51.7,
+   0.5
+  ],
+  [
+   "impact",
+   55.22,
+   0.6
+  ],
+  [
+   "click",
+   57.05,
+   0.5
+  ],
+  [
+   "click",
+   57.78,
+   0.5
+  ],
+  [
+   "click",
+   58.4,
+   0.5
+  ],
+  [
+   "impact",
+   59.15,
+   0.7
+  ],
+  [
+   "ting",
+   59.15,
+   0.8
+  ],
+  [
+   "impact",
+   59.6,
+   0.5
+  ],
+  [
+   "click",
+   60.1,
+   0.5
+  ],
+  [
+   "impact",
+   62.02,
+   0.6
+  ],
+  [
+   "ting",
+   62.02,
+   0.8
+  ],
+  [
+   "impact",
+   63.1,
+   0.5
+  ],
+  [
+   "click",
+   63.84,
+   0.7
+  ],
+  [
+   "ting",
+   63.84,
+   0.6
+  ],
+  [
+   "click",
+   64.54,
+   0.5
+  ],
+  [
+   "impact",
+   64.94,
+   0.5
+  ],
+  [
+   "impact",
+   66.9,
+   0.5
+  ],
+  [
+   "swoosh",
+   68.6,
+   0.6
+  ],
+  [
+   "click",
+   70.55,
+   0.9
+  ],
+  [
+   "ting",
+   70.65,
+   0.6
+  ]
+ ],
+ "tail": 1.0
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Ep 23 - Ghar mein rehna mushkil",
+  "scene": "room",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "Ghar mein rehna mushkil 😭",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, घर में रहना मुश्किल हो गया है... मम्मी बोलती हैं, दो मिनट फोन दे।",
+      "caption": "Prabhu, ghar mein rehna mushkil ho gaya hai... Mummy bolti hain, do minute phone de.",
+      "face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "closed"
+      },
+      "krishna_face": {
+        "eyes": "open"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "तो दे दिया क्या, वत्स?",
+      "caption": "Toh de diya kya, Vatsa?",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "open",
+        "brows": "sad",
+        "mouth": "closed"
+      },
+      "pause_before": 0.2
+    },
+    {
+      "who": "sagar",
+      "hi": "दे दिया प्रभु! दो घंटे हो गए... और अब मुझे बोलती हैं, फोन कम चलाया कर!",
+      "caption": "De diya Prabhu! Do ghante ho gaye... aur ab mujhe bolti hain, phone kam chalaya kar!",
+      "face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "वत्स, ये तो माया है... इसमें मेरी भी नहीं चलती।",
+      "caption": "Vatsa, ye toh Maya hai... isme meri bhi nahi chalti.",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "closed",
+        "brows": "sad",
+        "mouth": "sad",
+        "tears": true
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "हे हे हा हा",
+      "caption": "😂",
+      "face": {
+        "eyes": "closed"
+      },
+      "audio": "sfx/laugh-bhagwan.wav",
+      "vc": false
+    }
+  ]
+}

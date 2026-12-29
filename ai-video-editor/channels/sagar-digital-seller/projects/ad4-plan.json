@@ -1,0 +1,72 @@
+{
+ "tempo": 1.18,
+ "gap_in": 0.1,
+ "gap_between": 0.2,
+ "lines": [
+  {
+   "id": "l1",
+   "cap": "Ruko ruko ruko, pehle ye suno! 2500 AI Sheru Bhai reels, aur daam sirf 49 rupaye!",
+   "segs": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "l2",
+   "cap": "Roz naya reel banana... shoot karo, edit karo, idea dhundo.",
+   "segs": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "l3",
+   "cap": "AI Sheru Bhai Reels Bundle! 2500 se zyada reels, ek hi jagah, full quality mein.",
+   "segs": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "l4",
+   "cap": "Buy karo, turant download karo, aur seedha upload kar do.",
+   "segs": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "l5",
+   "cap": "500 se zyada log pehle hi le chuke hain, ab teri baari.",
+   "segs": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "l6",
+   "cap": "Asli daam hai 499... lekin aaj ke liye, sirf 49! Matlab teen samose ke daam mein, poora bundle.",
+   "segs": [
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "l7",
+   "cap": "Aur ye offer sirf aaj ke liye hai. Neeche click kar, abhi buy kar, aur apna channel grow kar! Chal, milte hain... Bye!",
+   "segs": [
+    21,
+    23,
+    24,
+    25,
+    26,
+    27
+   ]
+  }
+ ]
+}

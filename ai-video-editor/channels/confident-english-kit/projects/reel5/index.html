@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"MuktaB";src:url("assets/fonts/Mukta-Bold.ttf")}
+@font-face{font-family:"MuktaX";src:url("assets/fonts/Mukta-ExtraBold.ttf")}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05070f}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Poppins","MuktaB",sans-serif;color:#fff;
+  --gold:#ffc83d;--green:#22e27a;--red:#ff3b4e;--navy:#0e1738;--orange:#ff8a1f}
+.hi{font-family:"MuktaB","Poppins",sans-serif}.hx{font-family:"MuktaX","Poppins",sans-serif}
+.disp{font-family:"Archivo Black","Poppins",sans-serif}
+#bg{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 26%,#1a2f6a 0%,#0a1230 46%,#03050c 100%)}
+#grid{position:absolute;left:-250px;top:1000px;width:1580px;height:1500px;
+  background:repeating-linear-gradient(90deg,rgba(255,200,61,.26) 0 2px,transparent 2px 110px),repeating-linear-gradient(0deg,rgba(255,200,61,.26) 0 2px,transparent 2px 110px);
+  transform-origin:50% 0%;transform:perspective(700px) rotateX(62deg);opacity:.5}
+#glow1{position:absolute;left:-200px;top:200px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(255,200,61,.30),transparent 65%)}
+#glow2{position:absolute;right:-250px;top:900px;width:860px;height:860px;border-radius:50%;background:radial-gradient(circle,rgba(34,226,122,.20),transparent 65%)}
+.spark{position:absolute;width:14px;height:14px;background:var(--gold);border-radius:50%;box-shadow:0 0 18px 6px rgba(255,200,61,.6);opacity:0}
+#warnbg{position:absolute;inset:0;background:radial-gradient(100% 60% at 50% 35%,rgba(255,60,30,.5),rgba(120,10,10,.55) 60%,rgba(20,0,0,.7));opacity:0}
+#vig{position:absolute;inset:0;z-index:0;pointer-events:none;box-shadow:inset 0 0 260px 40px rgba(0,0,0,.7)}
+#redvig{position:absolute;inset:0;z-index:35;pointer-events:none;box-shadow:inset 0 0 280px 60px rgba(255,30,30,.85);opacity:0}
+.scene{position:absolute;inset:0;opacity:0}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:40;pointer-events:none}
+#streak{position:absolute;left:-600px;top:-200px;width:420px;height:2400px;background:linear-gradient(90deg,transparent,rgba(255,225,130,.75),transparent);transform:rotate(18deg);opacity:0;z-index:38;pointer-events:none}
+.ppl{display:block;width:100%;height:auto}
+.wallb{position:absolute;left:0;top:0;width:1080px;height:1140px;background:linear-gradient(180deg,#1c2b57,#101a3a)}
+.bokeh{position:absolute;border-radius:50%;filter:blur(18px)}
+#shaft{position:absolute;left:-100px;top:0;width:560px;height:1100px;background:linear-gradient(100deg,rgba(255,220,140,.12),transparent 70%);transform:skewX(-12deg)}
+#desk{position:absolute;left:-20px;top:1130px;width:1120px;height:800px;border-radius:30px 30px 0 0;background:linear-gradient(180deg,#8a5a2e,#4a2d14);border-top:10px solid #c28a4e;z-index:3}
+.big{position:absolute;left:30px;width:1020px;text-align:center;line-height:1.05;-webkit-text-stroke:10px #000;paint-order:stroke fill;font-weight:800}
+.gtxt{filter:drop-shadow(0 0 28px rgba(255,200,61,.65)) drop-shadow(0 10px 0 rgba(0,0,0,.6))}
+.bub{position:absolute;background:#fff;color:#1a1a2a;border-radius:46px;border:6px solid #cfd6ff;box-shadow:0 10px 0 rgba(0,0,0,.3)}
+.card{position:absolute;left:70px;width:940px;border-radius:44px;background:linear-gradient(180deg,#1d2f68,#0e1738);border:5px solid rgba(255,200,61,.75);box-shadow:0 16px 0 rgba(0,0,0,.35),0 0 70px rgba(255,200,61,.30)}
+.pill{display:inline-block;padding:10px 30px;border-radius:40px;background:linear-gradient(180deg,#ffe27a,#ffb300);color:#1a1100;font-weight:800;letter-spacing:.06em;box-shadow:0 0 36px rgba(255,190,0,.6)}
+.lab{font-size:32px;letter-spacing:.14em;font-weight:800;color:#8fa4ff}
+.row{position:absolute;left:90px;width:900px;height:195px;border-radius:40px;background:linear-gradient(180deg,#1d2f68,#0e1738);border:4px solid rgba(255,200,61,.7);display:flex;align-items:center;gap:34px;padding:0 40px;box-shadow:0 14px 0 rgba(0,0,0,.35),0 0 60px rgba(255,200,61,.30)}
+.row .n{width:120px;height:120px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:74px;background:linear-gradient(180deg,#ffe27a,#ffb300);color:#1a1100;box-shadow:0 0 36px rgba(255,190,0,.8)}
+.row .tx{font-size:64px;line-height:1.05}.row .tx small{display:block;font-size:38px;color:#9fb2ff;margin-top:6px}
+.chip{position:absolute;left:90px;width:900px;height:190px;border-radius:40px;background:linear-gradient(180deg,#14452f,#0a2018);border:4px solid rgba(34,226,122,.9);display:flex;align-items:center;gap:30px;padding:0 36px;box-shadow:0 12px 0 rgba(0,0,0,.35),0 0 50px rgba(34,226,122,.4);font-weight:800;font-size:54px;line-height:1.1}
+.chip .ck{width:90px;height:90px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;flex:none}
+.rc{position:absolute;left:70px;width:940px;height:270px;border-radius:40px;background:linear-gradient(180deg,#1d2f68,#0e1738);border:5px solid rgba(255,200,61,.75);padding:26px 40px;box-shadow:0 14px 0 rgba(0,0,0,.35),0 0 50px rgba(255,200,61,.25);display:flex;flex-direction:column;justify-content:center}
+.rc .h{font-size:40px;color:#9fb2ff;margin-bottom:6px}.rc .q{font-size:68px;font-weight:800;line-height:1.08}
+.warn{position:absolute;left:70px;width:940px;border-radius:44px;background:linear-gradient(180deg,#3d1409,#1a0603);border:6px solid var(--orange);box-shadow:0 0 90px rgba(255,120,30,.7),0 16px 0 rgba(0,0,0,.4)}
+.wr{position:absolute;left:130px;width:820px;height:112px;border-radius:30px;background:rgba(0,0,0,.5);border:4px solid rgba(255,138,31,.85);display:flex;align-items:center;gap:26px;padding:0 30px;font-weight:800;font-size:56px}
+.wr .x{width:76px;height:76px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 0 30px rgba(255,59,78,.8)}
+.tape{position:absolute;left:-40px;width:1160px;height:56px;background:repeating-linear-gradient(-45deg,#ffd000 0 40px,#111 40px 80px);box-shadow:0 0 40px rgba(255,200,0,.5)}
+#stop{position:absolute;left:330px;top:640px;width:420px;height:420px;opacity:0;z-index:20}
+#phone{position:absolute;left:170px;top:285px;width:740px;height:880px;border-radius:70px;background:#06080f;border:12px solid #1b2340;box-shadow:0 0 0 6px rgba(255,200,61,.85),0 0 90px rgba(255,200,61,.5),0 30px 60px rgba(0,0,0,.6);overflow:hidden}
+#phone .notch{position:absolute;left:50%;top:14px;width:170px;height:34px;margin-left:-85px;border-radius:20px;background:#000;z-index:5}
+#screen{position:absolute;inset:0;background:linear-gradient(180deg,#14214d,#0b1330)}
+#rays{position:absolute;left:50%;top:700px;margin:-900px 0 0 -900px;width:1800px;height:1800px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,200,61,.22) 0 6deg,transparent 6deg 18deg);-webkit-mask-image:radial-gradient(circle,#000 8%,transparent 62%);mask-image:radial-gradient(circle,#000 8%,transparent 62%)}
+.cover{position:absolute;border-radius:18px;overflow:hidden;box-shadow:0 18px 0 rgba(0,0,0,.4),0 0 60px rgba(0,0,0,.5);border:6px solid rgba(255,255,255,.85)}
+.cover .ct{position:absolute;left:0;width:100%;text-align:center;font-weight:800}
+.free{position:absolute;right:-8px;bottom:16px;background:var(--red);padding:6px 24px;font-weight:800;font-size:34px;transform:rotate(8deg);box-shadow:0 6px 0 rgba(0,0,0,.35)}
+#ribbon{position:absolute;left:100px;top:930px;width:880px;height:84px;border-radius:14px;background:linear-gradient(180deg,#34f08a,#12b560);color:#04210f;text-align:center;font-weight:800;font-size:56px;line-height:84px;letter-spacing:.06em;box-shadow:0 8px 0 rgba(0,0,0,.35),0 0 40px rgba(34,226,122,.6)}
+#coin{position:absolute;left:455px;top:1018px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3b0,#ffc83d 55%,#c98200);border:8px solid #fff1b8;box-shadow:0 0 70px rgba(255,190,0,.9);display:flex;align-items:center;justify-content:center;font-size:62px;color:#3a2500;font-family:"Archivo Black"}
+#brand{position:absolute;left:0;top:295px;width:1080px;text-align:center;font-size:66px;font-weight:800;color:var(--gold);-webkit-text-stroke:8px #000;paint-order:stroke fill}
+#price{position:absolute;left:0;top:470px;width:1080px;text-align:center;font-size:360px;line-height:1;background:linear-gradient(180deg,#fff7c0,#ffc83d 55%,#d98a00);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 12px 0 rgba(0,0,0,.75)) drop-shadow(0 0 40px rgba(255,190,0,.6))}
+#dlbtn{position:absolute;left:150px;top:1340px;width:780px;height:170px;border-radius:90px;background:linear-gradient(180deg,#34f08a,#12b560);border:8px solid #fff;box-shadow:0 0 90px rgba(34,226,122,.9),0 14px 0 rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;gap:26px;font-weight:800;font-size:76px;color:#04210f}
+#ring{position:absolute;left:150px;top:1340px;width:780px;height:170px;border-radius:90px;border:6px solid #fff;opacity:0}
+#hand{position:absolute;left:640px;top:1400px;width:170px;height:200px;opacity:0;z-index:22}
+.cap{position:absolute;left:0;top:1170px;width:1080px;text-align:center;white-space:nowrap;opacity:0;font-weight:800;font-size:84px;line-height:1.1;z-index:30}
+.cap .w{display:inline-block;margin:0 16px;-webkit-text-stroke:12px #000;paint-order:stroke fill;filter:drop-shadow(0 6px 0 rgba(0,0,0,.55))}
+.cap .w.g{color:var(--gold);filter:drop-shadow(0 6px 0 rgba(0,0,0,.55)) drop-shadow(0 0 22px rgba(255,200,61,.7))}
+.mic{display:flex;align-items:flex-end;gap:8px;height:56px}.mic i{display:block;width:10px;background:var(--green);border-radius:5px;height:14px}
+#tag{position:absolute;left:0;top:262px;width:1080px;text-align:center;z-index:25;opacity:0}
+#tag span{display:inline-block;padding:8px 30px;border-radius:44px;background:rgba(0,0,0,.55);border:4px solid var(--gold);font-size:50px;font-weight:800;box-shadow:0 0 40px rgba(255,200,61,.5)}
+#tag .old{color:#ff6a6a;text-decoration:line-through;text-decoration-thickness:6px;margin-right:12px}
+#tag b{color:var(--gold)}
+.qm{position:absolute;font-family:"Archivo Black";color:rgba(255,200,61,.16);font-size:160px;opacity:0}
+.cardq{position:absolute;left:70px;width:940px;height:160px;white-space:nowrap;border-radius:40px;background:linear-gradient(180deg,#1d2f68,#0e1738);border:5px solid rgba(255,200,61,.75);display:flex;align-items:center;gap:28px;padding:0 36px;box-shadow:0 14px 0 rgba(0,0,0,.35),0 0 50px rgba(255,200,61,.25);font-size:52px;font-weight:800}
+.cardq .nb{width:92px;height:92px;border-radius:50%;flex:none;background:linear-gradient(180deg,#ffe27a,#ffb300);color:#1a1100;display:flex;align-items:center;justify-content:center;font-size:54px}
+.cardq.hot{border-color:#fff;box-shadow:0 14px 0 rgba(0,0,0,.35),0 0 90px rgba(255,200,61,.95)}
+.cv{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 20px 0 rgba(0,0,0,.4),0 0 70px rgba(0,0,0,.5);border:7px solid rgba(255,255,255,.9)}
+.cv .ct{position:absolute;left:0;width:100%;text-align:center;font-weight:800}
+.cv .fr{position:absolute;right:-6px;bottom:20px;background:var(--red);padding:6px 28px;font-weight:800;font-size:40px;transform:rotate(8deg);box-shadow:0 6px 0 rgba(0,0,0,.35)}
+.cv.kid{background:linear-gradient(180deg,#1f9d63,#0b5a38)}.cv.par{background:linear-gradient(180deg,#e8811f,#8f4208)}.cv.itv{background:linear-gradient(180deg,#2a4fb0,#0e1c4f);border-color:var(--gold);box-shadow:0 20px 0 rgba(0,0,0,.4),0 0 100px rgba(255,200,61,.75)}
+.fchip{position:absolute;height:100px;border-radius:50px;background:linear-gradient(180deg,#14452f,#0a2018);border:4px solid var(--green);padding:0 30px;display:flex;align-items:center;gap:16px;font-weight:800;font-size:40px;box-shadow:0 0 40px rgba(34,226,122,.45),0 8px 0 rgba(0,0,0,.35)}
+.fchip.pr{background:linear-gradient(180deg,#5a2c08,#2a1204);border-color:var(--orange);box-shadow:0 0 40px rgba(255,138,31,.5),0 8px 0 rgba(0,0,0,.35)}
+.sh{position:absolute;left:60px;width:960px;height:260px;border-radius:40px;background:linear-gradient(180deg,#1d2f68,#0e1738);border:5px solid rgba(255,200,61,.75);box-shadow:0 14px 0 rgba(0,0,0,.35),0 0 60px rgba(255,200,61,.3)}
+.photo{position:absolute;border-radius:34px;overflow:hidden;border:6px solid var(--gold);box-shadow:0 18px 0 rgba(0,0,0,.4),0 0 70px rgba(255,200,61,.5)}
+.photo img{position:absolute;width:100%;height:100%;object-fit:cover}
+.photo.g{border-color:#34f08a;box-shadow:0 18px 0 rgba(0,0,0,.4),0 0 70px rgba(34,226,122,.55)}
+.photo.o{border-color:#ff8a1f;box-shadow:0 18px 0 rgba(0,0,0,.4),0 0 70px rgba(255,138,31,.55)}
+#conf{position:absolute;inset:0;z-index:36;pointer-events:none}
+.cf{position:absolute;left:540px;top:760px;width:16px;height:26px;border-radius:3px;opacity:0}
+#loss{position:absolute;left:50px;top:960px;width:980px;text-align:center;font-size:50px;line-height:1.25;font-weight:800;color:#fff;-webkit-text-stroke:9px #000;paint-order:stroke fill;opacity:0}
+#loss b{color:var(--gold)}
+.arrowr{position:absolute;width:150px;height:80px}
+
+.chalk{position:absolute;left:60px;top:570px;width:960px;height:420px;background:linear-gradient(180deg,#14503a,#0d3a2a);border:16px solid #8b5a2b;border-radius:24px;box-shadow:0 18px 0 rgba(0,0,0,.4),0 0 60px rgba(0,0,0,.5)}
+.chalk div{position:absolute;left:0;width:100%;text-align:center;color:#fff;font-weight:800}
+.big2{position:absolute;left:30px;width:1020px;text-align:center;line-height:1.05;-webkit-text-stroke:10px #000;paint-order:stroke fill;font-weight:800}
+.dot{display:inline-block;width:34px;height:34px;border-radius:50%;background:#8b97d6;margin:0 12px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="56.25" data-width="1080" data-height="1920">
+<div id="bg"></div><div id="vig"></div><div id="grid"></div><div id="glow1"></div><div id="glow2"></div><div id="warnbg"></div>
+<div class="spark" style="left:503px;top:1446px"></div><div class="spark" style="left:917px;top:1253px"></div><div class="spark" style="left:502px;top:1340px"></div><div class="spark" style="left:915px;top:688px"></div><div class="spark" style="left:229px;top:1348px"></div><div class="spark" style="left:527px;top:681px"></div><div class="spark" style="left:136px;top:1214px"></div><div class="spark" style="left:350px;top:590px"></div><div class="spark" style="left:132px;top:1403px"></div><div class="spark" style="left:869px;top:385px"></div><div class="spark" style="left:649px;top:1111px"></div><div class="spark" style="left:503px;top:622px"></div><div class="spark" style="left:678px;top:330px"></div><div class="spark" style="left:891px;top:1382px"></div>
+<audio id="voice" class="clip" src="assets/audio/voice.wav" data-start="0" data-duration="55.25" data-track-index="3" data-volume="1"></audio>
+<audio id="music" class="clip" src="assets/audio/music.wav" data-start="0" data-duration="55.25" data-track-index="4" data-volume="1"></audio>
+<audio id="sfx0" class="clip" src="assets/audio/swoosh.wav" data-start="2.43" data-duration="0.55" data-track-index="5" data-volume="0.45"></audio>
+<audio id="sfx1" class="clip" src="assets/audio/swoosh.wav" data-start="5.91" data-duration="0.55" data-track-index="6" data-volume="0.45"></audio>
+<audio id="sfx2" class="clip" src="assets/audio/swoosh.wav" data-start="8.59" data-duration="0.55" data-track-index="7" data-volume="0.45"></audio>
+<audio id="sfx3" class="clip" src="assets/audio/swoosh.wav" data-start="13.85" data-duration="0.55" data-track-index="8" data-volume="0.45"></audio>
+<audio id="sfx4" class="clip" src="assets/audio/swoosh.wav" data-start="23.15" data-duration="0.55" data-track-index="9" data-volume="0.45"></audio>
+<audio id="sfx5" class="clip" src="assets/audio/swoosh.wav" data-start="30.85" data-duration="0.55" data-track-index="10" data-volume="0.45"></audio>
+<audio id="sfx6" class="clip" src="assets/audio/swoosh.wav" data-start="39.17" data-duration="0.55" data-track-index="5" data-volume="0.45"></audio>
+<audio id="sfx7" class="clip" src="assets/audio/swoosh.wav" data-start="45.29" data-duration="0.55" data-track-index="6" data-volume="0.45"></audio>
+<audio id="sfx8" class="clip" src="assets/audio/swoosh.wav" data-start="49.79" data-duration="0.55" data-track-index="7" data-volume="0.45"></audio>
+<audio id="sfx9" class="clip" src="assets/audio/swoosh.wav" data-start="52.43" data-duration="0.55" data-track-index="8" data-volume="0.45"></audio>
+<audio id="sfx10" class="clip" src="assets/audio/impact.wav" data-start="0.05" data-duration="0.90" data-track-index="9" data-volume="0.6"></audio>
+<audio id="sfx11" class="clip" src="assets/audio/click.wav" data-start="1.30" data-duration="0.12" data-track-index="10" data-volume="0.5"></audio>
+<audio id="sfx12" class="clip" src="assets/audio/impact.wav" data-start="2.50" data-duration="0.90" data-track-index="5" data-volume="0.4"></audio>
+<audio id="sfx13" class="clip" src="assets/audio/impact.wav" data-start="4.00" data-duration="0.90" data-track-index="6" data-volume="0.6"></audio>
+<audio id="sfx14" class="clip" src="assets/audio/impact.wav" data-start="4.90" data-duration="0.90" data-track-index="7" data-volume="0.4"></audio>
+<audio id="sfx15" class="clip" src="assets/audio/click.wav" data-start="5.98" data-duration="0.12" data-track-index="8" data-volume="0.4"></audio>
+<audio id="sfx16" class="clip" src="assets/audio/impact.wav" data-start="7.00" data-duration="0.90" data-track-index="9" data-volume="0.6"></audio>
+<audio id="sfx17" class="clip" src="assets/audio/ting.wav" data-start="8.66" data-duration="0.70" data-track-index="10" data-volume="0.6"></audio>
+<audio id="sfx18" class="clip" src="assets/audio/click.wav" data-start="9.00" data-duration="0.12" data-track-index="5" data-volume="0.4"></audio>
+<audio id="sfx19" class="clip" src="assets/audio/impact.wav" data-start="10.74" data-duration="0.90" data-track-index="6" data-volume="0.6"></audio>
+<audio id="sfx20" class="clip" src="assets/audio/ting.wav" data-start="10.74" data-duration="0.70" data-track-index="7" data-volume="0.8"></audio>
+<audio id="sfx21" class="clip" src="assets/audio/click.wav" data-start="12.30" data-duration="0.12" data-track-index="8" data-volume="0.5"></audio>
+<audio id="sfx22" class="clip" src="assets/audio/click.wav" data-start="14.60" data-duration="0.12" data-track-index="9" data-volume="0.5"></audio>
+<audio id="sfx23" class="clip" src="assets/audio/click.wav" data-start="15.26" data-duration="0.12" data-track-index="10" data-volume="0.5"></audio>
+<audio id="sfx24" class="clip" src="assets/audio/click.wav" data-start="17.62" data-duration="0.12" data-track-index="5" data-volume="0.5"></audio>
+<audio id="sfx25" class="clip" src="assets/audio/click.wav" data-start="18.64" data-duration="0.12" data-track-index="6" data-volume="0.5"></audio>
+<audio id="sfx26" class="clip" src="assets/audio/impact.wav" data-start="21.12" data-duration="0.90" data-track-index="7" data-volume="0.5"></audio>
+<audio id="sfx27" class="clip" src="assets/audio/click.wav" data-start="23.90" data-duration="0.12" data-track-index="8" data-volume="0.5"></audio>
+<audio id="sfx28" class="clip" src="assets/audio/click.wav" data-start="25.36" data-duration="0.12" data-track-index="9" data-volume="0.5"></audio>
+<audio id="sfx29" class="clip" src="assets/audio/click.wav" data-start="27.92" data-duration="0.12" data-track-index="10" data-volume="0.5"></audio>
+<audio id="sfx30" class="clip" src="assets/audio/click.wav" data-start="29.28" data-duration="0.12" data-track-index="5" data-volume="0.5"></audio>
+<audio id="sfx31" class="clip" src="assets/audio/click.wav" data-start="31.98" data-duration="0.12" data-track-index="6" data-volume="0.5"></audio>
+<audio id="sfx32" class="clip" src="assets/audio/click.wav" data-start="35.80" data-duration="0.12" data-track-index="7" data-volume="0.5"></audio>
+<audio id="sfx33" class="clip" src="assets/audio/click.wav" data-start="36.36" data-duration="0.12" data-track-index="8" data-volume="0.5"></audio>
+<audio id="sfx34" class="clip" src="assets/audio/impact.wav" data-start="38.32" data-duration="0.90" data-track-index="9" data-volume="0.6"></audio>
+<audio id="sfx35" class="clip" src="assets/audio/ting.wav" data-start="38.32" data-duration="0.70" data-track-index="10" data-volume="0.8"></audio>
+<audio id="sfx36" class="clip" src="assets/audio/impact.wav" data-start="39.30" data-duration="0.90" data-track-index="5" data-volume="0.5"></audio>
+<audio id="sfx37" class="clip" src="assets/audio/click.wav" data-start="39.90" data-duration="0.12" data-track-index="6" data-volume="0.5"></audio>
+<audio id="sfx38" class="clip" src="assets/audio/impact.wav" data-start="41.78" data-duration="0.90" data-track-index="7" data-volume="0.6"></audio>
+<audio id="sfx39" class="clip" src="assets/audio/ting.wav" data-start="41.78" data-duration="0.70" data-track-index="8" data-volume="0.8"></audio>
+<audio id="sfx40" class="clip" src="assets/audio/impact.wav" data-start="44.18" data-duration="0.90" data-track-index="9" data-volume="0.5"></audio>
+<audio id="sfx41" class="clip" src="assets/audio/ting.wav" data-start="44.18" data-duration="0.70" data-track-index="10" data-volume="0.5"></audio>
+<audio id="sfx42" class="clip" src="assets/audio/impact.wav" data-start="45.40" data-duration="0.90" data-track-index="5" data-volume="0.5"></audio>
+<audio id="sfx43" class="clip" src="assets/audio/click.wav" data-start="46.20" data-duration="0.12" data-track-index="6" data-volume="0.7"></audio>
+<audio id="sfx44" class="clip" src="assets/audio/ting.wav" data-start="46.20" data-duration="0.70" data-track-index="7" data-volume="0.6"></audio>
+<audio id="sfx45" class="clip" src="assets/audio/click.wav" data-start="47.20" data-duration="0.12" data-track-index="8" data-volume="0.5"></audio>
+<audio id="sfx46" class="clip" src="assets/audio/impact.wav" data-start="48.64" data-duration="0.90" data-track-index="9" data-volume="0.5"></audio>
+<audio id="sfx47" class="clip" src="assets/audio/impact.wav" data-start="49.90" data-duration="0.90" data-track-index="10" data-volume="0.5"></audio>
+<audio id="sfx48" class="clip" src="assets/audio/click.wav" data-start="51.30" data-duration="0.12" data-track-index="5" data-volume="0.6"></audio>
+<audio id="sfx49" class="clip" src="assets/audio/ting.wav" data-start="51.40" data-duration="0.70" data-track-index="6" data-volume="0.6"></audio>
+<audio id="sfx50" class="clip" src="assets/audio/swoosh.wav" data-start="52.40" data-duration="0.55" data-track-index="7" data-volume="0.6"></audio>
+<audio id="sfx51" class="clip" src="assets/audio/click.wav" data-start="54.50" data-duration="0.12" data-track-index="8" data-volume="0.9"></audio>
+<audio id="sfx52" class="clip" src="assets/audio/ting.wav" data-start="54.60" data-duration="0.70" data-track-index="9" data-volume="0.6"></audio>
+
+<div id="tag"><span><span class="old" style="border:0;padding:0;background:none;box-shadow:none;font-size:50px;display:inline">₹399</span>→ <b style="font-size:56px">₹99</b></span></div>
+
+<!-- 1 hook -->
+<div class="scene" id="s1">
+ <div class="photo o" id="k1" style="left:60px;top:380px;width:960px;height:760px;opacity:0"><img id="k1i" src="assets/img/b_pinkpray.jpg" style="object-position:50% 30%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,16,.55),rgba(4,6,16,0) 35%,rgba(4,6,16,.55))"></div></div>
+ <div class="big2 hx gtxt" id="k2" style="top:430px;font-size:130px;color:#fff;opacity:0">मम्मी, पापा!</div>
+ <div class="bub hx" id="k3" style="left:120px;top:900px;width:840px;height:130px;border-radius:60px 60px 14px 60px;font-size:56px;line-height:130px;text-align:center;font-weight:800;opacity:0">एक मिनट सुनिए ना!</div>
+</div>
+<!-- 2 darr -->
+<div class="scene" id="s2">
+ <div class="photo " id="m1" style="left:60px;top:330px;width:960px;height:800px;opacity:0"><img id="m1i" src="assets/img/b_sad.jpg" style="object-position:50% 40%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,16,.55),rgba(4,6,16,0) 35%,rgba(4,6,16,.55))"></div></div>
+ <div class="big2 hx" id="m2" style="top:380px;font-size:84px;color:#fff;opacity:0">क्लास में</div>
+ <div class="big2 hx" id="m3" style="top:930px;font-size:92px;color:#ff6a6a;opacity:0">English बोलने में डर</div>
+</div>
+<!-- 3 homework -->
+<div class="scene" id="s3">
+ <div class="photo " id="n1" style="left:60px;top:330px;width:960px;height:800px;opacity:0"><img id="n1i" src="assets/img/b_boywrite.jpg" style="object-position:50% 40%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,16,.55),rgba(4,6,16,0) 35%,rgba(4,6,16,.55))"></div></div>
+ <div class="big2 hx" id="n2" style="top:930px;font-size:88px;color:#ffb36a;opacity:0">होमवर्क में भी मुश्किल</div>
+</div>
+<!-- 4 found it -->
+<div class="scene" id="s4">
+ <div class="photo g" id="o1" style="left:60px;top:330px;width:960px;height:720px;opacity:0"><img id="o1i" src="assets/img/b_laugh.jpg" style="object-position:50% 40%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,16,.55),rgba(4,6,16,0) 35%,rgba(4,6,16,.55))"></div></div>
+ <div class="big2 hx" id="o2" style="top:380px;font-size:84px;color:#fff;opacity:0">मुझे एक चीज़ मिली है</div>
+ <div class="big2 disp gtxt" id="o3" style="top:880px;font-size:58px;color:var(--gold);opacity:0">Confident English Kit</div>
+ <div style="position:absolute;left:0;top:990px;width:1080px;text-align:center"><span class="pill" id="o4" style="font-size:52px;opacity:0;background:linear-gradient(180deg,#34f08a,#12b560);color:#04210f">3 BOOKS</span></div>
+</div>
+<!-- 5 my book -->
+<div class="scene" id="s5">
+ <div class="photo g" id="q1" style="left:60px;top:300px;width:960px;height:430px;opacity:0"><img id="q1i" src="assets/img/b_girlwrite.jpg" style="object-position:50% 45%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,16,.55),rgba(4,6,16,0) 35%,rgba(4,6,16,.55))"></div></div>
+ <div class="cv kid" id="q2" style="left:700px;top:490px;width:260px;height:320px;opacity:0"><div class="ct hx" style="top:30px;font-size:48px;line-height:1">मेरी<br>Book</div><div class="fr" style="font-size:30px">FREE</div></div>
+ <div class="fchip" id="q3" style="left:90px;top:830px;width:900px;opacity:0"><svg width="48" height="48" viewBox="0 0 52 52"><circle cx="26" cy="26" r="26" fill="#22e27a"/><path d="M13 27L22 36L40 16" stroke="#04210f" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>आसान English वाक्य</div>
+ <div class="fchip" id="q4" style="left:90px;top:925px;width:900px;opacity:0"><svg width="48" height="48" viewBox="0 0 52 52"><circle cx="26" cy="26" r="26" fill="#22e27a"/><path d="M13 27L22 36L40 16" stroke="#04210f" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>हिंदी में मतलब</div>
+ <div class="fchip" id="q5" style="left:90px;top:1020px;width:900px;opacity:0;z-index:1"><svg width="48" height="48" viewBox="0 0 52 52"><circle cx="26" cy="26" r="26" fill="#22e27a"/><path d="M13 27L22 36L40 16" stroke="#04210f" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>बोलने का तरीका हिंदी में</div>
+ <div class="big2 hx gtxt" id="q6" style="top:850px;font-size:92px;color:#fff;opacity:0">मैं खुद पढ़कर<br>सीख सकता हूँ</div>
+</div>
+<!-- 6 parents book -->
+<div class="scene" id="s6">
+ <div class="photo o" id="r1" style="left:60px;top:300px;width:960px;height:430px;opacity:0"><img id="r1i" src="assets/img/b_heart.jpg" style="object-position:50% 55%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,16,.55),rgba(4,6,16,0) 35%,rgba(4,6,16,.55))"></div></div>
+ <div class="cv par" id="r2" style="left:700px;top:490px;width:260px;height:320px;opacity:0"><div class="ct hx" style="top:30px;font-size:44px;line-height:1">मम्मी-पापा<br>की Book</div><div class="fr" style="font-size:30px">FREE</div></div>
+ <div class="fchip pr" id="r3" style="left:90px;top:830px;width:900px;opacity:0"><svg width="48" height="48" viewBox="0 0 52 52"><circle cx="26" cy="26" r="26" fill="#ff8a1f"/><path d="M13 27L22 36L40 16" stroke="#2a1204" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>सब कुछ हिंदी में समझाया</div>
+ <div class="fchip pr" id="r4" style="left:90px;top:925px;width:900px;opacity:0"><svg width="48" height="48" viewBox="0 0 52 52"><circle cx="26" cy="26" r="26" fill="#ff8a1f"/><path d="M13 27L22 36L40 16" stroke="#2a1204" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>आप भी पढ़ सकते हो</div>
+ <div class="fchip pr" id="r5" style="left:90px;top:1020px;width:900px;opacity:0;z-index:1"><svg width="48" height="48" viewBox="0 0 52 52"><circle cx="26" cy="26" r="26" fill="#ff8a1f"/><path d="M13 27L22 36L40 16" stroke="#2a1204" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>मुझे भी पढ़ा सकते हो</div>
+</div>
+<!-- E free books -->
+<div class="scene" id="s7">
+ <div class="big2 disp gtxt" id="e0" style="top:300px;font-size:78px;color:var(--gold);opacity:0">MAIN BOOK + 2 FREE</div>
+ <div class="cv itv" id="e1" style="left:40px;top:430px;width:300px;height:420px;opacity:0"><div class="ct hx" style="top:26px;font-size:44px;line-height:1;color:var(--gold)">Interview के<br>Sawal-Jawab</div><div class="ct" style="top:330px;font-size:26px;color:#cfd8ff">MAIN BOOK</div></div>
+ <div class="cv kid" id="e2" style="left:390px;top:430px;width:300px;height:420px;opacity:0"><div class="ct hx" style="top:26px;font-size:46px;line-height:1">बच्चों की<br>Book</div><div class="fr" style="font-size:36px">FREE</div></div>
+ <div class="cv par" id="e3" style="left:740px;top:430px;width:300px;height:420px;opacity:0"><div class="ct hx" style="top:26px;font-size:46px;line-height:1">माँ-बाप की<br>Book</div><div class="fr" style="font-size:36px">FREE</div></div>
+ <div class="big2 disp" id="e4" style="top:900px;font-size:200px;color:#34f08a;-webkit-text-stroke:12px #000;opacity:0;filter:drop-shadow(0 0 40px rgba(52,240,138,.8))">FREE</div>
+</div>
+
+<!-- F 3 books + price -->
+<div class="scene" id="s8">
+ <div id="rays6" style="position:absolute;left:50%;top:700px;margin:-900px 0 0 -900px;width:1800px;height:1800px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,200,61,.20) 0 6deg,transparent 6deg 18deg);-webkit-mask-image:radial-gradient(circle,#000 8%,transparent 62%);mask-image:radial-gradient(circle,#000 8%,transparent 62%)"></div>
+ <div class="big2 disp gtxt" id="f0" style="top:300px;font-size:100px;color:var(--gold);opacity:0">3 BOOKS · 1 KIT</div>
+ <div class="big2 disp gtxt" id="f0b" style="top:300px;font-size:100px;color:#34f08a;opacity:0">1 BOOK = ₹33</div>
+ <div class="cv kid" id="f1" style="left:50px;top:480px;width:290px;height:390px;opacity:0"><div class="ct hx" style="top:28px;font-size:48px;line-height:1">बच्चों की<br>Book</div><div class="fr" style="font-size:32px">FREE</div></div>
+ <div class="cv par" id="f2" style="left:740px;top:480px;width:290px;height:390px;opacity:0"><div class="ct hx" style="top:28px;font-size:48px;line-height:1">माँ-बाप की<br>Book</div><div class="fr" style="font-size:32px">FREE</div></div>
+ <div class="cv itv" id="f3" style="left:330px;top:430px;width:420px;height:530px;opacity:0"><div class="ct hx" style="top:30px;font-size:62px;line-height:1;color:var(--gold)">Interview के<br>Sawal-Jawab</div><svg style="position:absolute;left:125px;top:250px" width="170" height="150" viewBox="0 0 170 150"><rect x="10" y="40" width="150" height="100" rx="14" fill="#ffc83d"/><path d="M58 40V24C58 14 66 8 76 8H94C104 8 112 14 112 24V40" stroke="#ffc83d" stroke-width="12" fill="none"/><rect x="10" y="82" width="150" height="10" fill="#7a4a00"/></svg><div class="ct" style="top:440px;font-size:34px;color:#cfd8ff">10 lessons</div></div>
+ <div id="f4" class="disp" style="position:absolute;left:90px;top:1000px;width:420px;text-align:center;font-size:96px;color:#ff6a6a;-webkit-text-stroke:6px #000;paint-order:stroke fill;opacity:0">₹399</div>
+ <div id="f4s" style="position:absolute;left:100px;top:1052px;width:400px;height:16px;background:var(--red);border-radius:10px;transform:rotate(-8deg);box-shadow:0 0 30px rgba(255,59,78,.9);opacity:0"></div>
+ <div id="f5" class="disp" style="position:absolute;left:520px;top:975px;width:500px;text-align:center;font-size:170px;line-height:1;background:linear-gradient(180deg,#fff7c0,#ffc83d 55%,#d98a00);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 8px 0 rgba(0,0,0,.8)) drop-shadow(0 0 40px rgba(255,190,0,.8));opacity:0">₹99</div>
+</div>
+
+<!-- G click + support -->
+<div class="scene" id="s9">
+ <div class="big disp gtxt" id="g1" style="top:300px;font-size:150px;color:var(--gold);-webkit-text-stroke:10px #000;opacity:0">1 CLICK</div>
+ <div id="g2" style="position:absolute;left:150px;top:500px;width:780px;height:150px;border-radius:80px;background:linear-gradient(180deg,#34f08a,#12b560);border:8px solid #fff;box-shadow:0 0 90px rgba(34,226,122,.9),0 14px 0 rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;gap:24px;font-weight:800;font-size:68px;white-space:nowrap;color:#04210f;opacity:0"><svg width="76" height="76" viewBox="0 0 84 84"><path d="M42 8V52M22 34L42 56L62 34M14 74H70" stroke="#04210f" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>PDF Download</div>
+ <div class="sh" id="g3" style="top:770px;height:330px;opacity:0">
+   <svg style="position:absolute;left:50px;top:70px;filter:drop-shadow(0 0 24px rgba(34,226,122,.9))" width="190" height="190" viewBox="0 0 190 190"><path d="M30 110V90C30 50 60 24 95 24S160 50 160 90V110" stroke="#22e27a" stroke-width="16" fill="none" stroke-linecap="round"/><rect x="14" y="86" width="36" height="64" rx="16" fill="#22e27a"/><rect x="140" y="86" width="36" height="64" rx="16" fill="#22e27a"/><path d="M158 146C158 168 130 176 104 176" stroke="#22e27a" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="98" cy="176" r="10" fill="#22e27a"/></svg>
+   <div class="disp" id="g4" style="position:absolute;left:280px;top:30px;font-size:150px;line-height:1;color:var(--gold);-webkit-text-stroke:8px #000;paint-order:stroke fill">24</div>
+   <div class="hx" style="position:absolute;left:540px;top:50px;font-size:80px;line-height:1;color:#fff">घंटे</div>
+   <div class="disp" style="position:absolute;left:280px;top:190px;font-size:76px;color:#34f08a;-webkit-text-stroke:6px #000;paint-order:stroke fill">SUPPORT</div></div>
+</div>
+
+<!-- 10 please -->
+<div class="scene" id="s10">
+ <div class="photo o" id="t1" style="left:60px;top:330px;width:960px;height:800px;opacity:0"><img id="t1i" src="assets/img/b_pinkpray.jpg" style="object-position:50% 30%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,16,.55),rgba(4,6,16,0) 35%,rgba(4,6,16,.55))"></div></div>
+ <div class="big2 hx gtxt" id="t2" style="top:380px;font-size:96px;color:#fff;opacity:0">प्लीज़ मम्मी-पापा</div>
+ <div class="bub hx" id="t3" style="left:140px;top:900px;width:800px;height:140px;border-radius:70px;background:linear-gradient(180deg,#34f08a,#12b560);border-color:#fff;color:#04210f;font-size:64px;line-height:140px;text-align:center;font-weight:800;opacity:0">ले लो ना...</div>
+</div>
+
+<!-- I CTA -->
+<div class="scene" id="s11">
+ <div id="rays9" style="position:absolute;left:50%;top:700px;margin:-900px 0 0 -900px;width:1800px;height:1800px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,200,61,.20) 0 6deg,transparent 6deg 18deg);-webkit-mask-image:radial-gradient(circle,#000 8%,transparent 62%);mask-image:radial-gradient(circle,#000 8%,transparent 62%)"></div>
+ <div id="brand10" style="position:absolute;left:0;top:290px;width:1080px;text-align:center;font-size:62px;font-weight:800;color:var(--gold);-webkit-text-stroke:8px #000;paint-order:stroke fill;filter:drop-shadow(0 0 26px rgba(255,200,61,.6))">Confident English Kit</div>
+ <div id="sub10" style="position:absolute;left:0;top:375px;width:1080px;text-align:center"><span class="pill" style="font-size:46px;background:linear-gradient(180deg,#34f08a,#12b560);color:#04210f">3 Books · 2 FREE</span></div>
+ <div id="old10" class="disp" style="position:absolute;left:0;top:455px;width:1080px;text-align:center;font-size:104px;color:#ff6a6a;-webkit-text-stroke:6px #000;paint-order:stroke fill">₹399</div>
+ <div id="olds10" style="position:absolute;left:380px;top:515px;width:320px;height:14px;background:var(--red);border-radius:8px;transform:rotate(-6deg);box-shadow:0 0 30px rgba(255,59,78,.9)"></div>
+ <div id="price10" class="disp" style="position:absolute;left:0;top:600px;width:1080px;text-align:center;font-size:330px;line-height:1;background:linear-gradient(180deg,#fff7c0,#ffc83d 55%,#d98a00);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 12px 0 rgba(0,0,0,.75)) drop-shadow(0 0 40px rgba(255,190,0,.6))">₹99</div>
+ <div id="dlbtn"><svg width="84" height="84" viewBox="0 0 84 84"><path d="M42 8V52M22 34L42 56L62 34M14 74H70" stroke="#04210f" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Download Now</div>
+ <div id="ring"></div>
+ <svg id="hand" viewBox="0 0 170 200"><path d="M62 10C62 0 80 0 80 10V90L96 84C104 80 112 86 108 96L112 92C118 88 126 94 122 102L126 100C132 98 140 104 136 112L132 168C130 186 118 196 100 196H78C62 196 52 188 46 176L22 126C16 114 30 106 38 116L62 148Z" fill="#fff" stroke="#111" stroke-width="7" stroke-linejoin="round"/></svg>
+ <div class="hi" id="mail" style="position:absolute;left:0;top:1525px;width:1080px;text-align:center;font-size:36px;color:#9fb2ff">खरीदने के बाद PDF का link email पर आएगा</div>
+</div>
+
+<div class="cap" id="cap0" style="font-size:84px"><span class="w " id="w0_0">Mummy,</span><span class="w " id="w0_1">Papa,</span><span class="w " id="w0_2">ek</span></div>
+<div class="cap" id="cap1" style="font-size:84px"><span class="w " id="w1_0">minute</span><span class="w " id="w1_1">suniye</span><span class="w " id="w1_2">na</span></div>
+<div class="cap" id="cap2" style="font-size:84px"><span class="w " id="w2_0">Mujhe</span><span class="w " id="w2_1">class</span><span class="w " id="w2_2">mein</span></div>
+<div class="cap" id="cap3" style="font-size:84px"><span class="w " id="w3_0">English</span><span class="w " id="w3_1">bolne</span><span class="w " id="w3_2">mein</span></div>
+<div class="cap" id="cap4" style="font-size:84px"><span class="w " id="w4_0">darr</span><span class="w " id="w4_1">lagta</span><span class="w " id="w4_2">hai</span></div>
+<div class="cap" id="cap5" style="font-size:84px"><span class="w " id="w5_0">Aur</span><span class="w g" id="w5_1">homework</span><span class="w " id="w5_2">mein</span></div>
+<div class="cap" id="cap6" style="font-size:84px"><span class="w " id="w6_0">bhi</span><span class="w " id="w6_1">mushkil</span><span class="w " id="w6_2">hoti</span></div>
+<div class="cap" id="cap7" style="font-size:84px"><span class="w " id="w7_0">hai</span></div>
+<div class="cap" id="cap8" style="font-size:84px"><span class="w " id="w8_0">Par</span><span class="w " id="w8_1">mujhe</span><span class="w " id="w8_2">ek</span></div>
+<div class="cap" id="cap9" style="font-size:84px"><span class="w " id="w9_0">cheez</span><span class="w " id="w9_1">mili</span><span class="w " id="w9_2">hai</span></div>
+<div class="cap" id="cap10" style="font-size:80px"><span class="w g" id="w10_0">Confident</span><span class="w " id="w10_1">English</span><span class="w g" id="w10_2">Kit</span></div>
+<div class="cap" id="cap11" style="font-size:84px"><span class="w " id="w11_0">Isme</span><span class="w " id="w11_1">teen</span><span class="w g" id="w11_2">books</span></div>
+<div class="cap" id="cap12" style="font-size:84px"><span class="w " id="w12_0">hain</span></div>
+<div class="cap" id="cap13" style="font-size:84px"><span class="w " id="w13_0">Ek</span><span class="w " id="w13_1">meri</span><span class="w g" id="w13_2">book</span></div>
+<div class="cap" id="cap14" style="font-size:84px"><span class="w " id="w14_0">hai</span></div>
+<div class="cap" id="cap15" style="font-size:84px"><span class="w " id="w15_0">Isme</span><span class="w " id="w15_1">aasaan</span><span class="w " id="w15_2">English</span></div>
+<div class="cap" id="cap16" style="font-size:84px"><span class="w " id="w16_0">vaakya</span><span class="w " id="w16_1">hain</span></div>
+<div class="cap" id="cap17" style="font-size:84px"><span class="w " id="w17_0">Hindi</span><span class="w " id="w17_1">mein</span><span class="w " id="w17_2">matlab</span></div>
+<div class="cap" id="cap18" style="font-size:84px"><span class="w " id="w18_0">Aur</span><span class="w " id="w18_1">bolne</span><span class="w " id="w18_2">ka</span></div>
+<div class="cap" id="cap19" style="font-size:84px"><span class="w " id="w19_0">tareeka</span><span class="w " id="w19_1">Hindi</span><span class="w " id="w19_2">mein</span></div>
+<div class="cap" id="cap20" style="font-size:84px"><span class="w " id="w20_0">likha</span><span class="w " id="w20_1">hua</span></div>
+<div class="cap" id="cap21" style="font-size:84px"><span class="w " id="w21_0">Main</span><span class="w " id="w21_1">khud</span><span class="w " id="w21_2">padhkar</span></div>
+<div class="cap" id="cap22" style="font-size:84px"><span class="w " id="w22_0">seekh</span><span class="w " id="w22_1">sakta</span><span class="w " id="w22_2">hoon</span></div>
+<div class="cap" id="cap23" style="font-size:84px"><span class="w " id="w23_0">Aur</span><span class="w " id="w23_1">ek</span><span class="w " id="w23_2">aapki</span></div>
+<div class="cap" id="cap24" style="font-size:84px"><span class="w g" id="w24_0">book</span><span class="w " id="w24_1">hai</span><span class="w " id="w24_2">Mummy,</span></div>
+<div class="cap" id="cap25" style="font-size:84px"><span class="w " id="w25_0">Papa</span></div>
+<div class="cap" id="cap26" style="font-size:84px"><span class="w " id="w26_0">Isme</span><span class="w " id="w26_1">bhi</span><span class="w " id="w26_2">sab</span></div>
+<div class="cap" id="cap27" style="font-size:84px"><span class="w " id="w27_0">kuch</span><span class="w " id="w27_1">Hindi</span><span class="w " id="w27_2">mein</span></div>
+<div class="cap" id="cap28" style="font-size:84px"><span class="w " id="w28_0">samjhaya</span><span class="w " id="w28_1">hai</span></div>
+<div class="cap" id="cap29" style="font-size:84px"><span class="w " id="w29_0">Aap</span><span class="w " id="w29_1">bhi</span><span class="w " id="w29_2">padh</span></div>
+<div class="cap" id="cap30" style="font-size:84px"><span class="w " id="w30_0">sakte</span><span class="w " id="w30_1">ho</span></div>
+<div class="cap" id="cap31" style="font-size:84px"><span class="w " id="w31_0">Aur</span><span class="w " id="w31_1">mujhe</span><span class="w " id="w31_2">bhi</span></div>
+<div class="cap" id="cap32" style="font-size:84px"><span class="w " id="w32_0">padha</span><span class="w " id="w32_1">sakte</span><span class="w " id="w32_2">ho</span></div>
+<div class="cap" id="cap33" style="font-size:80px"><span class="w " id="w33_0">Teesri</span><span class="w g" id="w33_1">book</span><span class="w " id="w33_2">Interview</span></div>
+<div class="cap" id="cap34" style="font-size:84px"><span class="w " id="w34_0">wali</span><span class="w " id="w34_1">main</span><span class="w g" id="w34_2">book</span></div>
+<div class="cap" id="cap35" style="font-size:84px"><span class="w " id="w35_0">hai</span></div>
+<div class="cap" id="cap36" style="font-size:84px"><span class="w " id="w36_0">Bhaiya</span><span class="w " id="w36_1">Didi</span><span class="w " id="w36_2">ke</span></div>
+<div class="cap" id="cap37" style="font-size:84px"><span class="w " id="w37_0">kaam</span><span class="w " id="w37_1">ki</span></div>
+<div class="cap" id="cap38" style="font-size:84px"><span class="w " id="w38_0">Aur</span><span class="w " id="w38_1">meri</span><span class="w " id="w38_2">aur</span></div>
+<div class="cap" id="cap39" style="font-size:84px"><span class="w " id="w39_0">aapki</span><span class="w g" id="w39_1">book</span><span class="w " id="w39_2">iske</span></div>
+<div class="cap" id="cap40" style="font-size:84px"><span class="w " id="w40_0">saath</span><span class="w " id="w40_1">bilkul</span><span class="w g" id="w40_2">FREE</span></div>
+<div class="cap" id="cap41" style="font-size:84px"><span class="w " id="w41_0">milti</span><span class="w " id="w41_1">hai</span></div>
+<div class="cap" id="cap42" style="font-size:84px"><span class="w g" id="w42_0">399</span><span class="w " id="w42_1">rupaye</span><span class="w " id="w42_2">ki</span></div>
+<div class="cap" id="cap43" style="font-size:84px"><span class="w g" id="w43_0">kit</span><span class="w " id="w43_1">sirf</span><span class="w g" id="w43_2">99</span></div>
+<div class="cap" id="cap44" style="font-size:84px"><span class="w " id="w44_0">rupaye</span><span class="w " id="w44_1">mein</span><span class="w " id="w44_2">hai</span></div>
+<div class="cap" id="cap45" style="font-size:84px"><span class="w " id="w45_0">Ek</span><span class="w g" id="w45_1">book</span><span class="w " id="w45_2">ke</span></div>
+<div class="cap" id="cap46" style="font-size:84px"><span class="w " id="w46_0">sirf</span><span class="w g" id="w46_1">33</span><span class="w " id="w46_2">rupaye</span></div>
+<div class="cap" id="cap47" style="font-size:84px"><span class="w " id="w47_0">Ek</span><span class="w g" id="w47_1">click</span><span class="w " id="w47_2">mein</span></div>
+<div class="cap" id="cap48" style="font-size:84px"><span class="w g" id="w48_0">download</span></div>
+<div class="cap" id="cap49" style="font-size:84px"><span class="w " id="w49_0">Aur</span><span class="w " id="w49_1">koi</span><span class="w " id="w49_2">problem</span></div>
+<div class="cap" id="cap50" style="font-size:84px"><span class="w " id="w50_0">ho</span><span class="w " id="w50_1">to</span><span class="w g" id="w50_2">24</span></div>
+<div class="cap" id="cap51" style="font-size:84px"><span class="w " id="w51_0">ghante</span><span class="w g" id="w51_1">support</span></div>
+<div class="cap" id="cap52" style="font-size:84px"><span class="w " id="w52_0">Please</span><span class="w " id="w52_1">Mummy</span><span class="w " id="w52_2">Papa</span></div>
+<div class="cap" id="cap53" style="font-size:84px"><span class="w " id="w53_0">le</span><span class="w " id="w53_1">lo</span><span class="w " id="w53_2">na</span></div>
+<div class="cap" id="cap54" style="font-size:84px"><span class="w " id="w54_0">Neeche</span><span class="w g" id="w54_1">Download</span><span class="w " id="w54_2">Now</span></div>
+<div class="cap" id="cap55" style="font-size:84px"><span class="w " id="w55_0">daba</span><span class="w " id="w55_1">do</span><span class="w " id="w55_2">na</span></div>
+
+<div id="conf"></div><div id="redvig"></div><div id="streak"></div>
+<div id="flash"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const D = 56.25, ST = [0, 2.48, 5.96, 8.64, 13.9, 23.2, 30.9, 39.22, 45.34, 49.84, 52.48], EN = [2.48, 5.96, 8.64, 13.9, 23.2, 30.9, 39.22, 45.34, 49.84, 52.48, 56.25];
+const CAPS = [[{"s": 0.0, "e": 0.42}, {"s": 0.42, "e": 1.3}, {"s": 1.3, "e": 1.56}], [{"s": 1.56, "e": 1.84}, {"s": 1.84, "e": 2.26}, {"s": 2.26, "e": 2.46}], [{"s": 2.48, "e": 3.24}, {"s": 3.24, "e": 3.7}, {"s": 3.7, "e": 4.0}], [{"s": 4.0, "e": 4.52}, {"s": 4.52, "e": 4.92}, {"s": 4.92, "e": 5.08}], [{"s": 5.08, "e": 5.32}, {"s": 5.32, "e": 5.74}, {"s": 5.74, "e": 5.94}], [{"s": 5.96, "e": 6.7}, {"s": 6.7, "e": 7.42}, {"s": 7.42, "e": 7.62}], [{"s": 7.62, "e": 7.76}, {"s": 7.74, "e": 8.12}, {"s": 8.12, "e": 8.38}], [{"s": 8.38, "e": 8.62}], [{"s": 8.64, "e": 9.3}, {"s": 9.3, "e": 9.5}, {"s": 9.5, "e": 10.02}], [{"s": 10.02, "e": 10.22}, {"s": 10.22, "e": 10.5}, {"s": 10.5, "e": 10.72}], [{"s": 10.74, "e": 11.56}, {"s": 11.56, "e": 11.94}, {"s": 11.94, "e": 12.28}], [{"s": 12.3, "e": 13.06}, {"s": 13.06, "e": 13.36}, {"s": 13.36, "e": 13.68}], [{"s": 13.68, "e": 13.88}], [{"s": 13.9, "e": 14.44}, {"s": 14.44, "e": 14.86}, {"s": 14.86, "e": 15.06}], [{"s": 15.06, "e": 15.24}], [{"s": 15.26, "e": 16.02}, {"s": 16.02, "e": 16.58}, {"s": 16.58, "e": 16.9}], [{"s": 16.9, "e": 17.22}, {"s": 17.22, "e": 17.6}], [{"s": 17.62, "e": 18.02}, {"s": 18.02, "e": 18.24}, {"s": 18.24, "e": 18.62}], [{"s": 18.64, "e": 19.12}, {"s": 19.12, "e": 19.54}, {"s": 19.54, "e": 19.72}], [{"s": 19.72, "e": 20.12}, {"s": 20.12, "e": 20.52}, {"s": 20.52, "e": 20.68}], [{"s": 20.68, "e": 20.9}, {"s": 20.9, "e": 21.1}], [{"s": 21.12, "e": 21.76}, {"s": 21.76, "e": 22.06}, {"s": 22.06, "e": 22.42}], [{"s": 22.42, "e": 22.64}, {"s": 22.64, "e": 23.0}, {"s": 23.0, "e": 23.18}], [{"s": 23.2, "e": 23.7}, {"s": 23.7, "e": 23.86}, {"s": 23.86, "e": 24.36}], [{"s": 24.36, "e": 24.52}, {"s": 24.52, "e": 24.72}, {"s": 24.72, "e": 24.98}], [{"s": 24.98, "e": 25.34}], [{"s": 25.36, "e": 26.08}, {"s": 26.08, "e": 26.24}, {"s": 26.24, "e": 26.5}], [{"s": 26.5, "e": 26.8}, {"s": 26.8, "e": 27.08}, {"s": 27.08, "e": 27.28}], [{"s": 27.28, "e": 27.74}, {"s": 27.74, "e": 27.9}], [{"s": 27.92, "e": 28.46}, {"s": 28.46, "e": 28.66}, {"s": 28.66, "e": 28.82}], [{"s": 28.82, "e": 29.14}, {"s": 29.14, "e": 29.28}], [{"s": 29.28, "e": 29.68}, {"s": 29.68, "e": 29.94}, {"s": 29.94, "e": 30.12}], [{"s": 30.12, "e": 30.36}, {"s": 30.36, "e": 30.72}, {"s": 30.72, "e": 30.88}], [{"s": 30.9, "e": 31.8}, {"s": 31.8, "e": 31.98}, {"s": 31.98, "e": 32.66}], [{"s": 32.66, "e": 32.88}, {"s": 32.88, "e": 33.34}, {"s": 33.34, "e": 33.52}], [{"s": 33.52, "e": 33.68}], [{"s": 33.7, "e": 34.34}, {"s": 34.34, "e": 34.6}, {"s": 34.6, "e": 34.78}], [{"s": 34.78, "e": 34.98}, {"s": 34.98, "e": 35.22}], [{"s": 35.24, "e": 35.8}, {"s": 35.8, "e": 36.2}, {"s": 36.2, "e": 36.36}], [{"s": 36.36, "e": 36.64}, {"s": 36.64, "e": 36.96}, {"s": 36.96, "e": 37.42}], [{"s": 37.42, "e": 37.76}, {"s": 37.76, "e": 38.32}, {"s": 38.32, "e": 38.6}], [{"s": 38.6, "e": 38.96}, {"s": 38.96, "e": 39.2}], [{"s": 39.22, "e": 40.1}, {"s": 40.1, "e": 40.8}, {"s": 40.8, "e": 41.02}], [{"s": 41.02, "e": 41.24}, {"s": 41.24, "e": 41.78}, {"s": 41.78, "e": 42.0}], [{"s": 42.0, "e": 42.66}, {"s": 42.66, "e": 42.86}, {"s": 42.86, "e": 43.0}], [{"s": 43.02, "e": 43.74}, {"s": 43.74, "e": 43.96}, {"s": 43.96, "e": 44.18}], [{"s": 44.18, "e": 44.5}, {"s": 44.5, "e": 44.82}, {"s": 44.82, "e": 45.32}], [{"s": 45.34, "e": 46.08}, {"s": 46.08, "e": 46.3}, {"s": 46.3, "e": 46.5}], [{"s": 46.5, "e": 46.96}], [{"s": 46.98, "e": 47.32}, {"s": 47.32, "e": 47.64}, {"s": 47.64, "e": 48.08}], [{"s": 48.08, "e": 48.3}, {"s": 48.3, "e": 48.64}, {"s": 48.64, "e": 49.0}], [{"s": 49.0, "e": 49.42}, {"s": 49.42, "e": 49.82}], [{"s": 49.84, "e": 50.66}, {"s": 50.66, "e": 51.06}, {"s": 51.06, "e": 51.48}], [{"s": 51.48, "e": 52.08}, {"s": 52.08, "e": 52.24}, {"s": 52.24, "e": 52.46}], [{"s": 52.48, "e": 53.34}, {"s": 53.34, "e": 54.04}, {"s": 54.04, "e": 54.22}], [{"s": 54.22, "e": 54.56}, {"s": 54.56, "e": 54.78}, {"s": 54.78, "e": 55.0}]];
+const NS = ST.length;
+const shake = (sel, t, a) => (a || [16, -14, 10, -6, 3, 0]).forEach((x, i) => tl.to(sel, { x, duration: 0.04, ease: "none" }, t + i * 0.04));
+const slam = (sel, t, f) => tl.fromTo(sel, { scale: f || 2.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.out" }, t);
+const pop = (sel, t) => tl.fromTo(sel, { scale: 0.4, opacity: 0, y: 40 }, { scale: 1, opacity: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, t);
+const flash = (t, a) => tl.fromTo("#flash", { opacity: a || 0.45 }, { opacity: 0, duration: 0.24, immediateRender: false }, t);
+const rays = (sel, i) => tl.fromTo(sel, { rotation: 0 }, { rotation: 70, duration: EN[i] - ST[i] + 0.4, ease: "none" }, ST[i]);
+for (let i = 0; i < NS; i++) {
+  const s = "#s" + (i + 1);
+  tl.set(s, { opacity: 1 }, ST[i]);
+  if (i < NS - 1) tl.set(s, { opacity: 0 }, EN[i] + 0.12);
+  if (i > 0) {
+    tl.fromTo(s, { x: 140, scale: 1.08 }, { x: 0, scale: 1, duration: 0.32, ease: "power4.out" }, ST[i]);
+    flash(ST[i], 0.55);
+    tl.fromTo("#streak", { x: 0, opacity: 0.9 }, { x: 2000, opacity: 0, duration: 0.45, ease: "power2.in", immediateRender: false }, ST[i] - 0.1);
+  }
+}
+tl.fromTo("#grid", { y: 0 }, { y: 110, duration: D, ease: "none" }, 0);
+tl.fromTo("#glow1", { x: 0, y: 0 }, { x: 140, y: 90, duration: D, ease: "sine.inOut" }, 0);
+tl.fromTo("#glow2", { x: 0 }, { x: -160, duration: D, ease: "sine.inOut" }, 0);
+document.querySelectorAll(".spark").forEach((el, i) => { const t0 = (i * 3.7) % (D - 3); tl.fromTo(el, { opacity: 0, y: 60 }, { opacity: 0.9, y: -80, duration: 1.1, ease: "sine.out", immediateRender: false }, t0); tl.to(el, { opacity: 0, y: -170, duration: 1.1, ease: "sine.in" }, t0 + 1.1); });
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const conf = document.getElementById("conf"); const COLS = ["#ffc83d", "#34f08a", "#ff4a6a", "#8fa4ff", "#fff"];
+const cfs = []; for (let i = 0; i < 90; i++) { const d = document.createElement("div"); d.className = "cf"; d.style.background = COLS[i % 5]; conf.appendChild(d); cfs.push({ d, a: rnd() * Math.PI * 2, v: 300 + rnd() * 600, r: (rnd() - .5) * 720 }); }
+const burst = (t, x, y, from, to) => cfs.slice(from, to).forEach((c) => tl.fromTo(c.d, { x: x - 540, y: y - 760, opacity: 1, rotation: 0, scale: 1 }, { x: x - 540 + Math.cos(c.a) * c.v, y: y - 760 + Math.sin(c.a) * c.v * 0.8 + 260, rotation: c.r, opacity: 0, duration: 1.3, ease: "power2.out", immediateRender: false }, t));
+
+// ---- 1 hook
+tl.fromTo("#tag", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.3, immediateRender: false }, 0.15);
+tl.to("#tag", { opacity: 0, duration: 0.15 }, 2.4);
+tl.fromTo("#k1", { scale: 1.25, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "power3.out" }, 0);
+tl.fromTo("#k1i", { scale: 1.0 }, { scale: 1.2, duration: 2.6, ease: "none" }, 0);
+slam("#k2", 0.05, 2.4); shake("#k2", 0.28, [20, -16, 10, -6, 0]);
+tl.fromTo("#k3", { y: 80, opacity: 0, scale: 0.6 }, { y: 0, opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 1.3);
+// ---- 2 darr
+tl.fromTo("#m1", { scale: 1.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "power3.out" }, 2.5);
+tl.fromTo("#m1i", { scale: 1.0 }, { scale: 1.2, duration: 3.5, ease: "none" }, 2.5);
+tl.fromTo("#m2", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3 }, 3.2);
+slam("#m3", 4.0, 2.2); shake("#m3", 4.25, [16, -12, 8, -4, 0]);
+tl.fromTo("#redvig", { opacity: 0 }, { opacity: 0.55, duration: 0.4, yoyo: true, repeat: 1 }, 4.9);
+// ---- 3 homework
+tl.fromTo("#n1", { scale: 1.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "power3.out" }, 5.98);
+tl.fromTo("#n1i", { scale: 1.0 }, { scale: 1.2, duration: 3, ease: "none" }, 5.98);
+slam("#n2", 7.0, 2.2); shake("#n2", 7.25, [16, -12, 8, -4, 0]);
+// ---- 4 found it
+tl.fromTo("#o1", { scale: 1.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "power3.out" }, 8.66);
+tl.fromTo("#o1i", { scale: 1.0 }, { scale: 1.2, duration: 5.2, ease: "none" }, 8.66);
+tl.fromTo("#o2", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3 }, 9.0); flash(8.66, 0.45);
+slam("#o3", 10.74, 2.2); shake("#o3", 10.96, [14, -10, 6, -3, 0]); flash(10.74, 0.35);
+pop("#o4", 12.3);
+// ---- 5 my book
+tl.fromTo("#q1", { scale: 1.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "power3.out" }, 13.95);
+tl.fromTo("#q1i", { scale: 1.0 }, { scale: 1.2, duration: 9, ease: "none" }, 13.95);
+tl.fromTo("#q2", { x: 500, y: 200, scale: 0.4, opacity: 0, rotation: 15 }, { x: 0, y: 0, scale: 1, opacity: 1, rotation: 5, duration: 0.5, ease: "back.out(1.6)" }, 14.6);
+pop("#q3", 15.26); pop("#q4", 17.62); pop("#q5", 18.64);
+tl.to(["#q3", "#q4", "#q5"], { opacity: 0, y: 30, duration: 0.2 }, 20.95);
+slam("#q6", 21.12, 2.2); shake("#q6", 21.35, [14, -10, 6, -3, 0]);
+// ---- 6 parents book
+tl.fromTo("#r1", { scale: 1.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "power3.out" }, 23.22);
+tl.fromTo("#r1i", { scale: 1.0 }, { scale: 1.2, duration: 8, ease: "none" }, 23.22);
+tl.fromTo("#r2", { x: 500, y: 200, scale: 0.4, opacity: 0, rotation: 15 }, { x: 0, y: 0, scale: 1, opacity: 1, rotation: 5, duration: 0.5, ease: "back.out(1.6)" }, 23.9);
+pop("#r3", 25.36); pop("#r4", 27.92); pop("#r5", 29.28);
+// ---- 7 free books
+tl.fromTo("#e0", { scale: 2.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "power4.out" }, 31.0);
+tl.fromTo("#e1", { x: -500, opacity: 0, rotation: -12 }, { x: 0, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(1.4)" }, 31.98);
+tl.fromTo("#e2", { y: 600, scale: 0.4, opacity: 0, rotation: 8 }, { y: 0, scale: 1, opacity: 1, rotation: 0, duration: 0.45, ease: "back.out(1.5)" }, 35.8);
+tl.fromTo("#e3", { x: 500, opacity: 0, rotation: 12 }, { x: 0, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(1.4)" }, 36.36);
+tl.fromTo("#e4", { scale: 3.2, opacity: 0, rotation: -10 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.3, ease: "power4.out" }, 38.32); shake("#s7", 38.6, [22, -18, 12, -8, 4, 0]); flash(38.32, 0.5);
+tl.to("#e4", { scale: 1.06, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut" }, 38.7);
+// ---- 8 price
+rays("#rays6", 7);
+tl.fromTo("#f0", { scale: 2.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "power4.out" }, 39.3);
+tl.fromTo("#f3", { scale: 0.3, y: 400, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.5)" }, 39.5);
+tl.fromTo("#f1", { x: -500, opacity: 0, rotation: -14 }, { x: 0, opacity: 1, rotation: -6, duration: 0.45, ease: "back.out(1.4)" }, 39.9);
+tl.fromTo("#f2", { x: 500, opacity: 0, rotation: 14 }, { x: 0, opacity: 1, rotation: 6, duration: 0.45, ease: "back.out(1.4)" }, 40.05);
+tl.fromTo("#f4", { x: -300, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 39.3);
+tl.fromTo("#f4s", { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.25 }, 40.9);
+tl.fromTo("#f5", { scale: 3, opacity: 0, rotation: -12 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.3, ease: "power4.out" }, 41.78); shake("#s8", 42.05, [22, -18, 12, -8, 4, 0]); flash(41.78, 0.5);
+burst(41.78, 770, 1060, 0, 45);
+tl.to("#f5", { scale: 1.06, duration: 0.3, yoyo: true, repeat: 1 }, 42.2);
+tl.to("#f0", { opacity: 0, duration: 0.12 }, 43.95);
+tl.fromTo("#f0b", { scale: 2.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "power4.out" }, 44.18); shake("#f0b", 44.4, [16, -12, 8, -4, 0]); flash(44.18, 0.35);
+// ---- 9 click + support
+tl.fromTo("#g1", { scale: 2.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "power4.out" }, 45.4); shake("#g1", 45.6, [20, -16, 12, -8, 4, 0]);
+tl.fromTo("#g2", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.2)" }, 46.2);
+tl.to("#g2", { scale: 1.04, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 46.8);
+tl.fromTo("#g3", { x: 1100, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "back.out(1.4)" }, 47.2);
+tl.fromTo("#g4", { scale: 1.6 }, { scale: 1, duration: 0.25, ease: "power4.out", immediateRender: false }, 48.64); flash(48.64, 0.3);
+// ---- 10 please
+tl.fromTo("#t1", { scale: 1.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "power3.out" }, 49.86);
+tl.fromTo("#t1i", { scale: 1.0 }, { scale: 1.2, duration: 2.8, ease: "none" }, 49.86);
+slam("#t2", 49.9, 2.2); shake("#t2", 50.12, [14, -10, 6, -3, 0]);
+tl.fromTo("#t3", { scale: 0.4, opacity: 0, y: 60 }, { scale: 1, opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, 51.3);
+tl.to("#t3", { scale: 1.05, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 51.8);
+// ---- 11 CTA
+const T0 = ST[10], BTN = T0 + 0.15, TAP = 54.5;
+rays("#rays9", 10);
+tl.fromTo("#brand10", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, T0);
+tl.fromTo("#sub10", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, T0 + 0.1);
+tl.fromTo(["#old10", "#olds10"], { opacity: 0 }, { opacity: 1, duration: 0.25 }, T0 + 0.2);
+tl.fromTo("#price10", { scale: 2.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, T0 + 0.3);
+tl.to("#price10", { scale: 1.04, duration: 0.4, yoyo: true, repeat: 3, ease: "sine.inOut" }, T0 + 0.9);
+tl.fromTo("#dlbtn", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(2.2)" }, BTN);
+tl.fromTo("#mail", { opacity: 0 }, { opacity: 1, duration: 0.4 }, BTN + 0.5);
+tl.fromTo("#hand", { x: 260, y: 360, opacity: 0, scale: 1 }, { x: 0, y: 0, opacity: 1, duration: Math.max(0.35, TAP - BTN - 0.75), ease: "power2.inOut" }, BTN + 0.5);
+tl.to("#hand", { scale: 0.85, duration: 0.09, ease: "power1.in" }, TAP - 0.04);
+tl.to("#dlbtn", { scale: 0.95, duration: 0.09 }, TAP - 0.04);
+tl.to("#dlbtn", { scale: 1.08, duration: 0.2, ease: "back.out(3)" }, TAP + 0.05);
+tl.to("#hand", { scale: 1, duration: 0.12 }, TAP + 0.08);
+tl.fromTo("#ring", { scale: 1, opacity: 0.9 }, { scale: 1.3, opacity: 0, duration: 0.6, ease: "power2.out", immediateRender: false }, TAP);
+tl.fromTo("#ring", { scale: 1, opacity: 0.9 }, { scale: 1.45, opacity: 0, duration: 0.7, ease: "power2.out", immediateRender: false }, TAP + 0.6);
+flash(TAP, 0.35); burst(TAP, 540, 1420, 45, 90);
+tl.to("#hand", { x: 120, y: 120, opacity: 0, duration: 0.45, ease: "power2.in" }, TAP + 0.5);
+CAPS.forEach((words, ci) => {
+  const a = words[0].s, b = words[words.length - 1].e - 0.01;
+  tl.set("#cap" + ci, { opacity: 1 }, a); tl.set("#cap" + ci, { opacity: 0 }, b);
+  words.forEach((w, wi) => { const id = "#w" + ci + "_" + wi; tl.fromTo(id, { scale: 1, y: 0 }, { scale: 1.08, y: -3, duration: 0.1, ease: "back.out(2.5)" }, w.s); tl.to(id, { scale: 1, y: 0, duration: 0.12 }, Math.min(w.s + 0.16, w.e)); });
+});
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>

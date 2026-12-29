@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05070f}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Poppins",sans-serif;color:#fff;
+  --gold:#ffc83d;--gold2:#ff9d00;--green:#22e27a;--red:#ff3b4e}
+.disp{font-family:"Archivo Black","Poppins",sans-serif}
+#bg{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 28%,#14244d 0%,#0a1230 45%,#04060e 100%)}
+#grid{position:absolute;left:-200px;top:900px;width:1480px;height:1400px;
+  background:repeating-linear-gradient(90deg,rgba(255,200,61,.22) 0 2px,transparent 2px 100px),
+             repeating-linear-gradient(0deg,rgba(255,200,61,.22) 0 2px,transparent 2px 100px);
+  transform-origin:50% 0%;transform:perspective(700px) rotateX(62deg);opacity:.55}
+#glow1{position:absolute;left:-200px;top:200px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(255,200,61,.28),transparent 65%)}
+#glow2{position:absolute;right:-250px;top:900px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(34,226,122,.18),transparent 65%)}
+.spark{position:absolute;width:14px;height:14px;background:var(--gold);border-radius:50%;box-shadow:0 0 18px 6px rgba(255,200,61,.6);opacity:.0}
+.scene{position:absolute;inset:0;opacity:0}
+.bgv{position:absolute;inset:0;opacity:.30}.bgv video{width:1080px;height:1920px;object-fit:cover}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:40;pointer-events:none}
+#tag{position:absolute;left:50%;top:262px;width:560px;margin-left:-280px;text-align:center;padding:12px 0;border-radius:50px;font-size:44px;letter-spacing:.04em;
+  background:linear-gradient(180deg,#ffe27a,#ffb300);color:#1a1100;border:5px solid #fff4c2;box-shadow:0 0 40px rgba(255,190,0,.7);opacity:0;z-index:25}
+#h-top{position:absolute;left:50%;top:272px;width:900px;margin-left:-450px;text-align:center;padding:16px 0 12px;border-radius:30px;font-size:52px;line-height:1.1;
+  background:linear-gradient(180deg,#ffe27a,#ffb300);color:#1a1100;border:6px solid #fff4c2;box-shadow:0 0 60px 8px rgba(255,190,0,.65),0 10px 0 #a86a00}
+#h-top small{display:block;font-family:Poppins;font-weight:800;font-size:30px;letter-spacing:.14em;margin-top:2px}
+#h-price{position:absolute;left:0;top:740px;width:1080px;text-align:center}
+#h-old{position:relative;display:inline-block;font-size:120px;line-height:1.05;color:#d7dcff;-webkit-text-stroke:8px #000;paint-order:stroke fill}
+#h-strike{position:absolute;left:-14px;top:52%;height:20px;width:0;background:var(--red);border-radius:10px;transform:rotate(-7deg)}
+#h-new{font-size:330px;line-height:1;margin-top:-6px;background:linear-gradient(180deg,#fff7c0,#ffc83d 55%,#d98a00);-webkit-background-clip:text;color:transparent;
+  filter:drop-shadow(0 12px 0 rgba(0,0,0,.75)) drop-shadow(0 0 30px rgba(0,0,0,.6))}
+.fullv{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,14,.55) 0%,rgba(4,6,14,0) 28%,rgba(4,6,14,0) 55%,rgba(4,6,14,.88) 100%)}
+.badge{position:absolute;left:50%;top:900px;margin-left:-440px;width:880px;text-align:center;padding:26px 20px;border-radius:30px;
+  background:linear-gradient(180deg,#ffe27a,#ffb300);color:#1a1100;font-size:70px;line-height:1.05;border:6px solid #fff4c2;
+  box-shadow:0 0 60px 10px rgba(255,190,0,.65),0 12px 0 #a86a00}
+.badge small{display:block;font-family:Poppins;font-weight:800;font-size:38px;letter-spacing:.12em;margin-bottom:6px}
+.row{position:absolute;left:90px;width:900px;height:200px;border-radius:40px;background:linear-gradient(180deg,#1b2a5c,#0e1738);
+  border:4px solid rgba(255,200,61,.65);display:flex;align-items:center;gap:36px;padding:0 44px;box-shadow:0 14px 0 rgba(0,0,0,.35),0 0 50px rgba(255,200,61,.25)}
+.row .x{width:112px;height:112px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 0 30px rgba(255,59,78,.8)}
+.row .tx{font-size:92px;line-height:1;font-family:"Archivo Black"}
+.row .tx b{color:var(--gold);font-weight:400}
+#rays{position:absolute;left:50%;top:790px;margin:-900px 0 0 -900px;width:1800px;height:1800px;border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,rgba(255,200,61,.20) 0 6deg,transparent 6deg 18deg);
+  -webkit-mask-image:radial-gradient(circle,#000 8%,transparent 62%);mask-image:radial-gradient(circle,#000 8%,transparent 62%)}
+#boxwrap{position:absolute;left:260px;top:385px;width:560px;height:760px;perspective:1800px}
+#box{position:absolute;inset:0;transform-style:preserve-3d}
+.face{position:absolute;backface-visibility:hidden}
+#front{inset:0;transform:translateZ(36px);border-radius:16px;overflow:hidden;
+  background:linear-gradient(165deg,#241a05 0%,#0a0a10 55%,#000 100%);border:7px solid var(--gold);box-shadow:0 0 80px rgba(255,190,0,.5)}
+#spine{left:-36px;top:0;width:72px;height:760px;transform:rotateY(-90deg);background:linear-gradient(90deg,#ffb300,#7a4a00);border-radius:6px}
+#rside{left:524px;top:0;width:72px;height:760px;transform:rotateY(90deg);background:linear-gradient(90deg,#7a4a00,#ffb300)}
+#back{inset:0;transform:translateZ(-36px) rotateY(180deg);background:#161208;border-radius:16px}
+#front .tagline{position:absolute;top:26px;left:0;width:100%;text-align:center;font-weight:800;font-size:26px;letter-spacing:.2em;color:var(--gold)}
+#front .shot{position:absolute;left:40px;top:70px;width:480px;height:300px;border-radius:18px;overflow:hidden;border:4px solid rgba(255,200,61,.9)}
+#front .shot video{width:100%;height:100%;object-fit:cover}
+#front .count{position:absolute;top:372px;left:0;width:100%;text-align:center;font-size:150px;line-height:1.05;
+  background:linear-gradient(180deg,#fff2a8,#ffb300 60%,#c47a00);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 6px 0 rgba(0,0,0,.6))}
+#front .t1{position:absolute;top:524px;left:0;width:100%;text-align:center;font-size:56px;line-height:1.05}
+#front .t2{position:absolute;top:592px;left:50px;width:460px;text-align:center;font-size:44px;line-height:1;color:#1a1100;
+  background:linear-gradient(180deg,#ffe27a,#ffb300);border-radius:12px;padding:12px 0}
+#front .foot{position:absolute;bottom:22px;left:0;width:100%;text-align:center;font-weight:700;font-size:28px;letter-spacing:.08em;color:#cfd6ff}
+#phone{position:absolute;left:60px;top:350px;width:450px;height:780px;border-radius:70px;background:#0b0d14;border:10px solid #2c3350;
+  box-shadow:0 0 70px rgba(80,120,255,.45),0 30px 0 rgba(0,0,0,.25);overflow:hidden}
+#phone .notch{position:absolute;left:50%;top:14px;width:130px;height:30px;margin-left:-65px;border-radius:20px;background:#000;z-index:5}
+#scr{position:absolute;left:0;top:0;width:100%;}
+.tile{position:absolute;width:200px;height:356px;border-radius:16px;overflow:hidden;border:3px solid rgba(255,200,61,.7)}
+.tile video{width:100%;height:100%;object-fit:cover}
+.t0{left:16px}.t1{left:228px}
+#dl{position:absolute;left:24px;right:24px;bottom:26px;height:84px;border-radius:42px;background:#0c1a12;border:3px solid var(--green);z-index:6;overflow:hidden}
+#dl i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#14a85a,var(--green))}
+#dl span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:32px;letter-spacing:.08em}
+.chip{position:absolute;left:545px;width:480px;height:190px;border-radius:36px;background:linear-gradient(180deg,#143a28,#0a1f16);border:4px solid var(--green);
+  display:flex;align-items:center;gap:22px;padding:0 26px;box-shadow:0 0 44px rgba(34,226,122,.35),0 12px 0 rgba(0,0,0,.3)}
+.chip .ck{width:84px;height:84px;border-radius:50%;background:var(--green);flex:none;display:flex;align-items:center;justify-content:center}
+.chip .tx{font-size:44px;line-height:1.02;font-family:"Archivo Black"}
+.chip .tx small{display:block;font-family:Poppins;font-weight:700;font-size:28px;color:#e6fff1;margin-top:6px}
+#num{position:absolute;left:0;top:410px;width:1080px;text-align:center;font-size:330px;line-height:1;
+  background:linear-gradient(180deg,#fff2a8,#ffb300 60%,#c47a00);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 10px 0 rgba(0,0,0,.55))}
+#numlab{position:absolute;left:0;top:750px;width:1080px;text-align:center;font-size:96px;line-height:1}
+#avs{position:absolute;left:0;top:950px;width:1080px;display:flex;justify-content:center;gap:0}
+.av{width:150px;height:150px;border-radius:50%;border:6px solid #0a1230;margin:0 -14px;position:relative;overflow:hidden;box-shadow:0 8px 0 rgba(0,0,0,.35)}
+.av svg{width:100%;height:100%}
+#avbadge{position:absolute;left:0;top:1140px;width:1080px;text-align:center;font-weight:800;font-size:44px;color:var(--green)}
+#old{position:absolute;left:0;top:270px;width:1080px;text-align:center}
+#old .l1{font-weight:800;font-size:44px;letter-spacing:.2em;color:#aab4e8}
+#old .p{position:relative;display:inline-block;font-size:230px;line-height:1.1;color:#8d97c9}
+#old .strike{position:absolute;left:-20px;top:50%;height:26px;width:0;margin-top:-6px;background:var(--red);border-radius:14px;transform:rotate(-8deg);box-shadow:0 0 30px rgba(255,59,78,.9)}
+#burst{position:absolute;left:50%;top:1000px;margin:-620px 0 0 -620px;width:1240px;height:1240px;border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,rgba(255,200,61,.34) 0 7deg,transparent 7deg 20deg);
+  -webkit-mask-image:radial-gradient(circle,#000 5%,transparent 64%);mask-image:radial-gradient(circle,#000 5%,transparent 64%)}
+#aaj{position:absolute;left:0;top:620px;width:1080px;text-align:center;font-size:84px;line-height:1;letter-spacing:.06em}
+#new{position:absolute;left:0;top:690px;width:1080px;text-align:center;font-size:420px;line-height:1.05;
+  background:linear-gradient(180deg,#fff7c0,#ffc83d 55%,#d98a00);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 14px 0 rgba(0,0,0,.6))}
+#off{position:absolute;left:805px;top:545px;width:200px;height:200px;border-radius:50%;background:var(--red);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;font-size:62px;line-height:.95;border:7px solid #fff;box-shadow:0 0 50px rgba(255,59,78,.9)}
+#off small{font-family:Poppins;font-weight:800;font-size:30px}
+#ribbon{position:absolute;left:90px;top:1070px;width:690px;padding:14px 0;text-align:center;font-size:42px;letter-spacing:.06em;
+  background:linear-gradient(90deg,#1b2a5c,#27408f,#1b2a5c);border-top:4px solid var(--gold);border-bottom:4px solid var(--gold)}
+#brand{position:absolute;left:0;top:270px;width:1080px;text-align:center;font-weight:800;font-size:34px;letter-spacing:.32em;color:var(--gold)}
+#brand::after{content:"";display:block;width:260px;height:4px;background:var(--gold);margin:14px auto 0;border-radius:3px}
+#minibox{position:absolute;left:50%;top:360px;width:300px;height:400px;margin-left:-150px}
+#minibox .mf{position:absolute;inset:0;border-radius:12px;background:linear-gradient(165deg,#241a05,#000);border:5px solid var(--gold);box-shadow:0 0 60px rgba(255,190,0,.55)}
+#minibox .mc{position:absolute;top:160px;left:0;width:100%;text-align:center;font-size:86px;line-height:1;background:linear-gradient(180deg,#fff2a8,#ffb300);-webkit-background-clip:text;color:transparent}
+#minibox .mt{position:absolute;top:262px;left:0;width:100%;text-align:center;font-size:30px;line-height:1.1}
+#minibox .mshot{position:absolute;left:18px;top:18px;width:264px;height:130px;border-radius:10px;background:#000;overflow:hidden}
+#minibox .mshot video{width:100%;height:100%;object-fit:cover}
+#buy{position:absolute;left:110px;top:770px;width:860px;height:200px;border-radius:100px;background:linear-gradient(180deg,#3cff95,#10b45a);
+  border:8px solid #d9ffe9;display:flex;align-items:center;justify-content:center;font-size:104px;letter-spacing:.03em;color:#04210f;
+  box-shadow:0 14px 0 #0a7a3d,0 0 90px 20px rgba(34,226,122,.65)}
+#ring{position:absolute;left:110px;top:770px;width:860px;height:200px;border-radius:100px;border:8px solid var(--green);opacity:0}
+#hand{position:absolute;left:700px;top:1480px;width:200px;height:260px;z-index:20;filter:drop-shadow(0 10px 12px rgba(0,0,0,.55))}
+#neeche{position:absolute;left:0;top:990px;width:1080px;text-align:center;font-size:58px;line-height:1.1}
+#neeche b{color:var(--green);font-weight:400}
+.arr{position:absolute;left:50%;width:120px;height:80px;margin-left:-60px}
+#vign{position:absolute;inset:0;background:radial-gradient(130% 90% at 50% 45%,transparent 55%,rgba(0,0,0,.55) 100%);pointer-events:none}
+.cap{position:absolute;left:0;top:1190px;width:1080px;text-align:center;padding:0 40px;opacity:0;z-index:30}
+.cap .w{display:inline-block;margin:0 24px;font-family:"Poppins";font-weight:800;font-size:70px;line-height:1.12;color:#fff;
+  -webkit-text-stroke:11px #000;paint-order:stroke fill;text-shadow:0 6px 0 rgba(0,0,0,.6)}
+.cap .w.g{color:var(--gold)}.cap .w.n{color:var(--green)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="25.91" data-width="1080" data-height="1920">
+ <div id="bg"></div><div id="glow1"></div><div id="glow2"></div><div id="grid"></div>
+ <div class="spark" style="left:90px;top:460px"></div><div class="spark" style="left:263px;top:693px"></div><div class="spark" style="left:436px;top:926px"></div><div class="spark" style="left:609px;top:1159px"></div><div class="spark" style="left:782px;top:1392px"></div><div class="spark" style="left:955px;top:325px"></div><div class="spark" style="left:128px;top:558px"></div><div class="spark" style="left:301px;top:791px"></div><div class="spark" style="left:474px;top:1024px"></div><div class="spark" style="left:647px;top:1257px"></div>
+
+ <!-- 1 HOOK -->
+ <div class="scene" id="s1">
+  <video id="vhook1" class="clip fullv" muted playsinline src="assets/sheru1.mp4" data-start="0.00" data-duration="1.34" data-media-start="2.00" data-track-index="2" style=""></video><video id="vhook2" class="clip fullv" muted playsinline src="assets/sheru2.mp4" data-start="1.34" data-duration="1.19" data-media-start="22.00" data-track-index="3" style=""></video><video id="vhook3" class="clip fullv" muted playsinline src="assets/sheru1.mp4" data-start="2.53" data-duration="1.19" data-media-start="16.00" data-track-index="4" style=""></video>
+  <div class="shade"></div>
+  <div id="h-top" class="disp">2500+ AI SHERU BHAI REELS<small>SIRF AAJ KE LIYE</small></div>
+  <div id="h-price"><div id="h-old" class="disp">₹499<div id="h-strike"></div></div><div id="h-new" class="disp">₹49</div></div>
+ </div>
+
+ <!-- 2 NO SHOOT / EDIT / IDEA -->
+ <div class="scene" id="s2">
+  <div class="bgv"><video id="bg2" class="clip" muted playsinline src="assets/sheru2.mp4" data-start="3.60" data-duration="2.87" data-media-start="0.00" data-track-index="30"></video></div>
+  <div class="row" id="r1" style="top:430px"><div class="x"><svg width="64" height="64" viewBox="0 0 64 64"><path d="M12 12L52 52M52 12L12 52" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg></div><div class="tx"><b>NO</b> SHOOT</div></div>
+  <div class="row" id="r2" style="top:700px"><div class="x"><svg width="64" height="64" viewBox="0 0 64 64"><path d="M12 12L52 52M52 12L12 52" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg></div><div class="tx"><b>NO</b> EDIT</div></div>
+  <div class="row" id="r3" style="top:970px"><div class="x"><svg width="64" height="64" viewBox="0 0 64 64"><path d="M12 12L52 52M52 12L12 52" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg></div><div class="tx"><b>NO</b> IDEA</div></div>
+ </div>
+
+ <!-- 3 BOX REVEAL -->
+ <div class="scene" id="s3">
+  <div id="rays"></div>
+  <div id="boxwrap"><div id="box">
+   <div class="face" id="back"></div><div class="face" id="spine"></div><div class="face" id="rside"></div>
+   <div class="face" id="front">
+    <div class="tagline">PREMIUM  DIGITAL  BUNDLE</div>
+    <div class="shot"><video id="vbox" class="clip" muted playsinline src="assets/sheru1.mp4" data-start="6.35" data-duration="4.07" data-media-start="16.00" data-track-index="9"></video></div>
+    <div class="count disp">2500+</div>
+    <div class="t1 disp">AI SHERU BHAI</div>
+    <div class="t2 disp">REELS BUNDLE</div>
+    <div class="foot">FULL QUALITY  |  INSTANT DOWNLOAD</div>
+   </div>
+  </div></div>
+ </div>
+
+ <!-- 4 PHONE + CHECKLIST -->
+ <div class="scene" id="s4">
+  <div id="phone"><div class="notch"></div><div id="scr"><div class="tile t0" style="top:56px"><video id="pt0" class="clip" muted playsinline src="assets/sheru1.mp4" data-start="10.30" data-duration="4.00" data-media-start="6.00" data-track-index="10"></video></div><div class="tile t1" style="top:56px"><video id="pt1" class="clip" muted playsinline src="assets/sheru2.mp4" data-start="10.30" data-duration="4.00" data-media-start="22.00" data-track-index="11"></video></div><div class="tile t0" style="top:428px"><video id="pt2" class="clip" muted playsinline src="assets/sheru1.mp4" data-start="10.30" data-duration="4.00" data-media-start="34.00" data-track-index="12"></video></div><div class="tile t1" style="top:428px"><video id="pt3" class="clip" muted playsinline src="assets/sheru2.mp4" data-start="10.30" data-duration="4.00" data-media-start="10.00" data-track-index="13"></video></div><div class="tile t0" style="top:800px"><video id="pt4" class="clip" muted playsinline src="assets/sheru1.mp4" data-start="10.30" data-duration="4.00" data-media-start="10.00" data-track-index="14"></video></div><div class="tile t1" style="top:800px"><video id="pt5" class="clip" muted playsinline src="assets/sheru2.mp4" data-start="10.30" data-duration="4.00" data-media-start="27.00" data-track-index="15"></video></div></div>
+   <div id="dl"><i id="dlfill"></i><span id="dltxt">DOWNLOAD</span></div></div>
+  <div class="chip" id="k1" style="top:400px"><div class="ck"><svg width="52" height="52" viewBox="0 0 52 52"><path d="M10 27L22 39L43 14" stroke="#04210f" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="tx">FULL QUALITY<small>Poori quality reels</small></div></div>
+  <div class="chip" id="k2" style="top:620px"><div class="ck"><svg width="52" height="52" viewBox="0 0 52 52"><path d="M10 27L22 39L43 14" stroke="#04210f" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="tx">TURANT DOWNLOAD<small>Payment ke turant baad</small></div></div>
+  <div class="chip" id="k3" style="top:840px"><div class="ck"><svg width="52" height="52" viewBox="0 0 52 52"><path d="M10 27L22 39L43 14" stroke="#04210f" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="tx">SEEDHA UPLOAD<small>Seedha post karo</small></div></div>
+ </div>
+
+ <!-- 5 CUSTOMERS -->
+ <div class="scene" id="s5">
+  <div class="bgv"><video id="bg5" class="clip" muted playsinline src="assets/sheru1.mp4" data-start="14.18" data-duration="2.25" data-media-start="34.00" data-track-index="31"></video></div>
+  <div id="num" class="disp">0+</div>
+  <div id="numlab" class="disp">CUSTOMERS</div>
+  <div id="avs"><div class="av"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#1b2a5c"/><circle cx="50" cy="38" r="19" fill="#ffb36b"/><path d="M12 100C14 70 30 62 50 62S86 70 88 100Z" fill="#2c4a9a"/></svg></div><div class="av"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#1b2a5c"/><circle cx="50" cy="38" r="19" fill="#d99a6c"/><path d="M12 100C14 70 30 62 50 62S86 70 88 100Z" fill="#9a2c4a"/></svg></div><div class="av"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#1b2a5c"/><circle cx="50" cy="38" r="19" fill="#f1c27d"/><path d="M12 100C14 70 30 62 50 62S86 70 88 100Z" fill="#2c9a6a"/></svg></div><div class="av"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#1b2a5c"/><circle cx="50" cy="38" r="19" fill="#c68642"/><path d="M12 100C14 70 30 62 50 62S86 70 88 100Z" fill="#9a7a2c"/></svg></div><div class="av"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#1b2a5c"/><circle cx="50" cy="38" r="19" fill="#e0ac69"/><path d="M12 100C14 70 30 62 50 62S86 70 88 100Z" fill="#6a2c9a"/></svg></div></div>
+ </div>
+
+ <!-- 6 PRICE -->
+ <div class="scene" id="s6">
+  <div class="bgv"><video id="bg6" class="clip" muted playsinline src="assets/sheru1.mp4" data-start="16.31" data-duration="3.86" data-media-start="20.00" data-track-index="32"></video></div>
+  <div id="burst"></div>
+  <div id="old"><div class="l1">ASLI DAAM</div><div class="p disp" id="oldp">₹499<div class="strike" id="strike"></div></div></div>
+  <div id="aaj" class="disp">AAJ SIRF</div>
+  <div id="new" class="disp">₹49</div>
+  <div id="off" class="disp"><span>90%</span><small>OFF</small></div>
+  <div id="ribbon" class="disp">SIRF AAJ KE LIYE</div>
+ </div>
+
+ <!-- 7 CTA -->
+ <div class="scene" id="s7">
+  <div id="brand">SAGAR DIGITAL SELLER</div>
+  <div id="minibox"><div class="mf"></div><div class="mshot"><video id="vmini" class="clip" muted playsinline src="assets/sheru1.mp4" data-start="20.05" data-duration="5.86" data-media-start="17.00" data-track-index="20"></video></div><div class="mc disp">2500+</div><div class="mt disp">AI SHERU BHAI<br>REELS BUNDLE</div></div>
+  <div id="buy" class="disp">BUY NOW</div><div id="ring"></div>
+  <div id="neeche" class="disp">NEECHE CLICK KARKE<br><b>BUY KARO</b></div>
+  <svg class="arr" id="a1" style="top:1100px;width:90px;height:60px;margin-left:-45px" viewBox="0 0 120 80"><path d="M10 12L60 62L110 12" stroke="#22e27a" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <svg id="hand" viewBox="0 0 30 40"><path d="M10 2C10 0 14 0 14 2L14 14L16 12C17 10 21 11 20 14C21 11 25 12 24 15C25 13 28 14 27 17L27 26C27 32 23 36 17 36L14 36C10 36 8 34 6 30L1 20C0 18 3 16 5 18L10 22Z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg>
+ </div>
+
+ <div id="tag" class="disp">AAJ SIRF ₹49</div>
+ <div id="flash"></div>
+ <div id="vign"></div>
+ <div class="cap" id="cap0"><span class="w " id="w0_0">Ruk!</span><span class="w " id="w0_1">Ye</span><span class="w " id="w0_2">sher</span></div>
+<div class="cap" id="cap1"><span class="w " id="w1_0">dekha?</span><span class="w " id="w1_1">Aise</span><span class="w " id="w1_2">reels</span></div>
+<div class="cap" id="cap2"><span class="w " id="w2_0">se</span><span class="w " id="w2_1">pages</span><span class="w " id="w2_2">tezi</span></div>
+<div class="cap" id="cap3"><span class="w " id="w3_0">se</span><span class="w n" id="w3_1">grow</span><span class="w " id="w3_2">ho</span></div>
+<div class="cap" id="cap4"><span class="w " id="w4_0">rahe</span><span class="w " id="w4_1">hain!</span></div>
+<div class="cap" id="cap5"><span class="w " id="w5_0">Na</span><span class="w " id="w5_1">shoot,</span><span class="w " id="w5_2">na</span></div>
+<div class="cap" id="cap6"><span class="w " id="w6_0">edit,</span><span class="w " id="w6_1">na</span><span class="w " id="w6_2">idea</span></div>
+<div class="cap" id="cap7"><span class="w " id="w7_0">ki</span><span class="w " id="w7_1">tension.</span></div>
+<div class="cap" id="cap8"><span class="w " id="w8_0">Maine</span><span class="w " id="w8_1">bana</span><span class="w " id="w8_2">diya,</span></div>
+<div class="cap" id="cap9"><span class="w g" id="w9_0">2500+</span><span class="w " id="w9_1">AI</span><span class="w g" id="w9_2">Sheru</span></div>
+<div class="cap" id="cap10"><span class="w g" id="w10_0">Bhai</span><span class="w " id="w10_1">Reels</span><span class="w " id="w10_2">ka</span></div>
+<div class="cap" id="cap11"><span class="w g" id="w11_0">bundle!</span></div>
+<div class="cap" id="cap12"><span class="w g" id="w12_0">Full</span><span class="w g" id="w12_1">quality</span><span class="w " id="w12_2">reels.</span></div>
+<div class="cap" id="cap13"><span class="w g" id="w13_0">Buy</span><span class="w " id="w13_1">karo,</span><span class="w n" id="w13_2">turant</span></div>
+<div class="cap" id="cap14"><span class="w n" id="w14_0">download</span><span class="w " id="w14_1">karo,</span><span class="w n" id="w14_2">seedha</span></div>
+<div class="cap" id="cap15"><span class="w n" id="w15_0">upload</span><span class="w " id="w15_1">karo.</span></div>
+<div class="cap" id="cap16"><span class="w g" id="w16_0">500+</span><span class="w " id="w16_1">log</span><span class="w " id="w16_2">pehle</span></div>
+<div class="cap" id="cap17"><span class="w " id="w17_0">hi</span><span class="w " id="w17_1">le</span><span class="w " id="w17_2">chuke</span></div>
+<div class="cap" id="cap18"><span class="w " id="w18_0">hain.</span></div>
+<div class="cap" id="cap19"><span class="w " id="w19_0">Asli</span><span class="w " id="w19_1">daam</span><span class="w g" id="w19_2">Rs</span></div>
+<div class="cap" id="cap20"><span class="w g" id="w20_0">499,</span><span class="w " id="w20_1">aaj</span><span class="w " id="w20_2">ke</span></div>
+<div class="cap" id="cap21"><span class="w " id="w21_0">liye</span><span class="w " id="w21_1">sirf</span><span class="w g" id="w21_2">Rs</span></div>
+<div class="cap" id="cap22"><span class="w g" id="w22_0">49</span><span class="w " id="w22_1">mein!</span></div>
+<div class="cap" id="cap23"><span class="w g" id="w23_0">Buy</span><span class="w " id="w23_1">now!</span><span class="w g" id="w23_2">Buy</span></div>
+<div class="cap" id="cap24"><span class="w " id="w24_0">karo</span><span class="w " id="w24_1">aur</span><span class="w " id="w24_2">apna</span></div>
+<div class="cap" id="cap25"><span class="w " id="w25_0">channel</span><span class="w n" id="w25_1">grow</span><span class="w " id="w25_2">karo.</span></div>
+<div class="cap" id="cap26"><span class="w n" id="w26_0">Neeche</span><span class="w n" id="w26_1">click</span><span class="w " id="w26_2">karke</span></div>
+<div class="cap" id="cap27"><span class="w g" id="w27_0">buy</span><span class="w " id="w27_1">karo!</span></div>
+
+ <audio id="voice" class="clip" src="assets/audio/voice.wav" data-start="0" data-duration="24.31" data-track-index="3" data-volume="1"></audio>
+<audio id="music" class="clip" src="assets/audio/music.wav" data-start="0" data-duration="25.91" data-track-index="4" data-volume="0.2"></audio>
+<audio id="sfx0" class="clip" src="assets/audio/impact.wav" data-start="0.00" data-duration="0.90" data-track-index="5" data-volume="0.9"></audio>
+<audio id="sfx1" class="clip" src="assets/audio/swoosh.wav" data-start="0.00" data-duration="0.55" data-track-index="6" data-volume="0.5"></audio>
+<audio id="sfx2" class="clip" src="assets/audio/cash.wav" data-start="0.25" data-duration="0.90" data-track-index="7" data-volume="0.45"></audio>
+<audio id="sfx3" class="clip" src="assets/audio/tick.wav" data-start="3.75" data-duration="0.06" data-track-index="5" data-volume="0.8"></audio>
+<audio id="sfx4" class="clip" src="assets/audio/tick.wav" data-start="4.61" data-duration="0.06" data-track-index="6" data-volume="0.8"></audio>
+<audio id="sfx5" class="clip" src="assets/audio/tick.wav" data-start="5.47" data-duration="0.06" data-track-index="7" data-volume="0.8"></audio>
+<audio id="sfx6" class="clip" src="assets/audio/swoosh.wav" data-start="6.30" data-duration="0.55" data-track-index="5" data-volume="0.55"></audio>
+<audio id="sfx7" class="clip" src="assets/audio/ting.wav" data-start="6.70" data-duration="0.70" data-track-index="6" data-volume="0.6"></audio>
+<audio id="sfx8" class="clip" src="assets/audio/ting.wav" data-start="10.80" data-duration="0.70" data-track-index="7" data-volume="0.45"></audio>
+<audio id="sfx9" class="clip" src="assets/audio/ting.wav" data-start="11.92" data-duration="0.70" data-track-index="5" data-volume="0.45"></audio>
+<audio id="sfx10" class="clip" src="assets/audio/ting.wav" data-start="13.04" data-duration="0.70" data-track-index="6" data-volume="0.45"></audio>
+<audio id="sfx11" class="clip" src="assets/audio/swoosh.wav" data-start="10.25" data-duration="0.55" data-track-index="7" data-volume="0.5"></audio>
+<audio id="sfx12" class="clip" src="assets/audio/swoosh.wav" data-start="14.13" data-duration="0.55" data-track-index="5" data-volume="0.5"></audio>
+<audio id="sfx13" class="clip" src="assets/audio/ting.wav" data-start="14.68" data-duration="0.70" data-track-index="6" data-volume="0.6"></audio>
+<audio id="sfx14" class="clip" src="assets/audio/swoosh.wav" data-start="16.26" data-duration="0.55" data-track-index="7" data-volume="0.5"></audio>
+<audio id="sfx15" class="clip" src="assets/audio/cash.wav" data-start="18.05" data-duration="0.90" data-track-index="5" data-volume="0.8"></audio>
+<audio id="sfx16" class="clip" src="assets/audio/impact.wav" data-start="18.05" data-duration="0.90" data-track-index="6" data-volume="0.6"></audio>
+<audio id="sfx17" class="clip" src="assets/audio/swoosh.wav" data-start="20.00" data-duration="0.55" data-track-index="7" data-volume="0.6"></audio>
+<audio id="sfx18" class="clip" src="assets/audio/click.wav" data-start="22.51" data-duration="0.12" data-track-index="5" data-volume="0.9"></audio>
+<audio id="sfx19" class="clip" src="assets/audio/impact.wav" data-start="22.51" data-duration="0.90" data-track-index="6" data-volume="0.7"></audio>
+<audio id="sfx20" class="clip" src="assets/audio/ting.wav" data-start="22.61" data-duration="0.70" data-track-index="7" data-volume="0.7"></audio>
+
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const CUT = [0, 1.34, 2.53, 3.72], ST = [0.0, 3.599, 6.349, 10.301, 14.182, 16.312, 20.053], EN = [3.599, 6.349, 10.301, 14.182, 16.312, 20.053, 25.91], D = 25.91, TAP = 22.51, ROWS = [3.749, 4.61, 5.471], CHK = [10.801, 11.921, 13.042];
+const CAPS = [[{"s": 0.0, "e": 0.241}, {"s": 0.241, "e": 0.401}, {"s": 0.401, "e": 0.642}], [{"s": 0.642, "e": 0.963}, {"s": 0.963, "e": 1.204}, {"s": 1.204, "e": 1.485}], [{"s": 1.485, "e": 1.645}, {"s": 1.645, "e": 1.926}, {"s": 1.926, "e": 2.167}], [{"s": 2.167, "e": 2.327}, {"s": 2.327, "e": 2.568}, {"s": 2.568, "e": 2.728}], [{"s": 2.728, "e": 2.969}, {"s": 2.969, "e": 3.25}], [{"s": 3.599, "e": 3.789}, {"s": 3.789, "e": 4.168}, {"s": 4.168, "e": 4.358}], [{"s": 4.358, "e": 4.69}, {"s": 4.69, "e": 4.88}, {"s": 4.88, "e": 5.165}], [{"s": 5.165, "e": 5.355}, {"s": 5.355, "e": 5.829}], [{"s": 6.349, "e": 6.742}, {"s": 6.742, "e": 7.078}, {"s": 7.078, "e": 7.471}], [{"s": 7.471, "e": 7.864}, {"s": 7.864, "e": 8.088}, {"s": 8.088, "e": 8.481}], [{"s": 8.481, "e": 8.817}, {"s": 8.817, "e": 9.21}, {"s": 9.21, "e": 9.434}], [{"s": 9.434, "e": 9.939}], [{"s": 10.301, "e": 10.549}, {"s": 10.549, "e": 10.921}, {"s": 10.921, "e": 11.251}], [{"s": 11.251, "e": 11.458}, {"s": 11.458, "e": 11.747}, {"s": 11.747, "e": 12.078}], [{"s": 12.078, "e": 12.491}, {"s": 12.491, "e": 12.781}, {"s": 12.781, "e": 13.111}], [{"s": 13.111, "e": 13.442}, {"s": 13.442, "e": 13.731}], [{"s": 14.182, "e": 14.447}, {"s": 14.447, "e": 14.669}, {"s": 14.669, "e": 14.979}], [{"s": 14.979, "e": 15.155}, {"s": 15.155, "e": 15.332}, {"s": 15.332, "e": 15.642}], [{"s": 15.642, "e": 15.952}], [{"s": 16.312, "e": 16.661}, {"s": 16.661, "e": 17.009}, {"s": 17.009, "e": 17.242}], [{"s": 17.242, "e": 17.59}, {"s": 17.59, "e": 17.881}, {"s": 17.881, "e": 18.113}], [{"s": 18.113, "e": 18.462}, {"s": 18.462, "e": 18.81}, {"s": 18.81, "e": 19.043}], [{"s": 19.043, "e": 19.275}, {"s": 19.275, "e": 19.682}], [{"s": 20.053, "e": 20.268}, {"s": 20.268, "e": 20.526}, {"s": 20.526, "e": 20.742}], [{"s": 20.742, "e": 21.0}, {"s": 21.0, "e": 21.215}, {"s": 21.215, "e": 21.473}], [{"s": 21.473, "e": 21.86}, {"s": 21.86, "e": 22.119}, {"s": 22.119, "e": 22.42}], [{"s": 22.42, "e": 22.764}, {"s": 22.764, "e": 23.065}, {"s": 23.065, "e": 23.367}], [{"s": 23.367, "e": 23.582}, {"s": 23.582, "e": 23.883}]];
+// scenes in/out
+for (let i = 0; i < 7; i++) {
+  const s = "#s" + (i + 1);
+  tl.set(s, { opacity: 1 }, ST[i]);
+  tl.set(s, { opacity: 0 }, EN[i] + (i < 6 ? 0.12 : 0));
+  if (i > 0) tl.fromTo(s, { x: 90, scale: 1.04 }, { x: 0, scale: 1, duration: 0.3, ease: "power3.out" }, ST[i]);
+}
+// background life
+tl.fromTo("#grid", { y: 0 }, { y: 100, duration: D, ease: "none" }, 0);
+tl.fromTo("#glow1", { x: 0, y: 0 }, { x: 120, y: 80, duration: D, ease: "sine.inOut" }, 0);
+tl.fromTo("#glow2", { x: 0 }, { x: -140, duration: D, ease: "sine.inOut" }, 0);
+document.querySelectorAll(".spark").forEach((el, i) => {
+  const t0 = (i * 1.7) % (D - 2);
+  tl.fromTo(el, { opacity: 0, y: 40 }, { opacity: 0.9, y: -60, duration: 1.0, ease: "sine.out" }, t0);
+  tl.to(el, { opacity: 0, y: -140, duration: 1.0, ease: "sine.in" }, t0 + 1.0);
+});
+// S1 hook: 3 quick cuts + price slam
+for (let k = 0; k < 3; k++) tl.fromTo("#vhook" + (k + 1), { scale: 1.0 }, { scale: 1.13, duration: CUT[k + 1] - CUT[k] + 0.15, ease: "none" }, CUT[k]);
+tl.fromTo("#h-top", { y: -40, scale: 1.15 }, { y: 0, scale: 1, duration: 0.3, ease: "back.out(2)" }, 0);
+tl.fromTo("#h-old", { x: -260 }, { x: 0, duration: 0.28, ease: "power3.out" }, 0);
+tl.fromTo("#h-strike", { width: 0 }, { width: 300, duration: 0.25, ease: "power2.out" }, 0.3);
+tl.fromTo("#h-new", { scale: 1.6 }, { scale: 1, duration: 0.3, ease: "power4.out" }, 0.05);
+tl.to("#h-new", { scale: 1.06, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 5 }, 0.6);
+[16, -14, 10, -6, 3, 0].forEach((x, i) => tl.to("#s1", { x, duration: 0.04, ease: "none" }, 0.28 + i * 0.04));
+[CUT[1], CUT[2]].forEach((t) => { tl.fromTo("#flash", { opacity: 0.45 }, { opacity: 0, duration: 0.18 }, t); });
+// sticky price tag while the product is explained
+tl.set("#tag", { opacity: 1 }, ST[1] + 0.1);
+tl.set("#tag", { opacity: 0 }, EN[4] + 0.12);
+tl.fromTo("#tag", { scale: 0.6 }, { scale: 1, duration: 0.3, ease: "back.out(2.5)" }, ST[1] + 0.1);
+tl.to("#tag", { scale: 1.06, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 9 }, ST[1] + 0.5);
+// flash at every scene cut
+for (let i = 1; i < 7; i++) tl.fromTo("#flash", { opacity: 0.5 }, { opacity: 0, duration: 0.2, ease: "power1.out" }, ST[i]);
+// S2 rows
+["#r1", "#r2", "#r3"].forEach((id, i) => {
+  tl.fromTo(id, { x: -1100, rotation: -6 }, { x: 0, rotation: 0, duration: 0.35, ease: "back.out(1.6)" }, ROWS[i]);
+  tl.fromTo(id + " .x", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(3)" }, ROWS[i] + 0.2);
+});
+// S3 box
+tl.fromTo("#rays", { rotation: 0 }, { rotation: 50, duration: EN[2] - ST[2] + 0.4, ease: "none" }, ST[2]);
+tl.fromTo("#boxwrap", { scale: 0.2, y: 500, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.55, ease: "back.out(1.5)" }, ST[2]);
+tl.fromTo("#box", { rotationY: -80 }, { rotationY: -16, duration: 0.9, ease: "power3.out" }, ST[2]);
+tl.to("#box", { rotationY: 16, duration: EN[2] - ST[2] - 0.9, ease: "sine.inOut" }, ST[2] + 0.9);
+// S4 phone
+tl.fromTo("#phone", { y: 800, rotation: 8 }, { y: 0, rotation: 0, duration: 0.5, ease: "back.out(1.4)" }, ST[3]);
+tl.fromTo("#scr", { y: 0 }, { y: -330, duration: EN[3] - ST[3], ease: "none" }, ST[3] + 0.2);
+tl.fromTo("#dlfill", { width: "0%" }, { width: "100%", duration: EN[3] - ST[3] - 0.9, ease: "power1.inOut" }, ST[3] + 0.6);
+CHK.forEach((t, i) => {
+  tl.fromTo("#k" + (i + 1), { x: 700, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, t);
+  tl.fromTo("#k" + (i + 1) + " .ck", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(3)" }, t + 0.25);
+});
+// S5 customers
+const cnt = { v: 0 };
+tl.fromTo("#num", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)" }, ST[4]);
+tl.to(cnt, { v: 500, duration: 1.1, ease: "power2.out", onUpdate: () => { document.getElementById("num").textContent = Math.round(cnt.v) + "+"; } }, ST[4] + 0.1);
+tl.fromTo("#numlab", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, ST[4] + 0.35);
+tl.fromTo(".av", { scale: 0, y: 40 }, { scale: 1, y: 0, duration: 0.3, ease: "back.out(2.5)", stagger: 0.1 }, ST[4] + 0.6);
+// S6 price
+const P = (ST[5] + EN[5]) / 2 - 0.05 + 0.0;
+tl.fromTo("#old", { y: -300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "back.out(1.6)" }, ST[5]);
+tl.fromTo("#strike", { width: 0 }, { width: 420, duration: 0.3, ease: "power2.out" }, ST[5] + 0.8);
+tl.fromTo("#burst", { scale: 0.3, opacity: 0, rotation: 0 }, { scale: 1, opacity: 1, rotation: 40, duration: EN[5] - P + 1.2, ease: "none" }, P - 0.1);
+tl.fromTo("#aaj", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3 }, P - 0.35);
+tl.fromTo("#new", { scale: 3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "power4.out" }, P);
+[18, -16, 12, -8, 4, 0].forEach((x, i) => tl.to("#s6", { x, duration: 0.04, ease: "none" }, P + 0.28 + i * 0.04));
+tl.fromTo("#off", { scale: 0, rotation: -40 }, { scale: 1, rotation: -12, duration: 0.4, ease: "back.out(2.5)" }, P + 0.3);
+tl.fromTo("#ribbon", { x: 1200 }, { x: 0, duration: 0.35, ease: "power3.out" }, P + 0.45);
+tl.to("#new", { scale: 1.05, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 3 }, P + 0.5);
+// S7 CTA
+tl.fromTo("#brand", { opacity: 0, y: -40 }, { opacity: 1, y: 0, duration: 0.35 }, ST[6]);
+tl.fromTo("#minibox", { scale: 0, rotation: -20 }, { scale: 1, rotation: -4, duration: 0.45, ease: "back.out(2)" }, ST[6] + 0.1);
+tl.fromTo("#buy", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.2)" }, ST[6] + 0.25);
+tl.to("#buy", { scale: 1.05, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 3 }, ST[6] + 0.7);
+tl.fromTo("#neeche", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35 }, ST[6] + 0.5);
+tl.fromTo("#a1", { opacity: 0, y: -20 }, { opacity: 1, y: 20, duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 7 }, ST[6] + 0.9);
+tl.fromTo("#hand", { x: 260, y: 460, opacity: 0 }, { x: 0, y: -640, opacity: 1, duration: TAP - ST[6] - 0.5 > 0.4 ? TAP - ST[6] - 0.5 : 0.4, ease: "power2.inOut" }, ST[6] + 0.3);
+tl.to("#hand", { scale: 0.86, duration: 0.09, ease: "power1.in" }, TAP - 0.03);
+tl.to("#buy", { scale: 0.95, duration: 0.09 }, TAP - 0.03);
+tl.to("#buy", { scale: 1.08, duration: 0.2, ease: "back.out(3)" }, TAP + 0.06);
+tl.to("#hand", { scale: 1, duration: 0.12 }, TAP + 0.08);
+tl.to("#hand", { x: 160, y: -300, opacity: 0, duration: 0.45, ease: "power2.in" }, TAP + 0.35);
+tl.fromTo("#ring", { scale: 1, opacity: 0.9 }, { scale: 1.35, opacity: 0, duration: 0.6, ease: "power2.out" }, TAP);
+tl.fromTo("#ring", { scale: 1, opacity: 0.9 }, { scale: 1.5, opacity: 0, duration: 0.7, ease: "power2.out" }, TAP + 0.65);
+tl.to("#buy", { scale: 1.04, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 5 }, TAP + 0.4);
+// captions: chunk shows from first word start to last word end, current word pops
+CAPS.forEach((words, ci) => {
+  const a = words[0].s, b = words[words.length - 1].e - 0.01;
+  tl.set("#cap" + ci, { opacity: 1 }, a);
+  tl.set("#cap" + ci, { opacity: 0 }, b);
+  words.forEach((w, wi) => {
+    const id = "#w" + ci + "_" + wi;
+    tl.fromTo(id, { scale: 1, y: 0 }, { scale: 1.14, y: -4, duration: 0.12, ease: "back.out(2.5)" }, w.s);
+    tl.to(id, { scale: 1, y: 0, duration: 0.12 }, Math.min(w.s + 0.16, w.e));
+  });
+});
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>

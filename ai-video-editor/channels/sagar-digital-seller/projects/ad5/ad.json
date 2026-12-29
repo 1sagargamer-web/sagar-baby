@@ -1,0 +1,40 @@
+{
+ "name": "ad5",
+ "voice_dir": "voices/ad4",
+ "music": "music.wav",
+ "music_volume": 0.2,
+ "clips": {
+  "hook": "sheru1.mp4",
+  "hook2": "sheru2.mp4",
+  "hook3": "sheru1.mp4",
+  "box": "sheru1.mp4",
+  "c1": "sheru1.mp4",
+  "c2": "sheru2.mp4",
+  "c3": "sheru1.mp4",
+  "c4": "sheru2.mp4",
+  "bg2": "sheru2.mp4",
+  "bg5": "sheru1.mp4",
+  "bg6": "sheru1.mp4"
+ },
+ "clips_start": {
+  "hook": 2.0,
+  "hook2": 22.0,
+  "hook3": 16.0,
+  "box": 16.0,
+  "c1": 6.0,
+  "c2": 22.0,
+  "c3": 34.0,
+  "c4": 10.0,
+  "bg2": 0.0,
+  "bg5": 34.0,
+  "bg6": 20.0
+ },
+ "bundle": {
+  "count": "2500",
+  "title_1": "AI SHERU BHAI",
+  "title_2": "REELS BUNDLE"
+ },
+ "price_old": "₹499",
+ "price_new": "₹49",
+ "customers": 500
+}

@@ -1,0 +1,161 @@
+{
+ "title": "Galat prove kar hi diya",
+ "source": "/home/user/sagar-private/reels/duo-q10-mohit_jain_09.mp4",
+ "start": 0,
+ "end": 12.98,
+ "scene": "ghar",
+ "left": "radha",
+ "watermark": "Made By Sagar Mishra",
+ "burst_text": "THAAP!",
+ "top_caption": "Aaj <b>galat prove</b> kar hi diya 😎",
+ "moves": [],
+ "fx": [
+  {
+   "type": "lunge",
+   "who": "krishna",
+   "at": 9.0,
+   "dur": 0.6,
+   "dx": -150
+  },
+  {
+   "type": "burst",
+   "at": 9.35,
+   "x": 430,
+   "y": 820,
+   "dur": 0.45
+  },
+  {
+   "type": "recoil",
+   "who": "radha",
+   "at": 9.35,
+   "dx": -40,
+   "dur": 0.8
+  },
+  {
+   "type": "shake",
+   "who": "krishna",
+   "at": 10.6,
+   "dur": 1.6
+  },
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 6.7,
+   "dur": 0.3
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "smug"
+   },
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 0.8,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "neutral",
+    "krishna": "sad"
+   },
+   "caption": "Kaash mera palla kisi samajhdaar ladki se pada hota!",
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 3.5,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   },
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 3.9,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Kaash hamare palle tum na padti!",
+   "prop": {
+    "radha": "phone"
+   }
+  },
+  {
+   "start": 5.9,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 6.7,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "smug"
+   },
+   "caption": "Yahi toh prove karna tha! 😎"
+  },
+  {
+   "start": 9.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "angry"
+   },
+   "arms": {
+    "krishna": "wave"
+   }
+  },
+  {
+   "start": 9.8,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "angry"
+   },
+   "arms": {
+    "krishna": "wave"
+   },
+   "tears": {
+    "radha": true
+   }
+  }
+ ]
+}
