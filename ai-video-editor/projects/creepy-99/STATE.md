@@ -23,6 +23,12 @@ Slots (IST, fixed by Sagar 29 Dec): 14:00 = 08:30Z and 17:00 = 11:30Z, 2 Shorts 
 | 17 | v5.mp4 | 202.0-272.2 | TqwUFoqQwLY | 2027-01-06T08:30Z |
 | 18 | v5.mp4 | 272.2-340.4 | K4ZqgxwNpOw | 2027-01-06T11:30Z |
 (v5.mp4 fully used up. Order confirmed: b -> v5 -> v6 -> v7 (v7 = finale with end card 'उन सबके लिए जो सबसे आख़िर में घर जाते हैं'). Next free slot: 2027-01-07T08:30Z = Part 19, from v6.mp4 (357 s; transcribe with /home/user/work/tr.py, ~12 min). After v7 the series ends; then a.mp4 prequel (parts of beginning) if Sagar says OK, else tell Sagar all sources are used.)
+| 19 | v6.mp4 (video.6) | 0-69.0 | VWI1czwgnpk | 2027-01-07T08:30Z |
+| 20 | v6.mp4 | 69.0-126.7 | m_hdo97v2r8 | 2027-01-07T11:30Z |
+| 21 | v6.mp4 | 126.7-193.0 | Usp6hJ-vyxg | 2027-01-08T08:30Z |
+| 22 | v6.mp4 | 193.0-262.6 | gumeOi3vVbQ | 2027-01-08T11:30Z |
+| 23 | v6.mp4 | 262.6-341.2 | 4L9GWAOFhbU | 2027-01-09T08:30Z |
+(v6.mp4 fully used up (outro from 341.6). Next free slot: 2027-01-09T11:30Z = Part 24, from v7.mp4 (516 s, the FINALE; /home/user/work/raw/v7.mp4 and v7.wav exist, not transcribed yet: run tr.py ~7 min). After v7 the main story ends; then a.mp4 prequel only if Sagar OKs, else tell Sagar all sources used.)
 NOTE story order found 29 Dec: c.mp4 (99.Part.1.to.10, 913 s) is the FULL story (Sunapur, aabaadi 99); default.mp4 = c.mp4 ~[333..602]; c.mp4 title card 'गिनती 99 पार्ट 7·8·9·10' at ~603 starts the next chapter, we continue from 604. c.mp4 content before 333 (~0-333 s, approx = a.mp4 '99.1.99.1.3') is the story BEGINNING that was NOT posted (our Part 1 starts mid-story at default); ask/offer Sagar to post it later as a prequel. Whisper transcripts: /home/user/work/raw/c.json (compile), default.json. c.mp4 is now fully used up (ends 905, outro 905-907 skipped). Next sources: b.mp4 (99.11.12.13, has 'अब तक की कहानी' recap) then video.5/6/7 (check order by frames/transcript), a.mp4 prequel last. Next Part number = 10.
 Remaining sources (not started, older list): 99.1.99.1.3.mp4, 99.11.12.13.Hindi.Horror.Story.mp4, 99.Part.1.to.10.Horror.Story.in.Hindi.mp4 (320MB), video.5.mp4, video.6.mp4, video.7.mp4. Look at them first (frames + whisper) to find the right story order/Part numbers.
 Tools: scripts/creepy_part.py (cut+layout), Whisper medium at /home/user/work/whisper-medium (download: huggingface_hub snapshot_download 'Systran/faster-whisper-medium'; pass numpy audio array, not a path), font /home/user/work/cc/FreeSansBold.ttf (copy from projects/*/assets/fonts/FreeSansBold.ttf).
