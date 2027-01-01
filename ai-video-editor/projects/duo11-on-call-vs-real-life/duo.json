@@ -1,0 +1,348 @@
+{
+ "title": "On call vs real life",
+ "source": "/home/user/sagar-private/reels/duo-q07-realdrjjj.mp4",
+ "start": 0,
+ "end": 83.2,
+ "scene": "ghar",
+ "left": "radha",
+ "watermark": "Made By Sagar Mishra",
+ "burst_text": "DHAPP!",
+ "top_caption": "<b>On call</b> vs <b>real life</b>: sab jhooth nikla!",
+ "moves": [],
+ "fx": [
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 6.7,
+   "dur": 0.3
+  },
+  {
+   "type": "shake",
+   "who": "krishna",
+   "at": 12.4,
+   "dur": 1.0
+  },
+  {
+   "type": "lunge",
+   "who": "radha",
+   "at": 14.0,
+   "dur": 0.5,
+   "dx": 40
+  },
+  {
+   "type": "jump",
+   "who": "radha",
+   "at": 38.4,
+   "dur": 0.4
+  },
+  {
+   "type": "jump",
+   "who": "krishna",
+   "at": 45.0,
+   "dur": 0.4
+  },
+  {
+   "type": "jump",
+   "who": "radha",
+   "at": 55.0,
+   "dur": 0.4
+  },
+  {
+   "type": "recoil",
+   "who": "krishna",
+   "at": 79.6,
+   "dx": -60,
+   "dur": 1.0
+  },
+  {
+   "type": "burst",
+   "at": 79.7,
+   "x": 600,
+   "y": 1000,
+   "dur": 0.5
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.0,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 0.2,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Call pe koi keh raha tha: milte hi zor se hug karunga!",
+   "arms": {
+    "radha": "wave"
+   }
+  },
+  {
+   "start": 6.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Wo wo wo, saare AI messages the, main nahi kar raha tha!"
+  },
+  {
+   "start": 8.9,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "sad"
+   },
+   "caption": "AI the?"
+  },
+  {
+   "start": 9.6,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "smug"
+   },
+   "caption": "Haan hai!"
+  },
+  {
+   "start": 10.1,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "smug",
+    "krishna": "shock"
+   },
+   "caption": "Chal koi baat nahi, ab toh live ho, live hi kar le!"
+  },
+  {
+   "start": 12.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "smug",
+    "krishna": "shock"
+   },
+   "caption": "Main zara... main zara..."
+  },
+  {
+   "start": 13.5,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   },
+   "caption": "Zara se yaad aaya, koi mujhe ye bhi keh raha tha ki din me taare dikha dega!",
+   "arms": {
+    "radha": "wave"
+   }
+  },
+  {
+   "start": 18.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Taara? Mere bachpan ke dost Taara se milwane wala tha tumse!"
+  },
+  {
+   "start": 23.3,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 24.8,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 30.8,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 32.4,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "smug"
+   },
+   "caption": "Chhote maa-baap?"
+  },
+  {
+   "start": 33.8,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 34.8,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "shock"
+   },
+   "caption": "Tu na mera mood kharab kar raha hai!"
+  },
+  {
+   "start": 36.4,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "angry",
+    "krishna": "sad"
+   }
+  },
+  {
+   "start": 38.2,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "shock"
+   },
+   "caption": "Kitne dino baad hum akele mil rahe hain na!"
+  },
+  {
+   "start": 41.6,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 62.4,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "happy"
+   }
+  },
+  {
+   "start": 64.3,
+   "who": "krishna",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "smug"
+   }
+  },
+  {
+   "start": 66.9,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 72.4,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "happy",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 74.7,
+   "who": "radha",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "shock"
+   }
+  },
+  {
+   "start": 79.8,
+   "who": "none",
+   "shot": "both",
+   "left": "radha",
+   "scene": "ghar",
+   "mood": {
+    "radha": "shock",
+    "krishna": "sad"
+   }
+  }
+ ]
+}

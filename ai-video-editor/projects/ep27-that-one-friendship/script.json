@@ -1,0 +1,67 @@
+{
+  "title": "Ep 27 - That one friendship",
+  "scene": "gokul",
+  "krishna_present": true,
+  "allow_clone": true,
+  "allow_ai_bhagwan": true,
+  "top_caption": "That one friendship 💀",
+  "meme": "memes/meme-ref8.mp4",
+  "gap": 0.25,
+  "lines": [
+    {
+      "who": "sagar",
+      "hi": "प्रभु, कितने साल हो गए ना अपनी दोस्ती को!",
+      "caption": "Prabhu, kitne saal ho gaye na apni dosti ko!",
+      "face": {
+        "eyes": "heart",
+        "brows": "normal",
+        "mouth": "smirk"
+      },
+      "krishna_face": {
+        "eyes": "open"
+      }
+    },
+    {
+      "who": "krishna",
+      "hi": "हाँ वत्स, वो तो है...",
+      "caption": "Haan Vatsa, wo toh hai...",
+      "face": {
+        "eyes": "half"
+      },
+      "sagar_face": {
+        "eyes": "heart",
+        "brows": "normal",
+        "mouth": "smirk"
+      },
+      "pause_before": 0.2
+    },
+    {
+      "who": "krishna",
+      "hi": "पर भरोसा आज भी नहीं है तेरे ऊपर।",
+      "caption": "Par bharosa aaj bhi nahi hai tere upar.",
+      "face": {
+        "eyes": "wink"
+      },
+      "punch": true,
+      "sagar_face": {
+        "eyes": "shock",
+        "brows": "sad",
+        "mouth": "o",
+        "sweat": true
+      },
+      "pause_before": 0.5
+    },
+    {
+      "who": "sagar",
+      "hi": "प्रभु! माखन तो आप चुराते थे, मैं नहीं!",
+      "caption": "Prabhu! Makhan toh aap churate the, main nahi!",
+      "face": {
+        "eyes": "closed",
+        "brows": "sad",
+        "mouth": "sad",
+        "tears": true
+      },
+      "shake": true
+    }
+  ]
+}
