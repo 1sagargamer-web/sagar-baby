@@ -220,3 +220,4 @@ RULES from Sagar (29 Dec) for the Creepy Crow Shorts: NO credit text on the vide
 30 Dec (run 04:52Z): Parts 10-13 cut from b.mp4 and scheduled (2 Jan 11:30Z, 3 Jan x2, 4 Jan 08:30Z). Part 1 public (0 views after ~20 h), Part 2 public (3 views). Next: Part 14 at 2027-01-04T11:30Z from v5/v6/v7 (find story order).
 31 Dec (run 04:52Z): Parts 14-18 cut from v5.mp4 (video.5) and scheduled (4 Jan 11:30Z, 5 Jan x2, 6 Jan x2). Order b -> v5 -> v6 -> v7. Next: Part 19 at 2027-01-07T08:30Z from v6.
 1 Jan 2027 (run 04:52Z): Parts 19-23 cut from v6.mp4 and scheduled (7 Jan x2, 8 Jan x2, 9 Jan 08:30Z). Next: Part 24 at 2027-01-09T11:30Z from v7 (finale).
+2 Jan 2027 (run 04:52Z): Parts 24-30 cut from v7.mp4 (finale) and scheduled through 12 Jan 11:30Z; creepy_part.py got --final (Season 2 end card). Main story finished; a.mp4 prequel is the only unused source. Asked Sagar for next videos.

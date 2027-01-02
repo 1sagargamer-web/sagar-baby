@@ -10,6 +10,7 @@ ap.add_argument("src"); ap.add_argument("out")
 ap.add_argument("--start", type=float, required=True); ap.add_argument("--end", type=float, required=True)
 ap.add_argument("--part", type=int, required=True); ap.add_argument("--sub", required=True)
 ap.add_argument("--title", default="99 की गिनती")
+ap.add_argument("--final", action="store_true", help="last part: end card asks for SEASON 2")
 a = ap.parse_args()
 dur = a.end - a.start
 top = f'''<div class="t o" style="top:150px;font-size:185px;color:#e10914;text-shadow:0 0 40px #f00,0 0 90px #7a0000">{a.title}</div>
@@ -17,10 +18,15 @@ top = f'''<div class="t o" style="top:150px;font-size:185px;color:#e10914;text-s
 <div style="position:absolute;left:340px;top:520px;width:400px;height:96px;background:#e10914;border:6px solid #000;border-radius:18px;text-align:center;font-size:72px;font-weight:900;color:#fff;line-height:96px;box-shadow:0 0 30px #f00">PART {a.part}</div>'''
 normal = '''<div class="t o" style="top:1330px;font-size:84px;color:#ffe14d">आगे क्या हुआ? 😨</div>
 <div class="t o" style="top:1450px;font-size:68px;color:#fff">अगला पार्ट: SUBSCRIBE करो 🔔</div>'''
-n = a.part + 1
-end = f'''<div class="t o" style="top:1290px;font-size:92px;color:#ffe14d">PART {n} चाहिए? 😱</div>
-<div class="t o" style="top:1420px;font-size:80px;color:#fff">कमेंट में लिखो <span style="color:#e10914">"PART {n}"</span> 👇</div>
+n = "SEASON 2" if a.final else a.part + 1
+if a.final:
+    end = '''<div class="t o" style="top:1290px;font-size:92px;color:#ffe14d">SEASON 2 चाहिए? 😱</div>
+<div class="t o" style="top:1420px;font-size:80px;color:#fff">कमेंट में लिखो <span style="color:#e10914">"SEASON 2"</span> 👇</div>
 <div class="t o" style="top:1540px;font-size:62px;color:#fff">और SUBSCRIBE करो 🔔</div>'''
+else:
+    end = f'''<div class="t o" style="top:1290px;font-size:92px;color:#ffe14d">PART {n} चाहिए? 😱</div>
+    <div class="t o" style="top:1420px;font-size:80px;color:#fff">कमेंट में लिखो <span style="color:#e10914">"PART {n}"</span> 👇</div>
+    <div class="t o" style="top:1540px;font-size:62px;color:#fff">और SUBSCRIBE करो 🔔</div>'''
 def page(body):
     return f'''<html><body style="margin:0;width:1080px;height:1920px;background:transparent;font-family:FS,'Noto Color Emoji';position:relative;overflow:hidden">
 <style>@font-face{{font-family:FS;src:url(file://{FONT})}}.t{{position:absolute;left:0;width:1080px;text-align:center;font-weight:900;line-height:1.05}}.o{{-webkit-text-stroke:16px #000;paint-order:stroke fill}}</style>{body}</body></html>'''
